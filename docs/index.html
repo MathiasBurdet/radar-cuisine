@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radar des nouveautés cuisine</title>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf7,#121313);--card:light-dark(#fff,#1b1c1d);--ink:light-dark(#17181a,#ecebe7);--mute:light-dark(#62656b,#a0a3a8);
+--line:light-dark(#e6e3dc,#2c2e30);--acc:light-dark(#c2410c,#fb8a4c);--acc-soft:light-dark(#fdeee5,#3a2418);--ok:light-dark(#11733f,#5fd39a);--ko:light-dark(#a61b1b,#f08a8a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:28px max(4vw,14px) 60px}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}
+h1{font-size:clamp(26px,3.6vw,38px);line-height:1.1;margin:0;letter-spacing:-.02em}
+h1 span{color:var(--acc)}
+.sub{color:var(--mute);margin:6px 0 0}
+nav{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px}
+nav button{border:0;background:none;color:var(--mute);font:inherit;font-weight:600;padding:7px 14px;border-radius:7px;cursor:pointer}
+nav button[aria-selected=true]{background:var(--acc-soft);color:var(--acc)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--mute);font-size:13px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+.panel h2{font-size:15px;margin:0 0 10px}
+#graph{position:relative}
+#graph svg{display:block;width:100%;height:120px}
+#graph rect.b{fill:var(--acc)}#graph rect.h{fill:transparent;cursor:default}
+#graph .axis{fill:var(--mute);font-size:11px}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12px;padding:4px 8px;border-radius:6px;white-space:nowrap;display:none}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.filters input[type=search],.filters select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.filters input[type=search]{flex:1 1 220px}
+.filters label{display:flex;gap:6px;align-items:center;color:var(--mute);font-size:14px}
+.btn{font:inherit;font-weight:600;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--acc)}
+.count{color:var(--mute);font-size:14px;margin:0 0 10px}
+.item{display:grid;grid-template-columns:96px 1fr 190px;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.item img,.item .ph{width:96px;height:96px;object-fit:cover;border-radius:8px;background:var(--acc-soft)}
+.item h3{font-size:16px;margin:0 0 4px;line-height:1.3}
+.item h3 a{text-decoration:none}.item h3 a:hover{text-decoration:underline}
+.meta{color:var(--mute);font-size:13px;margin-bottom:6px}
+.resume{font-size:14px;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.tag.cf{border-color:var(--acc);color:var(--acc);text-decoration:none}
+.tag.warn{border-color:var(--ko);color:var(--ko)}
+.side{display:flex;flex-direction:column;gap:8px}
+.score{display:flex;align-items:baseline;gap:6px}
+.score b{font-size:24px;font-variant-numeric:tabular-nums}
+.score small{color:var(--mute)}
+.bar{height:4px;border-radius:2px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);border-radius:2px}
+.side select,.side textarea{font:inherit;font-size:13px;width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.side textarea{resize:vertical;min-height:34px}
+details{font-size:13px;margin-top:6px}details summary{cursor:pointer;color:var(--mute)}
+details li{margin:2px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.ok{color:var(--ok);font-weight:600}.ko{color:var(--ko);font-weight:600}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+[hidden]{display:none!important}
+@media (max-width:760px){.item{grid-template-columns:64px 1fr}.item img,.item .ph{width:64px;height:64px}.side{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div>
+  <h1>Radar des nouveautés <span>cuisine</span></h1>
+  <p class="sub" id="maj">Chargement…</p>
+ </div>
+ <nav role="tablist">
+  <button role="tab" aria-selected="true" data-tab="produits">Nouveautés</button>
+  <button role="tab" aria-selected="false" data-tab="suivi">Mon suivi</button>
+  <button role="tab" aria-selected="false" data-tab="sources">Sources</button>
+ </nav>
+</header>
+
+<section class="kpis" id="kpis"></section>
+
+<div id="tab-produits">
+ <div class="panel"><h2>Nouveautés repérées par jour (30 derniers jours)</h2><div id="graph"><div id="tip"></div></div></div>
+ <div class="filters">
+  <input type="search" id="q" placeholder="Rechercher un produit, une marque, un mot…">
+  <select id="periode"><option value="7">7 derniers jours</option><option value="30" selected>30 derniers jours</option><option value="9999">Tout</option></select>
+  <select id="cat"><option value="">Toutes catégories</option></select>
+  <select id="tri"><option value="score">Tri : score</option><option value="date">Tri : plus récent</option><option value="sources">Tri : nombre de sources</option></select>
+  <label><input type="checkbox" id="cf"> Financement participatif</label>
+  <label><input type="checkbox" id="masquer" checked> Masquer grands groupes et déjà cités</label>
+ </div>
+ <p class="count" id="count"></p>
+ <div id="liste"></div>
+</div>
+
+<div id="tab-suivi" hidden>
+ <div class="filters">
+  <select id="statutFiltre"></select>
+  <button class="btn" id="exportCsv">Exporter en tableur (CSV)</button>
+  <button class="btn" id="exportJson">Sauvegarder mon suivi</button>
+  <label class="btn" style="color:var(--ink)">Restaurer une sauvegarde<input type="file" id="importJson" accept=".json" hidden></label>
+ </div>
+ <p class="count">Votre suivi est enregistré dans ce navigateur. Pensez à le sauvegarder de temps en temps.</p>
+ <div id="listeSuivi"></div>
+</div>
+
+<div id="tab-sources" hidden>
+ <div class="panel">
+  <h2>État des sources à la dernière collecte</h2>
+  <p class="count" id="sourcesResume"></p>
+  <table><thead><tr><th>Source</th><th>État</th><th style="text-align:right">Articles lus</th><th style="text-align:right">Retenus</th></tr></thead><tbody id="sourcesBody"></tbody></table>
+ </div>
+</div>
+</div>
+
+<script>
+const STATUTS=["À trier","À étudier","Intéressant","Marque contactée","Boutique intéressée","Accord signé","Écarté"];
+const CLE="radar-cuisine-suivi";
+let produits=[],historique={},etat={},suivi=JSON.parse(localStorage.getItem(CLE)||"{}");
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const jours=n=>Date.now()-n*864e5;
+const fmtDate=s=>s?new Date(s).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}):"";
+const sauver=()=>localStorage.setItem(CLE,JSON.stringify(suivi));
+
+async function charger(){
+ const get=async(f,d)=>{try{const r=await fetch("data/"+f+"?v="+Date.now());return r.ok?await r.json():d}catch{return d}};
+ [produits,historique,etat]=await Promise.all([get("produits.json",[]),get("historique.json",{}),get("etat-sources.json",{})]);
+ $("#maj").textContent=etat.date?`Dernière collecte : ${new Date(etat.date).toLocaleString("fr-FR",{dateStyle:"full",timeStyle:"short"})} · ${produits.length} produits dans la base`:"Pas encore de collecte : lancez la première depuis GitHub (onglet Actions).";
+ const cats=[...new Set(produits.flatMap(p=>p.categories))].sort();
+ $("#cat").insertAdjacentHTML("beforeend",cats.map(c=>`<option>${esc(c)}</option>`).join(""));
+ $("#statutFiltre").innerHTML=`<option value="">Tous les produits suivis</option>`+STATUTS.filter(s=>s!=="À trier").map(s=>`<option>${s}</option>`).join("");
+ kpis();graphe();liste();sources();suiviListe();
+}
+
+function kpis(){
+ const s7=produits.filter(p=>new Date(p.vu_le)>jours(7));
+ const cand=s7.filter(p=>!p.grand_groupe&&!p.deja_cite&&!p.exclu);
+ const cf=s7.filter(p=>p.financement.length||/kickstarter|indiegogo|backerkit|ulule|makuake|wadiz/i.test(p.titre+p.resume));
+ const src=etat.sources||[];const ok=src.filter(s=>s.ok).length;
+ const suivis=Object.values(suivi).filter(v=>v.statut&&v.statut!=="À trier"&&v.statut!=="Écarté").length;
+ $("#kpis").innerHTML=[[s7.length,"nouveautés en 7 jours"],[cand.length,"candidates sérieuses (7 jours)"],[cf.length,"en financement participatif (7 jours)"],[`${ok}/${src.length}`,"sources lues sans erreur"],[suivis,"produits dans mon suivi"]]
+  .map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
+}
+
+function graphe(){
+ const d=[];for(let i=29;i>=0;i--){const j=new Date(jours(i)).toISOString().slice(0,10);d.push([j,historique[j]||0])}
+ const W=900,H=120,pb=18,max=Math.max(1,...d.map(x=>x[1])),bw=W/d.length;
+ let s=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Nouveautés par jour">`;
+ d.forEach(([j,v],i)=>{const h=v?Math.max(3,(H-pb-6)*v/max):0;
+  s+=`<rect class="b" x="${i*bw+2}" y="${H-pb-h}" width="${bw-4}" height="${h}" rx="3"/>`;
+  s+=`<rect class="h" x="${i*bw}" y="0" width="${bw}" height="${H}" data-t="${fmtDate(j)} : ${v} nouveauté${v>1?"s":""}"/>`});
+ s+=`<text class="axis" x="0" y="${H-2}">${fmtDate(d[0][0])}</text><text class="axis" x="${W}" y="${H-2}" text-anchor="end">aujourd'hui</text></svg>`;
+ const g=$("#graph");g.insertAdjacentHTML("beforeend",s);
+ const tip=$("#tip");
+ g.querySelectorAll("rect.h").forEach(r=>{r.addEventListener("mousemove",e=>{tip.textContent=r.dataset.t;tip.style.display="block";const b=g.getBoundingClientRect();tip.style.left=Math.min(e.clientX-b.left+10,b.width-140)+"px";tip.style.top=(e.clientY-b.top-30)+"px"});r.addEventListener("mouseleave",()=>tip.style.display="none")});
+}
+
+function carte(p){
+ const st=suivi[p.id]||{};
+ const cf=p.financement.map(u=>`<a class="tag cf" href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace("www.",""))}</a>`).join("");
+ const tags=p.categories.map(c=>`<span class="tag">${esc(c)}</span>`).join("")+cf
+  +(p.grand_groupe?`<span class="tag warn">grand groupe : ${esc(p.grand_groupe)}</span>`:"")
+  +(p.deja_cite?`<span class="tag warn">déjà cité dans un rapport</span>`:"")
+  +p.prix.map(x=>`<span class="tag">${esc(x)}</span>`).join("")
+  +(/[^\x00-\u024f\u2000-\u206f]/.test(p.titre)?`<a class="tag" href="https://translate.google.com/?sl=auto&tl=fr&text=${encodeURIComponent(p.titre+"\n"+p.resume)}" target="_blank" rel="noopener">traduire</a>`:"");
+ const autres=p.mentions.length>1?`<details><summary>Vu dans ${p.mentions.length} articles</summary><ul>${p.mentions.map(m=>`<li><a href="${esc(m.lien)}" target="_blank" rel="noopener">${esc(m.editeur||m.source)}</a> : ${esc(m.titre)}</li>`).join("")}</ul></details>`:"";
+ return `<article class="item">
+  ${p.image?`<img src="${esc(p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=ph></div>'">`:`<div class="ph"></div>`}
+  <div><h3><a href="${esc(p.lien)}" target="_blank" rel="noopener">${esc(p.titre)}</a></h3>
+   <div class="meta">${esc(p.editeur||p.source)} · repéré le ${fmtDate(p.vu_le)} · ${p.nb_sources} source${p.nb_sources>1?"s":""}</div>
+   ${p.resume?`<p class="resume">${esc(p.resume)}</p>`:""}<div class="tags">${tags}</div>${autres}</div>
+  <div class="side"><div class="score"><b>${p.score}</b><small>/ 100</small></div><div class="bar"><i style="width:${p.score}%"></i></div>
+   <select data-id="${p.id}" class="st" aria-label="Statut">${STATUTS.map(s=>`<option${(st.statut||"À trier")===s?" selected":""}>${s}</option>`).join("")}</select>
+   <textarea data-id="${p.id}" class="nt" placeholder="Note (contact, prix, boutique…)">${esc(st.note||"")}</textarea></div>
+ </article>`;
+}
+
+function brancher(zone){
+ zone.querySelectorAll(".st").forEach(e=>e.onchange=()=>{const s=suivi[e.dataset.id]||={};s.statut=e.value;s.maj=new Date().toISOString();const p=produits.find(x=>x.id===e.dataset.id);if(p){s.titre=p.titre;s.lien=p.lien}sauver();kpis()});
+ zone.querySelectorAll(".nt").forEach(e=>e.onchange=()=>{const s=suivi[e.dataset.id]||={};s.note=e.value;s.maj=new Date().toISOString();const p=produits.find(x=>x.id===e.dataset.id);if(p){s.titre=p.titre;s.lien=p.lien}sauver()});
+}
+
+function liste(){
+ const q=$("#q").value.trim().toLowerCase(),per=+$("#periode").value,cat=$("#cat").value,tri=$("#tri").value;
+ let l=produits.filter(p=>new Date(p.vu_le)>jours(per)&&!p.exclu);
+ if($("#masquer").checked)l=l.filter(p=>!p.grand_groupe&&!p.deja_cite&&(suivi[p.id]?.statut!=="Écarté"));
+ if(cat)l=l.filter(p=>p.categories.includes(cat));
+ if($("#cf").checked)l=l.filter(p=>p.financement.length||/kickstarter|indiegogo|backerkit|ulule|makuake|wadiz/i.test(p.titre+p.resume));
+ if(q)l=l.filter(p=>(p.titre+" "+p.resume+" "+p.editeur+" "+p.mentions.map(m=>m.titre).join(" ")).toLowerCase().includes(q));
+ const f={score:(a,b)=>b.score-a.score||b.vu_le.localeCompare(a.vu_le),date:(a,b)=>b.vu_le.localeCompare(a.vu_le),sources:(a,b)=>b.nb_sources-a.nb_sources||b.score-a.score}[tri];
+ l.sort(f);
+ $("#count").textContent=`${l.length} produit${l.length>1?"s":""} affiché${l.length>1?"s":""}`+(l.length>200?" (les 200 premiers)":"");
+ const z=$("#liste");z.innerHTML=l.length?l.slice(0,200).map(carte).join(""):`<div class="empty">Aucun produit pour ces filtres.</div>`;brancher(z);
+}
+
+function suiviListe(){
+ const f=$("#statutFiltre").value;
+ const ids=Object.entries(suivi).filter(([,v])=>v.statut&&v.statut!=="À trier"&&(!f||v.statut===f)).sort((a,b)=>(b[1].maj||"").localeCompare(a[1].maj||""));
+ const z=$("#listeSuivi");
+ z.innerHTML=ids.length?ids.map(([id,v])=>{const p=produits.find(x=>x.id===id);return p?carte(p):`<article class="item"><div class="ph"></div><div><h3><a href="${esc(v.lien)}" target="_blank" rel="noopener">${esc(v.titre||id)}</a></h3><div class="meta">Plus dans la base (ancien)</div></div><div class="side"><b>${esc(v.statut)}</b><span>${esc(v.note||"")}</span></div></article>`}).join(""):`<div class="empty">Choisissez un statut (« À étudier », « Marque contactée »…) sur un produit pour le retrouver ici.</div>`;
+ brancher(z);
+}
+
+function sources(){
+ const s=etat.sources||[];
+ $("#sourcesResume").textContent=s.length?`${s.filter(x=>x.ok).length} sources lues sans erreur sur ${s.length}. ${etat.nouveautes??0} nouveautés ajoutées à la dernière collecte.`:"Aucune collecte pour l'instant.";
+ $("#sourcesBody").innerHTML=s.map(x=>`<tr><td>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom)}</a>`:esc(x.nom)}</td><td>${x.ok?'<span class="ok">✓ OK</span>':`<span class="ko">✕ Erreur</span> <small>${esc(x.erreur)}</small>`}</td><td class="n">${x.articles??"–"}</td><td class="n">${x.retenus??"–"}</td></tr>`).join("");
+}
+
+function telecharger(nom,contenu,type){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([contenu],{type}));a.download=nom;a.click()}
+$("#exportCsv").onclick=()=>{
+ const lignes=[["Statut","Produit","Lien","Note","Score","Catégories","Financement","Repéré le","Mis à jour"]];
+ Object.entries(suivi).filter(([,v])=>v.statut&&v.statut!=="À trier").forEach(([id,v])=>{const p=produits.find(x=>x.id===id)||{};lignes.push([v.statut,v.titre||p.titre,v.lien||p.lien,v.note||"",p.score??"",(p.categories||[]).join(" / "),(p.financement||[]).join(" "),p.vu_le?.slice(0,10)||"",v.maj?.slice(0,10)||""])});
+ telecharger("suivi-radar-cuisine.csv","﻿"+lignes.map(l=>l.map(c=>`"${String(c??"").replace(/"/g,'""')}"`).join(";")).join("\n"),"text/csv")};
+$("#exportJson").onclick=()=>telecharger(`suivi-radar-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify(suivi,null,1),"application/json");
+$("#importJson").onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());suivi={...suivi,...d};sauver();kpis();liste();suiviListe()}catch{alert("Fichier illisible")}};
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-selected",x===b));["produits","suivi","sources"].forEach(t=>$("#tab-"+t).hidden=t!==b.dataset.tab);if(b.dataset.tab==="suivi")suiviListe()});
+["q","periode","cat","tri","cf","masquer"].forEach(i=>$("#"+i).addEventListener("input",liste));
+$("#statutFiltre").onchange=suiviListe;
+charger();
+</script>
+</body>
+</html>

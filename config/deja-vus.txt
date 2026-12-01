@@ -1,0 +1,23 @@
+# Produits déjà cités dans un rapport : la collecte les signale « déjà cité ».
+# Un nom par ligne. La tâche du lundi tient aussi à jour veille-cuisine/deja-vus.md.
+Luma
+Codale
+Turnula
+Miocube
+Chocolatier Pro
+Misenware
+Kiwear
+Modhaus Upright
+Miko
+Flextail Max Espresso
+TiiRhino
+Cornicio
+Screwed Tamper
+Forgely
+Mokapod
+SONOMER
+RollaCoater
+FOSA VacGlass
+Kilo espresso
+YK Ultra 120
+Norb
