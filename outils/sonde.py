@@ -9,6 +9,12 @@ for url in (sys.argv[1:] or os.environ.get("URLS", "").split()):
         t = b.decode("utf-8", "replace")
         print(f"\n===== {url}\n-> {code} {len(b)} octets, final={final}")
         print(re.sub(r"\s+", " ", t[:1500]))
+        filtre = os.environ.get("FILTRE")
+        if filtre:
+            trouves = re.findall(filtre, t)
+            print(f"   {len(trouves)} correspondances pour {filtre!r}")
+            for x in trouves[:25] + ["..."] + trouves[-10:]:
+                print("   >", x)
         for m in re.findall(r'href="([^"]*(?:projects|project)/[^"]+)"', t)[:15]:
             print("   lien:", m)
     except Exception as e:

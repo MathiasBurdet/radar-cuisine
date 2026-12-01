@@ -5,6 +5,10 @@ on:
       urls:
         description: "Adresses à tester, séparées par des espaces"
         required: true
+      filtre:
+        description: "Expression à rechercher dans les réponses (facultatif)"
+        required: false
+        default: ""
 jobs:
   sonde:
     runs-on: ubuntu-latest
@@ -13,3 +17,4 @@ jobs:
       - run: python outils/sonde.py
         env:
           URLS: ${{ github.event.inputs.urls }}
+          FILTRE: ${{ github.event.inputs.filtre }}
