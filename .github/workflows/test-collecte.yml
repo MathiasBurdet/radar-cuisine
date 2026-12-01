@@ -1,4 +1,5 @@
 name: Test des corrections (avant / après, sans alerte)
+# essai 2 : après correction des pluriels (scale), de « four » et de Nitori
 on:
   push:
     branches: [claude/project-thread-7pdmhu]

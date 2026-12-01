@@ -224,6 +224,10 @@ def flux_google_news(requete: str, langue: str, fenetre: str = "7d") -> str:
 # ---------------------------------------------------------------- notation
 
 
+# mots dont le pluriel veut dire autre chose (« scales up », « sets », « presses » d'imprimerie)
+SANS_PLURIEL = {"scale", "set", "press", "brand", "system", "station", "device"}
+
+
 class MotExclu:
     """Un mot de la liste « a_exclure » et son motif de recherche (garde le mot pour expliquer l'exclusion)."""
 
@@ -265,7 +269,7 @@ class Noteur:
         mot = mot.lower().strip()
         if RE_CJK.search(mot):
             return re.compile(re.escape(mot))
-        fin = "(?:s|es)?" if pluriel and re.search(r"[a-z]$", mot) else ""
+        fin = "(?:s|es)?" if pluriel and re.search(r"[a-z]$", mot) and mot not in SANS_PLURIEL else ""
         return re.compile(r"(?<![a-z0-9])" + re.escape(mot) + fin + (r"(?![a-z0-9])" if not mot.endswith(("carbonat", "brew")) else ""))
 
     @staticmethod
