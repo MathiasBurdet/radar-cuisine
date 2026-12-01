@@ -220,7 +220,9 @@ $("#exportCsv").onclick = () => {
 $("#exportJson").onclick = () => telechargerFichier(`suivi-radar-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(suivi, null, 1), "application/json");
 $("#importJson").onchange = async e => { try { suivi = {...suivi, ...JSON.parse(await e.target.files[0].text())}; sauverSuivi(); rafraichir() } catch { etatSync("Fichier illisible") } };
 $("#btnFiltres").onclick = () => { const f = $("#filtres"); f.hidden = !f.hidden; $("#btnFiltres").setAttribute("aria-expanded", !f.hidden) };
-$("#sauverReglages").onclick = async () => { reglages.sync = $("#syncUrl").value.trim(); reglages.signature = $("#signature").value.trim(); localStorage.setItem(CLE_REGLAGES, JSON.stringify(reglages)); $("#reglagesOk").textContent = "Enregistré."; await recupererSuivi() };
+$("#sauverReglages").onclick = async () => { reglages.sync = $("#syncUrl").value.trim(); reglages.signature = $("#signature").value.trim(); localStorage.setItem(CLE_REGLAGES, JSON.stringify(reglages)); $("#reglagesOk").textContent = "Enregistré. Test de la connexion…"; const test = await testerSync(reglages.sync); $("#reglagesOk").textContent = "Enregistré. " + test; await recupererSuivi();
+  // envoie tout le suivi déjà présent sur cet appareil vers la feuille
+  if (test.startsWith("✓")) for (const [id, s] of Object.entries(suivi)) if (s.statut && s.statut !== "À trier") await fetch(reglages.sync, {method: "POST", mode: "no-cors", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({id, ...s})}).catch(() => {}) };
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => { document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b)); ["produits", "suivi", "sources", "reglages"].forEach(t => $("#tab-" + t).hidden = t !== b.dataset.tab); $("#kpis").hidden = b.dataset.tab === "reglages"; if (b.dataset.tab === "suivi") suiviListe(); scrollTo(0, 0) });
 ["q", "periode", "cat", "tri", "cf", "dateConnue", "masquer"].forEach(i => $("#" + i).addEventListener("input", liste));
 $("#statutFiltre").onchange = suiviListe;

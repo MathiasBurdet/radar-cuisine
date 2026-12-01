@@ -62,6 +62,20 @@ async function recupererSuivi() {
     etatSync("Synchronisé avec Google Sheets");
   } catch { etatSync("Google Sheets injoignable : suivi de cet appareil affiché") }
 }
+// Teste l'adresse Google Sheets et renvoie un message clair (affiché dans ⚙︎ après « Enregistrer »)
+async function testerSync(url) {
+  if (!url) return "Adresse vide : le suivi reste sur cet appareil.";
+  if (!/^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec$/.test(url))
+    return "✕ Adresse incorrecte : elle doit commencer par https://script.google.com/macros/s/ et finir par /exec (copie l'« URL de l'application Web », pas l'ID de déploiement ni l'adresse de l'éditeur).";
+  try {
+    const r = await fetch(url);
+    const t = await r.text();
+    try { const l = JSON.parse(t); if (Array.isArray(l)) return `✓ Connexion à Google Sheets réussie (${l.length} produit${l.length > 1 ? "s" : ""} dans ta feuille).`; } catch {}
+    return "✕ Google répond, mais pas avec ton suivi. Vérifie que tu as collé tout le programme puis refait « Déployer > Nouveau déploiement ».";
+  } catch {
+    return "✕ Google Sheets refuse la connexion. Le plus souvent : « Qui peut accéder » n'est pas réglé sur « Tout le monde » (pas « Tout utilisateur disposant d'un compte Google »). Refais « Déployer > Nouveau déploiement » avec ce réglage et colle la nouvelle adresse.";
+  }
+}
 function etatSync(t) { const e = document.getElementById("etatSync"); if (e) e.textContent = t }
 
 function sparkline(points, largeur = 140, hauteur = 34) {
