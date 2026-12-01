@@ -8,7 +8,7 @@ from __future__ import annotations
 import re
 
 SYMBOLES = {"$": "USD", "US$": "USD", "€": "EUR", "£": "GBP", "¥": "JPY", "円": "JPY", "₩": "KRW", "원": "KRW", "EUR": "EUR", "USD": "USD", "euro": "EUR", "euros": "EUR", "dollars": "USD"}
-CONSOMMABLES = r"\b(honey|sauce|snack|chocolate bar|beans?|roast(?:ed)? coffee|cookbook|book|magazine|subscription|box(?:es)?|restaurant|caf[eé] opening|bakery|brewery|pizzeria|spice blend|tea blend|food truck|miel|livre|épicerie)\b"
+CONSOMMABLES = r"\b(honey|sauce|snack|chocolate bar|beans?|roast(?:ed)? coffee|cookbook|book|magazine|subscription|box(?:es)?|restaurant|caf[eé] opening|bakery|brewery|pizzeria|spice blend|tea blend|food truck|miel|livre|épicerie|hojicha|matcha of|loose leaf|bread|protein|umami|single origin|jerky|cookies?|candy)\b"
 JEUNE = r"\b(startup|start-up|founder|co-founder|independent|family[- ]run|small team|first product|debut|self-funded|bootstrapped|fondateur|jeune marque|indépendant)\b"
 
 
