@@ -318,7 +318,28 @@
     "théâtre",
     "theatre",
     "author",
-    "tour"
+    "tour",
+    "coffee table",
+    "furniture",
+    "sofa",
+    "chair",
+    "lamp",
+    "desk",
+    "bookshelf",
+    "gift guide",
+    "stocking stuffer",
+    "stocking stuffers",
+    "top 10",
+    "top 5",
+    "roundup",
+    "you might have missed",
+    "legacy",
+    "celebrity",
+    "[fs]",
+    "- page",
+    "takes us inside",
+    "inside the design",
+    "grill restaurant"
   ],
   "grands_groupes": [
     "dreame",
@@ -493,5 +514,25 @@
     "pour-over",
     "moka"
   ],
-  "_aide_objets": "'objets' : noms d'objets. Un article qui n'en cite aucun (ni lien de financement participatif) est fortement pénalisé : il parle sans doute d'actualité, pas d'un produit."
+  "_aide_objets": "'objets' : noms d'objets. Un article qui n'en cite aucun (ni lien de financement participatif) est fortement pénalisé : il parle sans doute d'actualité, pas d'un produit.",
+  "couteaux_contexte": [
+    "kitchen",
+    "chef",
+    "cook",
+    "cooking",
+    "culinary",
+    "santoku",
+    "gyuto",
+    "nakiri",
+    "cutting board",
+    "steak knife",
+    "bread knife",
+    "paring",
+    "cuisine",
+    "küche",
+    "包丁",
+    "주방",
+    "부엌"
+  ],
+  "_aide_couteaux": "Un couteau n'est gardé que si l'article parle aussi de cuisine (sinon c'est un couteau de poche ou de randonnée)."
 }

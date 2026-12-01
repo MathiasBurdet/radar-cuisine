@@ -10,4 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python outils/sonde.py ${{ github.event.inputs.urls }}
+      - run: python outils/sonde.py
+        env:
+          URLS: ${{ github.event.inputs.urls }}

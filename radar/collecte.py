@@ -217,7 +217,13 @@ class Noteur:
         self.lancement = [self._motif(m) for m in mots["signaux_lancement"]]
         self.interet = [self._motif(m) for m in mots["signaux_interet"]]
         self.exclure = [self._motif(m) for m in mots["a_exclure"]]
-        self.groupes = [(g, self._motif(g)) for g in mots["grands_groupes"]]
+        connues = []
+        chemin = CONFIG / "marques-connues.txt"
+        if chemin.exists():
+            connues = [l.strip() for l in chemin.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+        self.groupes = [(g, self._motif(g)) for g in [*mots["grands_groupes"], *connues]]
+        self.couteaux = [self._motif(m) for m in ("knife", "knives", "couteau", "messer", "包丁", "칼")]
+        self.couteaux_ctx = [self._motif(m) for m in mots.get("couteaux_contexte", [])]
         self.objets = [self._motif(m) for m in mots.get("objets", [])]
 
     @staticmethod
@@ -245,6 +251,10 @@ class Noteur:
         lancement = self._compte(self.lancement, tout)
         interet = self._compte(self.interet, tout)
         exclusions = [m.pattern for m in self.exclure if m.search(titre)]
+        if re.search(r"\bpage \d+\s*$", titre) or re.match(r"^(\d+|top \d+|ten|five|seven)\s", titre):
+            exclusions.append("liste ou fil de forum")
+        if cats.get("Ustensiles") and self._compte(self.couteaux, titre) and not self._compte(self.couteaux_ctx, tout):
+            exclusions.append("couteau hors cuisine")
         groupe = next((g for g, m in self.groupes if m.search(titre)), "")
         score = min(pertinence, 8) * 4 + min(lancement, 4) * 6 + min(interet, 3) * 5 + BONUS_SOURCE.get(type_source, 0)
         if financement or re.search(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund", tout):
@@ -367,6 +377,23 @@ def collecter_kickstarter(conf: dict, etat: list) -> None:
     ecrire_json(chemin, projets)
 
 
+def renoter(base: list[dict], noteur: "Noteur", deja_vus: list[str]) -> None:
+    """Recalcule la note des fiches déjà en base avec les règles actuelles (utile quand on change les mots-clés)."""
+    for item in base:
+        art = {"titre": item["titre"], "resume": item.get("resume", ""), "resume_html": " ".join(item.get("financement", [])), "lien": item["lien"]}
+        note = noteur.noter(art, False, item.get("type_source", ""))
+        if not note:
+            continue
+        sources = {m["editeur"] or m["source"] for m in item["mentions"]}
+        item["score_base"] = note["score"]
+        item["score"] = min(100, note["score"] + 6 * (len(sources) - 1))
+        item["grand_groupe"] = note["grand_groupe"]
+        item["exclu"] = note["exclu"] or note["score"] < SEUIL_SCORE
+        item["categories"] = note["categories"] or item["categories"]
+        titre_min = item["titre"].lower()
+        item["deja_cite"] = any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", titre_min) for n in deja_vus)
+
+
 # ---------------------------------------------------------------- programme principal
 
 
@@ -459,6 +486,7 @@ def main() -> int:
         time.sleep(1.5 if "news.google." in url else 0.5)
 
     collecter_kickstarter(sources.get("kickstarter_direct", {}), etat)
+    renoter(base, noteur, deja_vus)
 
     base.sort(key=lambda i: i["vu_le"], reverse=True)
     ecrire_json(DATA / "produits.json", base)

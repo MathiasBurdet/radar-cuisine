@@ -1,0 +1,106 @@
+# Marques déjà installées en France ou trop grandes pour un agent débutant.
+# Un article dont le TITRE cite une de ces marques est signalé « marque connue » et masqué par défaut.
+# Un nom par ligne. Retirez un nom si vous pensez qu'il mérite d'être suivi.
+GreenPan
+Bialetti
+Big Green Egg
+Buck
+Benchmade
+Opinel
+Victorinox
+Wüsthof
+Wusthof
+Global
+Shun
+Kai
+Hario
+Chemex
+Fellow
+Baratza
+Comandante
+Moccamaster
+Technivorm
+Bodum
+AeroPress
+Timemore
+Kinto
+Ooni
+Gozney
+Weber
+Traeger
+Kamado Joe
+Solo Stove
+Lodge
+Mauviel
+de Buyer
+Cristel
+Emile Henry
+Peugeot
+Hurom
+Kuvings
+Gastroback
+Graef
+Severin
+Princess
+Tristar
+Lagrange
+Riviera & Bar
+Brandt
+Cecotec
+Taurus
+Solac
+Ariete
+Imetec
+Gaggia
+Saeco
+Rancilio
+Rocket Espresso
+Lelit
+La Marzocco
+ECM
+Profitec
+Ascaso
+Eureka
+Mahlkönig
+Mazzer
+Niche
+Wilfa
+Balmuda
+Zojirushi
+Tiger
+Iris Ohyama
+Blendtec
+Thermos
+Contigo
+Chilly's
+24Bottles
+Qwetch
+Black+Blum
+Sistema
+Lock&Lock
+Emsa
+Rösle
+Microplane
+Brabantia
+Cole & Mason
+Henckels
+Pyrex
+Duralex
+Silit
+Kuhn Rikon
+Meater
+Ember
+Morphy Richards
+Spyderco
+Kershaw
+Titaner
+Moka Express
+Hamilton Beach
+Our Place
+HexClad
+Made In
+Caraway
+Breville
+Sage
+Casabrews
+휴롬
