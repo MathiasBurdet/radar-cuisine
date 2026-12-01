@@ -218,6 +218,7 @@ class Noteur:
         self.interet = [self._motif(m) for m in mots["signaux_interet"]]
         self.exclure = [self._motif(m) for m in mots["a_exclure"]]
         self.groupes = [(g, self._motif(g)) for g in mots["grands_groupes"]]
+        self.objets = [self._motif(m) for m in mots.get("objets", [])]
 
     @staticmethod
     def _motif(mot: str):
@@ -250,6 +251,8 @@ class Noteur:
             score += 18
         if exclusions:
             score -= 35
+        if self.objets and not financement and not self._compte(self.objets, tout):
+            score -= 25
         if groupe:
             score -= 25
         score = max(0, min(100, score))
@@ -444,7 +447,7 @@ def main() -> int:
             if not note or note["score"] < SEUIL_SCORE:
                 continue
             titre_min = art["titre"].lower()
-            art.update(note, source=nom, type_source=type_source,
+            art.update(note, source=re.sub(r" \(page \d+\)$", "", nom), type_source=type_source,
                        deja_cite=any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", titre_min) for n in deja_vus))
             if "news.google." in url and " - " in art["titre"]:
                 art["titre"], editeur = art["titre"].rsplit(" - ", 1)
