@@ -27,6 +27,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import enrichir  # noqa: E402
 import financement  # noqa: E402
 import potentiel  # noqa: E402
+import description  # noqa: E402
+import sortie  # noqa: E402
 from enrichir import nom_produit  # noqa: E402
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -310,7 +312,9 @@ def charger_deja_vus() -> list[str]:
 MOTS_COURANTS: set[str] = set()
 
 
-CHAMPS_EN_PLUS = ("nom_produit", "marque", "pays", "fonds", "pledgebox", "description", "site_marque", "signaux_prets", "enrichi", "prix_eur")
+CHAMPS_EN_PLUS = ("nom_produit", "marque", "pays", "fonds", "pledgebox", "description", "site_marque", "signaux_prets", "enrichi", "prix_eur",
+                  "sortie_page", "livraison")
+VERSION_LECTURE = 2  # passer à 3 pour relire toutes les pages quand on ajoute une information à chercher
 
 
 def mention(nouveau: dict) -> dict:
@@ -467,9 +471,14 @@ def resume_semaine(base: list[dict]) -> None:
             lignes.append(f"   - Site de la marque (deviné) : {i['site_marque']}")
         if i.get("prix_eur") or i["prix"]:
             lignes.append(f"   - Prix repérés : {', '.join(i['prix'][:4])} (environ {i.get('prix_eur')} €)")
+        if i.get("description_fr"):
+            lignes.append(f"   - Description (traduite automatiquement) : {i['description_fr']['texte']}")
+        if i.get("sortie"):
+            s = i["sortie"]
+            lignes.append(f"   - {sortie.affichage(s)} (source : {s['source']} ; phrase : « {s['extrait'][:160]} »)")
         extrait = i.get("description") or i["resume"]
         if extrait:
-            lignes.append(f"   - Extrait : {extrait[:240]}")
+            lignes.append(f"   - Extrait d'origine : {extrait[:240]}")
         for m in i["mentions"][1:4]:
             lignes.append(f"   - Aussi dans : {m['editeur'] or m['source']} : {m['lien']}")
     if en_hausse:
@@ -521,7 +530,7 @@ def collecter_pledgebox(conf: dict, base: list[dict], noteur: "Noteur", deja_vus
             continue
         art.update(note, source="PledgeBox (Kickstarter)", type_source="financement participatif",
                    deja_cite=any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", p["nom"].lower()) for n in deja_vus),
-                   marque=p["createur"], pays=p["pays"], pledgebox=slug, nom_produit=nom_produit(p["nom"]),
+                   marque=p["createur"], pays=p["pays"], pledgebox=slug, nom_produit=nom_produit(p["nom"]), livraison=p.get("livraison", ""),
                    fonds={k: p[k] for k in ("devise", "collecte", "objectif", "contributeurs", "pourcentage", "etat", "debut", "fin", "collecte_usd")})
         art["financement"] = [p["lien"]]
         nouveautes += fusionner(base, art)
@@ -538,6 +547,8 @@ def collecter_pledgebox(conf: dict, base: list[dict], noteur: "Noteur", deja_vus
             time.sleep(2)
         if p:
             item["fonds"].update({k: p[k] for k in ("collecte", "objectif", "contributeurs", "pourcentage", "etat", "fin", "collecte_usd")})
+            if p.get("livraison"):
+                item["livraison"] = p["livraison"]
         item["fonds"]["maj"] = aujourd_hui
     connus["_derniere_liste"] = derniere
     ecrire_json(DATA / "pledgebox-vus.json", connus)
@@ -568,11 +579,12 @@ def collecter_ulule(conf: dict, base: list[dict], noteur: "Noteur", deja_vus: li
 
 def enrichir_base(base: list[dict], conf: dict) -> None:
     """Lit la page d'origine des candidates encore jamais lues."""
-    a_faire = [i for i in base if not i.get("enrichi") and not i["exclu"] and not i["grand_groupe"] and i["score"] >= SEUIL_SCORE
-               and "news.google." not in i["lien"] and not i.get("pledgebox")]
-    a_faire.sort(key=lambda i: -i["score"])
+    a_faire = [i for i in base if (not i.get("enrichi") or i.get("lecture_v", 1) < VERSION_LECTURE) and not i["exclu"] and not i["grand_groupe"]
+               and i["score"] >= SEUIL_SCORE and "news.google." not in i["lien"] and not i.get("pledgebox")]
+    a_faire.sort(key=lambda i: (bool(i.get("enrichi")), -i["score"]))  # les jamais lues d'abord
     for item in a_faire[: int(conf.get("max_par_collecte", 30))]:
         item["enrichi"] = MAINTENANT.date().isoformat()
+        item["lecture_v"] = VERSION_LECTURE
         try:
             e = enrichir.enrichir_article(telecharger, item)
         except Exception as exc:  # noqa: BLE001
@@ -589,8 +601,22 @@ def enrichir_base(base: list[dict], conf: dict) -> None:
         for k in ("site_marque", "signaux_prets"):
             if e.get(k):
                 item[k] = e[k]
+        item["sortie_page"] = e.get("sortie_page")
         if e.get("prix"):
             item["prix"] = list(dict.fromkeys(item.get("prix", []) + e["prix"]))[:8]
+
+
+def dater_base(base: list[dict]) -> None:
+    """Date de sortie : seulement si un texte collecté la donne (sinon le champ est retiré)."""
+    for item in base:
+        textes = [(item.get("livraison", ""), item["lien"]), (item["titre"], item["lien"]), (item.get("resume", ""), item["lien"]),
+                  (item.get("description", ""), item["lien"])]
+        textes += [(m["titre"], m["lien"]) for m in item.get("mentions", [])[1:]]
+        trouve = sortie.meilleure(sortie.chercher(textes, MAINTENANT), item.get("sortie_page"))
+        if trouve:
+            item["sortie"] = trouve
+        else:
+            item.pop("sortie", None)
 
 
 def fusionner_doublons(base: list[dict]) -> list[dict]:
@@ -729,6 +755,12 @@ def main() -> int:
     suivre_dans_le_temps(base, taux)
     for item in base:
         item.update(potentiel.calculer(item, taux))
+    dater_base(base)
+    if reglages.get("description_fr", {}).get("actif", True):
+        faites, erreur = description.decrire_base(base, telecharger, int(reglages.get("description_fr", {}).get("max_par_collecte", 20)))
+        etat.append({"nom": "Traduction des descriptions (MyMemory)", "url": "https://mymemory.translated.net/", "ok": not erreur,
+                     "articles": faites, "retenus": sum(1 for i in base if i.get("description_fr")), **({"erreur": erreur} if erreur else {})})
+        print(f"[ok] Descriptions en français : {faites} traduites" + (f" (arrêt : {erreur})" if erreur else ""))
 
     # alertes : nouveaux produits très prometteurs
     seuil = int(reglages.get("seuil_alerte", 70))

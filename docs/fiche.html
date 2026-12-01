@@ -51,7 +51,9 @@ const NV = `<span class="nv">non vérifié</span>`;
     <div class="aide">Fiche produit · ${new Date().toLocaleDateString("fr-FR", {day: "numeric", month: "long", year: "numeric"})}</div>
     <h1>${esc(nom)}</h1>
     ${titreFr ? `<p class="trad">« ${esc(titreFr)} »</p>` : ""}
-    <p>${esc(v.argumentaire || p.description || p.resume || "")}</p>
+    ${descriptionFr(p) ? `<p><b>${esc(descriptionFr(p))}</b>${p.description_fr.traduit ? ` <span class="aide">(traduit automatiquement)</span>` : ""}</p>` : ""}
+    ${p.sortie ? `<p>📅 <b>${esc(sortieTexte(p))}</b> <span class="aide">(<a href="${esc(p.sortie.source)}">source</a>)</span></p>` : ""}
+    <p>${esc(v.argumentaire || (descriptionFr(p) ? "" : p.description || p.resume) || "")}</p>
     <div class="tags">${p.categories.map(c => `<span class="tag">${esc(c)}</span>`).join("")}${p.tendance === "hausse" ? `<span class="tag up">↑ en hausse</span>` : ""}</div>
    </div>
   </div>
@@ -72,6 +74,7 @@ const NV = `<span class="nv">non vérifié</span>`;
   <h2>Le produit et le marché français</h2>
   <table>
    <tr><th>Prix public</th><td>${prix}</td></tr>
+   ${p.sortie ? `<tr><th>Date de sortie</th><td>${esc(sortieTexte(p))} (précision : ${PRECISIONS[p.sortie.precision] || ""}) · <a href="${esc(p.sortie.source)}">source</a><br><span class="aide">« ${esc(p.sortie.extrait)} »</span></td></tr>` : ""}
    <tr><th>Présence en France</th><td>${v.france ? esc(v.france) + (v.preuve_france ? ` (<a href="${esc(v.preuve_france)}">preuve</a>)` : "") : NV}</td></tr>
    <tr><th>Contraintes pour la France</th><td>${esc(v.contraintes || "") || NV + " : marquage CE, contact alimentaire, prise électrique, éco-contribution à vérifier"}</td></tr>
    <tr><th>Campagne</th><td>${campagne ? esc(campagne) + (p.financement?.[0] ? ` · <a href="${esc(p.financement[0])}">voir la campagne</a>` : "") : "–"}${serie.length > 1 ? sparkline(serie, 220, 40) : ""}</td></tr>

@@ -76,6 +76,24 @@ def lire_projet_pledgebox(telecharger, slug: str) -> dict | None:
             return x
         return None
 
+    livraisons = []
+
+    def chercher_livraison(x, cle=""):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                chercher_livraison(v, str(k))
+        elif isinstance(x, list):
+            for v in x[:50]:
+                chercher_livraison(v, cle)
+        elif "deliver" in cle.lower() and x:
+            v = x
+            if isinstance(v, (int, float)) and v > 10**9:
+                v = dt.datetime.fromtimestamp(v, dt.timezone.utc).strftime("%B %Y")
+            if isinstance(v, str) and re.match(r"\d{4}-\d{2}", v):
+                v = dt.datetime.strptime(v[:7], "%Y-%m").strftime("%B %Y")
+            livraisons.append(f"Estimated delivery: {v}.")
+
+    chercher_livraison(d)
     objectif, collecte = nombre(d.get("goal")), nombre(d.get("pledged"))
     return {
         "slug": slug,
@@ -97,6 +115,7 @@ def lire_projet_pledgebox(telecharger, slug: str) -> dict | None:
         "lien": lien_ks or f"{PB}/projects/{slug}",
         "lien_pledgebox": f"{PB}/projects/{slug}",
         "site": (d.get("websites") or "") if isinstance(d.get("websites"), str) else "",
+        "livraison": " ".join(dict.fromkeys(livraisons))[:600],
     }
 
 

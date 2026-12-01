@@ -46,6 +46,8 @@ nav button[aria-selected=true]{background:var(--acc-soft);color:var(--acc)}
 .tag{font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mute);text-decoration:none;white-space:nowrap}
 .tag.cf{border-color:var(--acc);color:var(--acc)}
 .tag.up{border-color:var(--ok);color:var(--ok)}
+.tag.sortie{border-color:var(--acc);color:var(--ink)}
+.desc-fr{margin:2px 0 4px;font-size:14px;line-height:1.4}
 .tag.warn{border-color:var(--ko);color:var(--ko)}
 .note{text-align:center;min-width:54px}
 .note b{display:block;font-size:22px;line-height:1;font-variant-numeric:tabular-nums}

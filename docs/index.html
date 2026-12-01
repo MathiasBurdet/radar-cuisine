@@ -31,8 +31,9 @@
  <div class="filtres" id="filtres" hidden>
   <select id="periode" aria-label="Période"><option value="7">7 derniers jours</option><option value="30" selected>30 derniers jours</option><option value="9999">Tout</option></select>
   <select id="cat" aria-label="Catégorie"><option value="">Toutes catégories</option></select>
-  <select id="tri" aria-label="Tri"><option value="potentiel">Tri : potentiel agent</option><option value="date">Tri : plus récent</option><option value="interet">Tri : intérêt du public</option><option value="hausse">Tri : en hausse d'abord</option></select>
+  <select id="tri" aria-label="Tri"><option value="potentiel">Tri : potentiel agent</option><option value="date">Tri : plus récent</option><option value="interet">Tri : intérêt du public</option><option value="hausse">Tri : en hausse d'abord</option><option value="sortie">Tri : date de sortie</option></select>
   <label><input type="checkbox" id="cf"> Financement participatif</label>
+  <label><input type="checkbox" id="dateConnue"> Date de sortie connue</label>
   <label><input type="checkbox" id="masquer" checked> Masquer marques connues, déjà cités, écartés</label>
  </div>
  <p class="count" id="count"></p>
@@ -111,6 +112,7 @@ function carte(p) {
   const tags = [];
   if (f.collecte) tags.push(`<a class="tag cf" href="${esc(p.financement?.[0] || p.lien)}" target="_blank" rel="noopener">${f.pourcentage != null ? f.pourcentage + " % · " : ""}${f.contributeurs ?? "?"} contrib.</a>`);
   else if (p.financement?.length) tags.push(`<a class="tag cf" href="${esc(p.financement[0])}" target="_blank" rel="noopener">${esc(new URL(p.financement[0]).hostname.replace("www.", ""))}</a>`);
+  if (p.sortie) tags.push(sortieTag(p));
   if (p.prix_eur) tags.push(`<span class="tag">≈ ${euros(p.prix_eur)}</span>`);
   if (p.tendance === "hausse") tags.push(`<span class="tag up">↑ en hausse</span>`);
   if (p.verif?.france) tags.push(`<span class="tag ${/^abs/i.test(p.verif.france) ? "up" : "warn"}">France : ${esc(p.verif.france)}</span>`);
@@ -126,7 +128,8 @@ function carte(p) {
    <div class="item-haut">
     ${p.image ? `<img class="vignette" src="${esc(p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=ph></div>'">` : `<div class="ph"></div>`}
     <div><h3><a href="${esc(p.lien)}" target="_blank" rel="noopener">${esc(p.titre)}</a></h3>
-     ${nonLatin(p.titre) ? `<p class="trad" data-trad="${esc(p.titre)}">traduction…</p>` : ""}
+     ${nonLatin(p.titre) && !descriptionFr(p) ? `<p class="trad" data-trad="${esc(p.titre)}">traduction…</p>` : ""}
+     ${descriptionFr(p) ? `<p class="desc-fr" title="${p.description_fr.traduit ? "Traduit automatiquement" : "Texte d'origine"}">${esc(descriptionFr(p))}</p>` : ""}
      <div class="meta">${esc(p.editeur || p.source)} · ${fmtDate(p.vu_le)}${p.nb_sources > 1 ? ` · ${p.nb_sources} sources` : ""}${p.pays ? ` · ${esc(p.pays)}` : ""}</div>
      <div class="tags">${tags.join("")}</div></div>
     <div class="note" title="Note « potentiel agent »"><b>${p.potentiel ?? "–"}</b><small>/100</small>
@@ -162,12 +165,15 @@ function filtrer() {
   if ($("#masquer").checked) l = l.filter(visible);
   if (cat) l = l.filter(p => p.categories.includes(cat));
   if ($("#cf").checked) l = l.filter(estCf);
-  if (q) l = l.filter(p => (p.titre + " " + p.resume + " " + (p.description || "") + " " + p.editeur + " " + (p.marque || "") + " " + p.mentions.map(m => m.titre).join(" ")).toLowerCase().includes(q));
+  if ($("#dateConnue").checked) l = l.filter(p => p.sortie);
+  if (q) l = l.filter(p => (p.titre + " " + p.resume + " " + (p.description || "") + " " + descriptionFr(p) + " " + p.editeur + " " + (p.marque || "") + " " + p.mentions.map(m => m.titre).join(" ")).toLowerCase().includes(q));
   const tris = {
     potentiel: (a, b) => (b.potentiel || 0) - (a.potentiel || 0) || b.vu_le.localeCompare(a.vu_le),
     date: (a, b) => b.vu_le.localeCompare(a.vu_le),
     interet: (a, b) => (b.sous_notes?.interet || 0) - (a.sous_notes?.interet || 0) || (b.potentiel || 0) - (a.potentiel || 0),
     hausse: (a, b) => (b.tendance === "hausse") - (a.tendance === "hausse") || (b.potentiel || 0) - (a.potentiel || 0),
+    // date de sortie : les plus proches d'abord (déjà disponibles en tête), les produits sans date à la fin
+    sortie: (a, b) => (!a.sortie - !b.sortie) || (a.sortie?.tri || "").localeCompare(b.sortie?.tri || "") || (b.potentiel || 0) - (a.potentiel || 0),
   };
   return l.sort(tris[tri]);
 }
@@ -207,15 +213,15 @@ function sources() {
 
 function telechargerFichier(nom, contenu, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([contenu], {type})); a.download = nom; a.click() }
 $("#exportCsv").onclick = () => {
-  const lignes = [["Statut", "Produit", "Lien", "Note", "Potentiel", "Prix ≈ €", "Campagne", "Repéré le", "Mis à jour"]];
-  Object.entries(suivi).filter(([, v]) => v.statut && v.statut !== "À trier").forEach(([id, v]) => { const p = produits.find(x => x.id === id) || {}; lignes.push([v.statut, v.titre || p.titre, v.lien || p.lien, v.note || "", p.potentiel ?? "", p.prix_eur ?? "", (p.financement || []).join(" "), p.vu_le?.slice(0, 10) || "", v.maj?.slice(0, 10) || ""]) });
+  const lignes = [["Statut", "Produit", "Description", "Sortie", "Lien", "Note", "Potentiel", "Prix ≈ €", "Campagne", "Repéré le", "Mis à jour"]];
+  Object.entries(suivi).filter(([, v]) => v.statut && v.statut !== "À trier").forEach(([id, v]) => { const p = produits.find(x => x.id === id) || {}; lignes.push([v.statut, v.titre || p.titre, descriptionFr(p), sortieTexte(p), v.lien || p.lien, v.note || "", p.potentiel ?? "", p.prix_eur ?? "", (p.financement || []).join(" "), p.vu_le?.slice(0, 10) || "", v.maj?.slice(0, 10) || ""]) });
   telechargerFichier("suivi-radar-cuisine.csv", "﻿" + lignes.map(l => l.map(c => `"${String(c ?? "").replace(/"/g, '""')}"`).join(";")).join("\n"), "text/csv") };
 $("#exportJson").onclick = () => telechargerFichier(`suivi-radar-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(suivi, null, 1), "application/json");
 $("#importJson").onchange = async e => { try { suivi = {...suivi, ...JSON.parse(await e.target.files[0].text())}; sauverSuivi(); rafraichir() } catch { etatSync("Fichier illisible") } };
 $("#btnFiltres").onclick = () => { const f = $("#filtres"); f.hidden = !f.hidden; $("#btnFiltres").setAttribute("aria-expanded", !f.hidden) };
 $("#sauverReglages").onclick = async () => { reglages.sync = $("#syncUrl").value.trim(); reglages.signature = $("#signature").value.trim(); localStorage.setItem(CLE_REGLAGES, JSON.stringify(reglages)); $("#reglagesOk").textContent = "Enregistré."; await recupererSuivi() };
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => { document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b)); ["produits", "suivi", "sources", "reglages"].forEach(t => $("#tab-" + t).hidden = t !== b.dataset.tab); $("#kpis").hidden = b.dataset.tab === "reglages"; if (b.dataset.tab === "suivi") suiviListe(); scrollTo(0, 0) });
-["q", "periode", "cat", "tri", "cf", "masquer"].forEach(i => $("#" + i).addEventListener("input", liste));
+["q", "periode", "cat", "tri", "cf", "dateConnue", "masquer"].forEach(i => $("#" + i).addEventListener("input", liste));
 $("#statutFiltre").onchange = suiviListe;
 demarrer();
 </script>

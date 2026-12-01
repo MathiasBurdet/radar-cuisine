@@ -4,9 +4,12 @@ Les liens Google Actualités ne sont pas suivis (Google bloque les programmes su
 """
 from __future__ import annotations
 
+import datetime as dt
 import html
 import re
 import urllib.parse
+
+import sortie
 
 RE_META = re.compile(r'<meta\s+[^>]*?(?:property|name)=["\']([^"\']+)["\'][^>]*?content=["\']([^"\']*)["\']', re.I)
 RE_META_INV = re.compile(r'<meta\s+[^>]*?content=["\']([^"\']*)["\'][^>]*?(?:property|name)=["\']([^"\']+)["\']', re.I)
@@ -96,4 +99,5 @@ def enrichir_article(telecharger, item: dict) -> dict:
         "site_marque": site,
         "prix": prix[:6],
         "signaux_prets": signaux,
+        "sortie_page": sortie.chercher([(m.get("og:description") or "", lien), (corps[:25_000], lien)], dt.datetime.now(dt.timezone.utc)),
     }

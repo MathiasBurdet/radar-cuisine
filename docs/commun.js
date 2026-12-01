@@ -76,3 +76,12 @@ function serieCollecte(p) {
   const h = p.historique || {};
   return Object.keys(h).sort().map(d => h[d].collecte_eur).filter(v => v != null);
 }
+
+// Date de sortie (seulement si trouvée dans un texte collecté) et description courte en français
+const PRECISIONS = {jour: "date exacte", mois: "mois", periode: "période", annee: "année", disponible: "déjà en vente"};
+function sortieTexte(p) { const s = p.sortie; return !s ? "" : s.precision === "disponible" ? "Déjà disponible" : "Sortie : " + s.texte }
+function sortieTag(p) {
+  const s = p.sortie; if (!s) return "";
+  return `<a class="tag sortie" href="${esc(s.source)}" target="_blank" rel="noopener" title="Précision : ${PRECISIONS[s.precision] || s.precision}. Phrase trouvée : « ${esc(s.extrait)} »">📅 ${esc(sortieTexte(p))}</a>`;
+}
+function descriptionFr(p) { return p.description_fr?.texte || "" }

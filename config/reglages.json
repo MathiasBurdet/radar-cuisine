@@ -3,5 +3,10 @@
   "seuil_alerte": 60,
   "enrichissement": {
     "max_par_collecte": 30
+  },
+  "description_fr": {
+    "actif": true,
+    "max_par_collecte": 20,
+    "_aide": "Descriptions traduites en français par MyMemory (gratuit, limité par jour). Mettre actif à false pour arrêter."
   }
 }
