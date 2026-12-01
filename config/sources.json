@@ -1,24 +1,181 @@
 {
   "_aide": "Liste des sources lues chaque jour. Pour ajouter une source : copier un bloc, changer le nom et l'adresse. 'filtre': true = on ne garde que les articles qui parlent de cuisine. 'actif': false = source ignorée.",
   "flux": [
-    {"nom": "Yanko Design", "url": "https://www.yankodesign.com/feed/", "type": "media design", "filtre": true, "actif": true},
-    {"nom": "Gadget Flow", "url": "https://thegadgetflow.com/feed/", "type": "media gadgets", "filtre": true, "actif": true},
-    {"nom": "The Kitchn", "url": "https://www.thekitchn.com/main.rss", "type": "media cuisine", "filtre": true, "actif": true},
-    {"nom": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "type": "media tech", "filtre": true, "actif": true},
-    {"nom": "Product Hunt", "url": "https://www.producthunt.com/feed", "type": "lancements", "filtre": true, "actif": true},
-    {"nom": "New Atlas", "url": "https://newatlas.com/index.rss", "type": "media tech", "filtre": true, "actif": true},
-    {"nom": "Designboom", "url": "https://www.designboom.com/feed/", "type": "media design", "filtre": true, "actif": true},
-    {"nom": "Dezeen", "url": "https://www.dezeen.com/feed/", "type": "media design", "filtre": true, "actif": true},
-    {"nom": "Core77", "url": "https://www.core77.com/rss", "type": "media design", "filtre": true, "actif": true},
-    {"nom": "Gearpatrol", "url": "https://www.gearpatrol.com/feed/", "type": "media gadgets", "filtre": true, "actif": true},
-    {"nom": "Daily Coffee News", "url": "https://dailycoffeenews.com/feed/", "type": "media café", "filtre": false, "actif": true},
-    {"nom": "Sprudge", "url": "https://sprudge.com/feed", "type": "media café", "filtre": false, "actif": true},
-    {"nom": "Perfect Daily Grind", "url": "https://perfectdailygrind.com/feed/", "type": "media café", "filtre": false, "actif": true},
-    {"nom": "Kicktraq (nouveaux projets)", "url": "https://www.kicktraq.com/feeds/projects/new/", "type": "financement participatif", "filtre": true, "actif": true},
-    {"nom": "PR Newswire - Consommation", "url": "https://www.prnewswire.com/rss/consumer-products-retail-latest-news/consumer-products-retail-latest-news-list.rss", "type": "communiqués", "filtre": true, "actif": true},
-    {"nom": "PR Newswire - Alimentation", "url": "https://www.prnewswire.com/rss/food-beverages-latest-news/food-beverages-latest-news-list.rss", "type": "communiqués", "filtre": true, "actif": true},
-    {"nom": "Business Wire - Grand public", "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==", "type": "communiqués", "filtre": true, "actif": true},
-    {"nom": "GlobeNewswire - Consommation", "url": "https://www.globenewswire.com/RssFeed/industry/3000-Consumer%20Goods/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Consumer%20Goods", "type": "communiqués", "filtre": true, "actif": true}
+    {
+      "nom": "Yanko Design",
+      "url": "https://www.yankodesign.com/feed/",
+      "type": "media design",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Gadget Flow",
+      "url": "https://thegadgetflow.com/feed/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "The Kitchn",
+      "url": "https://www.thekitchn.com/main.rss",
+      "type": "media cuisine",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Product Hunt",
+      "url": "https://www.producthunt.com/feed",
+      "type": "lancements",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "New Atlas",
+      "url": "https://newatlas.com/index.rss",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Designboom",
+      "url": "https://www.designboom.com/feed/",
+      "type": "media design",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Dezeen",
+      "url": "https://www.dezeen.com/feed/",
+      "type": "media design",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Gearpatrol",
+      "url": "https://www.gearpatrol.com/feed/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Daily Coffee News",
+      "url": "https://dailycoffeenews.com/feed/",
+      "type": "media café",
+      "filtre": false,
+      "actif": true
+    },
+    {
+      "nom": "Sprudge",
+      "url": "https://sprudge.com/feed",
+      "type": "media café",
+      "filtre": false,
+      "actif": true
+    },
+    {
+      "nom": "Perfect Daily Grind",
+      "url": "https://perfectdailygrind.com/feed/",
+      "type": "media café",
+      "filtre": false,
+      "actif": true
+    },
+    {
+      "nom": "PR Newswire - Consommation",
+      "url": "https://www.prnewswire.com/rss/consumer-products-retail-latest-news/consumer-products-retail-latest-news-list.rss",
+      "type": "communiqués",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "PR Newswire - Alimentation",
+      "url": "https://www.prnewswire.com/rss/food-beverages-latest-news/food-beverages-latest-news-list.rss",
+      "type": "communiqués",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Business Wire - Grand public",
+      "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
+      "type": "communiqués",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "The Spoon (food tech)",
+      "url": "https://thespoon.tech/feed/",
+      "type": "media cuisine",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Engadget",
+      "url": "https://www.engadget.com/rss.xml",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Wired Gear",
+      "url": "https://www.wired.com/feed/category/gear/latest/rss",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Design Milk",
+      "url": "https://design-milk.com/feed/",
+      "type": "media design",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Uncrate",
+      "url": "https://uncrate.com/rss/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Digital Trends",
+      "url": "https://www.digitaltrends.com/feed/",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Trend Hunter - Food",
+      "url": "https://www.trendhunter.com/rss/category/food-trends",
+      "type": "media tendances",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Trend Hunter - Design",
+      "url": "https://www.trendhunter.com/rss/category/design-trends",
+      "type": "media tendances",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "PR TIMES (Japon, communiqués)",
+      "url": "https://prtimes.jp/index.rdf",
+      "type": "communiqués",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Coffee Geek / Home-Barista (Google)",
+      "url": "https://news.google.com/rss/search?q=site:home-barista.com+OR+site:coffeegeek.com+when:14d&hl=en-US&gl=US&ceid=US:en",
+      "type": "media café",
+      "filtre": true,
+      "actif": true
+    }
   ],
   "recherches_google_news": {
     "_aide": "Chaque ligne devient un flux Google Actualités des 7 derniers jours. C'est la source qui attrape le plus de choses.",
@@ -42,22 +199,32 @@
       "\"food storage\" vacuum startup launch",
       "smart kitchen startup launches",
       "\"Ambiente\" kitchen novelty",
-      "\"HOST Milano\" coffee machine new"
+      "\"HOST Milano\" coffee machine new",
+      "makuake kitchen",
+      "\"new kitchen gadget\"",
+      "espresso grinder \"pre-order\"",
+      "\"coffee maker\" kickstarter OR indiegogo",
+      "cookware brand launches",
+      "\"kitchen appliance\" startup funding"
     ],
     "de": [
       "Küchengerät Startup neu",
       "Kickstarter Küche",
-      "Kaffeemühle neu vorgestellt"
+      "Kaffeemühle neu vorgestellt",
+      "Küchen-Gadget neu"
     ],
     "ja": [
       "キッチン家電 新発売",
       "クラウドファンディング キッチン",
-      "コーヒーメーカー 新製品"
+      "コーヒーメーカー 新製品",
+      "マクアケ キッチン",
+      "マクアケ コーヒー"
     ],
     "ko": [
       "주방가전 신제품 출시",
       "와디즈 주방",
-      "커피머신 신제품"
+      "커피머신 신제품",
+      "와디즈 커피"
     ],
     "fr": [
       "Ulule cuisine",
@@ -67,6 +234,17 @@
   "kickstarter_direct": {
     "_aide": "Lecture directe de la recherche Kickstarter (courbes de financement). Désactivée par défaut : les conditions d'utilisation de Kickstarter interdisent la collecte automatique. Ne l'activez qu'en connaissance de cause.",
     "actif": false,
-    "termes": ["kitchen", "coffee", "espresso", "cooking", "cookware", "knife", "grinder", "tea", "blender", "pizza"]
+    "termes": [
+      "kitchen",
+      "coffee",
+      "espresso",
+      "cooking",
+      "cookware",
+      "knife",
+      "grinder",
+      "tea",
+      "blender",
+      "pizza"
+    ]
   }
 }

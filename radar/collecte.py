@@ -29,7 +29,8 @@ DATA = RACINE / "docs" / "data"
 AGENT = "Mozilla/5.0 (compatible; RadarCuisine/1.0; veille produits personnelle)"
 CONSERVATION_JOURS = 180
 FENETRE_DOUBLON_JOURS = 21
-SEUIL_SCORE = 20
+SEUIL_SCORE = 15
+BONUS_SOURCE = {"media design": 12, "media gadgets": 12, "media cuisine": 6, "media café": 6, "lancements": 10, "media tendances": 12, "financement participatif": 15}
 MAINTENANT = dt.datetime.now(dt.timezone.utc)
 
 GOOGLE_NEWS_LANGUES = {
@@ -228,7 +229,7 @@ class Noteur:
     def _compte(motifs, texte) -> int:
         return sum(1 for m in motifs if m.search(texte))
 
-    def noter(self, art: dict, filtre: bool) -> dict | None:
+    def noter(self, art: dict, filtre: bool, type_source: str = "") -> dict | None:
         titre = art["titre"].lower()
         tout = f"{titre} {art['resume'].lower()}"
         cats = {c: self._compte(m, titre) * 2 + self._compte(m, tout) for c, m in self.categories.items()}
@@ -243,7 +244,7 @@ class Noteur:
         interet = self._compte(self.interet, tout)
         exclusions = [m.pattern for m in self.exclure if m.search(titre)]
         groupe = next((g for g, m in self.groupes if m.search(tout)), "")
-        score = min(pertinence, 8) * 4 + min(lancement, 4) * 6 + min(interet, 3) * 5
+        score = min(pertinence, 8) * 4 + min(lancement, 4) * 6 + min(interet, 3) * 5 + BONUS_SOURCE.get(type_source, 0)
         if financement or re.search(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund", tout):
             score += 18
         if exclusions:
@@ -429,7 +430,7 @@ def main() -> int:
         for art in articles:
             if art["date"] and art["date"] < (MAINTENANT - dt.timedelta(days=21)).isoformat():
                 continue
-            note = noteur.noter(art, filtre)
+            note = noteur.noter(art, filtre, type_source)
             if not note or note["score"] < SEUIL_SCORE:
                 continue
             titre_min = art["titre"].lower()
