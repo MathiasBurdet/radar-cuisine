@@ -28,7 +28,15 @@
       "ケトル",
       "커피",
       "에스프레소",
-      "그라인더"
+      "그라인더",
+      "cafetera",
+      "caffettiera",
+      "macchina da caffè",
+      "커피머신",
+      "咖啡",
+      "咖啡機",
+      "コーヒーミル",
+      "コーヒーメーカー"
     ],
     "Cuisson": [
       "cookware",
@@ -50,7 +58,7 @@
       "bbq",
       "poêle",
       "casserole",
-      "four",
+      "four à",
       "friteuse",
       "plancha",
       "pfanne",
@@ -70,7 +78,21 @@
       "bread",
       "sourdough",
       "pâte",
-      "pain"
+      "pain",
+      "鍋",
+      "トースター",
+      "ホットプレート",
+      "燻製",
+      "냄비",
+      "sartén",
+      "olla",
+      "padella",
+      "pentola",
+      "鍋具",
+      "cooking appliance",
+      "cooking robot",
+      "yakiniku",
+      "焼肉"
     ],
     "Ustensiles": [
       "knife",
@@ -90,7 +112,22 @@
       "ustensile",
       "messer",
       "包丁",
-      "칼"
+      "칼",
+      "gyuto",
+      "santoku",
+      "nakiri",
+      "teapot",
+      "grater",
+      "slicer",
+      "調理器具",
+      "キッチン用品",
+      "キッチンツール",
+      "주방용품",
+      "조리도구",
+      "utensilio",
+      "utensilios de cocina",
+      "utensili da cucina",
+      "廚具"
     ],
     "Préparation": [
       "blender",
@@ -130,7 +167,12 @@
       "bocal",
       "vorratsdose",
       "保存容器",
-      "밀폐용기"
+      "밀폐용기",
+      "真空",
+      "vacuum container",
+      "canister",
+      "キャニスター",
+      "진공"
     ],
     "Boissons": [
       "cocktail",
@@ -147,7 +189,11 @@
       "wine preserver",
       "beer brewing",
       "drink maker",
-      "home brewing"
+      "home brewing",
+      "shaker",
+      "ice mold",
+      "ice ball",
+      "製氷"
     ]
   },
   "contexte_cuisine": [
@@ -169,7 +215,11 @@
     "électroménager",
     "küchengerät",
     "家電",
-    "가전"
+    "가전",
+    "cocina",
+    "cucina",
+    "廚房",
+    "厨房"
   ],
   "signaux_lancement": [
     "kickstarter",
@@ -206,7 +256,16 @@
     "クラウドファンディング",
     "출시",
     "신제품",
-    "펀딩"
+    "펀딩",
+    "クラファン",
+    "応援購入",
+    "先行販売",
+    "一般販売",
+    "런칭",
+    "募資",
+    "嘖嘖",
+    "brings to market",
+    "comes to market"
   ],
   "signaux_interet": [
     "funded",
@@ -234,7 +293,6 @@
     "how to cook",
     "deal",
     "deals",
-    "sale",
     "% off",
     "discount",
     "black friday",
@@ -258,7 +316,6 @@
     "prices",
     "price of",
     "production",
-    "market",
     "industry",
     "exports",
     "harvest",
@@ -277,11 +334,8 @@
     "obituary",
     "weather",
     "生産",
-    "市場",
-    "시장",
     "cafe",
     "café",
-    "bar",
     "hotel",
     "interior",
     "interiors",
@@ -289,8 +343,6 @@
     "renovation",
     "house",
     "apartment",
-    "store",
-    "opens",
     "roasters",
     "roastery",
     "sneaker",
@@ -389,7 +441,38 @@
     "nike",
     "adidas",
     "asics",
-    "hoka"
+    "hoka",
+    "market size",
+    "market report",
+    "market share",
+    "market forecast",
+    "market research",
+    "market,",
+    "stock market",
+    "市場規模",
+    "市場調査",
+    "시장 규모",
+    "시장규모",
+    "시장 전망",
+    "cocktail bar",
+    "wine bar",
+    "tiki bar",
+    "sports bar",
+    "bar and grill",
+    "bar & grill",
+    "opens first",
+    "opens new",
+    "opens second",
+    "new store",
+    "flagship store",
+    "grocery store",
+    "on sale",
+    "sale on",
+    "ランキング",
+    "おすすめ",
+    "徹底比較",
+    "cultivated meat",
+    "alt meat"
   ],
   "grands_groupes": [
     "dreame",
@@ -568,7 +651,18 @@
     "tray",
     "mold",
     "mould",
-    "pizza oven"
+    "pizza oven",
+    "teapot",
+    "grater",
+    "slicer",
+    "shaker",
+    "canister",
+    "tools",
+    "トースター",
+    "鍋",
+    "냄비",
+    "utensilio",
+    "ice mold"
   ],
   "_aide_objets": "'objets' : noms d'objets. Un article qui n'en cite aucun (ni lien de financement participatif) est fortement pénalisé : il parle sans doute d'actualité, pas d'un produit.",
   "couteaux_contexte": [
@@ -650,5 +744,6 @@
     "device",
     "station"
   ],
-  "_aide_objets_generiques": "Mots de la liste « objets » trop vagues pour prouver qu'un article parle d'un ustensile (servent seulement au tri des aliments)."
+  "_aide_objets_generiques": "Mots de la liste « objets » trop vagues pour prouver qu'un article parle d'un ustensile (servent seulement au tri des aliments).",
+  "_aide_a_exclure": "Mots qui écartent un article quand ils sont dans son TITRE. Préférez des expressions précises (« market size », « wine bar ») aux mots seuls (« market », « bar ») : un mot seul écarte aussi des lancements (« brings to market », « bar quality at home »)."
 }

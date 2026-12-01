@@ -122,8 +122,9 @@ def lire_projet_pledgebox(telecharger, slug: str) -> dict | None:
 VARIANTES = {"": "en cours", "&sort=most_backers": "plus de contributeurs", "&sort=most_funded": "plus financés", "&type=upcoming": "bientôt lancés"}
 
 
-def lister_pledgebox(telecharger, categories: list[str], pages: int) -> tuple[list[tuple[str, str]], list[dict]]:
-    """Renvoie les (identifiant, catégorie) des projets listés, et l'état de chaque page lue."""
+def lister_pledgebox(telecharger, categories: list[str], pages: int) -> tuple[list[tuple[str, str, str]], list[dict]]:
+    """Renvoie les (identifiant, catégorie, liste) des projets listés, et l'état de chaque page lue.
+    liste = « en cours », « plus de contributeurs », « plus financés » ou « bientôt lancés »."""
     slugs, etat = [], []
     for cat in categories:
       for variante, libelle in VARIANTES.items():
@@ -133,8 +134,8 @@ def lister_pledgebox(telecharger, categories: list[str], pages: int) -> tuple[li
             try:
                 texte = telecharger(url, essais=1).decode("utf-8", "replace")
                 trouves = list(dict.fromkeys(RE_SLUG.findall(texte)))
-                deja = {s for s, _ in slugs}
-                slugs += [(s, cat) for s in trouves if s not in deja]
+                deja = {s for s, _, _ in slugs}
+                slugs += [(s, cat, libelle) for s in trouves if s not in deja]
                 etat.append({"nom": nom, "url": url, "ok": True, "articles": len(trouves), "retenus": None})
             except Exception as exc:  # noqa: BLE001
                 etat.append({"nom": nom, "url": url, "ok": False, "erreur": str(exc)[:200]})

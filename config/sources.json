@@ -255,6 +255,8 @@
     ],
     "pages": 5,
     "lire_toute_la_categorie": [],
+    "lire_toute_la_liste": ["bientôt lancés"],
+    "_aide_listes": "Les projets des listes nommées ici sont ouverts même si leur nom ne parle pas de cuisine (les projets pas encore lancés ont souvent un simple nom de marque). Listes possibles : en cours, plus de contributeurs, plus financés, bientôt lancés.",
     "max_par_collecte": 30,
     "max_mises_a_jour": 25
   },

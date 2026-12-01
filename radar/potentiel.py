@@ -9,6 +9,8 @@ import re
 
 SYMBOLES = {"$": "USD", "US$": "USD", "€": "EUR", "£": "GBP", "¥": "JPY", "円": "JPY", "₩": "KRW", "원": "KRW", "EUR": "EUR", "USD": "USD", "euro": "EUR", "euros": "EUR", "dollars": "USD"}
 CONSOMMABLES = r"\b(honey|sauce|snack|chocolate bar|beans?|roast(?:ed)? coffee|cookbook|book|magazine|subscription|box(?:es)?|restaurant|caf[eé] opening|bakery|brewery|pizzeria|spice blend|tea blend|food truck|miel|livre|épicerie|hojicha|matcha of|loose leaf|bread|protein|umami|single origin|jerky|cookies?|candy)\b"
+# Mots qui contiennent un mot « consommable » mais désignent un objet (« knock box », « bean-to-cup », « bread maker »)
+OBJETS_TROMPEURS = r"\b(?:knock|lunch|bento|bread|spice|storage|ice|tea|coffee|tool|gift|cutlery|knife|pizza|smoker|cooler)[- ]box(?:es)?\b|\bbeans?[- ]to[- ]cup\b|\bbread[- ](?:maker|machine|knife|box|oven|bin|slicer)s?\b|\bbook[- ](?:stand|holder)s?\b|\bcookbook (?:stand|holder)s?\b"
 JEUNE = r"\b(startup|start-up|founder|co-founder|independent|family[- ]run|small team|first product|debut|self-funded|bootstrapped|fondateur|jeune marque|indépendant)\b"
 
 
@@ -36,14 +38,14 @@ def montant_asiatique(texte: str) -> tuple[float, str] | None:
 
 
 def etat_campagne(fonds: dict, maintenant: str = "") -> str:
-    """'echec' (annulée, échouée, suspendue), 'hors_ligne' (pas en ligne, 0 contributeur), 'difficile' (en cours mais loin de l'objectif) ou ''."""
+    """'echec' (annulée, échouée, suspendue), 'a_venir' (pas encore lancée sur Kickstarter), 'difficile' (en cours mais loin de l'objectif) ou ''."""
     if not fonds:
         return ""
     etat = (fonds.get("etat") or "").lower()
     if etat in ETATS_ECHEC:
         return "echec"
     if etat == "submitted" and not fonds.get("contributeurs") and not fonds.get("collecte"):
-        return "hors_ligne"
+        return "a_venir"
     pct, debut = fonds.get("pourcentage"), (fonds.get("debut") or "")[:10]
     if etat == "live" and pct is not None and pct < 25 and (fonds.get("contributeurs") or 0) < 20 and debut and maintenant and debut <= maintenant:
         import datetime as dt
@@ -127,7 +129,7 @@ def calculer(item: dict, taux: dict, maintenant: str = "") -> dict:
 
     # 3. Potentiel en boutique
     prix = [v["prix_eur"]] if v.get("prix_eur") else prix_en_euros(item.get("prix", []), taux)
-    if re.search(CONSOMMABLES, texte):
+    if re.search(CONSOMMABLES, re.sub(OBJETS_TROMPEURS, " ", texte)):
         boutique, raisons["boutique"] = 4, "produit alimentaire, livre ou lieu : pas un objet à distribuer"
     elif prix:
         p = sorted(prix)[len(prix) // 2]
@@ -162,11 +164,12 @@ def calculer(item: dict, taux: dict, maintenant: str = "") -> dict:
         details.append("en hausse cette semaine")
     interet = min(20, interet or 4)
     raisons["interet"] = ", ".join(details) or "pas encore de signal mesuré"
-    if campagne:
+    if campagne == "a_venir":
+        raisons["interet"] = (raisons["interet"] + " ; " if details else "") + "campagne pas encore lancée : intérêt à mesurer au lancement"
+    elif campagne:
         interet = 0
         raisons["interet"] = {
             "echec": "campagne annulée, échouée ou suspendue",
-            "hors_ligne": "campagne pas en ligne (annulée ou pas encore lancée) : à revérifier",
             "difficile": f"campagne en difficulté : {fonds.get('pourcentage')} % de l'objectif, {fonds.get('contributeurs') or 0} contributeurs",
         }[campagne]
 
@@ -190,11 +193,14 @@ def calculer(item: dict, taux: dict, maintenant: str = "") -> dict:
     elif not fonds and asiatique and financement_cite:
         pret += 4
         details.append("financement participatif réussi au Japon ou en Corée")
+    if campagne == "a_venir":
+        pret += 4
+        details.append("lancement prochain : bon moment pour contacter la marque")
     pret = min(20, pret)
     raisons["pret"] = ", ".join(details) or "aucune information pour l'instant"
-    if campagne:
+    if campagne in ("echec", "difficile"):
         pret = 0
-        raisons["pret"] = "campagne pas en ligne ou en difficulté : rien à démarcher pour l'instant"
+        raisons["pret"] = "campagne annulée ou en difficulté : rien à démarcher pour l'instant"
 
     return {
         "potentiel": taille + france + boutique + interet + pret,

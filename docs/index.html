@@ -119,6 +119,7 @@ function carte(p) {
   if (p.verif?.france) tags.push(`<span class="tag ${/^abs/i.test(p.verif.france) ? "up" : "warn"}">France : ${esc(p.verif.france)}</span>`);
   if (p.grand_groupe) tags.push(`<span class="tag warn">marque connue : ${esc(p.grand_groupe)}</span>`);
   if (p.deja_cite) tags.push(`<span class="tag warn">déjà cité</span>`);
+  if (p.exclu) tags.push(`<span class="tag warn" title="Écarté automatiquement par le radar">écarté : ${esc((p.raisons_exclusion || []).join(", ") || "règle inconnue")}</span>`);
   p.categories.slice(0, 2).forEach(c => tags.push(`<span class="tag">${esc(c)}</span>`));
   const serie = serieCollecte(p);
   const raisons = SOUS_NOTES.map(([k, l]) => `<span class="lib">${l}</span><span>${esc(p.raisons?.[k] || "")}</span><span class="v">${sn[k] ?? "–"}/20</span>`).join("");
@@ -162,7 +163,7 @@ function brancher(zone) {
 
 function filtrer() {
   const q = $("#q").value.trim().toLowerCase(), per = +$("#periode").value, cat = $("#cat").value, tri = $("#tri").value;
-  let l = produits.filter(p => new Date(p.vu_le) > jours(per) && !p.exclu);
+  let l = produits.filter(p => new Date(p.vu_le) > jours(per));
   if ($("#masquer").checked) l = l.filter(visible);
   if (cat) l = l.filter(p => p.categories.includes(cat));
   if ($("#cf").checked) l = l.filter(estCf);
