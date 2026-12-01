@@ -135,30 +135,9 @@
       "actif": true
     },
     {
-      "nom": "Uncrate",
-      "url": "https://uncrate.com/rss/",
-      "type": "media gadgets",
-      "filtre": true,
-      "actif": true
-    },
-    {
       "nom": "Digital Trends",
       "url": "https://www.digitaltrends.com/feed/",
       "type": "media tech",
-      "filtre": true,
-      "actif": true
-    },
-    {
-      "nom": "Trend Hunter - Food",
-      "url": "https://www.trendhunter.com/rss/category/food-trends",
-      "type": "media tendances",
-      "filtre": true,
-      "actif": true
-    },
-    {
-      "nom": "Trend Hunter - Design",
-      "url": "https://www.trendhunter.com/rss/category/design-trends",
-      "type": "media tendances",
       "filtre": true,
       "actif": true
     },
@@ -170,8 +149,8 @@
       "actif": true
     },
     {
-      "nom": "Coffee Geek / Home-Barista (Google)",
-      "url": "https://news.google.com/rss/search?q=site:home-barista.com+OR+site:coffeegeek.com+when:14d&hl=en-US&gl=US&ceid=US:en",
+      "nom": "CoffeeGeek + Home-Barista (Kickstarter)",
+      "url": "https://news.google.com/rss/search?q=site:coffeegeek.com+OR+(site:home-barista.com+kickstarter)+when:14d&hl=en-US&gl=US&ceid=US:en",
       "type": "media café",
       "filtre": true,
       "actif": true

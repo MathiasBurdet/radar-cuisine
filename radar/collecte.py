@@ -29,7 +29,7 @@ DATA = RACINE / "docs" / "data"
 AGENT = "Mozilla/5.0 (compatible; RadarCuisine/1.0; veille produits personnelle)"
 CONSERVATION_JOURS = 180
 FENETRE_DOUBLON_JOURS = 21
-SEUIL_SCORE = 15
+SEUIL_SCORE = 20
 BONUS_SOURCE = {"media design": 12, "media gadgets": 12, "media cuisine": 6, "media café": 6, "lancements": 10, "media tendances": 12, "financement participatif": 15}
 MAINTENANT = dt.datetime.now(dt.timezone.utc)
 
@@ -243,7 +243,7 @@ class Noteur:
         lancement = self._compte(self.lancement, tout)
         interet = self._compte(self.interet, tout)
         exclusions = [m.pattern for m in self.exclure if m.search(titre)]
-        groupe = next((g for g, m in self.groupes if m.search(tout)), "")
+        groupe = next((g for g, m in self.groupes if m.search(titre)), "")
         score = min(pertinence, 8) * 4 + min(lancement, 4) * 6 + min(interet, 3) * 5 + BONUS_SOURCE.get(type_source, 0)
         if financement or re.search(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund", tout):
             score += 18
