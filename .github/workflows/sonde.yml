@@ -1,0 +1,13 @@
+name: Sonde (mise au point)
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Adresses à tester, séparées par des espaces"
+        required: true
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python outils/sonde.py ${{ github.event.inputs.urls }}

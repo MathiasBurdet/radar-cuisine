@@ -1,0 +1,15 @@
+"""Sonde : teste des adresses depuis GitHub et affiche le début de la réponse (outil de mise au point)."""
+import sys, urllib.request, re
+AG = "Mozilla/5.0 (compatible; RadarCuisine/1.0; veille produits personnelle)"
+for url in sys.argv[1:]:
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": AG, "Accept": "*/*"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            b = r.read(); final = r.geturl(); code = r.status
+        t = b.decode("utf-8", "replace")
+        print(f"\n===== {url}\n-> {code} {len(b)} octets, final={final}")
+        print(re.sub(r"\s+", " ", t[:1500]))
+        for m in re.findall(r'href="([^"]*(?:projects|project)/[^"]+)"', t)[:15]:
+            print("   lien:", m)
+    except Exception as e:
+        print(f"\n===== {url}\n-> ERREUR {e}")
