@@ -25,10 +25,10 @@
    "$500"
   ],
   "grand_groupe": "",
-  "exclu": false,
+  "exclu": true,
   "deja_cite": false,
-  "score_base": 30,
-  "score": 30,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -121,10 +121,10 @@
    "€7.9"
   ],
   "grand_groupe": "",
-  "exclu": false,
+  "exclu": true,
   "deja_cite": false,
-  "score_base": 26,
-  "score": 26,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -204,10 +204,10 @@
    "$210"
   ],
   "grand_groupe": "",
-  "exclu": false,
+  "exclu": true,
   "deja_cite": false,
-  "score_base": 28,
-  "score": 28,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -285,10 +285,10 @@
   "financement": [],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
+  "exclu": true,
   "deja_cite": false,
-  "score_base": 24,
-  "score": 24,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -354,7 +354,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T13:30:00+00:00",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-01T18:33:46+00:00",
+  "vu_dernier": "2026-12-01T18:51:20+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -417,7 +417,7 @@
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": null,
-  "lecture_v": 2,
+  "lecture_v": 3,
   "description_fr": {
    "texte": "élargit sa gamme d'équipements à café entièrement gérés avec une nouvelle machine proposant un véritable expresso, un café filtre fraîchement préparé, ainsi que du chai ou du matcha.",
    "empreinte": "4deaa2c113",
@@ -566,10 +566,10 @@
   ],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
+  "exclu": true,
   "deja_cite": false,
-  "score_base": 49,
-  "score": 49,
+  "score_base": 14,
+  "score": 14,
   "nb_sources": 1,
   "mentions": [
    {
@@ -657,10 +657,10 @@
   ],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
+  "exclu": true,
   "deja_cite": false,
-  "score_base": 45,
-  "score": 45,
+  "score_base": 10,
+  "score": 10,
   "nb_sources": 1,
   "mentions": [
    {
@@ -703,20 +703,20 @@
    }
   },
   "tendance": "",
-  "potentiel": 36,
+  "potentiel": 30,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 4,
-   "interet": 4,
-   "pret": 2
+   "interet": 0,
+   "pret": 0
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "produit alimentaire, livre ou lieu : pas un objet à distribuer",
-   "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "interet": "campagne pas en ligne (annulée ou pas encore lancée) : à revérifier",
+   "pret": "campagne pas en ligne ou en difficulté : rien à démarcher pour l'instant"
   },
   "prix_eur": null,
   "description_fr": {
@@ -749,10 +749,10 @@
   ],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
+  "exclu": true,
   "deja_cite": false,
-  "score_base": 59,
-  "score": 59,
+  "score_base": 24,
+  "score": 24,
   "nb_sources": 1,
   "mentions": [
    {
@@ -794,20 +794,20 @@
    }
   },
   "tendance": "",
-  "potentiel": 36,
+  "potentiel": 30,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 4,
-   "interet": 4,
-   "pret": 2
+   "interet": 0,
+   "pret": 0
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "produit alimentaire, livre ou lieu : pas un objet à distribuer",
-   "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "interet": "campagne pas en ligne (annulée ou pas encore lancée) : à revérifier",
+   "pret": "campagne pas en ligne ou en difficulté : rien à démarcher pour l'instant"
   },
   "prix_eur": null,
   "description_fr": {
@@ -885,20 +885,20 @@
    }
   },
   "tendance": "",
-  "potentiel": 44,
+  "potentiel": 36,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
-   "interet": 6,
-   "pret": 2
+   "interet": 0,
+   "pret": 0
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "1 195 € collectés",
-   "pret": "aucune information pour l'instant"
+   "interet": "campagne en difficulté : 10 % de l'objectif, 7 contributeurs",
+   "pret": "campagne pas en ligne ou en difficulté : rien à démarcher pour l'instant"
   },
   "prix_eur": null,
   "description_fr": {
@@ -1161,20 +1161,20 @@
    }
   },
   "tendance": "",
-  "potentiel": 42,
+  "potentiel": 36,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
-   "interet": 4,
-   "pret": 2
+   "interet": 0,
+   "pret": 0
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "interet": "campagne pas en ligne (annulée ou pas encore lancée) : à revérifier",
+   "pret": "campagne pas en ligne ou en difficulté : rien à démarcher pour l'instant"
   },
   "prix_eur": null,
   "description_fr": {
@@ -1588,20 +1588,20 @@
    }
   },
   "tendance": "",
-  "potentiel": 44,
+  "potentiel": 36,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
-   "interet": 6,
-   "pret": 2
+   "interet": 0,
+   "pret": 0
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "30 € collectés",
-   "pret": "aucune information pour l'instant"
+   "interet": "campagne en difficulté : 0 % de l'objectif, 1 contributeurs",
+   "pret": "campagne pas en ligne ou en difficulté : rien à démarcher pour l'instant"
   },
   "prix_eur": null
  },
@@ -1673,20 +1673,20 @@
    }
   },
   "tendance": "",
-  "potentiel": 44,
+  "potentiel": 36,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
-   "interet": 6,
-   "pret": 2
+   "interet": 0,
+   "pret": 0
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "609 € collectés",
-   "pret": "aucune information pour l'instant"
+   "interet": "campagne en difficulté : 7 % de l'objectif, 2 contributeurs",
+   "pret": "campagne pas en ligne ou en difficulté : rien à démarcher pour l'instant"
   },
   "prix_eur": null
  },
@@ -1788,7 +1788,7 @@
   "editeur": "",
   "date_publication": "2026-11-30T11:07:25+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:33:46+00:00",
+  "vu_dernier": "2026-12-01T18:51:20+00:00",
   "categories": [
    "Café et thé",
    "Ustensiles"
@@ -1850,7 +1850,7 @@
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 565,
-  "lecture_v": 2,
+  "lecture_v": 3,
   "sortie_page": null,
   "description_fr": {
    "texte": "Le préparateur de matcha REN à commande manuelle de Weber Workshops simplifie la tâche de votre main.",
@@ -2292,7 +2292,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:33:46+00:00",
+  "vu_dernier": "2026-12-01T18:51:20+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -2354,7 +2354,7 @@
    "pret": "site de la marque trouvé"
   },
   "prix_eur": null,
-  "lecture_v": 2,
+  "lecture_v": 3,
   "sortie_page": {
    "texte": "Déjà disponible",
    "precision": "disponible",
@@ -2397,10 +2397,10 @@
   "financement": [],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
+  "exclu": true,
   "deja_cite": false,
-  "score_base": 34,
-  "score": 34,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -2456,13 +2456,6 @@
   "prix_eur": null,
   "lecture_v": 2,
   "sortie_page": {
-   "texte": "20 novembre 2026",
-   "precision": "jour",
-   "tri": "2026-11-20",
-   "source": "https://sprudge.com/tea-huntress-bestseller-gets-its-own-brand-sarah-scarborough-launches-stardust-teas-1654474.html",
-   "extrait": "Press Releases November 20, 2026 by Press Release Previous Post Bad Bunny, Great Coffee: Brewing On Tour With The International Superstar Exclusives November 19, 2026 Next Post SourceOS Brings the Fractional Model To Green Coffee Sourcing Press Releases November 20, 2026 Proudly Partnered With 8th &"
-  },
-  "sortie": {
    "texte": "20 novembre 2026",
    "precision": "jour",
    "tri": "2026-11-20",
@@ -2559,7 +2552,7 @@
   "editeur": "Home-Barista.com",
   "date_publication": "2026-11-19T08:00:00+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:33:46+00:00",
+  "vu_dernier": "2026-12-01T18:51:20+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -2597,16 +2590,16 @@
    }
   },
   "tendance": "",
-  "potentiel": 36,
+  "potentiel": 42,
   "sous_notes": {
-   "taille": 10,
+   "taille": 16,
    "france": 10,
    "boutique": 10,
    "interet": 4,
    "pret": 2
   },
   "raisons": {
-   "taille": "taille inconnue",
+   "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
    "interet": "pas encore de signal mesuré",
@@ -2665,16 +2658,16 @@
    }
   },
   "tendance": "",
-  "potentiel": 36,
+  "potentiel": 42,
   "sous_notes": {
-   "taille": 10,
+   "taille": 16,
    "france": 10,
    "boutique": 10,
    "interet": 4,
    "pret": 2
   },
   "raisons": {
-   "taille": "taille inconnue",
+   "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
    "interet": "pas encore de signal mesuré",
@@ -2921,7 +2914,7 @@
   "editeur": "LEE",
   "date_publication": "2026-11-30T18:11:33+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:33:46+00:00",
+  "vu_dernier": "2026-12-01T18:51:20+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3039,7 +3032,7 @@
   "editeur": "PR TIMES",
   "date_publication": "2026-11-26T08:00:01+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:33:46+00:00",
+  "vu_dernier": "2026-12-01T18:51:20+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3140,20 +3133,20 @@
    }
   },
   "tendance": "",
-  "potentiel": 36,
+  "potentiel": 62,
   "sous_notes": {
-   "taille": 10,
+   "taille": 16,
    "france": 10,
    "boutique": 10,
-   "interet": 4,
-   "pret": 2
+   "interet": 20,
+   "pret": 6
   },
   "raisons": {
-   "taille": "taille inconnue",
+   "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "interet": "632 200 € collectés",
+   "pret": "financement participatif réussi au Japon ou en Corée"
   },
   "prix_eur": null,
   "description_fr": {
@@ -3161,7 +3154,8 @@
    "empreinte": "a0fd205061",
    "traduit": true,
    "langue": "ja"
-  }
+  },
+  "alerte": "2026-12-01T18:51:20+00:00"
  },
  {
   "id": "9f45c638cd2d",
