@@ -1,29 +1,45 @@
 # Radar des nouveautés cuisine
 
-Outil de veille gratuit qui repère chaque jour les nouveaux produits de cuisine et de petit électroménager lancés par de petites marques dans le monde (financement participatif, presse design et tech, communiqués de lancement, actualités en anglais, allemand, japonais, coréen et français).
+Outil de veille gratuit qui repère les nouveaux produits de cuisine et de petit électroménager lancés par de petites marques dans le monde, et les classe selon leur potentiel pour un agent commercial en France.
 
-**Tableau de bord :** `https://<votre-compte>.github.io/radar-cuisine/`
+**Tableau de bord :** https://mathiasburdet.github.io/radar-cuisine/
 
-## Comment ça marche
+## Ce que fait le logiciel, toutes les 4 heures
 
-1. **Collecte (toutes les 4 heures, gratuite).** GitHub lance `radar/collecte.py`. Le programme lit une cinquantaine de flux : sites spécialisés (Yanko Design, Gadget Flow, The Kitchn, The Spoon, Daily Coffee News, Sprudge…), communiqués (PR Newswire, Business Wire, PR TIMES au Japon) et une trentaine de recherches Google Actualités (« kickstarter kitchen », « Küchengerät Startup neu », « キッチン家電 新発売 », « 주방가전 신제품 출시 »…).
-2. **Tri et notation.** Chaque article est gardé s'il parle d'un produit de cuisine, puis noté sur 100 : pertinence, signal de lancement, financement participatif, signaux d'intérêt (« funded », « backers », prix de design…). Les articles de recettes et de promotions sont écartés. Les grands groupes (SEB, Philips, De'Longhi…) et les produits déjà cités dans un rapport sont signalés.
-3. **Fusion des doublons.** Un même produit vu dans plusieurs articles devient une seule fiche, et chaque source en plus fait monter sa note : un produit dont tout le monde parle remonte.
-4. **Base.** Tout est enregistré dans `docs/data/` (180 jours d'historique). `docs/data/semaine.md` résume les 7 derniers jours : c'est ce que lit le rapport IA du lundi.
-5. **Tableau de bord.** `docs/index.html` affiche les produits, filtres, graphique, état des sources et un onglet « Mon suivi » pour la prospection (statut, notes, export tableur).
+1. **Collecte** (`radar/collecte.py`) :
+   - environ 30 sites et flux de presse : design, gadgets, café, cuisine, communiqués de lancement (dont PR TIMES au Japon) ;
+   - 19 recherches Google Actualités en 8 langues (anglais, allemand, italien, espagnol, japonais, coréen, chinois de Taïwan, français) ;
+   - **PledgeBox** (`radar/financement.py`) : environ 240 projets Kickstarter par jour (en cours, les plus soutenus, les plus financés, bientôt lancés), dont on ouvre seulement ceux qui parlent de cuisine ;
+   - **Ulule** (API publique) : projets européens récents en cuisine et café.
+2. **Tri** : ne garde que les objets de cuisine ; écarte recettes, promotions, forums, listes, lieux (cafés, restaurants), couteaux de poche ; signale les marques déjà installées en France (`config/marques-connues.txt`) et les produits déjà cités dans un rapport (`config/deja-vus.txt`).
+3. **Lecture de l'article d'origine** (`radar/enrichir.py`) : photo, description, prix, lien de campagne, site de la marque, mots « revendeurs » ou « livraison en Europe ».
+4. **Regroupement** : un même produit vu dans plusieurs articles ou campagnes devient une seule fiche.
+5. **Note « potentiel agent »** (`radar/potentiel.py`) sur 100, en 5 sous-notes sur 20 : taille de la marque, absence en France, potentiel en boutique (prix 30 à 400 €), intérêt du public (montants collectés, presse), prête à démarcher (site, contact, revendeurs, campagne réussie).
+6. **Suivi dans le temps** : chaque jour, nombre de sources et montant collecté ; une fiche passe « en hausse » si elle gagne des sources ou 20 % de collecte en une semaine.
+7. **Alertes** (`outils/alertes.py`) : un produit qui atteint 60/100 crée une « issue » GitHub, envoyée sur ton téléphone par l'application GitHub. Une source en panne 3 fois de suite crée aussi une alerte.
+8. **Résumé de la semaine** (`docs/data/semaine.md`) : lu chaque lundi par le rapport IA, qui vérifie la présence en France, la taille, le contact et le prix, puis renvoie ses vérifications dans `docs/data/verifications.json`.
+
+## Le tableau de bord
+
+- **Nouveautés** : classées par potentiel, avec les 5 sous-notes, la raison de chacune, la courbe de collecte, la traduction automatique des titres japonais, coréens et chinois. Boutons « ★ Intéressant », « ✉ Contactée », « ✕ Écarter ».
+- **Fiche prête à démarcher** (`docs/fiche.html`) : une page par produit, imprimable ou en PDF, avec les informations vérifiées et celles qui restent à vérifier.
+- **Suivi** : ta prospection, exportable en tableur ; synchronisable entre appareils par Google Sheets (`outils/LISEZMOI-google-sheets.md`).
+- **Sources** : l'état de chaque source à la dernière collecte.
 
 ## Modifier l'outil sans coder
 
-- **Ajouter une source ou une recherche :** `config/sources.json`.
-- **Changer les mots qui servent à trier :** `config/mots-cles.json` (catégories, grands groupes à signaler, mots à exclure).
-- **Produits déjà cités :** `config/deja-vus.txt`, un nom par ligne.
-- **Lancer une collecte tout de suite :** onglet *Actions* > *Collecte* > *Run workflow*.
+| Je veux… | Fichier |
+| --- | --- |
+| ajouter une source ou une recherche | `config/sources.json` |
+| changer les mots qui servent à trier | `config/mots-cles.json` |
+| signaler une marque déjà présente en France | `config/marques-connues.txt` |
+| changer le seuil des alertes | `config/reglages.json` |
+| mettre à jour les taux de change | `config/taux-de-change.json` |
+| lancer une collecte tout de suite | onglet *Actions* > *Collecte* > *Run workflow* |
 
-## Limites connues
+## Règles des sites
 
-- Les sources sont lues par leurs flux publics. Kickstarter n'en a pas, et ses conditions d'utilisation interdisent la collecte automatique : la lecture directe est donc désactivée (`kickstarter_direct` dans `config/sources.json`). Les projets Kickstarter sont repérés quand la presse ou Google Actualités en parlent.
-- La note est calculée par des règles simples ; la vérification fine (présence en France, prix, contact) est faite par le rapport IA du lundi puis par vous.
-- Votre suivi (« Mon suivi ») est enregistré dans votre navigateur : utilisez « Sauvegarder mon suivi » de temps en temps.
+Le radar ne lit que des sources qui l'autorisent : flux RSS, API publique d'Ulule, pages de PledgeBox (tout autorisé par son robots.txt), avec des pauses entre les requêtes. Kickstarter, Indiegogo, Kicktraq et Amazon ne sont pas lus : leurs règles l'interdisent ou ils bloquent les programmes.
 
 ## Coût
 
