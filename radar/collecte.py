@@ -32,6 +32,7 @@ FENETRE_DOUBLON_JOURS = 21
 SEUIL_SCORE = 20
 BONUS_SOURCE = {"media design": 12, "media gadgets": 12, "media cuisine": 6, "media café": 6, "lancements": 10, "media tendances": 12, "financement participatif": 15}
 MAINTENANT = dt.datetime.now(dt.timezone.utc)
+DIAGNOSTIC = [d.strip() for d in __import__("os").environ.get("DIAGNOSTIC", "").split(",") if d.strip()]
 
 GOOGLE_NEWS_LANGUES = {
     "en": ("en-US", "US", "US:en"),
@@ -431,6 +432,8 @@ def main() -> int:
             if art["date"] and art["date"] < (MAINTENANT - dt.timedelta(days=21)).isoformat():
                 continue
             note = noteur.noter(art, filtre, type_source)
+            if DIAGNOSTIC and any(d in nom for d in DIAGNOSTIC):
+                print(f"   [diag] {art['titre'][:80]!r} -> {note and (note['score'], note['categories'], note['grand_groupe'], note['exclu'])}")
             if not note or note["score"] < SEUIL_SCORE:
                 continue
             titre_min = art["titre"].lower()

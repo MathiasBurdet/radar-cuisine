@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 5 * * *"   # chaque jour vers 6 h 17 (heure de Paris, hiver)
   workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
+    inputs:
+      diagnostic:
+        description: "Sources à détailler dans le journal (noms séparés par des virgules)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -23,6 +28,8 @@ jobs:
           python-version: "3.12"
       - name: Lire les sources et mettre à jour la base
         run: python radar/collecte.py
+        env:
+          DIAGNOSTIC: ${{ github.event.inputs.diagnostic }}
       - name: Enregistrer la base
         run: |
           git config user.name "radar-cuisine"
