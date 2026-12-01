@@ -39,6 +39,7 @@ AGENT = "Mozilla/5.0 (compatible; RadarCuisine/1.0; veille produits personnelle)
 CONSERVATION_JOURS = 180
 FENETRE_DOUBLON_JOURS = 21
 SEUIL_SCORE = 20
+RE_LEVEE = re.compile(r"\b(raises?|raised|secures?|closes?)\s+(an?\s+)?(\$|€|£|us\$)?\s?[\d.,]+\s?(m|mn|million|b|bn|billion)\b|\bseries [a-e]\b|\bseed round\b|\bfunding round\b|\blève\s+[\d.,]+\s?millions?")
 BONUS_SOURCE = {"media design": 12, "media gadgets": 12, "media cuisine": 6, "media café": 6, "lancements": 10, "media tendances": 12, "financement participatif": 15}
 MAINTENANT = dt.datetime.now(dt.timezone.utc)
 DIAGNOSTIC = [d.strip() for d in os.environ.get("DIAGNOSTIC", "").split(",") if d.strip()]
@@ -240,6 +241,9 @@ class Noteur:
         self.couteaux = [self._motif(m) for m in ("knife", "knives", "couteau", "messer", "包丁", "칼")]
         self.couteaux_ctx = [self._motif(m) for m in mots.get("couteaux_contexte", [])]
         self.objets = [self._motif(m) for m in mots.get("objets", [])]
+        generiques = {g.lower() for g in mots.get("objets_generiques", [])}
+        self.objets_precis = [self._motif(m) for m in mots.get("objets", []) if m.lower() not in generiques]
+        self.aliments = [self._motif(m) for m in mots.get("aliments", [])]
         self.mots_bruts = [*mots["categories"].values(), mots.get("objets", [])]
 
     @staticmethod
@@ -273,6 +277,12 @@ class Noteur:
             exclusions.append("liste ou fil de forum")
         if cats.get("Ustensiles") and self._compte(self.couteaux, titre) and not self._compte(self.couteaux_ctx, tout):
             exclusions.append("couteau hors cuisine")
+        # un aliment ou une boisson (thé, pain, miel…) sans objet nommé dans le titre : pas un ustensile
+        if self._compte(self.aliments, titre) and not self._compte(self.objets_precis, titre):
+            exclusions.append("aliment ou boisson")
+        # levée de fonds d'entreprise (et non campagne de financement participatif)
+        if RE_LEVEE.search(titre) and not re.search(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund", tout):
+            exclusions.append("levée de fonds d'entreprise")
         groupe = next((g for g, m in self.groupes if m.search(titre)), "") or next((g for g, m in self.connues if m.search(art["titre"])), "")
         score = min(pertinence, 8) * 4 + min(lancement, 4) * 6 + min(interet, 3) * 5 + BONUS_SOURCE.get(type_source, 0)
         if financement or re.search(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund", tout):
@@ -430,7 +440,7 @@ def renoter(base: list[dict], noteur: "Noteur", deja_vus: list[str]) -> None:
         item["score_base"] = note["score"]
         item["score"] = min(100, note["score"] + 6 * (len(sources) - 1))
         item["grand_groupe"] = note["grand_groupe"]
-        item["exclu"] = note["exclu"] or note["score"] < SEUIL_SCORE
+        item["exclu"] = note["exclu"] or note["score"] < SEUIL_SCORE or potentiel.etat_campagne(item.get("fonds") or {}) == "echec"
         item["categories"] = note["categories"] or item["categories"]
         titre_min = item["titre"].lower()
         item["deja_cite"] = any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", titre_min) for n in deja_vus)
@@ -758,7 +768,7 @@ def main() -> int:
     appliquer_verifications(base)
     suivre_dans_le_temps(base, taux)
     for item in base:
-        item.update(potentiel.calculer(item, taux))
+        item.update(potentiel.calculer(item, taux, MAINTENANT.isoformat()))
     dater_base(base)
     if reglages.get("description_fr", {}).get("actif", True):
         faites, erreur = description.decrire_base(base, telecharger, int(reglages.get("description_fr", {}).get("max_par_collecte", 20)))

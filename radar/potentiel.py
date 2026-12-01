@@ -12,6 +12,50 @@ CONSOMMABLES = r"\b(honey|sauce|snack|chocolate bar|beans?|roast(?:ed)? coffee|c
 JEUNE = r"\b(startup|start-up|founder|co-founder|independent|family[- ]run|small team|first product|debut|self-funded|bootstrapped|fondateur|jeune marque|indépendant)\b"
 
 
+FINANCEMENT_MOTS = r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|green funding|campfire|crowdfund|クラウドファンディング|応援購入|支援総額|펀딩|와디즈"
+ETATS_ECHEC = {"canceled", "cancelled", "failed", "suspended"}
+
+
+def montant_asiatique(texte: str) -> tuple[float, str] | None:
+    """Montant collecté écrit en japonais ou en coréen : « 1億900万円 », « 3,500万円 », « 2억 원 », « 5,000만 원 »."""
+    meilleur = None
+    for m in re.finditer(r"(?:(\d[\d,]*)億)?\s?(?:(\d[\d,]*)万)?\s?円", texte):
+        oku, man = m.group(1), m.group(2)
+        if not (oku or man):
+            continue
+        v = int((oku or "0").replace(",", "")) * 100_000_000 + int((man or "0").replace(",", "")) * 10_000
+        meilleur = max(meilleur or (0, "JPY"), (v, "JPY"))
+    for m in re.finditer(r"(?:(\d[\d,]*)억)?\s?(?:(\d[\d,]*)만)?\s?원", texte):
+        eok, man = m.group(1), m.group(2)
+        if not (eok or man):
+            continue
+        v = int((eok or "0").replace(",", "")) * 100_000_000 + int((man or "0").replace(",", "")) * 10_000
+        if not meilleur or meilleur[1] == "KRW":
+            meilleur = max(meilleur or (0, "KRW"), (v, "KRW"))
+    return meilleur if meilleur and meilleur[0] else None
+
+
+def etat_campagne(fonds: dict, maintenant: str = "") -> str:
+    """'echec' (annulée, échouée, suspendue), 'hors_ligne' (pas en ligne, 0 contributeur), 'difficile' (en cours mais loin de l'objectif) ou ''."""
+    if not fonds:
+        return ""
+    etat = (fonds.get("etat") or "").lower()
+    if etat in ETATS_ECHEC:
+        return "echec"
+    if etat == "submitted" and not fonds.get("contributeurs") and not fonds.get("collecte"):
+        return "hors_ligne"
+    pct, debut = fonds.get("pourcentage"), (fonds.get("debut") or "")[:10]
+    if etat == "live" and pct is not None and pct < 25 and (fonds.get("contributeurs") or 0) < 20 and debut and maintenant and debut <= maintenant:
+        import datetime as dt
+        try:
+            jours = (dt.date.fromisoformat(maintenant[:10]) - dt.date.fromisoformat(debut)).days
+        except ValueError:
+            jours = 0
+        if jours >= 3:
+            return "difficile"
+    return ""
+
+
 def en_euros(montant, devise: str, taux: dict) -> float | None:
     if montant is None:
         return None
@@ -43,10 +87,13 @@ def prix_en_euros(textes: list[str], taux: dict) -> list[int]:
     return resultats
 
 
-def calculer(item: dict, taux: dict) -> dict:
+def calculer(item: dict, taux: dict, maintenant: str = "") -> dict:
     v = item.get("verif") or {}
     texte = f"{item['titre']} {item.get('resume', '')} {item.get('description', '')}".lower()
     fonds = item.get("fonds") or {}
+    campagne = etat_campagne(fonds, maintenant)
+    asiatique = None if fonds.get("collecte") else montant_asiatique(f"{item['titre']} {item.get('resume', '')}")
+    financement_cite = bool(re.search(FINANCEMENT_MOTS, texte))
     raisons = {}
 
     # 1. Taille de la marque
@@ -56,7 +103,7 @@ def calculer(item: dict, taux: dict) -> dict:
         n = int(re.sub(r"\D", "", str(v["salaries"])) or 0)
         taille = 20 if n and n <= 20 else 16 if n and n <= 100 else 4
         raisons["taille"] = f"environ {v['salaries']} salariés (vérifié lundi)"
-    elif item.get("financement") or fonds:
+    elif item.get("financement") or fonds or financement_cite:
         taille, raisons["taille"] = 16, "campagne de financement participatif : marque jeune"
     elif re.search(JEUNE, texte):
         taille, raisons["taille"] = 14, "l'article parle d'une jeune marque ou d'un fondateur"
@@ -96,6 +143,8 @@ def calculer(item: dict, taux: dict) -> dict:
     # 4. Intérêt du public
     interet, details = 0, []
     eur = en_euros(fonds.get("collecte"), fonds.get("devise", ""), taux)
+    if not eur and asiatique and financement_cite:
+        eur = en_euros(asiatique[0], asiatique[1], taux)
     if eur:
         interet += 20 if eur >= 200_000 else 15 if eur >= 50_000 else 11 if eur >= 10_000 else 6
         details.append(f"{eur:,} € collectés".replace(",", " "))
@@ -113,6 +162,13 @@ def calculer(item: dict, taux: dict) -> dict:
         details.append("en hausse cette semaine")
     interet = min(20, interet or 4)
     raisons["interet"] = ", ".join(details) or "pas encore de signal mesuré"
+    if campagne:
+        interet = 0
+        raisons["interet"] = {
+            "echec": "campagne annulée, échouée ou suspendue",
+            "hors_ligne": "campagne pas en ligne (annulée ou pas encore lancée) : à revérifier",
+            "difficile": f"campagne en difficulté : {fonds.get('pourcentage')} % de l'objectif, {fonds.get('contributeurs') or 0} contributeurs",
+        }[campagne]
 
     # 5. Prête à démarcher
     pret, details = 2, []
@@ -131,8 +187,14 @@ def calculer(item: dict, taux: dict) -> dict:
     if fonds.get("pourcentage") and fonds["pourcentage"] >= 100:
         pret += 4
         details.append("campagne réussie : production probable")
+    elif not fonds and asiatique and financement_cite:
+        pret += 4
+        details.append("financement participatif réussi au Japon ou en Corée")
     pret = min(20, pret)
     raisons["pret"] = ", ".join(details) or "aucune information pour l'instant"
+    if campagne:
+        pret = 0
+        raisons["pret"] = "campagne pas en ligne ou en difficulté : rien à démarcher pour l'instant"
 
     return {
         "potentiel": taille + france + boutique + interet + pret,
