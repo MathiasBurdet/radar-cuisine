@@ -115,7 +115,11 @@ def main() -> int:
         if langue.startswith("_"):
             continue
         for r in requetes:
-            a_lire.append((f"Google Actualités ({langue}) « {r} »", C.flux_google_news(r, langue, f"{JOURS}d"), "recherche", True))
+            try:
+                url = C.flux_google_news(r, langue, f"{JOURS}d", sources["recherches_google_news"].get("_editions", {}))
+            except KeyError:
+                continue
+            a_lire.append((f"Google Actualités ({langue}) « {r} »", url, "recherche" if langue.startswith("en") else "recherche locale", True))
     for nom, url, type_source, filtre in a_lire:
         try:
             articles = C.analyser_flux(C.telecharger(url))

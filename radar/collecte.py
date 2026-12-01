@@ -26,6 +26,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import enrichir  # noqa: E402
 import financement  # noqa: E402
+import plateformes  # noqa: E402
 import potentiel  # noqa: E402
 import description  # noqa: E402
 import sortie  # noqa: E402
@@ -40,11 +41,14 @@ CONSERVATION_JOURS = 180
 FENETRE_DOUBLON_JOURS = 21
 SEUIL_SCORE = 20
 RE_LEVEE = re.compile(r"\b(raises?|raised|secures?|closes?)\s+(an?\s+)?(\$|€|£|us\$)?\s?[\d.,]+\s?(m|mn|million|b|bn|billion)\b|\bseries [a-e]\b|\bseed round\b|\bfunding round\b|\blève\s+[\d.,]+\s?millions?")
-RE_CROWD = re.compile(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund|マクアケ|クラウドファンディング|クラファン|応援購入|와디즈|펀딩|嘖嘖|募資")
-BONUS_SOURCE = {"media design": 12, "media gadgets": 12, "media cuisine": 6, "media café": 6, "lancements": 10, "media tendances": 12, "financement participatif": 15}
+RE_CROWD = re.compile(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund|campfire|green funding|zeczec|flyingv|startnext|kisskissbankbank"
+                      r"|eppela|verkami|catarse|tumblbug|pozible|hithit|headstart|finanziamento collettivo|micromecenazgo|financiamento coletivo"
+                      r"|マクアケ|クラウドファンディング|クラファン|応援購入|キャンプファイヤー|와디즈|텀블벅|펀딩|嘖嘖|募資|众筹|眾籌|集資")
+BONUS_SOURCE = {"media design": 12, "media gadgets": 12, "media cuisine": 6, "media café": 6, "lancements": 10, "media tendances": 12, "financement participatif": 15, "recherche locale": 8}
 MAINTENANT = dt.datetime.now(dt.timezone.utc)
 DIAGNOSTIC = [d.strip() for d in os.environ.get("DIAGNOSTIC", "").split(",") if d.strip()]
 
+# éditions de Google Actualités connues d'office ; les autres se règlent dans sources.json (« _editions »)
 GOOGLE_NEWS_LANGUES = {
     "en": ("en-US", "US", "US:en"),
     "de": ("de", "DE", "DE:de"),
@@ -59,7 +63,9 @@ GOOGLE_NEWS_LANGUES = {
 RE_FINANCEMENT = re.compile(
     r"https?://(?:www\.)?(?:kickstarter\.com/projects/[\w\-]+/[\w\-]+|indiegogo\.com/projects/[\w\-]+"
     r"|backerkit\.com/(?:c/)?projects/[\w\-]+/[\w\-]+|ulule\.com/[\w\-]+|makuake\.com/project/[\w\-]+"
-    r"|wadiz\.kr/web/campaign/detail/\d+)",
+    r"|wadiz\.(?:kr|io)/(?:web/campaign/detail|funding)/\d+|camp-fire\.jp/projects/(?:view/)?\d+|greenfunding\.jp/[\w\-]+/projects/\d+"
+    r"|zeczec\.com/projects/[\w\-]+|flyingv\.cc/projects/\d+|startnext\.com/[\w\-]+|kisskissbankbank\.com/(?:fr/|en/)?projects/[\w\-]+"
+    r"|eppela\.com/projects/\d+[\w\-]*|verkami\.com/projects/\d+[\w\-]*|catarse\.me/[\w\-]+|tumblbug\.com/[\w\-]+|pledgebox\.com/projects/[\w\-]+)",
     re.I,
 )
 RE_PRIX = re.compile(r"(?:[$€£]\s?\d[\d,.]*|\d[\d,.]*\s?(?:€|eur|euros|usd|dollars))", re.I)
@@ -215,8 +221,9 @@ def analyser_flux(brut: bytes) -> list[dict]:
     return [a for a in articles if a["titre"] and a["lien"]]
 
 
-def flux_google_news(requete: str, langue: str, fenetre: str = "7d") -> str:
-    hl, gl, ceid = GOOGLE_NEWS_LANGUES[langue]
+def flux_google_news(requete: str, langue: str, fenetre: str = "7d", editions: dict | None = None) -> str:
+    """Adresse du flux d'une recherche. Lève KeyError si l'édition (langue/pays) est inconnue."""
+    hl, gl, ceid = (editions or {}).get(langue) or GOOGLE_NEWS_LANGUES[langue]
     q = urllib.parse.quote(f"{requete} when:{fenetre}")
     return f"https://news.google.com/rss/search?q={q}&hl={hl}&gl={gl}&ceid={ceid}"
 
@@ -622,6 +629,37 @@ def collecter_ulule(conf: dict, base: list[dict], noteur: "Noteur", deja_vus: li
     return n
 
 
+def collecter_plateformes(conf: dict, base: list[dict], noteur: "Noteur", deja_vus: list[str], etat: list) -> int:
+    """CAMPFIRE (Japon) et flyingV (Taïwan) : nouveaux projets dont le titre parle de cuisine."""
+    projets = []
+    cf = conf.get("campfire", {})
+    if cf.get("actif"):
+        p, e = plateformes.lire_campfire(telecharger, cf.get("categories", ["product", "technology"]), int(cf.get("pages", 2)))
+        projets += p
+        etat += e
+    fv = conf.get("flyingv", {})
+    if fv.get("actif"):
+        p, e = plateformes.lire_flyingv(telecharger, int(fv.get("pages", 2)))
+        projets += p
+        etat += e
+    n, gardes = 0, {}
+    for p in projets:
+        art = {"titre": p["nom"], "resume": p["accroche"], "resume_html": p["lien"], "lien": p["lien"], "date": p["debut"], "image": p["image"], "editeur": p["editeur"]}
+        note = noteur.noter(art, True, "financement participatif")
+        if not note or note["score"] < SEUIL_SCORE:
+            continue
+        gardes[p["source"]] = gardes.get(p["source"], 0) + 1
+        fonds = {k: p[k] for k in ("devise", "collecte", "objectif", "contributeurs", "pourcentage", "debut", "fin") if p.get(k) is not None}
+        art.update(note, source=p["source"], type_source="financement participatif", pays=p["pays"],
+                   deja_cite=any(re.search(r"(?<!\w)" + re.escape(x) + r"(?!\w)", p["nom"].lower()) for x in deja_vus),
+                   nom_produit=nom_produit(p["nom"]), **({"fonds": fonds} if fonds.get("collecte") else {}))
+        art["financement"] = [p["lien"]]
+        n += fusionner(base, art)
+    for nom, g in gardes.items():
+        print(f"[ok] {nom} : {g} projets de cuisine gardés")
+    return n
+
+
 def enrichir_base(base: list[dict], conf: dict) -> None:
     """Lit la page d'origine des candidates encore jamais lues."""
     a_faire = [i for i in base if (not i.get("enrichi") or i.get("lecture_v", 1) < VERSION_LECTURE) and not i["exclu"] and not i["grand_groupe"]
@@ -722,6 +760,29 @@ def appliquer_verifications(base: list[dict]) -> None:
             item.pop("verif", None)
 
 
+def bilan_sources(etat: list) -> None:
+    """Bilan sur 30 jours : pour chaque source, articles lus, gardés et vraiment nouveaux, jour par jour.
+    Sert à repérer les sources qui ne rapportent rien (tableau de bord, onglet Sources)."""
+    chemin = DATA / "bilan-sources.json"
+    bilan = lire_json(chemin, {})
+    jour = MAINTENANT.date().isoformat()
+    for e in etat:
+        if e.get("pas_relu"):
+            continue
+        nom = re.sub(r" \(page \d+\)$", "", e["nom"])
+        j = bilan.setdefault(nom, {}).setdefault(jour, {"lectures": 0, "echecs": 0, "articles": 0, "retenus": 0, "nouvelles": 0})
+        j["lectures"] += 1
+        j["echecs"] += 0 if e["ok"] else 1
+        for k in ("articles", "retenus", "nouvelles"):
+            j[k] += int(e.get(k) or 0)
+    limite = (MAINTENANT - dt.timedelta(days=30)).date().isoformat()
+    for nom in list(bilan):
+        bilan[nom] = {d: v for d, v in bilan[nom].items() if d >= limite}
+        if not bilan[nom]:
+            del bilan[nom]
+    ecrire_json(chemin, bilan)
+
+
 def suivre_pannes(etat: list) -> list[str]:
     """Compte les échecs successifs de chaque source ; renvoie celles qui viennent d'atteindre 3 échecs."""
     precedent = {e["nom"]: e for e in lire_json(DATA / "etat-sources.json", {}).get("sources", [])}
@@ -788,14 +849,34 @@ def main() -> int:
         for page in range(2, int(f.get("pages", 1)) + 1):
             sep = "&" if "?" in f["url"] else "?"
             a_lire.append((f"{f['nom']} (page {page})", f"{f['url']}{sep}paged={page}", f.get("type", ""), f.get("filtre", True)))
-    fenetre = sources.get("recherches_google_news", {}).get("_fenetre", "7d")
-    for langue, requetes in sources.get("recherches_google_news", {}).items():
-        if langue.startswith("_"):
-            continue
-        for r in requetes:
-            a_lire.append((f"Google Actualités ({langue}) « {r} »", flux_google_news(r, langue, fenetre), "recherche", True))
-
     etat, nouveautes = [], 0
+    google = sources.get("recherches_google_news", {})
+    fenetre = google.get("_fenetre", "7d")
+    editions = google.get("_editions", {})
+    # Les recherches couvrent 14 jours : on les lit une fois par jour (« _toutes_les_heures »), pas à chaque collecte,
+    # pour pouvoir en lancer beaucoup plus sans être bloqué par Google.
+    suivi_google = lire_json(DATA / "google-vus.json", {})
+    delai = float(google.get("_toutes_les_heures", 0) or 0)
+    derniere_google = suivi_google.get("derniere")
+    lire_google = not derniere_google or not delai or MAINTENANT - dt.datetime.fromisoformat(derniere_google) >= dt.timedelta(hours=delai - 0.5)
+    recherches = [(langue, r, "recherche") for langue, requetes in google.items() if not langue.startswith("_") for r in requetes]
+    mois = MAINTENANT.month
+    for salon in sources.get("salons", {}).get("liste", []):
+        actifs = {m for m in salon.get("mois", [])} | {m % 12 + 1 for m in salon.get("mois", [])}  # le mois du salon et le suivant
+        if mois in actifs:
+            recherches.append((salon.get("langue", "en"), salon["requete"], f"salon : {salon['nom']}"))
+    if lire_google:
+        for langue, r, genre in recherches:
+            nom = f"Google Actualités ({langue}) « {r} »" if genre == "recherche" else f"Google Actualités ({genre}) « {r} »"
+            try:
+                # hors anglais, la recherche elle-même garantit le sujet, mais les mots composés (« kaffekvarn ») rapportent
+                # moins de mots-clés qu'en anglais : petit bonus pour ne pas les écarter à tort
+                genre_source = "recherche" if langue.startswith("en") else "recherche locale"
+                a_lire.append((nom, flux_google_news(r, langue, fenetre, editions), genre_source, True))
+            except KeyError:
+                etat.append({"nom": nom, "ok": False, "erreur": f"édition « {langue} » inconnue : l'ajouter dans « _editions » de sources.json"})
+    else:
+        print(f"[info] Recherches Google déjà lues le {derniere_google[:16]} : prochaine lecture dans moins de {delai:.0f} h")
     taux = mettre_a_jour_taux(taux, etat)
     for nom, url, type_source, filtre in a_lire:
         try:
@@ -804,7 +885,7 @@ def main() -> int:
             etat.append({"nom": nom, "url": url, "ok": False, "erreur": str(exc)[:200]})
             print(f"[erreur] {nom}: {exc}", file=sys.stderr)
             continue
-        retenus = 0
+        retenus, nouvelles = 0, 0
         for art in articles:
             if art["date"] and art["date"] < (MAINTENANT - dt.timedelta(days=21)).isoformat():
                 continue
@@ -820,13 +901,24 @@ def main() -> int:
                 art["titre"], editeur = art["titre"].rsplit(" - ", 1)
                 art["editeur"] = art["editeur"] or editeur
             retenus += 1
-            nouveautes += fusionner(base, art)
-        etat.append({"nom": nom, "url": url, "ok": True, "articles": len(articles), "retenus": retenus})
+            nouvelle = fusionner(base, art)
+            nouvelles += nouvelle
+            nouveautes += nouvelle
+        etat.append({"nom": nom, "url": url, "ok": True, "articles": len(articles), "retenus": retenus, "nouvelles": nouvelles})
         print(f"[ok] {nom}: {len(articles)} articles, {retenus} retenus")
         time.sleep(1.5 if "news.google." in url else 0.5)
 
+    lus_google = [e for e in etat if e["nom"].startswith("Google Actualités")]
+    if lire_google and sum(e["ok"] for e in lus_google) >= len(lus_google) / 2:  # si Google a bloqué, on réessaie à la collecte suivante
+        suivi_google["derniere"] = MAINTENANT.isoformat(timespec="seconds")
+        ecrire_json(DATA / "google-vus.json", suivi_google)
+    else:  # garder dans l'état des sources le dernier résultat des recherches Google non relues cette fois
+        for e in lire_json(DATA / "etat-sources.json", {}).get("sources", []):
+            if e["nom"].startswith("Google Actualités"):
+                etat.append({**e, "pas_relu": True})
     nouveautes += collecter_pledgebox(sources.get("pledgebox", {}), base, noteur, deja_vus, etat)
     nouveautes += collecter_ulule(sources.get("ulule", {}), base, noteur, deja_vus, etat)
+    nouveautes += collecter_plateformes(sources.get("plateformes", {}), base, noteur, deja_vus, etat)
     collecter_kickstarter(sources.get("kickstarter_direct", {}), etat)
     renoter(base, noteur, deja_vus)
     enrichir_base(base, reglages.get("enrichissement", {}))
@@ -849,7 +941,8 @@ def main() -> int:
         if item.get("potentiel", 0) >= seuil and not (item["exclu"] or item["grand_groupe"] or item["deja_cite"]) and not item.get("alerte"):
             item["alerte"] = MAINTENANT.isoformat(timespec="seconds")
             alertes.append({k: item.get(k) for k in ("id", "titre", "lien", "potentiel", "raisons", "image", "financement", "fonds", "prix_eur")})
-    pannes = suivre_pannes(etat)
+    pannes = suivre_pannes([e for e in etat if not e.get("pas_relu")])
+    bilan_sources(etat)
     fichier_alertes = os.environ.get("ALERTES")
     if fichier_alertes:
         Path(fichier_alertes).write_text(json.dumps({"produits": alertes, "pannes": pannes}, ensure_ascii=False), encoding="utf-8")

@@ -90,8 +90,9 @@
       "url": "https://perfectdailygrind.com/feed/",
       "type": "media café",
       "filtre": false,
-      "actif": true,
-      "pages": 3
+      "actif": false,
+      "pages": 3,
+      "_note": "En panne (erreur 502 à chaque collecte depuis décembre 2026) : remplacé par une recherche Google limitée au site."
     },
     {
       "nom": "PR Newswire - Consommation",
@@ -186,11 +187,368 @@
       "type": "media gadgets",
       "filtre": true,
       "actif": true
+    },
+    {
+      "nom": "IT之家 / IThome (Chine)",
+      "url": "https://www.ithome.com/rss/",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "36Kr (Chine)",
+      "url": "https://36kr.com/feed",
+      "type": "lancements",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "少数派 / sspai (Chine)",
+      "url": "https://sspai.com/feed",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "PR Newswire Asia (Chine, Asie)",
+      "url": "https://www.prnasia.com/rss/",
+      "type": "communiqués",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "T客邦 / Techbang (Taïwan)",
+      "url": "https://www.techbang.com/posts.rss",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "전자신문 / etnews (Corée)",
+      "url": "https://www.etnews.com/rss/Section901.xml",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "뉴스와이어 / Newswire (Corée, communiqués)",
+      "url": "https://api.newswire.co.kr/rss/all",
+      "type": "communiqués",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "@Press (Japon, communiqués)",
+      "url": "https://www.atpress.ne.jp/rss/index.rdf",
+      "type": "communiqués",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "GetNavi web (Japon)",
+      "url": "https://getnavi.jp/feed/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Gizmodo Japan",
+      "url": "https://www.gizmodo.jp/index.xml",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Lifehacker Japan",
+      "url": "https://www.lifehacker.jp/feed/index.xml",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "HDblog (Italie)",
+      "url": "https://www.hdblog.it/feed/",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Dissapore (Italie)",
+      "url": "https://www.dissapore.com/feed/",
+      "type": "media cuisine",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Comunicaffè (Italie)",
+      "url": "https://www.comunicaffe.it/feed/",
+      "type": "media café",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Xataka Home (Espagne)",
+      "url": "https://www.xatakahome.com/feedburner.xml",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Directo al Paladar (Espagne)",
+      "url": "https://www.directoalpaladar.com/feedburner.xml",
+      "type": "media cuisine",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Les Numériques (France)",
+      "url": "https://www.lesnumeriques.com/rss.xml",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Journal du Geek (France)",
+      "url": "https://www.journaldugeek.com/feed/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Presseportal (Allemagne, communiqués)",
+      "url": "https://www.presseportal.de/rss/presseportal.rss2",
+      "type": "communiqués",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Coffeeness (Allemagne)",
+      "url": "https://www.coffeeness.de/feed/",
+      "type": "media café",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Bright (Pays-Bas)",
+      "url": "https://www.bright.nl/rss",
+      "type": "media tech",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Scandinavia Standard (Scandinavie)",
+      "url": "https://scandinaviastandard.com/feed/",
+      "type": "media design",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Barista Magazine",
+      "url": "https://www.baristamagazine.com/feed/",
+      "type": "media café",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Comunicaffè International",
+      "url": "https://www.comunicaffe.com/feed/",
+      "type": "media café",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Global Coffee Report",
+      "url": "https://www.gcrmag.com/feed/",
+      "type": "media café",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "BeanScene (Australie)",
+      "url": "https://www.beanscenemag.com.au/feed/",
+      "type": "media café",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "The Awesomer",
+      "url": "https://www.theawesomer.com/feed/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Trend Hunter",
+      "url": "https://www.trendhunter.com/rss",
+      "type": "media tendances",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Cool Hunting",
+      "url": "https://www.coolhunting.com/feed",
+      "type": "media design",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "GearMoose",
+      "url": "https://www.gearmoose.com/feed/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "Crowdfund Insider",
+      "url": "https://www.crowdfundinsider.com/feed/",
+      "type": "lancements",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "PRWeb (communiqués de petites entreprises)",
+      "url": "https://www.prweb.com/rss2/daily.xml",
+      "type": "communiqués",
+      "filtre": true,
+      "actif": true
     }
   ],
   "recherches_google_news": {
-    "_aide": "Chaque ligne devient une recherche Google Actualités. Les recherches sont regroupées avec OR pour limiter le nombre de requêtes (Google peut bloquer les programmes trop insistants). '_fenetre' = période couverte.",
+    "_aide": "Chaque ligne devient une recherche Google Actualités. Les recherches sont regroupées avec OR pour limiter le nombre de requêtes (Google peut bloquer les programmes trop insistants). '_fenetre' = période couverte. '_toutes_les_heures' = délai minimum entre deux lectures des recherches (24 = une fois par jour : la fenêtre de 14 jours suffit). Pour ajouter un pays : ajouter son édition dans '_editions' (langue, pays, code Google), puis ses recherches sous le même nom.",
     "_fenetre": "14d",
+    "_toutes_les_heures": 24,
+    "_editions": {
+      "en": [
+        "en-US",
+        "US",
+        "US:en"
+      ],
+      "en-GB": [
+        "en-GB",
+        "GB",
+        "GB:en"
+      ],
+      "en-AU": [
+        "en-AU",
+        "AU",
+        "AU:en"
+      ],
+      "en-SG": [
+        "en-SG",
+        "SG",
+        "SG:en"
+      ],
+      "en-IN": [
+        "en-IN",
+        "IN",
+        "IN:en"
+      ],
+      "de": [
+        "de",
+        "DE",
+        "DE:de"
+      ],
+      "fr": [
+        "fr",
+        "FR",
+        "FR:fr"
+      ],
+      "fr-CA": [
+        "fr-CA",
+        "CA",
+        "CA:fr"
+      ],
+      "it": [
+        "it",
+        "IT",
+        "IT:it"
+      ],
+      "es": [
+        "es",
+        "ES",
+        "ES:es"
+      ],
+      "es-419": [
+        "es-419",
+        "MX",
+        "MX:es-419"
+      ],
+      "pt-BR": [
+        "pt-BR",
+        "BR",
+        "BR:pt-419"
+      ],
+      "pt-PT": [
+        "pt-PT",
+        "PT",
+        "PT:pt-150"
+      ],
+      "nl": [
+        "nl",
+        "NL",
+        "NL:nl"
+      ],
+      "sv": [
+        "sv",
+        "SE",
+        "SE:sv"
+      ],
+      "da": [
+        "da",
+        "DK",
+        "DK:da"
+      ],
+      "no": [
+        "no",
+        "NO",
+        "NO:no"
+      ],
+      "fi": [
+        "fi",
+        "FI",
+        "FI:fi"
+      ],
+      "pl": [
+        "pl",
+        "PL",
+        "PL:pl"
+      ],
+      "cs": [
+        "cs",
+        "CZ",
+        "CZ:cs"
+      ],
+      "tr": [
+        "tr",
+        "TR",
+        "TR:tr"
+      ],
+      "he": [
+        "he",
+        "IL",
+        "IL:he"
+      ],
+      "ja": [
+        "ja",
+        "JP",
+        "JP:ja"
+      ],
+      "ko": [
+        "ko",
+        "KR",
+        "KR:ko"
+      ],
+      "zh-TW": [
+        "zh-TW",
+        "TW",
+        "TW:zh-Hant"
+      ],
+      "zh-HK": [
+        "zh-HK",
+        "HK",
+        "HK:zh-Hant"
+      ]
+    },
     "en": [
       "kickstarter (kitchen OR cookware OR knife OR pizza)",
       "kickstarter (coffee OR espresso OR grinder OR tea)",
@@ -201,32 +559,97 @@
       "(cookware OR \"frying pan\" OR \"cast iron\") startup launches",
       "(\"air fryer\" OR \"pizza oven\" OR \"ice cream maker\" OR blender) startup new",
       "(\"food storage\" OR \"vacuum sealer\" OR fermentation) new product launch",
-      "(Ambiente OR \"Inspired Home Show\" OR \"HOST Milano\" OR IFA) kitchen new product"
+      "(site:perfectdailygrind.com OR site:uncrate.com OR site:springwise.com OR site:homeworldbusiness.com OR site:gourmetretailer.com) (kitchen OR coffee OR cookware OR espresso OR knife)"
     ],
     "de": [
       "(Kickstarter OR Startnext) (Küche OR Kaffee)",
-      "(Küchengerät OR Kaffeemühle OR Küchen-Gadget) neu Startup"
+      "(Küchengerät OR Kaffeemühle OR Küchen-Gadget) neu Startup",
+      "(Kaffeemaschine OR Siebträger OR Pfanne OR Messer) neu Marke Startup"
     ],
     "it": [
-      "(Kickstarter OR startup) (cucina OR caffè) nuovo prodotto"
+      "(Kickstarter OR startup) (cucina OR caffè) nuovo prodotto",
+      "(\"macchina caffè\" OR macinacaffè OR moka OR padella OR coltello) novità lancio",
+      "(Eppela OR crowdfunding OR startup) (cucina OR caffè)"
     ],
     "es": [
-      "(Kickstarter OR Verkami OR startup) (cocina OR café) nuevo producto"
+      "(Kickstarter OR Verkami OR startup) (cocina OR café) nuevo producto",
+      "(cafetera OR molinillo OR sartén OR cuchillo) \"nueva marca\" OR lanzamiento"
     ],
     "ja": [
       "(キッチン家電 OR キッチン用品) 新発売",
       "(マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理)",
-      "(コーヒーメーカー OR コーヒーミル) 新製品"
+      "(コーヒーメーカー OR コーヒーミル) 新製品",
+      "(CAMPFIRE OR \"GREEN FUNDING\" OR キャンプファイヤー) (キッチン OR コーヒー OR 調理)",
+      "site:kaden.watch.impress.co.jp (キッチン OR 調理 OR コーヒー OR 炊飯)"
     ],
     "ko": [
       "(주방가전 OR 주방용품) 신제품 출시",
-      "(와디즈 OR 펀딩) (주방 OR 커피)"
+      "(와디즈 OR 펀딩) (주방 OR 커피)",
+      "(\"커피 그라인더\" OR 커피머신 OR 프라이팬 OR 칼) 신제품 펀딩",
+      "(텀블벅 OR 와디즈) 주방"
     ],
     "zh-TW": [
-      "(嘖嘖 OR 募資) (廚房 OR 咖啡)"
+      "(嘖嘖 OR 募資) (廚房 OR 咖啡)",
+      "(廚具 OR 咖啡機 OR 磨豆機 OR 鍋具) 新品 上市",
+      "(嘖嘖 OR flyingV) 募資 (廚房 OR 咖啡 OR 鍋)"
     ],
     "fr": [
-      "(Ulule OR KissKissBankBank OR Kickstarter) (cuisine OR café OR ustensile)"
+      "(Ulule OR KissKissBankBank OR Kickstarter) (cuisine OR café OR ustensile)",
+      "(\"machine à café\" OR moulin OR poêle OR couteau) \"nouvelle marque\" OR lancement"
+    ],
+    "en-GB": [
+      "(\"kitchen gadget\" OR coffee OR cookware) (Kickstarter OR crowdfunding OR \"new brand\")"
+    ],
+    "en-AU": [
+      "(kitchen OR coffee) (Kickstarter OR Pozible OR startup) new"
+    ],
+    "en-SG": [
+      "(\"kitchen appliance\" OR coffee) startup launch"
+    ],
+    "en-IN": [
+      "(\"kitchen appliance\" OR cookware OR coffee) startup launch"
+    ],
+    "es-419": [
+      "(cocina OR café) emprendimiento nuevo producto"
+    ],
+    "pt-BR": [
+      "(cozinha OR café) lançamento produto (Catarse OR startup OR novo)"
+    ],
+    "pt-PT": [
+      "(cozinha OR café) novo produto marca"
+    ],
+    "nl": [
+      "(keuken OR koffie) nieuw product (Kickstarter OR lancering OR startup)"
+    ],
+    "sv": [
+      "(kök OR kaffe) ny produkt (lansering OR Kickstarter OR startup)"
+    ],
+    "da": [
+      "(køkken OR kaffe) nyt produkt (lancering OR Kickstarter)"
+    ],
+    "no": [
+      "(kjøkken OR kaffe) nytt produkt lansering"
+    ],
+    "fi": [
+      "(keittiö OR kahvi) uutuus (tuote OR Kickstarter)"
+    ],
+    "pl": [
+      "(kuchnia OR kawa) nowy produkt (Kickstarter OR startup OR premiera)"
+    ],
+    "cs": [
+      "(kuchyň OR káva) novinka (Hithit OR Kickstarter OR startup)"
+    ],
+    "tr": [
+      "(mutfak OR kahve) yeni ürün girişim"
+    ],
+    "he": [
+      "(מטבח OR קפה) מוצר חדש (סטארטאפ OR קיקסטארטר)"
+    ],
+    "zh-HK": [
+      "(廚房 OR 咖啡) 新品 (眾籌 OR 集資 OR 初創)"
+    ],
+    "fr-CA": [
+      "cuisine nouveau produit startup Québec"
     ]
   },
   "kickstarter_direct": {
@@ -255,7 +678,9 @@
     ],
     "pages": 5,
     "lire_toute_la_categorie": [],
-    "lire_toute_la_liste": ["bientôt lancés"],
+    "lire_toute_la_liste": [
+      "bientôt lancés"
+    ],
     "_aide_listes": "Les projets des listes nommées ici sont ouverts même si leur nom ne parle pas de cuisine (les projets pas encore lancés ont souvent un simple nom de marque). Listes possibles : en cours, plus de contributeurs, plus financés, bientôt lancés.",
     "max_par_collecte": 30,
     "max_mises_a_jour": 25
@@ -273,5 +698,190 @@
       "cocina",
       "küche"
     ]
+  },
+  "salons": {
+    "_aide": "Recherches Google Actualités actives seulement pendant le mois du salon et le mois suivant ('mois' = numéros des mois habituels, à vérifier chaque année). Lues une fois par jour comme les autres recherches.",
+    "liste": [
+      {
+        "nom": "CES",
+        "mois": [
+          1
+        ],
+        "langue": "en",
+        "requete": "CES (kitchen OR cooking OR coffee) startup"
+      },
+      {
+        "nom": "Maison&Objet",
+        "mois": [
+          1,
+          9
+        ],
+        "langue": "fr",
+        "requete": "\"Maison&Objet\" (cuisine OR art de la table) nouveauté"
+      },
+      {
+        "nom": "Homi",
+        "mois": [
+          1,
+          9
+        ],
+        "langue": "it",
+        "requete": "Homi Milano (cucina OR casalinghi) novità"
+      },
+      {
+        "nom": "Sigep",
+        "mois": [
+          1
+        ],
+        "langue": "it",
+        "requete": "Sigep (macchina OR attrezzatura) novità"
+      },
+      {
+        "nom": "Formex",
+        "mois": [
+          1,
+          8
+        ],
+        "langue": "sv",
+        "requete": "Formex (kök OR kaffe OR design) nyhet"
+      },
+      {
+        "nom": "Ambiente",
+        "mois": [
+          2
+        ],
+        "langue": "de",
+        "requete": "Ambiente (Küche OR Kitchen Innovation Award OR Neuheit)"
+      },
+      {
+        "nom": "Tokyo International Gift Show",
+        "mois": [
+          2,
+          9
+        ],
+        "langue": "ja",
+        "requete": "ギフト・ショー (キッチン OR 調理 OR 新商品)"
+      },
+      {
+        "nom": "Spring Fair",
+        "mois": [
+          2
+        ],
+        "langue": "en-GB",
+        "requete": "\"Spring Fair\" (kitchen OR cookware OR housewares) new"
+      },
+      {
+        "nom": "Inspired Home Show",
+        "mois": [
+          3
+        ],
+        "langue": "en",
+        "requete": "(\"Inspired Home Show\" OR \"Global Innovation Awards\") kitchen"
+      },
+      {
+        "nom": "Hong Kong Houseware Fair",
+        "mois": [
+          4
+        ],
+        "langue": "en",
+        "requete": "\"Houseware Fair\" Hong Kong kitchen new"
+      },
+      {
+        "nom": "Foire de Canton",
+        "mois": [
+          4,
+          10
+        ],
+        "langue": "en",
+        "requete": "\"Canton Fair\" (kitchen appliance OR cookware) new brand"
+      },
+      {
+        "nom": "Specialty Coffee Expo",
+        "mois": [
+          4
+        ],
+        "langue": "en",
+        "requete": "\"Specialty Coffee Expo\" (grinder OR brewer OR espresso) new"
+      },
+      {
+        "nom": "iF Design Award",
+        "mois": [
+          4
+        ],
+        "langue": "en",
+        "requete": "\"iF Design Award\" (kitchen OR coffee OR cookware)"
+      },
+      {
+        "nom": "World of Coffee",
+        "mois": [
+          6
+        ],
+        "langue": "en",
+        "requete": "\"World of Coffee\" (grinder OR brewer OR espresso) new"
+      },
+      {
+        "nom": "Red Dot",
+        "mois": [
+          6
+        ],
+        "langue": "en",
+        "requete": "\"Red Dot\" award (kitchen OR coffee OR cookware)"
+      },
+      {
+        "nom": "IFA",
+        "mois": [
+          9
+        ],
+        "langue": "de",
+        "requete": "IFA (Küchengerät OR Kaffeemaschine OR Startup) neu"
+      },
+      {
+        "nom": "Good Design Award",
+        "mois": [
+          10
+        ],
+        "langue": "ja",
+        "requete": "グッドデザイン賞 (キッチン OR 調理 OR コーヒー)"
+      },
+      {
+        "nom": "HOST Milano",
+        "mois": [
+          10
+        ],
+        "langue": "it",
+        "requete": "\"HOST Milano\" (macchina caffè OR cucina) novità"
+      },
+      {
+        "nom": "Café Show Séoul",
+        "mois": [
+          11
+        ],
+        "langue": "ko",
+        "requete": "서울카페쇼 (그라인더 OR 커피머신 OR 신제품)"
+      },
+      {
+        "nom": "Golden Pin Design Award",
+        "mois": [
+          12
+        ],
+        "langue": "zh-TW",
+        "requete": "金點設計獎 (廚房 OR 咖啡 OR 廚具)"
+      }
+    ]
+  },
+  "plateformes": {
+    "_aide": "Plateformes de financement participatif asiatiques lues directement (lecture autorisée par leur robots.txt, pauses de 3 s). Seuls les projets dont le titre parle de cuisine sont gardés. Wadiz (Corée) refuse les programmes sur ses pages de campagne : il reste au rapport du lundi et à Google Actualités.",
+    "campfire": {
+      "actif": true,
+      "categories": [
+        "product",
+        "technology"
+      ],
+      "pages": 2
+    },
+    "flyingv": {
+      "actif": true,
+      "pages": 2
+    }
   }
 }
