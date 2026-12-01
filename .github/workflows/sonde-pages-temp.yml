@@ -3,12 +3,15 @@ on:
   push:
     branches: [claude/project-thread-8z12vc]
     paths: [".github/workflows/sonde-pages-temp.yml"]
+permissions:
+  contents: write
 jobs:
   pages:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - run: |
-          mkdir p && cd p
+          mkdir -p sonde && cd sonde
           UA="Mozilla/5.0 (compatible; RadarCuisine/1.0; veille produits personnelle)"
           curl -sSL -A "$UA" -o campfire_list.html "https://camp-fire.jp/projects/search?category=product&sort=fresh" || true
           curl -sSL -A "$UA" -o campfire_list2.html "https://camp-fire.jp/projects/search?category=product&sort=fresh&page=2" || true
@@ -18,7 +21,6 @@ jobs:
           curl -sSL -A "$UA" -o flyingv_list.html "https://www.flyingv.cc/projects?filter=all&sort=new" || true
           curl -sSL -A "$UA" -o flyingv_proj.html "https://www.flyingv.cc/projects/37713" || true
           ls -la
-      - uses: actions/upload-artifact@v4
-        with:
-          name: pages
-          path: p
+      - run: |
+          git config user.name "radar-cuisine"; git config user.email "radar-cuisine@users.noreply.github.com"
+          git add sonde && git commit -m "Pages de la sonde" && git push origin HEAD:${{ github.ref_name }}
