@@ -5,7 +5,7 @@ on:
     paths: [outils/audit_exclusions.py, .github/workflows/audit.yml]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   audit:
     runs-on: ubuntu-latest
@@ -16,7 +16,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: python outils/audit_exclusions.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: audit
-          path: audit/
+      - name: Enregistrer le résultat sur la branche de l'audit (pas sur main)
+        run: |
+          git config user.name "radar-cuisine"
+          git config user.email "radar-cuisine@users.noreply.github.com"
+          git add -f audit/
+          git commit -m "Résultat de l'audit des exclusions" && git pull --rebase -q origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}
