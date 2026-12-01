@@ -7,8 +7,9 @@ Outil de veille gratuit qui repère les nouveaux produits de cuisine et de petit
 ## Ce que fait le logiciel, toutes les 4 heures
 
 1. **Collecte** (`radar/collecte.py`) :
-   - 25 sites et flux de presse : design, gadgets, café, cuisine, communiqués de lancement (dont PR TIMES au Japon) ;
-   - 21 recherches Google Actualités en 8 langues (anglais, allemand, italien, espagnol, japonais, coréen, chinois de Taïwan, français) ;
+   - 54 sites et flux de presse : design, gadgets, café, cuisine, communiqués de lancement, dans une quinzaine de pays (États-Unis, Japon, Chine, Taïwan, Corée, Italie, Espagne, France, Allemagne, Pays-Bas, Scandinavie, Australie…) ;
+   - environ 50 recherches Google Actualités dans 26 éditions (pays et langues), lues une fois par jour (elles couvrent 14 jours), plus des recherches « salons » qui s'activent seules le mois de chaque salon (Ambiente, IFA, Foire de Canton, Tokyo Gift Show…) ;
+   - **CAMPFIRE** (Japon) et **flyingV** (Taïwan) (`radar/plateformes.py`) : nouveaux projets dont le titre parle de cuisine ;
    - **PledgeBox** (`radar/financement.py`) : environ 240 projets Kickstarter par jour (en cours, les plus soutenus, les plus financés, bientôt lancés), dont on ouvre seulement ceux qui parlent de cuisine ;
    - **Ulule** (API publique) : projets européens récents en cuisine et café.
 2. **Tri** : ne garde que les objets de cuisine ; écarte recettes, promotions, forums, listes, lieux (cafés, restaurants), couteaux de poche, aliments et boissons (liste `aliments` de `config/mots-cles.json`), levées de fonds d'entreprise, campagnes annulées ; lit les montants de financement écrits en japonais ou en coréen (« 1億900万円 », « 2억 원 ») ; retire les points d'intérêt d'une campagne en difficulté (moins de 25 % de l'objectif après 3 jours) ; signale les marques déjà installées en France (`config/marques-connues.txt`) et les produits déjà cités dans un rapport (`config/deja-vus.txt`).
@@ -24,13 +25,15 @@ Outil de veille gratuit qui repère les nouveaux produits de cuisine et de petit
 - **Nouveautés** : classées par potentiel, avec les 5 sous-notes, la raison de chacune, la courbe de collecte, la traduction automatique des titres japonais, coréens et chinois. Boutons « ★ Intéressant », « ✉ Contactée », « ✕ Écarter ».
 - **Fiche prête à démarcher** (`docs/fiche.html`) : une page par produit, imprimable ou en PDF, avec les informations vérifiées et celles qui restent à vérifier.
 - **Suivi** : ta prospection, exportable en tableur ; synchronisable entre appareils par Google Sheets (`outils/LISEZMOI-google-sheets.md`).
-- **Sources** : l'état de chaque source à la dernière collecte.
+- **Sources** : l'état de chaque source à la dernière collecte, et le bilan sur 30 jours (articles lus, gardés, nouveautés) pour repérer les sources inutiles.
 
 ## Modifier l'outil sans coder
 
 | Je veux… | Fichier |
 | --- | --- |
 | ajouter une source ou une recherche | `config/sources.json` |
+| ajouter un pays à Google Actualités | `config/sources.json`, « _editions » puis ses recherches |
+| ajouter un salon | `config/sources.json`, « salons » |
 | changer les mots qui servent à trier | `config/mots-cles.json` |
 | signaler une marque déjà présente en France | `config/marques-connues.txt` |
 | changer le seuil des alertes | `config/reglages.json` |
@@ -39,7 +42,7 @@ Outil de veille gratuit qui repère les nouveaux produits de cuisine et de petit
 
 ## Règles des sites
 
-Le radar ne lit que des sources qui l'autorisent : flux RSS, API publique d'Ulule, pages de PledgeBox (tout autorisé par son robots.txt), avec des pauses entre les requêtes. Kickstarter, Indiegogo, Kicktraq et Amazon ne sont pas lus : leurs règles l'interdisent ou ils bloquent les programmes.
+Le radar ne lit que des sources qui l'autorisent : flux RSS, API publique d'Ulule, pages de PledgeBox, CAMPFIRE et flyingV (autorisées par leur robots.txt), avec des pauses entre les requêtes. Kickstarter, Indiegogo, BackerKit, Zeczec, Wadiz, Kicktraq et Amazon ne sont pas lus : leurs règles l'interdisent ou ils bloquent les programmes. Le rapport du lundi les consulte à la main.
 
 ## Coût
 

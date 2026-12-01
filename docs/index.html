@@ -59,6 +59,12 @@
   <p class="aide">Ce que le rapport du lundi a ajouté aux réglages : <a href="https://github.com/MathiasBurdet/radar-cuisine/blob/main/docs/data/journal-ameliorations.md" target="_blank" rel="noopener">journal des améliorations</a>.</p>
   <table><thead><tr><th>Source</th><th>État</th><th style="text-align:right">Lus</th><th style="text-align:right">Gardés</th></tr></thead><tbody id="sourcesBody"></tbody></table>
  </div>
+ <div class="panel">
+  <h2>Bilan des sources sur 30 jours</h2>
+  <p class="aide">Pour chaque source : nombre de lectures, articles lus, gardés (parlent de cuisine) et vraies nouveautés ajoutées à la base. Une source sans nouveauté depuis 30 jours peut être désactivée dans <code>config/sources.json</code> (« actif »: false).</p>
+  <p class="count" id="bilanResume"></p>
+  <table><thead><tr><th>Source</th><th style="text-align:right">Lectures</th><th style="text-align:right">Échecs</th><th style="text-align:right">Lus</th><th style="text-align:right">Gardés</th><th style="text-align:right">Nouveautés</th></tr></thead><tbody id="bilanBody"></tbody></table>
+ </div>
 </div>
 
 <div id="tab-reglages" hidden>
@@ -80,13 +86,13 @@
 
 <script src="commun.js"></script>
 <script>
-let produits = [], historique = {}, etat = {};
+let produits = [], historique = {}, etat = {}, bilan = {};
 const jours = n => Date.now() - n * 864e5;
 const visible = p => !p.exclu && !p.grand_groupe && !p.deja_cite && suivi[p.id]?.statut !== "Écarté";
 const estCf = p => p.financement?.length || p.fonds;
 
 async function demarrer() {
-  [produits, historique, etat] = await Promise.all([chargerDonnees("produits.json", []), chargerDonnees("historique.json", {}), chargerDonnees("etat-sources.json", {})]);
+  [produits, historique, etat, bilan] = await Promise.all([chargerDonnees("produits.json", []), chargerDonnees("historique.json", {}), chargerDonnees("etat-sources.json", {}), chargerDonnees("bilan-sources.json", {})]);
   $("#maj").textContent = etat.date ? `Mis à jour ${new Date(etat.date).toLocaleString("fr-FR", {weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"})} · ${produits.length} fiches` : "Pas encore de collecte.";
   const cats = [...new Set(produits.flatMap(p => p.categories))].sort();
   $("#cat").insertAdjacentHTML("beforeend", cats.map(c => `<option>${esc(c)}</option>`).join(""));
@@ -207,10 +213,22 @@ function graphe() {
     r.addEventListener("mousemove", montrer); r.addEventListener("touchstart", montrer, {passive: true}); r.addEventListener("mouseleave", () => tip.style.display = "none") });
 }
 
+function bilanSources() {
+  const lignes = Object.entries(bilan || {}).map(([nom, jours]) => {
+    const t = {nom, lectures: 0, echecs: 0, articles: 0, retenus: 0, nouvelles: 0, jours: Object.keys(jours).length};
+    for (const j of Object.values(jours)) for (const k of ["lectures", "echecs", "articles", "retenus", "nouvelles"]) t[k] += j[k] || 0;
+    return t;
+  }).sort((a, b) => b.nouvelles - a.nouvelles || b.retenus - a.retenus || a.nom.localeCompare(b.nom));
+  const muettes = lignes.filter(l => !l.nouvelles && l.jours >= 7).length;
+  $("#bilanResume").textContent = lignes.length ? `${lignes.length} sources suivies · ${muettes} sans aucune nouveauté depuis au moins 7 jours de suivi.` : "Le bilan se remplit à chaque collecte.";
+  $("#bilanBody").innerHTML = lignes.map(l => `<tr${!l.nouvelles && l.jours >= 7 ? ' style="opacity:.6"' : ""}><td>${esc(l.nom)}</td><td class="n">${l.lectures}</td><td class="n">${l.echecs || ""}</td><td class="n">${l.articles}</td><td class="n">${l.retenus}</td><td class="n">${l.nouvelles}</td></tr>`).join("");
+}
+
 function sources() {
+  bilanSources();
   const s = etat.sources || [];
   $("#sourcesResume").textContent = s.length ? `${s.filter(x => x.ok).length} sur ${s.length} sans erreur · ${etat.nouveautes ?? 0} nouveautés à la dernière collecte.` : "Aucune collecte pour l'instant.";
-  $("#sourcesBody").innerHTML = s.map(x => `<tr><td>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom)}</a>` : esc(x.nom)}</td><td>${x.ok ? '<span class="ok">✓</span>' : `<span class="ko">✕ ${x.echecs > 1 ? x.echecs + " fois" : ""}</span> <small>${esc(x.erreur)}</small>`}</td><td class="n">${x.articles ?? "–"}</td><td class="n">${x.retenus ?? "–"}</td></tr>`).join("");
+  $("#sourcesBody").innerHTML = s.map(x => `<tr><td>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom)}</a>` : esc(x.nom)}</td><td>${x.pas_relu ? '<small>lu une fois par jour</small> ' : ""}${x.ok ? '<span class="ok">✓</span>' : `<span class="ko">✕ ${x.echecs > 1 ? x.echecs + " fois" : ""}</span> <small>${esc(x.erreur)}</small>`}</td><td class="n">${x.articles ?? "–"}</td><td class="n">${x.retenus ?? "–"}</td></tr>`).join("");
 }
 
 function telechargerFichier(nom, contenu, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([contenu], {type})); a.download = nom; a.click() }
