@@ -1,0 +1,465 @@
+{
+ "date": "2026-12-01T12:23:14+00:00",
+ "nouveautes": 69,
+ "total": 69,
+ "sources": [
+  {
+   "nom": "Yanko Design",
+   "url": "https://www.yankodesign.com/feed/",
+   "ok": true,
+   "articles": 16,
+   "retenus": 0
+  },
+  {
+   "nom": "Gadget Flow",
+   "url": "https://thegadgetflow.com/feed/",
+   "ok": true,
+   "articles": 20,
+   "retenus": 2
+  },
+  {
+   "nom": "The Kitchn",
+   "url": "https://www.thekitchn.com/main.rss",
+   "ok": true,
+   "articles": 20,
+   "retenus": 0
+  },
+  {
+   "nom": "The Verge",
+   "url": "https://www.theverge.com/rss/index.xml",
+   "ok": true,
+   "articles": 10,
+   "retenus": 0
+  },
+  {
+   "nom": "Product Hunt",
+   "url": "https://www.producthunt.com/feed",
+   "ok": true,
+   "articles": 50,
+   "retenus": 0
+  },
+  {
+   "nom": "New Atlas",
+   "url": "https://newatlas.com/index.rss",
+   "ok": true,
+   "articles": 60,
+   "retenus": 0
+  },
+  {
+   "nom": "Designboom",
+   "url": "https://www.designboom.com/feed/",
+   "ok": true,
+   "articles": 10,
+   "retenus": 1
+  },
+  {
+   "nom": "Dezeen",
+   "url": "https://www.dezeen.com/feed/",
+   "ok": true,
+   "articles": 50,
+   "retenus": 3
+  },
+  {
+   "nom": "Gearpatrol",
+   "url": "https://www.gearpatrol.com/feed/",
+   "ok": true,
+   "articles": 75,
+   "retenus": 5
+  },
+  {
+   "nom": "Daily Coffee News",
+   "url": "https://dailycoffeenews.com/feed/",
+   "ok": true,
+   "articles": 10,
+   "retenus": 6
+  },
+  {
+   "nom": "Sprudge",
+   "url": "https://sprudge.com/feed",
+   "ok": true,
+   "articles": 10,
+   "retenus": 4
+  },
+  {
+   "nom": "Perfect Daily Grind",
+   "url": "https://perfectdailygrind.com/feed/",
+   "ok": false,
+   "erreur": "HTTPError: HTTP Error 502: Bad Gateway"
+  },
+  {
+   "nom": "PR Newswire - Consommation",
+   "url": "https://www.prnewswire.com/rss/consumer-products-retail-latest-news/consumer-products-retail-latest-news-list.rss",
+   "ok": true,
+   "articles": 20,
+   "retenus": 0
+  },
+  {
+   "nom": "PR Newswire - Alimentation",
+   "url": "https://www.prnewswire.com/rss/food-beverages-latest-news/food-beverages-latest-news-list.rss",
+   "ok": true,
+   "articles": 20,
+   "retenus": 0
+  },
+  {
+   "nom": "Business Wire - Grand public",
+   "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
+   "ok": true,
+   "articles": 591,
+   "retenus": 4
+  },
+  {
+   "nom": "The Spoon (food tech)",
+   "url": "https://thespoon.tech/feed/",
+   "ok": true,
+   "articles": 500,
+   "retenus": 1
+  },
+  {
+   "nom": "Engadget",
+   "url": "https://www.engadget.com/rss.xml",
+   "ok": true,
+   "articles": 20,
+   "retenus": 0
+  },
+  {
+   "nom": "Wired Gear",
+   "url": "https://www.wired.com/feed/category/gear/latest/rss",
+   "ok": true,
+   "articles": 20,
+   "retenus": 0
+  },
+  {
+   "nom": "Design Milk",
+   "url": "https://design-milk.com/feed/",
+   "ok": true,
+   "articles": 12,
+   "retenus": 2
+  },
+  {
+   "nom": "Uncrate",
+   "url": "https://uncrate.com/rss/",
+   "ok": false,
+   "erreur": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "nom": "Digital Trends",
+   "url": "https://www.digitaltrends.com/feed/",
+   "ok": true,
+   "articles": 30,
+   "retenus": 0
+  },
+  {
+   "nom": "Trend Hunter - Food",
+   "url": "https://www.trendhunter.com/rss/category/food-trends",
+   "ok": false,
+   "erreur": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "nom": "Trend Hunter - Design",
+   "url": "https://www.trendhunter.com/rss/category/design-trends",
+   "ok": false,
+   "erreur": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+   "nom": "PR TIMES (Japon, communiqués)",
+   "url": "https://prtimes.jp/index.rdf",
+   "ok": true,
+   "articles": 200,
+   "retenus": 0
+  },
+  {
+   "nom": "Coffee Geek / Home-Barista (Google)",
+   "url": "https://news.google.com/rss/search?q=site:home-barista.com+OR+site:coffeegeek.com+when:14d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 47,
+   "retenus": 36
+  },
+  {
+   "nom": "Google Actualités (en) « kickstarter kitchen »",
+   "url": "https://news.google.com/rss/search?q=kickstarter%20kitchen%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 2,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « kickstarter coffee »",
+   "url": "https://news.google.com/rss/search?q=kickstarter%20coffee%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 6,
+   "retenus": 1
+  },
+  {
+   "nom": "Google Actualités (en) « kickstarter espresso »",
+   "url": "https://news.google.com/rss/search?q=kickstarter%20espresso%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « kickstarter cookware »",
+   "url": "https://news.google.com/rss/search?q=kickstarter%20cookware%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « indiegogo kitchen »",
+   "url": "https://news.google.com/rss/search?q=indiegogo%20kitchen%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « indiegogo coffee »",
+   "url": "https://news.google.com/rss/search?q=indiegogo%20coffee%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « backerkit kitchen »",
+   "url": "https://news.google.com/rss/search?q=backerkit%20kitchen%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « crowdfunding kitchen gadget »",
+   "url": "https://news.google.com/rss/search?q=crowdfunding%20kitchen%20gadget%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"kitchen gadget\" launch »",
+   "url": "https://news.google.com/rss/search?q=%22kitchen%20gadget%22%20launch%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 4,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"coffee grinder\" launches »",
+   "url": "https://news.google.com/rss/search?q=%22coffee%20grinder%22%20launches%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 1,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"espresso machine\" startup launches »",
+   "url": "https://news.google.com/rss/search?q=%22espresso%20machine%22%20startup%20launches%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « countertop appliance startup launches »",
+   "url": "https://news.google.com/rss/search?q=countertop%20appliance%20startup%20launches%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 1,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"air fryer\" new brand launch »",
+   "url": "https://news.google.com/rss/search?q=%22air%20fryer%22%20new%20brand%20launch%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 21,
+   "retenus": 1
+  },
+  {
+   "nom": "Google Actualités (en) « \"knife\" kickstarter chef »",
+   "url": "https://news.google.com/rss/search?q=%22knife%22%20kickstarter%20chef%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « pizza oven kickstarter »",
+   "url": "https://news.google.com/rss/search?q=pizza%20oven%20kickstarter%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"tea\" brewer launch startup »",
+   "url": "https://news.google.com/rss/search?q=%22tea%22%20brewer%20launch%20startup%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"food storage\" vacuum startup launch »",
+   "url": "https://news.google.com/rss/search?q=%22food%20storage%22%20vacuum%20startup%20launch%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « smart kitchen startup launches »",
+   "url": "https://news.google.com/rss/search?q=smart%20kitchen%20startup%20launches%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 2,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"Ambiente\" kitchen novelty »",
+   "url": "https://news.google.com/rss/search?q=%22Ambiente%22%20kitchen%20novelty%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"HOST Milano\" coffee machine new »",
+   "url": "https://news.google.com/rss/search?q=%22HOST%20Milano%22%20coffee%20machine%20new%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 2,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « makuake kitchen »",
+   "url": "https://news.google.com/rss/search?q=makuake%20kitchen%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"new kitchen gadget\" »",
+   "url": "https://news.google.com/rss/search?q=%22new%20kitchen%20gadget%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 3,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « espresso grinder \"pre-order\" »",
+   "url": "https://news.google.com/rss/search?q=espresso%20grinder%20%22pre-order%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « \"coffee maker\" kickstarter OR indiegogo »",
+   "url": "https://news.google.com/rss/search?q=%22coffee%20maker%22%20kickstarter%20OR%20indiegogo%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (en) « cookware brand launches »",
+   "url": "https://news.google.com/rss/search?q=cookware%20brand%20launches%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 22,
+   "retenus": 3
+  },
+  {
+   "nom": "Google Actualités (en) « \"kitchen appliance\" startup funding »",
+   "url": "https://news.google.com/rss/search?q=%22kitchen%20appliance%22%20startup%20funding%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (de) « Küchengerät Startup neu »",
+   "url": "https://news.google.com/rss/search?q=K%C3%BCchenger%C3%A4t%20Startup%20neu%20when%3A7d&hl=de&gl=DE&ceid=DE:de",
+   "ok": true,
+   "articles": 2,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (de) « Kickstarter Küche »",
+   "url": "https://news.google.com/rss/search?q=Kickstarter%20K%C3%BCche%20when%3A7d&hl=de&gl=DE&ceid=DE:de",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (de) « Kaffeemühle neu vorgestellt »",
+   "url": "https://news.google.com/rss/search?q=Kaffeem%C3%BChle%20neu%20vorgestellt%20when%3A7d&hl=de&gl=DE&ceid=DE:de",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (de) « Küchen-Gadget neu »",
+   "url": "https://news.google.com/rss/search?q=K%C3%BCchen-Gadget%20neu%20when%3A7d&hl=de&gl=DE&ceid=DE:de",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (ja) « キッチン家電 新発売 »",
+   "url": "https://news.google.com/rss/search?q=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E5%AE%B6%E9%9B%BB%20%E6%96%B0%E7%99%BA%E5%A3%B2%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
+   "ok": true,
+   "articles": 33,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (ja) « クラウドファンディング キッチン »",
+   "url": "https://news.google.com/rss/search?q=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%20%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
+   "ok": true,
+   "articles": 9,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (ja) « コーヒーメーカー 新製品 »",
+   "url": "https://news.google.com/rss/search?q=%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%20%E6%96%B0%E8%A3%BD%E5%93%81%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
+   "ok": true,
+   "articles": 32,
+   "retenus": 1
+  },
+  {
+   "nom": "Google Actualités (ja) « マクアケ キッチン »",
+   "url": "https://news.google.com/rss/search?q=%E3%83%9E%E3%82%AF%E3%82%A2%E3%82%B1%20%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
+   "ok": true,
+   "articles": 1,
+   "retenus": 1
+  },
+  {
+   "nom": "Google Actualités (ja) « マクアケ コーヒー »",
+   "url": "https://news.google.com/rss/search?q=%E3%83%9E%E3%82%AF%E3%82%A2%E3%82%B1%20%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
+   "ok": true,
+   "articles": 6,
+   "retenus": 1
+  },
+  {
+   "nom": "Google Actualités (ko) « 주방가전 신제품 출시 »",
+   "url": "https://news.google.com/rss/search?q=%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84%20%EC%8B%A0%EC%A0%9C%ED%92%88%20%EC%B6%9C%EC%8B%9C%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+   "ok": true,
+   "articles": 9,
+   "retenus": 1
+  },
+  {
+   "nom": "Google Actualités (ko) « 와디즈 주방 »",
+   "url": "https://news.google.com/rss/search?q=%EC%99%80%EB%94%94%EC%A6%88%20%EC%A3%BC%EB%B0%A9%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (ko) « 커피머신 신제품 »",
+   "url": "https://news.google.com/rss/search?q=%EC%BB%A4%ED%94%BC%EB%A8%B8%EC%8B%A0%20%EC%8B%A0%EC%A0%9C%ED%92%88%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+   "ok": true,
+   "articles": 4,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (ko) « 와디즈 커피 »",
+   "url": "https://news.google.com/rss/search?q=%EC%99%80%EB%94%94%EC%A6%88%20%EC%BB%A4%ED%94%BC%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (fr) « Ulule cuisine »",
+   "url": "https://news.google.com/rss/search?q=Ulule%20cuisine%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
+   "ok": true,
+   "articles": 1,
+   "retenus": 0
+  },
+  {
+   "nom": "Google Actualités (fr) « nouvel appareil cuisine startup »",
+   "url": "https://news.google.com/rss/search?q=nouvel%20appareil%20cuisine%20startup%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
+  }
+ ]
+}
