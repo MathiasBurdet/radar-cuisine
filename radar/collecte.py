@@ -700,6 +700,36 @@ def suivre_pannes(etat: list) -> list[str]:
     return alertes
 
 
+def mettre_a_jour_taux(taux: dict, etat: list) -> dict:
+    """Taux officiels de la Banque centrale européenne, une fois par jour (gratuit, sans compte).
+
+    Les devises que la BCE ne publie pas (par exemple le dollar taïwanais) gardent leur valeur actuelle."""
+    if taux.get("_maj") == MAINTENANT.date().isoformat():
+        return taux
+    url = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    try:
+        xml = telecharger(url).decode("utf-8", "replace")
+        jour = re.search(r"time=['\"](\d{4}-\d{2}-\d{2})", xml)
+        cours = {d: float(r) for d, r in re.findall(r"currency=['\"]([A-Z]{3})['\"]\s+rate=['\"]([\d.]+)", xml)}
+        if len(cours) < 10:
+            raise ValueError(f"seulement {len(cours)} devises lues")
+    except Exception as exc:  # noqa: BLE001
+        etat.append({"nom": "Taux de change (Banque centrale européenne)", "url": url, "ok": False, "erreur": str(exc)[:200]})
+        return taux
+    nouveau = dict(taux)
+    for devise, r in cours.items():
+        if r > 0:
+            nouveau[devise] = float(f"{1 / r:.6g}")  # la BCE donne « 1 € = r devise » ; on garde « 1 devise = x € »
+    nouveau["EUR"] = 1
+    nouveau["_maj"] = MAINTENANT.date().isoformat()
+    nouveau["_aide"] = ("Taux pour convertir en euros (1 unité = x €). Mis à jour automatiquement chaque jour depuis la Banque centrale "
+                        f"européenne (cours du {jour.group(1) if jour else '?'}). Les devises absentes de la BCE gardent leur valeur : à corriger à la main si besoin.")
+    ecrire_json(CONFIG / "taux-de-change.json", nouveau)
+    etat.append({"nom": "Taux de change (Banque centrale européenne)", "url": url, "ok": True, "articles": len(cours), "retenus": len(cours)})
+    print(f"[ok] Taux de change : {len(cours)} devises mises à jour (cours du {jour.group(1) if jour else '?'})")
+    return nouveau
+
+
 def main() -> int:
     sources = lire_json(CONFIG / "sources.json", {})
     mots = lire_json(CONFIG / "mots-cles.json", {})
@@ -731,6 +761,7 @@ def main() -> int:
             a_lire.append((f"Google Actualités ({langue}) « {r} »", flux_google_news(r, langue, fenetre), "recherche", True))
 
     etat, nouveautes = [], 0
+    taux = mettre_a_jour_taux(taux, etat)
     for nom, url, type_source, filtre in a_lire:
         try:
             articles = analyser_flux(telecharger(url))
