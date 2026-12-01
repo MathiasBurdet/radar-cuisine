@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 01/12/2026)
 
-23 nouveautés repérées en 7 jours, dont 22 candidates (hors grands groupes et produits déjà cités).
+24 nouveautés repérées en 7 jours, dont 23 candidates (hors grands groupes et produits déjà cités).
 Classement par score automatique (pertinence cuisine, signal de lancement, financement participatif, nombre de sources).
 
 ## Candidates
@@ -72,6 +72,9 @@ Classement par score automatique (pertinence cuisine, signal de lancement, finan
 22. **휴롬, 착즙기에 초고속 블렌더 결합…건강 생활가전의 경계 허문다** (score 24, 1 source(s), Préparation)
    - Lien : https://news.google.com/rss/articles/CBMiWkFVX3lxTFByTE5QRWF6bENxaExSTkNuR09NVWY2VmxOM3k0NkYwVG90bFJjLXRMWTJfSjNLMU11dEZmVmRLTW56cVY4Mnd6YS1kUHhxSC10YVpNZTB1YVdsdw?oc=5
    - Extrait : 휴롬, 착즙기에 초고속 블렌더 결합…건강 생활가전의 경계 허문다 한국경제
+23. **Revere Capital Enters Small-Balance Commercial Lending with New Origination Division** (score 24, 1 source(s), Préparation)
+   - Lien : http://www.businesswire.com/news/home/20261130124800/en/Revere-Capital-Enters-Small-Balance-Commercial-Lending-with-New-Origination-Division/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
+   - Extrait : DALLAS--(BUSINESS WIRE)--Revere Capital, a Dallas-based private credit firm in commercial real estate finance, announced the launch of its Small-Balance Commercial (SBC) lending division. Led by industry veteran Georgie Palafox, the expansi
 
 ## Écartées automatiquement (grand groupe ou déjà cité)
 
