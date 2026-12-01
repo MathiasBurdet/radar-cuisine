@@ -350,22 +350,8 @@
       "actif": true
     },
     {
-      "nom": "Comunicaffè International",
-      "url": "https://www.comunicaffe.com/feed/",
-      "type": "media café",
-      "filtre": true,
-      "actif": true
-    },
-    {
       "nom": "Global Coffee Report",
       "url": "https://www.gcrmag.com/feed/",
-      "type": "media café",
-      "filtre": true,
-      "actif": true
-    },
-    {
-      "nom": "BeanScene (Australie)",
-      "url": "https://www.beanscenemag.com.au/feed/",
       "type": "media café",
       "filtre": true,
       "actif": true
@@ -573,7 +559,7 @@
     ],
     "es": [
       "(Kickstarter OR Verkami OR startup) (cocina OR café) nuevo producto",
-      "(cafetera OR molinillo OR sartén OR cuchillo) \"nueva marca\" OR lanzamiento"
+      "(cafetera OR molinillo OR sartén OR cuchillo) (lanzamiento OR \"nueva marca\")"
     ],
     "ja": [
       "(キッチン家電 OR キッチン用品) 新発売",
@@ -595,7 +581,7 @@
     ],
     "fr": [
       "(Ulule OR KissKissBankBank OR Kickstarter) (cuisine OR café OR ustensile)",
-      "(\"machine à café\" OR moulin OR poêle OR couteau) \"nouvelle marque\" OR lancement"
+      "(\"machine à café\" OR moulin OR poêle OR couteau) (lancement OR \"nouvelle marque\")"
     ],
     "en-GB": [
       "(\"kitchen gadget\" OR coffee OR cookware) (Kickstarter OR crowdfunding OR \"new brand\")"

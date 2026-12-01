@@ -1,5 +1,5 @@
 name: Test des corrections (avant / après, sans alerte)
-# essai 1 : sources de tous les pays
+# essai 2 : moins de bruit (catalogues turcs, faits divers, actualité du café)
 on:
   push:
     branches: [claude/project-thread-8z12vc]

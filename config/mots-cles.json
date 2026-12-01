@@ -897,7 +897,17 @@
     "クーポン",
     "레시피",
     "할인",
-    "특가"
+    "특가",
+    "aktüel",
+    "katalog",
+    "fırsat",
+    "feirão",
+    "liquidação",
+    "ataque",
+    "policía",
+    "asesinato",
+    "ファミマ",
+    "コンビニ"
   ],
   "grands_groupes": [
     "dreame",
@@ -976,7 +986,13 @@
     "sodastream",
     "pepsico",
     "coca-cola",
-    "starbucks"
+    "starbucks",
+    "bim",
+    "şok",
+    "a101",
+    "tatung",
+    "大同",
+    "tramontina"
   ],
   "objets": [
     "machine",

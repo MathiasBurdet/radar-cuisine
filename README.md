@@ -7,7 +7,7 @@ Outil de veille gratuit qui repère les nouveaux produits de cuisine et de petit
 ## Ce que fait le logiciel, toutes les 4 heures
 
 1. **Collecte** (`radar/collecte.py`) :
-   - 56 sites et flux de presse : design, gadgets, café, cuisine, communiqués de lancement, dans une quinzaine de pays (États-Unis, Japon, Chine, Taïwan, Corée, Italie, Espagne, France, Allemagne, Pays-Bas, Scandinavie, Australie…) ;
+   - 54 sites et flux de presse : design, gadgets, café, cuisine, communiqués de lancement, dans une quinzaine de pays (États-Unis, Japon, Chine, Taïwan, Corée, Italie, Espagne, France, Allemagne, Pays-Bas, Scandinavie, Australie…) ;
    - environ 50 recherches Google Actualités dans 26 éditions (pays et langues), lues une fois par jour (elles couvrent 14 jours), plus des recherches « salons » qui s'activent seules le mois de chaque salon (Ambiente, IFA, Foire de Canton, Tokyo Gift Show…) ;
    - **CAMPFIRE** (Japon) et **flyingV** (Taïwan) (`radar/plateformes.py`) : nouveaux projets dont le titre parle de cuisine ;
    - **PledgeBox** (`radar/financement.py`) : environ 240 projets Kickstarter par jour (en cours, les plus soutenus, les plus financés, bientôt lancés), dont on ouvre seulement ceux qui parlent de cuisine ;
