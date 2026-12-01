@@ -412,7 +412,14 @@ def main() -> int:
     limite = (MAINTENANT - dt.timedelta(days=CONSERVATION_JOURS)).isoformat()
     base = [i for i in base if i["vu_dernier"] >= limite]
 
-    a_lire = [(f["nom"], f["url"], f.get("type", ""), f.get("filtre", True)) for f in sources.get("flux", []) if f.get("actif", True)]
+    a_lire = []
+    for f in sources.get("flux", []):
+        if not f.get("actif", True):
+            continue
+        a_lire.append((f["nom"], f["url"], f.get("type", ""), f.get("filtre", True)))
+        for page in range(2, int(f.get("pages", 1)) + 1):
+            sep = "&" if "?" in f["url"] else "?"
+            a_lire.append((f"{f['nom']} (page {page})", f"{f['url']}{sep}paged={page}", f.get("type", ""), f.get("filtre", True)))
     for langue, requetes in sources.get("recherches_google_news", {}).items():
         if langue.startswith("_"):
             continue

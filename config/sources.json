@@ -1,19 +1,21 @@
 {
-  "_aide": "Liste des sources lues chaque jour. Pour ajouter une source : copier un bloc, changer le nom et l'adresse. 'filtre': true = on ne garde que les articles qui parlent de cuisine. 'actif': false = source ignorée.",
+  "_aide": "Liste des sources lues chaque jour. Pour ajouter une source : copier un bloc, changer le nom et l'adresse. 'filtre': true = on ne garde que les articles qui parlent de cuisine. 'actif': false = source ignorée. 'pages': 3 = lire aussi les pages 2 et 3 du flux (sites WordPress), pour ne rien rater entre deux collectes.",
   "flux": [
     {
       "nom": "Yanko Design",
       "url": "https://www.yankodesign.com/feed/",
       "type": "media design",
       "filtre": true,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "Gadget Flow",
       "url": "https://thegadgetflow.com/feed/",
       "type": "media gadgets",
       "filtre": true,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "The Kitchn",
@@ -48,42 +50,48 @@
       "url": "https://www.designboom.com/feed/",
       "type": "media design",
       "filtre": true,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "Dezeen",
       "url": "https://www.dezeen.com/feed/",
       "type": "media design",
       "filtre": true,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "Gearpatrol",
       "url": "https://www.gearpatrol.com/feed/",
       "type": "media gadgets",
       "filtre": true,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "Daily Coffee News",
       "url": "https://dailycoffeenews.com/feed/",
       "type": "media café",
       "filtre": false,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "Sprudge",
       "url": "https://sprudge.com/feed",
       "type": "media café",
       "filtre": false,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "Perfect Daily Grind",
       "url": "https://perfectdailygrind.com/feed/",
       "type": "media café",
       "filtre": false,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "PR Newswire - Consommation",
@@ -111,7 +119,8 @@
       "url": "https://thespoon.tech/feed/",
       "type": "media cuisine",
       "filtre": true,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "Engadget",
@@ -132,7 +141,8 @@
       "url": "https://design-milk.com/feed/",
       "type": "media design",
       "filtre": true,
-      "actif": true
+      "actif": true,
+      "pages": 3
     },
     {
       "nom": "Digital Trends",
