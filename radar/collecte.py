@@ -14,6 +14,7 @@ import email.utils
 import hashlib
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -21,6 +22,12 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import enrichir  # noqa: E402
+import financement  # noqa: E402
+import potentiel  # noqa: E402
+from enrichir import nom_produit  # noqa: E402
 
 RACINE = Path(__file__).resolve().parent.parent
 CONFIG = RACINE / "config"
@@ -32,7 +39,7 @@ FENETRE_DOUBLON_JOURS = 21
 SEUIL_SCORE = 20
 BONUS_SOURCE = {"media design": 12, "media gadgets": 12, "media cuisine": 6, "media café": 6, "lancements": 10, "media tendances": 12, "financement participatif": 15}
 MAINTENANT = dt.datetime.now(dt.timezone.utc)
-DIAGNOSTIC = [d.strip() for d in __import__("os").environ.get("DIAGNOSTIC", "").split(",") if d.strip()]
+DIAGNOSTIC = [d.strip() for d in os.environ.get("DIAGNOSTIC", "").split(",") if d.strip()]
 
 GOOGLE_NEWS_LANGUES = {
     "en": ("en-US", "US", "US:en"),
@@ -40,6 +47,9 @@ GOOGLE_NEWS_LANGUES = {
     "ja": ("ja", "JP", "JP:ja"),
     "ko": ("ko", "KR", "KR:ko"),
     "fr": ("fr", "FR", "FR:fr"),
+    "it": ("it", "IT", "IT:it"),
+    "es": ("es", "ES", "ES:es"),
+    "zh-TW": ("zh-TW", "TW", "TW:zh-Hant"),
 }
 
 RE_FINANCEMENT = re.compile(
@@ -201,9 +211,9 @@ def analyser_flux(brut: bytes) -> list[dict]:
     return [a for a in articles if a["titre"] and a["lien"]]
 
 
-def flux_google_news(requete: str, langue: str) -> str:
+def flux_google_news(requete: str, langue: str, fenetre: str = "7d") -> str:
     hl, gl, ceid = GOOGLE_NEWS_LANGUES[langue]
-    q = urllib.parse.quote(f"{requete} when:7d")
+    q = urllib.parse.quote(f"{requete} when:{fenetre}")
     return f"https://news.google.com/rss/search?q={q}&hl={hl}&gl={gl}&ceid={ceid}"
 
 
@@ -221,10 +231,13 @@ class Noteur:
         chemin = CONFIG / "marques-connues.txt"
         if chemin.exists():
             connues = [l.strip() for l in chemin.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
-        self.groupes = [(g, self._motif(g)) for g in [*mots["grands_groupes"], *connues]]
+        self.groupes = [(g, self._motif(g)) for g in mots["grands_groupes"]]
+        # marques connues : respect des majuscules (« Global », « Tiger », « Niche » sont aussi des mots courants)
+        self.connues = [(g, re.compile(r"(?<![\w])" + re.escape(g) + r"(?![\w])")) for g in connues]
         self.couteaux = [self._motif(m) for m in ("knife", "knives", "couteau", "messer", "包丁", "칼")]
         self.couteaux_ctx = [self._motif(m) for m in mots.get("couteaux_contexte", [])]
         self.objets = [self._motif(m) for m in mots.get("objets", [])]
+        self.mots_bruts = [*mots["categories"].values(), mots.get("objets", [])]
 
     @staticmethod
     def _motif(mot: str):
@@ -255,7 +268,7 @@ class Noteur:
             exclusions.append("liste ou fil de forum")
         if cats.get("Ustensiles") and self._compte(self.couteaux, titre) and not self._compte(self.couteaux_ctx, tout):
             exclusions.append("couteau hors cuisine")
-        groupe = next((g for g, m in self.groupes if m.search(titre)), "")
+        groupe = next((g for g, m in self.groupes if m.search(titre)), "") or next((g for g, m in self.connues if m.search(art["titre"])), "")
         score = min(pertinence, 8) * 4 + min(lancement, 4) * 6 + min(interet, 3) * 5 + BONUS_SOURCE.get(type_source, 0)
         if financement or re.search(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund", tout):
             score += 18
@@ -294,10 +307,22 @@ def charger_deja_vus() -> list[str]:
 MOTS_COURANTS: set[str] = set()
 
 
+CHAMPS_EN_PLUS = ("nom_produit", "marque", "pays", "fonds", "pledgebox", "description", "site_marque", "signaux_prets", "enrichi", "prix_eur")
+
+
+def mention(nouveau: dict) -> dict:
+    return {"source": nouveau["source"], "editeur": nouveau["editeur"], "titre": nouveau["titre"], "lien": nouveau["lien"], "date": nouveau["date"]}
+
+
+def norm_financement(liens: list[str]) -> list[str]:
+    return sorted({l.split("?")[0].rstrip("/").lower().replace("://www.", "://") for l in liens})
+
+
 def fusionner(base: list[dict], nouveau: dict) -> bool:
     """Ajoute l'article à la base. Renvoie True si c'est une nouveauté, False si doublon."""
     lien = nettoyer_lien(nouveau["lien"])
     cle = mots_titre(nouveau["titre"])
+    nouveau["financement"] = norm_financement(nouveau.get("financement", []))
     limite = (MAINTENANT - dt.timedelta(days=FENETRE_DOUBLON_JOURS)).isoformat()
     for item in base:
         meme_lien = lien in item["liens"]
@@ -306,17 +331,22 @@ def fusionner(base: list[dict], nouveau: dict) -> bool:
         if meme_lien or sujet or meme_financement:
             if not meme_lien:
                 item["liens"].append(lien)
-                item["mentions"].append({"source": nouveau["source"], "editeur": nouveau["editeur"], "titre": nouveau["titre"], "lien": nouveau["lien"], "date": nouveau["date"]})
+                item["mentions"].append(mention(nouveau))
             item["vu_dernier"] = MAINTENANT.isoformat(timespec="seconds")
             item["financement"] = sorted(set(item.get("financement", [])) | set(nouveau["financement"]))
             item["categories"] = item["categories"] or nouveau["categories"]
             item["image"] = item.get("image") or nouveau["image"]
+            for k in CHAMPS_EN_PLUS:
+                if nouveau.get(k) and not item.get(k):
+                    item[k] = nouveau[k]
+            if nouveau.get("fonds"):
+                item["fonds"] = nouveau["fonds"]
             sources = {m["editeur"] or m["source"] for m in item["mentions"]}
             item["nb_sources"] = len(sources)
             item["score"] = min(100, max(item["score_base"], nouveau["score"]) + 6 * (len(sources) - 1))
             return False
     ident = hashlib.sha1(lien.encode()).hexdigest()[:12]
-    base.append({
+    item = {
         "id": ident,
         "titre": nouveau["titre"],
         "resume": nouveau["resume"],
@@ -338,9 +368,14 @@ def fusionner(base: list[dict], nouveau: dict) -> bool:
         "score_base": nouveau["score"],
         "score": nouveau["score"],
         "nb_sources": 1,
-        "mentions": [{"source": nouveau["source"], "editeur": nouveau["editeur"], "titre": nouveau["titre"], "lien": nouveau["lien"], "date": nouveau["date"]}],
+        "mentions": [mention(nouveau)],
         "cle": sorted(cle),
-    })
+    }
+    for k in CHAMPS_EN_PLUS:
+        if nouveau.get(k):
+            item[k] = nouveau[k]
+    item.setdefault("nom_produit", nom_produit(nouveau["titre"]))
+    base.append(item)
     return True
 
 
@@ -400,38 +435,226 @@ def renoter(base: list[dict], noteur: "Noteur", deja_vus: list[str]) -> None:
 def resume_semaine(base: list[dict]) -> None:
     depuis = (MAINTENANT - dt.timedelta(days=7)).isoformat()
     semaine = [i for i in base if i["vu_le"] >= depuis and not i["exclu"]]
-    candidats = sorted((i for i in semaine if not i["grand_groupe"] and not i["deja_cite"]), key=lambda i: (-i["score"], i["vu_le"]))
+    candidats = sorted((i for i in semaine if not i["grand_groupe"] and not i["deja_cite"]), key=lambda i: (-i.get("potentiel", 0), -i["score"]))
     autres = [i for i in semaine if i["grand_groupe"] or i["deja_cite"]]
+    en_hausse = sorted((i for i in base if i.get("tendance") == "hausse" and not i["exclu"] and i["vu_le"] < depuis), key=lambda i: -i.get("potentiel", 0))
     lignes = [
         f"# Radar cuisine : base de la semaine (au {MAINTENANT:%d/%m/%Y})",
         "",
-        f"{len(semaine)} nouveautés repérées en 7 jours, dont {len(candidats)} candidates (hors grands groupes et produits déjà cités).",
-        "Classement par score automatique (pertinence cuisine, signal de lancement, financement participatif, nombre de sources).",
+        f"{len(semaine)} nouveautés repérées en 7 jours, dont {len(candidats)} candidates (hors marques connues et produits déjà cités).",
+        "Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).",
+        "L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.",
         "",
         "## Candidates",
         "",
     ]
-    for n, i in enumerate(candidats[:80], 1):
-        lignes.append(f"{n}. **{i['titre']}** (score {i['score']}, {i['nb_sources']} source(s), {', '.join(i['categories'][:2]) or 'catégorie ?'})")
+    for n, i in enumerate(candidats[:60], 1):
+        sn = i.get("sous_notes", {})
+        lignes.append(f"{n}. **{i['titre']}** [{i['id']}] : potentiel {i.get('potentiel', '?')}/100 "
+                      f"(taille {sn.get('taille')}, France {sn.get('france')}, boutique {sn.get('boutique')}, intérêt {sn.get('interet')}, prête {sn.get('pret')})")
         lignes.append(f"   - Lien : {i['lien']}")
+        if i.get("nom_produit") or i.get("marque"):
+            lignes.append(f"   - Produit / marque devinés : {i.get('nom_produit', '')} / {i.get('marque', '')} {('(' + i['pays'] + ')') if i.get('pays') else ''}")
+        if i.get("fonds"):
+            f = i["fonds"]
+            lignes.append(f"   - Campagne : {f.get('collecte')} {f.get('devise')} collectés sur {f.get('objectif')} ({f.get('pourcentage')} %), {f.get('contributeurs')} contributeurs, fin {str(f.get('fin') or '?')[:10]}")
         if i["financement"]:
             lignes.append(f"   - Financement participatif : {' ; '.join(i['financement'])}")
-        if i["prix"]:
-            lignes.append(f"   - Prix repérés dans le texte : {', '.join(i['prix'])}")
-        if i["resume"]:
-            lignes.append(f"   - Extrait : {i['resume'][:240]}")
+        if i.get("site_marque"):
+            lignes.append(f"   - Site de la marque (deviné) : {i['site_marque']}")
+        if i.get("prix_eur") or i["prix"]:
+            lignes.append(f"   - Prix repérés : {', '.join(i['prix'][:4])} (environ {i.get('prix_eur')} €)")
+        extrait = i.get("description") or i["resume"]
+        if extrait:
+            lignes.append(f"   - Extrait : {extrait[:240]}")
         for m in i["mentions"][1:4]:
             lignes.append(f"   - Aussi dans : {m['editeur'] or m['source']} : {m['lien']}")
-    lignes += ["", "## Écartées automatiquement (grand groupe ou déjà cité)", ""]
+    if en_hausse:
+        lignes += ["", "## Produits plus anciens en hausse cette semaine", ""]
+        for i in en_hausse[:15]:
+            lignes.append(f"- {i['titre']} [{i['id']}] : potentiel {i.get('potentiel')}/100, {i['lien']}")
+    lignes += ["", "## Écartées automatiquement (marque connue ou déjà cité)", ""]
     for i in autres[:40]:
-        raison = f"grand groupe : {i['grand_groupe']}" if i["grand_groupe"] else "déjà cité"
+        raison = f"marque connue : {i['grand_groupe']}" if i["grand_groupe"] else "déjà cité"
         lignes.append(f"- {i['titre']} ({raison}) : {i['lien']}")
     (DATA / "semaine.md").write_text("\n".join(lignes) + "\n", encoding="utf-8")
+
+
+def collecter_pledgebox(conf: dict, base: list[dict], noteur: "Noteur", deja_vus: list[str], etat: list) -> int:
+    """Nouveaux projets Kickstarter via PledgeBox, et mise à jour quotidienne des montants des projets suivis."""
+    if not conf.get("actif", True):
+        return 0
+    connus = lire_json(DATA / "pledgebox-vus.json", {})
+    slugs, etat_listes = financement.lister_pledgebox(telecharger, conf.get("categories", ["food", "design", "technology"]), int(conf.get("pages", 2)))
+    etat += etat_listes
+    mots = sorted({m.lower().replace(" ", "-") for l in noteur.mots_bruts for m in l if len(m) >= 4 and not RE_CJK.search(m)}, key=len, reverse=True)
+    motif_cuisine = re.compile("|".join(re.escape(m) for m in mots))
+    toute_la_categorie = set(conf.get("lire_toute_la_categorie", ["food"]))
+    a_lire = [s for s, cat in slugs if s not in connus and (cat in toute_la_categorie or motif_cuisine.search(s))]
+    nouveautes, lus = 0, 0
+    for s, _ in slugs:
+        connus.setdefault(s, {"vu": MAINTENANT.date().isoformat(), "pertinent": None})
+    for slug in a_lire[: int(conf.get("max_par_collecte", 30))]:
+        try:
+            p = financement.lire_projet_pledgebox(telecharger, slug)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[erreur] PledgeBox {slug}: {exc}", file=sys.stderr)
+            continue
+        finally:
+            time.sleep(2)
+        lus += 1
+        if not p:
+            continue
+        art = {"titre": p["nom"], "resume": p["accroche"], "resume_html": p["lien"], "lien": p["lien"], "date": p["debut"], "image": p["image"], "editeur": "Kickstarter (via PledgeBox)"}
+        note = noteur.noter(art, True, "financement participatif")
+        connus[slug]["pertinent"] = bool(note and note["score"] >= SEUIL_SCORE)
+        if not connus[slug]["pertinent"]:
+            continue
+        art.update(note, source="PledgeBox (Kickstarter)", type_source="financement participatif",
+                   deja_cite=any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", p["nom"].lower()) for n in deja_vus),
+                   marque=p["createur"], pays=p["pays"], pledgebox=slug, nom_produit=nom_produit(p["nom"]),
+                   fonds={k: p[k] for k in ("devise", "collecte", "objectif", "contributeurs", "pourcentage", "etat", "debut", "fin", "collecte_usd")})
+        art["financement"] = [p["lien"]]
+        nouveautes += fusionner(base, art)
+    # mise à jour des montants, une fois par jour, pour les campagnes suivies
+    aujourd_hui = MAINTENANT.date().isoformat()
+    suivis = [i for i in base if i.get("pledgebox") and not i["exclu"] and i.get("fonds", {}).get("maj") != aujourd_hui
+              and (not i["fonds"].get("fin") or i["fonds"]["fin"] >= (MAINTENANT - dt.timedelta(days=2)).isoformat())]
+    for item in suivis[: int(conf.get("max_mises_a_jour", 25))]:
+        try:
+            p = financement.lire_projet_pledgebox(telecharger, item["pledgebox"])
+        except Exception:  # noqa: BLE001
+            continue
+        finally:
+            time.sleep(2)
+        if p:
+            item["fonds"].update({k: p[k] for k in ("collecte", "objectif", "contributeurs", "pourcentage", "etat", "fin", "collecte_usd")})
+        item["fonds"]["maj"] = aujourd_hui
+    ecrire_json(DATA / "pledgebox-vus.json", connus)
+    etat.append({"nom": "PledgeBox : pages de projets lues", "ok": True, "articles": lus, "retenus": nouveautes})
+    print(f"[ok] PledgeBox : {len(slugs)} projets listés, {lus} pages lues, {nouveautes} nouveautés, {len(suivis)} campagnes à mettre à jour")
+    return nouveautes
+
+
+def collecter_ulule(conf: dict, base: list[dict], noteur: "Noteur", deja_vus: list[str], etat: list) -> int:
+    if not conf.get("actif", True):
+        return 0
+    projets, etat_u = financement.lire_ulule(telecharger, conf.get("requetes", []))
+    etat += etat_u
+    n = 0
+    for p in projets:
+        art = {"titre": p["nom"], "resume": p["accroche"], "resume_html": p["lien"], "lien": p["lien"], "date": p["debut"], "image": p["image"], "editeur": "Ulule"}
+        note = noteur.noter(art, True, "financement participatif")
+        if not note or note["score"] < SEUIL_SCORE:
+            continue
+        art.update(note, source="Ulule", type_source="financement participatif", marque=p["createur"], pays=p["pays"],
+                   deja_cite=any(re.search(r"(?<!\w)" + re.escape(x) + r"(?!\w)", p["nom"].lower()) for x in deja_vus),
+                   nom_produit=nom_produit(p["nom"]),
+                   fonds={k: p[k] for k in ("devise", "collecte", "objectif", "contributeurs", "pourcentage", "debut", "fin")})
+        art["financement"] = [p["lien"]]
+        n += fusionner(base, art)
+    return n
+
+
+def enrichir_base(base: list[dict], conf: dict) -> None:
+    """Lit la page d'origine des candidates encore jamais lues."""
+    a_faire = [i for i in base if not i.get("enrichi") and not i["exclu"] and not i["grand_groupe"] and i["score"] >= SEUIL_SCORE
+               and "news.google." not in i["lien"] and not i.get("pledgebox")]
+    a_faire.sort(key=lambda i: -i["score"])
+    for item in a_faire[: int(conf.get("max_par_collecte", 30))]:
+        item["enrichi"] = MAINTENANT.date().isoformat()
+        try:
+            e = enrichir.enrichir_article(telecharger, item)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[enrichissement impossible] {item['lien']}: {exc}", file=sys.stderr)
+            continue
+        finally:
+            time.sleep(1)
+        if e.get("image") and not item.get("image"):
+            item["image"] = e["image"]
+        if e.get("description"):
+            item["description"] = e["description"]
+        if e.get("financement"):
+            item["financement"] = sorted(set(item.get("financement", [])) | set(norm_financement(e["financement"])))
+        for k in ("site_marque", "signaux_prets"):
+            if e.get(k):
+                item[k] = e[k]
+        if e.get("prix"):
+            item["prix"] = list(dict.fromkeys(item.get("prix", []) + e["prix"]))[:8]
+
+
+def fusionner_doublons(base: list[dict]) -> list[dict]:
+    """Regroupe les fiches qui partagent un lien de campagne (découvert après lecture des articles)."""
+    par_lien, garde = {}, []
+    for item in sorted(base, key=lambda i: i["vu_le"]):
+        cible = next((par_lien[l] for l in item.get("financement", []) if l in par_lien), None)
+        if cible is None:
+            garde.append(item)
+            for l in item.get("financement", []):
+                par_lien[l] = item
+            continue
+        for m in item["mentions"]:
+            if m["lien"] not in {x["lien"] for x in cible["mentions"]}:
+                cible["mentions"].append(m)
+        cible["liens"] = list(dict.fromkeys(cible["liens"] + item["liens"]))
+        cible["financement"] = sorted(set(cible["financement"]) | set(item["financement"]))
+        for k in CHAMPS_EN_PLUS + ("image",):
+            if item.get(k) and not cible.get(k):
+                cible[k] = item[k]
+        cible["nb_sources"] = len({m["editeur"] or m["source"] for m in cible["mentions"]})
+    return garde
+
+
+def suivre_dans_le_temps(base: list[dict], taux: dict) -> None:
+    jour = MAINTENANT.date().isoformat()
+    il_y_a_7 = (MAINTENANT - dt.timedelta(days=7)).date().isoformat()
+    for item in base:
+        h = item.setdefault("historique", {})
+        f = item.get("fonds") or {}
+        h[jour] = {"sources": item["nb_sources"], "collecte_eur": potentiel.en_euros(f.get("collecte"), f.get("devise", ""), taux), "contributeurs": f.get("contributeurs")}
+        if len(h) > 60:
+            for d in sorted(h)[:-60]:
+                del h[d]
+        anciens = [d for d in sorted(h) if d <= il_y_a_7]
+        ref = h[anciens[-1]] if anciens else h[sorted(h)[0]]
+        maintenant = h[jour]
+        hausse = maintenant["sources"] > ref["sources"]
+        if maintenant.get("collecte_eur") and ref.get("collecte_eur"):
+            hausse = hausse or maintenant["collecte_eur"] >= 1.2 * ref["collecte_eur"]
+        item["tendance"] = "hausse" if hausse and ref is not maintenant else ""
+
+
+def appliquer_verifications(base: list[dict]) -> None:
+    verifs = lire_json(DATA / "verifications.json", {})
+    if not isinstance(verifs, dict):
+        return
+    par_nom = {k.lower(): v for k, v in verifs.items() if not k.startswith("_")}
+    for item in base:
+        v = verifs.get(item["id"]) or par_nom.get((item.get("nom_produit") or "").lower())
+        if isinstance(v, dict):
+            item["verif"] = v
+        else:
+            item.pop("verif", None)
+
+
+def suivre_pannes(etat: list) -> list[str]:
+    """Compte les échecs successifs de chaque source ; renvoie celles qui viennent d'atteindre 3 échecs."""
+    precedent = {e["nom"]: e for e in lire_json(DATA / "etat-sources.json", {}).get("sources", [])}
+    alertes = []
+    for e in etat:
+        avant = precedent.get(e["nom"], {})
+        e["echecs"] = 0 if e["ok"] else avant.get("echecs", 0) + 1
+        e["dernier_ok"] = MAINTENANT.isoformat(timespec="seconds") if e["ok"] else avant.get("dernier_ok")
+        if e["echecs"] == 3:
+            alertes.append(e["nom"])
+    return alertes
 
 
 def main() -> int:
     sources = lire_json(CONFIG / "sources.json", {})
     mots = lire_json(CONFIG / "mots-cles.json", {})
+    reglages = lire_json(CONFIG / "reglages.json", {})
+    taux = lire_json(CONFIG / "taux-de-change.json", {"EUR": 1})
     noteur = Noteur(mots)
     for liste in [*mots["categories"].values(), mots["contexte_cuisine"], mots["signaux_lancement"], mots["signaux_interet"]]:
         for m in liste:
@@ -450,11 +673,12 @@ def main() -> int:
         for page in range(2, int(f.get("pages", 1)) + 1):
             sep = "&" if "?" in f["url"] else "?"
             a_lire.append((f"{f['nom']} (page {page})", f"{f['url']}{sep}paged={page}", f.get("type", ""), f.get("filtre", True)))
+    fenetre = sources.get("recherches_google_news", {}).get("_fenetre", "7d")
     for langue, requetes in sources.get("recherches_google_news", {}).items():
         if langue.startswith("_"):
             continue
         for r in requetes:
-            a_lire.append((f"Google Actualités ({langue}) « {r} »", flux_google_news(r, langue), "recherche", True))
+            a_lire.append((f"Google Actualités ({langue}) « {r} »", flux_google_news(r, langue, fenetre), "recherche", True))
 
     etat, nouveautes = [], 0
     for nom, url, type_source, filtre in a_lire:
@@ -485,8 +709,28 @@ def main() -> int:
         print(f"[ok] {nom}: {len(articles)} articles, {retenus} retenus")
         time.sleep(1.5 if "news.google." in url else 0.5)
 
+    nouveautes += collecter_pledgebox(sources.get("pledgebox", {}), base, noteur, deja_vus, etat)
+    nouveautes += collecter_ulule(sources.get("ulule", {}), base, noteur, deja_vus, etat)
     collecter_kickstarter(sources.get("kickstarter_direct", {}), etat)
     renoter(base, noteur, deja_vus)
+    enrichir_base(base, reglages.get("enrichissement", {}))
+    base = fusionner_doublons(base)
+    appliquer_verifications(base)
+    suivre_dans_le_temps(base, taux)
+    for item in base:
+        item.update(potentiel.calculer(item, taux))
+
+    # alertes : nouveaux produits très prometteurs
+    seuil = int(reglages.get("seuil_alerte", 70))
+    alertes = []
+    for item in base:
+        if item.get("potentiel", 0) >= seuil and not (item["exclu"] or item["grand_groupe"] or item["deja_cite"]) and not item.get("alerte"):
+            item["alerte"] = MAINTENANT.isoformat(timespec="seconds")
+            alertes.append({k: item.get(k) for k in ("id", "titre", "lien", "potentiel", "raisons", "image", "financement", "fonds", "prix_eur")})
+    pannes = suivre_pannes(etat)
+    fichier_alertes = os.environ.get("ALERTES")
+    if fichier_alertes:
+        Path(fichier_alertes).write_text(json.dumps({"produits": alertes, "pannes": pannes}, ensure_ascii=False), encoding="utf-8")
 
     base.sort(key=lambda i: i["vu_le"], reverse=True)
     ecrire_json(DATA / "produits.json", base)
@@ -498,7 +742,7 @@ def main() -> int:
     ecrire_json(DATA / "etat-sources.json", {"date": MAINTENANT.isoformat(timespec="seconds"), "nouveautes": nouveautes, "total": len(base), "sources": etat})
     resume_semaine(base)
     ko = sum(1 for e in etat if not e["ok"])
-    print(f"\n{nouveautes} nouveautés ajoutées, {len(base)} dans la base, {ko} source(s) en erreur sur {len(etat)}.")
+    print(f"\n{nouveautes} nouveautés ajoutées, {len(base)} dans la base, {ko} source(s) en erreur sur {len(etat)}, {len(alertes)} alerte(s), {len(pannes)} panne(s).")
     return 0
 
 

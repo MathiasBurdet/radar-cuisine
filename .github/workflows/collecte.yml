@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: collecte
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   collecte:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,6 +31,7 @@ jobs:
         run: python radar/collecte.py
         env:
           DIAGNOSTIC: ${{ github.event.inputs.diagnostic }}
+          ALERTES: ${{ runner.temp }}/alertes.json
       - name: Enregistrer la base
         run: |
           git config user.name "radar-cuisine"
@@ -39,5 +41,10 @@ jobs:
             echo "Rien de nouveau."
           else
             git commit -m "Collecte du $(date -u +%Y-%m-%d)"
+            git pull --rebase -q origin main
             git push
           fi
+      - name: Envoyer les alertes
+        run: python outils/alertes.py "${{ runner.temp }}/alertes.json"
+        env:
+          GH_TOKEN: ${{ github.token }}

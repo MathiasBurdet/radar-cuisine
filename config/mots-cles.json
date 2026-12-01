@@ -62,7 +62,15 @@
       "에어프라이어",
       "밥솥",
       "pots and pans",
-      "cast iron"
+      "cast iron",
+      "pizza",
+      "dough",
+      "crust",
+      "baking",
+      "bread",
+      "sourdough",
+      "pâte",
+      "pain"
     ],
     "Ustensiles": [
       "knife",
@@ -512,7 +520,13 @@
     "drinkware",
     "countertop",
     "pour-over",
-    "moka"
+    "moka",
+    "peel",
+    "stone",
+    "tray",
+    "mold",
+    "mould",
+    "pizza oven"
   ],
   "_aide_objets": "'objets' : noms d'objets. Un article qui n'en cite aucun (ni lien de financement participatif) est fortement pénalisé : il parle sans doute d'actualité, pas d'un produit.",
   "couteaux_contexte": [

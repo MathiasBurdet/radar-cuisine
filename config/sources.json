@@ -164,60 +164,69 @@
       "type": "media café",
       "filtre": true,
       "actif": true
+    },
+    {
+      "nom": "HomeCrux",
+      "url": "https://www.homecrux.com/feed/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true,
+      "pages": 2
+    },
+    {
+      "nom": "Geeky Gadgets",
+      "url": "https://www.geeky-gadgets.com/feed/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
+    },
+    {
+      "nom": "9to5Toys",
+      "url": "https://9to5toys.com/feed/",
+      "type": "media gadgets",
+      "filtre": true,
+      "actif": true
     }
   ],
   "recherches_google_news": {
-    "_aide": "Chaque ligne devient un flux Google Actualités des 7 derniers jours. C'est la source qui attrape le plus de choses.",
+    "_aide": "Chaque ligne devient une recherche Google Actualités. Les recherches sont regroupées avec OR pour limiter le nombre de requêtes (Google peut bloquer les programmes trop insistants). '_fenetre' = période couverte.",
+    "_fenetre": "14d",
     "en": [
-      "kickstarter kitchen",
-      "kickstarter coffee",
-      "kickstarter espresso",
-      "kickstarter cookware",
-      "indiegogo kitchen",
-      "indiegogo coffee",
-      "backerkit kitchen",
-      "crowdfunding kitchen gadget",
-      "\"kitchen gadget\" launch",
-      "\"coffee grinder\" launches",
-      "\"espresso machine\" startup launches",
-      "countertop appliance startup launches",
-      "\"air fryer\" new brand launch",
-      "\"knife\" kickstarter chef",
-      "pizza oven kickstarter",
-      "\"tea\" brewer launch startup",
-      "\"food storage\" vacuum startup launch",
-      "smart kitchen startup launches",
-      "\"Ambiente\" kitchen novelty",
-      "\"HOST Milano\" coffee machine new",
-      "makuake kitchen",
-      "\"new kitchen gadget\"",
-      "espresso grinder \"pre-order\"",
-      "\"coffee maker\" kickstarter OR indiegogo",
-      "cookware brand launches",
-      "\"kitchen appliance\" startup funding"
+      "kickstarter (kitchen OR cookware OR knife OR pizza)",
+      "kickstarter (coffee OR espresso OR grinder OR tea)",
+      "(indiegogo OR backerkit OR makuake) (kitchen OR coffee OR cooking)",
+      "crowdfunding (kitchen gadget OR coffee maker OR cookware)",
+      "(\"kitchen gadget\" OR \"kitchen tool\" OR \"countertop appliance\") launch",
+      "(\"coffee grinder\" OR \"espresso machine\" OR \"pour-over\") new brand launches",
+      "(cookware OR \"frying pan\" OR \"cast iron\") startup launches",
+      "(\"air fryer\" OR \"pizza oven\" OR \"ice cream maker\" OR blender) startup new",
+      "(\"food storage\" OR \"vacuum sealer\" OR fermentation) new product launch",
+      "(Ambiente OR \"Inspired Home Show\" OR \"HOST Milano\" OR IFA) kitchen new product"
     ],
     "de": [
-      "Küchengerät Startup neu",
-      "Kickstarter Küche",
-      "Kaffeemühle neu vorgestellt",
-      "Küchen-Gadget neu"
+      "(Kickstarter OR Startnext) (Küche OR Kaffee)",
+      "(Küchengerät OR Kaffeemühle OR Küchen-Gadget) neu Startup"
+    ],
+    "it": [
+      "(Kickstarter OR startup) (cucina OR caffè) nuovo prodotto"
+    ],
+    "es": [
+      "(Kickstarter OR Verkami OR startup) (cocina OR café) nuevo producto"
     ],
     "ja": [
-      "キッチン家電 新発売",
-      "クラウドファンディング キッチン",
-      "コーヒーメーカー 新製品",
-      "マクアケ キッチン",
-      "マクアケ コーヒー"
+      "(キッチン家電 OR キッチン用品) 新発売",
+      "(マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理)",
+      "(コーヒーメーカー OR コーヒーミル) 新製品"
     ],
     "ko": [
-      "주방가전 신제품 출시",
-      "와디즈 주방",
-      "커피머신 신제품",
-      "와디즈 커피"
+      "(주방가전 OR 주방용품) 신제품 출시",
+      "(와디즈 OR 펀딩) (주방 OR 커피)"
+    ],
+    "zh-TW": [
+      "(嘖嘖 OR 募資) (廚房 OR 咖啡)"
     ],
     "fr": [
-      "Ulule cuisine",
-      "nouvel appareil cuisine startup"
+      "(Ulule OR KissKissBankBank OR Kickstarter) (cuisine OR café OR ustensile)"
     ]
   },
   "kickstarter_direct": {
@@ -234,6 +243,35 @@
       "tea",
       "blender",
       "pizza"
+    ]
+  },
+  "pledgebox": {
+    "_aide": "Projets Kickstarter lus via PledgeBox (autorisé par PledgeBox). 'lire_toute_la_categorie' : catégories dont on lit tous les nouveaux projets ; pour les autres, seulement ceux dont le nom parle de cuisine.",
+    "actif": true,
+    "categories": [
+      "food",
+      "design",
+      "technology"
+    ],
+    "pages": 3,
+    "lire_toute_la_categorie": [
+      "food"
+    ],
+    "max_par_collecte": 30,
+    "max_mises_a_jour": 25
+  },
+  "ulule": {
+    "_aide": "API publique d'Ulule (projets européens).",
+    "actif": true,
+    "requetes": [
+      "cuisine",
+      "café",
+      "ustensile",
+      "kitchen",
+      "coffee",
+      "cucina",
+      "cocina",
+      "küche"
     ]
   }
 }
