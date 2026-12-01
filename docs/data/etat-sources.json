@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01T12:26:37+00:00",
- "nouveautes": 23,
+ "date": "2026-12-01T12:30:01+00:00",
+ "nouveautes": 0,
  "total": 23,
  "sources": [
   {
@@ -83,8 +83,9 @@
   {
    "nom": "Perfect Daily Grind",
    "url": "https://perfectdailygrind.com/feed/",
-   "ok": false,
-   "erreur": "HTTPError: HTTP Error 502: Bad Gateway"
+   "ok": true,
+   "articles": 0,
+   "retenus": 0
   },
   {
    "nom": "PR Newswire - Consommation",
@@ -224,7 +225,7 @@
    "url": "https://news.google.com/rss/search?q=%22coffee%20grinder%22%20launches%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "articles": 2,
-   "retenus": 1
+   "retenus": 0
   },
   {
    "nom": "Google Actualités (en) « \"espresso machine\" startup launches »",
@@ -328,7 +329,7 @@
    "nom": "Google Actualités (en) « cookware brand launches »",
    "url": "https://news.google.com/rss/search?q=cookware%20brand%20launches%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "articles": 22,
+   "articles": 21,
    "retenus": 3
   },
   {
@@ -342,7 +343,7 @@
    "nom": "Google Actualités (de) « Küchengerät Startup neu »",
    "url": "https://news.google.com/rss/search?q=K%C3%BCchenger%C3%A4t%20Startup%20neu%20when%3A7d&hl=de&gl=DE&ceid=DE:de",
    "ok": true,
-   "articles": 3,
+   "articles": 2,
    "retenus": 0
   },
   {
@@ -370,14 +371,14 @@
    "nom": "Google Actualités (ja) « キッチン家電 新発売 »",
    "url": "https://news.google.com/rss/search?q=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E5%AE%B6%E9%9B%BB%20%E6%96%B0%E7%99%BA%E5%A3%B2%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
    "ok": true,
-   "articles": 24,
+   "articles": 32,
    "retenus": 0
   },
   {
    "nom": "Google Actualités (ja) « クラウドファンディング キッチン »",
    "url": "https://news.google.com/rss/search?q=%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%20%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
    "ok": true,
-   "articles": 9,
+   "articles": 8,
    "retenus": 0
   },
   {
@@ -405,7 +406,7 @@
    "nom": "Google Actualités (ko) « 주방가전 신제품 출시 »",
    "url": "https://news.google.com/rss/search?q=%EC%A3%BC%EB%B0%A9%EA%B0%80%EC%A0%84%20%EC%8B%A0%EC%A0%9C%ED%92%88%20%EC%B6%9C%EC%8B%9C%20when%3A7d&hl=ko&gl=KR&ceid=KR:ko",
    "ok": true,
-   "articles": 10,
+   "articles": 9,
    "retenus": 1
   },
   {
