@@ -79,9 +79,15 @@ function serieCollecte(p) {
 
 // Date de sortie (seulement si trouvée dans un texte collecté) et description courte en français
 const PRECISIONS = {jour: "date exacte", mois: "mois", periode: "période", annee: "année", disponible: "déjà en vente"};
-function sortieTexte(p) { const s = p.sortie; return !s ? "" : s.precision === "disponible" ? "Déjà disponible" : "Sortie : " + s.texte }
+// une date ou une description vérifiée par le rapport du lundi (verifications.json) passe avant celle trouvée automatiquement
+function infosSortie(p) {
+  const v = p.verif || {};
+  if (v.sortie) return {texte: v.sortie, precision: /dispo/i.test(v.sortie) ? "disponible" : "", source: v.sortie_source || p.lien, extrait: "vérifié par le rapport du lundi"};
+  return p.sortie;
+}
+function sortieTexte(p) { const s = infosSortie(p); return !s ? "" : s.precision === "disponible" ? "Déjà disponible" : "Sortie : " + s.texte }
 function sortieTag(p) {
-  const s = p.sortie; if (!s) return "";
+  const s = infosSortie(p); if (!s) return "";
   return `<a class="tag sortie" href="${esc(s.source)}" target="_blank" rel="noopener" title="Précision : ${PRECISIONS[s.precision] || s.precision}. Phrase trouvée : « ${esc(s.extrait)} »">📅 ${esc(sortieTexte(p))}</a>`;
 }
-function descriptionFr(p) { return p.description_fr?.texte || "" }
+function descriptionFr(p) { return p.verif?.description_fr || p.description_fr?.texte || "" }
