@@ -1,6 +1,6 @@
 {
   "_aide": "Réglages généraux. seuil_alerte : note « potentiel agent » à partir de laquelle une alerte est envoyée sur GitHub (donc sur ton téléphone).",
-  "seuil_alerte": 70,
+  "seuil_alerte": 60,
   "enrichissement": {
     "max_par_collecte": 30
   }

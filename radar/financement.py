@@ -100,13 +100,17 @@ def lire_projet_pledgebox(telecharger, slug: str) -> dict | None:
     }
 
 
+VARIANTES = {"": "en cours", "&sort=most_backers": "plus de contributeurs", "&sort=most_funded": "plus financés", "&type=upcoming": "bientôt lancés"}
+
+
 def lister_pledgebox(telecharger, categories: list[str], pages: int) -> tuple[list[tuple[str, str]], list[dict]]:
     """Renvoie les (identifiant, catégorie) des projets listés, et l'état de chaque page lue."""
     slugs, etat = [], []
     for cat in categories:
+      for variante, libelle in VARIANTES.items():
         for page in range(1, pages + 1):
-            url = f"{PB}/tracker-list?category={urllib.parse.quote(cat)}" + (f"&page={page}" if page > 1 else "")
-            nom = f"PledgeBox / Kickstarter « {cat} » (page {page})"
+            url = f"{PB}/tracker-list?category={urllib.parse.quote(cat)}{variante}" + (f"&page={page}" if page > 1 else "")
+            nom = f"PledgeBox / Kickstarter « {cat} », {libelle} (page {page})"
             try:
                 texte = telecharger(url, essais=1).decode("utf-8", "replace")
                 trouves = list(dict.fromkeys(RE_SLUG.findall(texte)))
@@ -116,6 +120,8 @@ def lister_pledgebox(telecharger, categories: list[str], pages: int) -> tuple[li
             except Exception as exc:  # noqa: BLE001
                 etat.append({"nom": nom, "url": url, "ok": False, "erreur": str(exc)[:200]})
             time.sleep(2)
+            if etat[-1]["ok"] and not etat[-1]["articles"]:
+                break
     return slugs, etat
 
 

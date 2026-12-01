@@ -233,7 +233,8 @@ class Noteur:
             connues = [l.strip() for l in chemin.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
         self.groupes = [(g, self._motif(g)) for g in mots["grands_groupes"]]
         # marques connues : respect des majuscules (« Global », « Tiger », « Niche » sont aussi des mots courants)
-        self.connues = [(g, re.compile(r"(?<![\w])" + re.escape(g) + r"(?![\w])")) for g in connues]
+        ambigus = {"Global", "Tiger", "Niche", "Sage", "Kai", "Ember", "Buck", "Princess", "Eureka", "Fellow", "Lodge", "Weber", "Niche", "Graef", "Shun", "Thermos", "Peugeot", "Sistema", "Taurus", "Solac"}
+        self.connues = [(g, re.compile(r"(?<![\w])" + re.escape(g) + r"(?![\w])", 0 if g in ambigus else re.I)) for g in connues]
         self.couteaux = [self._motif(m) for m in ("knife", "knives", "couteau", "messer", "包丁", "칼")]
         self.couteaux_ctx = [self._motif(m) for m in mots.get("couteaux_contexte", [])]
         self.objets = [self._motif(m) for m in mots.get("objets", [])]
@@ -264,6 +265,8 @@ class Noteur:
         lancement = self._compte(self.lancement, tout)
         interet = self._compte(self.interet, tout)
         exclusions = [m.pattern for m in self.exclure if m.search(titre)]
+        if re.search(r"\$\d+ off|\d+\s?% off|\bdeal\b|\bsave \$|walmart|costco", titre):
+            exclusions.append("promotion")
         if re.search(r"\bpage \d+\s*$", titre) or re.match(r"^(\d+|top \d+|ten|five|seven)\s", titre):
             exclusions.append("liste ou fil de forum")
         if cats.get("Ustensiles") and self._compte(self.couteaux, titre) and not self._compte(self.couteaux_ctx, tout):
@@ -485,11 +488,17 @@ def collecter_pledgebox(conf: dict, base: list[dict], noteur: "Noteur", deja_vus
     if not conf.get("actif", True):
         return 0
     connus = lire_json(DATA / "pledgebox-vus.json", {})
-    slugs, etat_listes = financement.lister_pledgebox(telecharger, conf.get("categories", ["food", "design", "technology"]), int(conf.get("pages", 2)))
-    etat += etat_listes
+    connus.pop("_derniere_liste", None)
+    derniere = lire_json(DATA / "pledgebox-vus.json", {}).get("_derniere_liste")
+    if derniere != MAINTENANT.date().isoformat():  # les listes sont lues une fois par jour
+        slugs, etat_listes = financement.lister_pledgebox(telecharger, conf.get("categories", ["food", "design", "technology"]), int(conf.get("pages", 2)))
+        etat += etat_listes
+        derniere = MAINTENANT.date().isoformat()
+    else:
+        slugs = []
     mots = sorted({m.lower().replace(" ", "-") for l in noteur.mots_bruts for m in l if len(m) >= 4 and not RE_CJK.search(m)}, key=len, reverse=True)
     motif_cuisine = re.compile("|".join(re.escape(m) for m in mots))
-    toute_la_categorie = set(conf.get("lire_toute_la_categorie", ["food"]))
+    toute_la_categorie = set(conf.get("lire_toute_la_categorie", []))
     a_lire = [s for s, cat in slugs if s not in connus and (cat in toute_la_categorie or motif_cuisine.search(s))]
     nouveautes, lus = 0, 0
     for s, _ in slugs:
@@ -530,6 +539,7 @@ def collecter_pledgebox(conf: dict, base: list[dict], noteur: "Noteur", deja_vus
         if p:
             item["fonds"].update({k: p[k] for k in ("collecte", "objectif", "contributeurs", "pourcentage", "etat", "fin", "collecte_usd")})
         item["fonds"]["maj"] = aujourd_hui
+    connus["_derniere_liste"] = derniere
     ecrire_json(DATA / "pledgebox-vus.json", connus)
     etat.append({"nom": "PledgeBox : pages de projets lues", "ok": True, "articles": lus, "retenus": nouveautes})
     print(f"[ok] PledgeBox : {len(slugs)} projets listés, {lus} pages lues, {nouveautes} nouveautés, {len(suivis)} campagnes à mettre à jour")

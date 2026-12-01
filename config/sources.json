@@ -246,17 +246,15 @@
     ]
   },
   "pledgebox": {
-    "_aide": "Projets Kickstarter lus via PledgeBox (autorisé par PledgeBox). 'lire_toute_la_categorie' : catégories dont on lit tous les nouveaux projets ; pour les autres, seulement ceux dont le nom parle de cuisine.",
+    "_aide": "Projets Kickstarter lus via PledgeBox (autorisé par PledgeBox), listes lues une fois par jour : en cours, plus de contributeurs, plus financés, bientôt lancés. Seuls les projets dont le nom parle de cuisine sont ouverts.",
     "actif": true,
     "categories": [
       "food",
       "design",
       "technology"
     ],
-    "pages": 3,
-    "lire_toute_la_categorie": [
-      "food"
-    ],
+    "pages": 5,
+    "lire_toute_la_categorie": [],
     "max_par_collecte": 30,
     "max_mises_a_jour": 25
   },

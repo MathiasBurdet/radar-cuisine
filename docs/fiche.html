@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiche produit · Radar cuisine</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.fiche{max-width:820px;margin:18px auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,4vw,36px)}
+.entete{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:22px;align-items:start}
+.entete img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;background:var(--acc-soft)}
+.fiche h1{font-size:clamp(22px,3.4vw,30px);margin:0 0 6px}
+.fiche h2{font-size:16px;margin:22px 0 8px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}
+.chiffres div{border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.chiffres b{display:block;font-size:18px}.chiffres span{color:var(--mute);font-size:12.5px}
+.nv{color:var(--ko);font-style:italic}
+.barre{display:flex;gap:8px;justify-content:center;margin:14px 0;flex-wrap:wrap}
+.pied{margin-top:26px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:600px){.entete{grid-template-columns:1fr}.entete img{max-width:240px}}
+@media print{.barre{display:none}body{background:#fff;color:#000}.fiche{border:0;margin:0;max-width:none;padding:0}:root{color-scheme:light}}
+</style>
+</head>
+<body>
+<div class="barre">
+ <a class="btn" href="./">← Tableau de bord</a>
+ <button class="btn acc" onclick="print()">Imprimer ou enregistrer en PDF</button>
+ <button class="btn" id="copier">Copier le texte (e-mail)</button>
+</div>
+<main class="fiche" id="fiche"><p class="empty">Chargement…</p></main>
+<script src="commun.js"></script>
+<script>
+const NV = `<span class="nv">non vérifié</span>`;
+(async () => {
+  const id = new URLSearchParams(location.search).get("id");
+  const produits = await chargerDonnees("produits.json", []);
+  const p = produits.find(x => x.id === id);
+  if (!p) { $("#fiche").innerHTML = `<p class="empty">Produit introuvable (il a peut-être quitté la base après 180 jours).</p>`; return }
+  const v = p.verif || {}, f = p.fonds || {}, sn = p.sous_notes || {};
+  const titreFr = nonLatin(p.titre) ? await traduire(p.titre) : null;
+  const nom = v.nom || p.titre;
+  const prix = v.prix_eur ? euros(v.prix_eur) : p.prix_eur ? `≈ ${euros(p.prix_eur)} (repéré dans un article)` : NV;
+  const campagne = f.collecte ? `${euros(serieCollecte(p).at(-1) ?? null) || (f.collecte + " " + (f.devise || ""))} collectés, ${f.pourcentage ?? "?"} % de l'objectif, ${f.contributeurs ?? "?"} contributeurs` : (p.financement?.length ? "campagne en ligne (montant non lu)" : "");
+  const serie = serieCollecte(p);
+  const sources = p.mentions.map(m => `<li><a href="${esc(m.lien)}">${esc(m.editeur || m.source)}</a> : ${esc(m.titre)}${m.date ? " (" + fmtDate(m.date) + ")" : ""}</li>`).join("");
+  const s = suivi[p.id] || {};
+  $("#fiche").innerHTML = `
+  <div class="entete">
+   ${p.image ? `<img src="${esc(p.image)}" alt="" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">` : `<div class="ph" style="width:100%;aspect-ratio:1;border-radius:10px"></div>`}
+   <div>
+    <div class="aide">Fiche produit · ${new Date().toLocaleDateString("fr-FR", {day: "numeric", month: "long", year: "numeric"})}</div>
+    <h1>${esc(nom)}</h1>
+    ${titreFr ? `<p class="trad">« ${esc(titreFr)} »</p>` : ""}
+    <p>${esc(v.argumentaire || p.description || p.resume || "")}</p>
+    <div class="tags">${p.categories.map(c => `<span class="tag">${esc(c)}</span>`).join("")}${p.tendance === "hausse" ? `<span class="tag up">↑ en hausse</span>` : ""}</div>
+   </div>
+  </div>
+  <div class="chiffres">
+   <div><b>${p.potentiel ?? "–"}/100</b><span>potentiel agent</span></div>
+   <div><b>${v.prix_eur || p.prix_eur ? (v.prix_eur ? "" : "≈ ") + euros(v.prix_eur || p.prix_eur) : "?"}</b><span>prix public</span></div>
+   <div><b>${f.pourcentage != null ? f.pourcentage + " %" : "–"}</b><span>objectif de campagne</span></div>
+   <div><b>${p.nb_sources}</b><span>source${p.nb_sources > 1 ? "s" : ""} presse</span></div>
+  </div>
+  <h2>La marque</h2>
+  <table>
+   <tr><th>Marque</th><td>${esc(v.marque || p.marque || "") || NV}</td></tr>
+   <tr><th>Pays</th><td>${esc(v.pays || p.pays || "") || NV}</td></tr>
+   <tr><th>Taille</th><td>${v.salaries ? "environ " + esc(v.salaries) + " salariés" : esc(p.raisons?.taille || "") + (v.salaries ? "" : " (" + NV + ")")}</td></tr>
+   <tr><th>Site</th><td>${v.site || p.site_marque ? `<a href="${esc(v.site || p.site_marque)}">${esc(v.site || p.site_marque)}</a>` : NV}</td></tr>
+   <tr><th>Contact</th><td>${esc(v.contact || "") || NV}</td></tr>
+  </table>
+  <h2>Le produit et le marché français</h2>
+  <table>
+   <tr><th>Prix public</th><td>${prix}</td></tr>
+   <tr><th>Présence en France</th><td>${v.france ? esc(v.france) + (v.preuve_france ? ` (<a href="${esc(v.preuve_france)}">preuve</a>)` : "") : NV}</td></tr>
+   <tr><th>Contraintes pour la France</th><td>${esc(v.contraintes || "") || NV + " : marquage CE, contact alimentaire, prise électrique, éco-contribution à vérifier"}</td></tr>
+   <tr><th>Campagne</th><td>${campagne ? esc(campagne) + (p.financement?.[0] ? ` · <a href="${esc(p.financement[0])}">voir la campagne</a>` : "") : "–"}${serie.length > 1 ? sparkline(serie, 220, 40) : ""}</td></tr>
+   <tr><th>Article d'origine</th><td><a href="${esc(p.lien)}">${esc(p.editeur || p.source)}</a>, repéré le ${fmtDate(p.vu_le)}</td></tr>
+  </table>
+  <h2>Pourquoi ce produit</h2>
+  <div class="raisons">${SOUS_NOTES.map(([k, l]) => `<span class="lib">${l}</span><span>${esc(p.raisons?.[k] || "")}</span><span class="v">${sn[k] ?? "–"}/20</span>`).join("")}</div>
+  ${s.note ? `<h2>Mes notes</h2><p>${esc(s.note)}</p>` : ""}
+  <h2>Sources</h2><ul>${sources}</ul>
+  <div class="pied">${esc(reglages.signature || "")}${reglages.signature ? "<br>" : ""}Informations publiques rassemblées automatiquement ; les mentions « non vérifié » restent à confirmer auprès de la marque.</div>`;
+  document.title = nom + " · fiche produit";
+  $("#copier").onclick = async () => {
+    const texte = $("#fiche").innerText;
+    try { await navigator.clipboard.writeText(texte); $("#copier").textContent = "Texte copié ✓" } catch { $("#copier").textContent = "Copie impossible" }
+  };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+// Fonctions partagées par le tableau de bord et la fiche produit.
+const STATUTS = ["À trier", "À étudier", "Intéressant", "Marque contactée", "Boutique intéressée", "Accord signé", "Écarté"];
+const CLE_SUIVI = "radar-cuisine-suivi";
+const CLE_REGLAGES = "radar-cuisine-reglages";
+const CLE_TRAD = "radar-cuisine-traductions";
+const SOUS_NOTES = [["taille", "Taille de la marque"], ["france", "Absente de France"], ["boutique", "Potentiel en boutique"], ["interet", "Intérêt du public"], ["pret", "Prête à démarcher"]];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const fmtDate = s => s ? new Date(s).toLocaleDateString("fr-FR", {day: "numeric", month: "short"}) : "";
+const euros = n => n == null ? "" : Math.round(n).toLocaleString("fr-FR") + " €";
+const lireJSON = (cle, defaut) => { try { return JSON.parse(localStorage.getItem(cle)) ?? defaut } catch { return defaut } };
+let suivi = lireJSON(CLE_SUIVI, {});
+let reglages = lireJSON(CLE_REGLAGES, {});
+
+async function chargerDonnees(fichier, defaut) {
+  try { const r = await fetch("data/" + fichier + "?v=" + Date.now()); return r.ok ? await r.json() : defaut } catch { return defaut }
+}
+
+function nonLatin(t) { return /[぀-ヿ㐀-鿿가-힯]/.test(t || "") }
+function langue(t) { return /[぀-ヿ]/.test(t) ? "ja" : /[가-힯]/.test(t) ? "ko" : "zh-TW" }
+
+// Traduction automatique (service gratuit MyMemory, appelé depuis ton navigateur ; résultat gardé en mémoire)
+async function traduire(texte) {
+  const cache = lireJSON(CLE_TRAD, {});
+  if (cache[texte]) return cache[texte];
+  try {
+    const r = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(texte.slice(0, 450))}&langpair=${langue(texte)}|fr`);
+    const d = await r.json();
+    const t = d?.responseData?.translatedText;
+    if (t && !/MYMEMORY WARNING|QUERY LENGTH/i.test(t)) { cache[texte] = t; localStorage.setItem(CLE_TRAD, JSON.stringify(cache)); return t }
+  } catch {}
+  return null;
+}
+
+// ---- suivi de prospection (dans le navigateur, et dans Google Sheets si l'adresse est réglée)
+function sauverSuivi() { localStorage.setItem(CLE_SUIVI, JSON.stringify(suivi)) }
+
+async function majSuivi(p, champs) {
+  const s = suivi[p.id] ||= {};
+  Object.assign(s, champs, {maj: new Date().toISOString(), titre: p.titre, lien: p.lien});
+  sauverSuivi();
+  if (reglages.sync) {
+    try {
+      await fetch(reglages.sync, {method: "POST", mode: "no-cors", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({id: p.id, ...s})});
+      etatSync("Synchronisé");
+    } catch { etatSync("Synchronisation impossible : modifications gardées sur cet appareil") }
+  }
+}
+
+async function recupererSuivi() {
+  if (!reglages.sync) return;
+  try {
+    const r = await fetch(reglages.sync);
+    const lignes = await r.json();
+    for (const l of lignes) {
+      if (!l.id) continue;
+      const local = suivi[l.id];
+      if (!local || (l.maj || "") > (local.maj || "")) suivi[l.id] = {statut: l.statut, note: l.note, maj: l.maj, titre: l.titre, lien: l.lien};
+    }
+    sauverSuivi();
+    etatSync("Synchronisé avec Google Sheets");
+  } catch { etatSync("Google Sheets injoignable : suivi de cet appareil affiché") }
+}
+function etatSync(t) { const e = document.getElementById("etatSync"); if (e) e.textContent = t }
+
+function sparkline(points, largeur = 140, hauteur = 34) {
+  if (points.length < 2) return "";
+  const max = Math.max(...points), min = Math.min(...points), dx = largeur / (points.length - 1);
+  const y = v => hauteur - 3 - (max === min ? 0.5 : (v - min) / (max - min)) * (hauteur - 6);
+  const d = points.map((v, i) => `${i ? "L" : "M"}${(i * dx).toFixed(1)},${y(v).toFixed(1)}`).join("");
+  return `<svg class="spark" viewBox="0 0 ${largeur} ${hauteur}" width="${largeur}" height="${hauteur}" aria-hidden="true"><path d="${d}" fill="none" stroke="var(--acc)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${((points.length - 1) * dx).toFixed(1)}" cy="${y(points.at(-1)).toFixed(1)}" r="3" fill="var(--acc)"/></svg>`;
+}
+
+function serieCollecte(p) {
+  const h = p.historique || {};
+  return Object.keys(h).sort().map(d => h[d].collecte_eur).filter(v => v != null);
+}

@@ -1,0 +1,3 @@
+{
+  "_aide": "Rempli chaque lundi par le rapport IA. Une entrée par produit, identifiée par l'identifiant entre crochets de semaine.md (ou par le nom du produit). Champs possibles : nom, marque, pays, france (absente / limitée / présente), preuve_france (lien), salaries (nombre approximatif), site, contact, prix_eur (nombre), contraintes, argumentaire (2 phrases en français pour une boutique), note_ia (sur 10), date. Laisser un champ vide plutôt que deviner."
+}
