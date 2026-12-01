@@ -314,7 +314,7 @@ MOTS_COURANTS: set[str] = set()
 
 CHAMPS_EN_PLUS = ("nom_produit", "marque", "pays", "fonds", "pledgebox", "description", "site_marque", "signaux_prets", "enrichi", "prix_eur",
                   "sortie_page", "livraison")
-VERSION_LECTURE = 2  # passer à 3 pour relire toutes les pages quand on ajoute une information à chercher
+VERSION_LECTURE = 3  # passer à 3 pour relire toutes les pages quand on ajoute une information à chercher
 
 
 def mention(nouveau: dict) -> dict:
@@ -613,6 +613,10 @@ def dater_base(base: list[dict]) -> None:
                   (item.get("description", ""), item["lien"])]
         textes += [(m["titre"], m["lien"]) for m in item.get("mentions", [])[1:]]
         trouve = sortie.meilleure(sortie.chercher(textes, MAINTENANT), item.get("sortie_page"))
+        # une date égale au jour de publication d'un article est la date de l'article, pas celle du produit
+        jours_articles = {str(m.get("date") or "")[:10] for m in item.get("mentions", [])} | {str(item.get("date_publication") or "")[:10]}
+        if trouve and trouve["precision"] == "jour" and trouve["tri"] in jours_articles:
+            trouve = None
         if trouve:
             item["sortie"] = trouve
         else:

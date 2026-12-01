@@ -124,6 +124,7 @@ def chercher(textes: list[tuple[str, str]], maintenant: dt.datetime) -> dict | N
         for ordre, phrase in enumerate(_phrases(texte)):
             if RE_CAMPAGNE.search(phrase):
                 continue
+            phrase = re.sub(r"(?i)press[- ]releases?|communiqués? de presse|pressemitteilung(?:en)?", "communiqué", phrase)
             dispo = DEJA_DISPO.search(phrase)
             if dispo and not RE_SUITE_CAMPAGNE.search(phrase[dispo.end():]) and not re.search(
                     r"kickstarter|indiegogo|backerkit|pre-?order|précommande|campaign|campagne", phrase, re.I):
