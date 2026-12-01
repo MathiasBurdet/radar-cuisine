@@ -7,8 +7,8 @@ Outil de veille gratuit qui repère les nouveaux produits de cuisine et de petit
 ## Ce que fait le logiciel, toutes les 4 heures
 
 1. **Collecte** (`radar/collecte.py`) :
-   - environ 30 sites et flux de presse : design, gadgets, café, cuisine, communiqués de lancement (dont PR TIMES au Japon) ;
-   - 19 recherches Google Actualités en 8 langues (anglais, allemand, italien, espagnol, japonais, coréen, chinois de Taïwan, français) ;
+   - 25 sites et flux de presse : design, gadgets, café, cuisine, communiqués de lancement (dont PR TIMES au Japon) ;
+   - 21 recherches Google Actualités en 8 langues (anglais, allemand, italien, espagnol, japonais, coréen, chinois de Taïwan, français) ;
    - **PledgeBox** (`radar/financement.py`) : environ 240 projets Kickstarter par jour (en cours, les plus soutenus, les plus financés, bientôt lancés), dont on ouvre seulement ceux qui parlent de cuisine ;
    - **Ulule** (API publique) : projets européens récents en cuisine et café.
 2. **Tri** : ne garde que les objets de cuisine ; écarte recettes, promotions, forums, listes, lieux (cafés, restaurants), couteaux de poche ; signale les marques déjà installées en France (`config/marques-connues.txt`) et les produits déjà cités dans un rapport (`config/deja-vus.txt`).
