@@ -13,7 +13,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T15:08:48+00:00",
   "vu_le": "2026-12-01T18:15:43+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Préparation"
   ],
@@ -74,7 +74,28 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": 435
+  "prix_eur": 435,
+  "lecture_v": 2,
+  "sortie_page": {
+   "texte": "4 février 2027",
+   "precision": "jour",
+   "tri": "2027-02-04",
+   "source": "https://www.gearpatrol.com/footwear/new-balance-rebel-run-v6-announcement/",
+   "extrait": "The Rebel Run v6 is launching globally on February 4, 2027, and will retail for $150, $10 more than the previous generation."
+  },
+  "sortie": {
+   "texte": "4 février 2027",
+   "precision": "jour",
+   "tri": "2027-02-04",
+   "source": "https://www.gearpatrol.com/footwear/new-balance-rebel-run-v6-announcement/",
+   "extrait": "The Rebel Run v6 is launching globally on February 4, 2027, and will retail for $150, $10 more than the previous generation."
+  },
+  "description_fr": {
+   "texte": "Une mousse améliorée, une géométrie repensée et un nouveau nom se conjuguent dans la dernière version de la chaussure de course légère populaire de la marque.",
+   "empreinte": "79df75faae",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "8e7131bc0f77",
@@ -90,7 +111,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T15:51:00+00:00",
   "vu_le": "2026-12-01T18:15:43+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Préparation"
   ],
@@ -150,7 +171,14 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": 8
+  "prix_eur": 8,
+  "lecture_v": 2,
+  "description_fr": {
+   "texte": "FoodMarble, une plateforme de santé digestive qui fournit aux patients et aux cliniciens des données continues, à domicile, sur la façon dont l'intestin réagit aux aliments, a levé 8,9 millions de dollars (7,9 millions d'euros) lors d'un…",
+   "empreinte": "68eed80dde",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "9552bb51dbc9",
@@ -166,7 +194,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T15:30:00+00:00",
   "vu_le": "2026-12-01T18:15:43+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Préparation"
   ],
@@ -227,7 +255,14 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": 183
+  "prix_eur": 183,
+  "lecture_v": 2,
+  "description_fr": {
+   "texte": "Augment, la plateforme d’exploitation d’IA pour la chaîne d’approvisionnement, a annoncé aujourd’hui avoir levé 100 millions de dollars lors d’un tour de table de série B mené par Generation Investment Management, portant ainsi son capital total levé à 210 millions de dollars.",
+   "empreinte": "2d077bdb29",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "c375a77584dc",
@@ -243,7 +278,7 @@
   "editeur": "Clay",
   "date_publication": "2026-12-01T16:10:58+00:00",
   "vu_le": "2026-12-01T18:15:43+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Préparation"
   ],
@@ -297,7 +332,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "De Blender au navigateur : création de la page de l’ingénieur GTM de Clay.",
+   "empreinte": "081d59f242",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "fb5b7db61e16",
@@ -313,7 +354,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T13:30:00+00:00",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -375,7 +416,14 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "lecture_v": 2,
+  "description_fr": {
+   "texte": "élargit sa gamme d'équipements à café entièrement gérés avec une nouvelle machine proposant un véritable expresso, un café filtre fraîchement préparé, ainsi que du chai ou du matcha.",
+   "empreinte": "4deaa2c113",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "1aaaa293898e",
@@ -391,7 +439,7 @@
   "editeur": "AMP[アンプ]",
   "date_publication": "2026-11-19T08:00:00+00:00",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-01T13:40:27+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -487,7 +535,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Nitori lance des appareils électroménagers en collaboration avec la marque d'appareils électroménagers de cuisine « Toffy » : 3 modèles, dont un appareil à croque-monsieur et une machine à café.",
+   "empreinte": "9c23b3f1e6",
+   "traduit": true,
+   "langue": "ja"
+  }
  },
  {
   "id": "9a3966212151",
@@ -572,7 +626,13 @@
    "interet": "832 € collectés, objectif atteint à 144 %",
    "pret": "campagne réussie : production probable"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Matcha : qualité cérémoniale pour le matin, provenant d'Uji, Kyoto Hojicha rare : thé torréfié à faible teneur en caféine, issu de la tige du matcha.",
+   "empreinte": "12e3e33470",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "f07420f4005b",
@@ -658,7 +718,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Un mélange pour pain salé à base de poulet et de blancs d’œufs : tranchez-le, faites-le griller et savourez 30 g de protéines par tranche de 2,5 cm préparée.",
+   "empreinte": "9f09bf1d33",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "03fd21235c2d",
@@ -743,7 +809,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Savourez l’umami et la richesse du thé Yame de première récolte, fouetté avec de l’eau chaude ou mélangé dans un latte matcha doux.",
+   "empreinte": "1015afc541",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "a3c26a7e9b1b",
@@ -828,7 +900,13 @@
    "interet": "1 195 € collectés",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Flipper Grill est un système de gril synchronisé, portable, à plusieurs brochettes et léger. Une innovation proposée par PeakTrekker.",
+   "empreinte": "62bacbf717",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "2f74718ef25e",
@@ -915,7 +993,13 @@
    "pret": "campagne réussie : production probable"
   },
   "prix_eur": null,
-  "alerte": "2026-12-01T13:40:27+00:00"
+  "alerte": "2026-12-01T13:40:27+00:00",
+  "description_fr": {
+   "texte": "Conçue par des champions | Filtre commercial de 51 mm | Capsules et café moulu frais | Pompe de 24 bars | Température stable de 92 °C | Auto-chauffante | Kit d’accessoires complet.",
+   "empreinte": "c6dc7a10ba",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "528ca483e44d",
@@ -1000,7 +1084,13 @@
    "pret": "campagne réussie : production probable"
   },
   "prix_eur": null,
-  "alerte": "2026-12-01T13:40:27+00:00"
+  "alerte": "2026-12-01T13:40:27+00:00",
+  "description_fr": {
+   "texte": "Une collection de couteaux de cuisine très appréciée fait son retour avec un acier 10Cr15MoV amélioré, conçu pour offrir un tranchant et un contrôle exceptionnels.",
+   "empreinte": "7a84f94423",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "df7b9014dbde",
@@ -1086,7 +1176,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Mettez sous vide des aliments humides, scellez à chaud des collations et scellez des bocaux Mason compatibles, le tout avec un seul appareil sans fil.",
+   "empreinte": "e67598f231",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "462e200226ae",
@@ -1170,7 +1266,13 @@
    "interet": "39 894 € collectés, objectif atteint à 5181 %",
    "pret": "campagne réussie : production probable"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Flowix™ Déviateur de flux · Mains libres · Micro-mousse pour latte art · 1 à 100 niveaux de vitesse · Reproducible — pas de buse vapeur, pas besoin d’être barista.",
+   "empreinte": "5248227326",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "f1720f8e847b",
@@ -1686,7 +1788,7 @@
   "editeur": "",
   "date_publication": "2026-11-30T11:07:25+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Café et thé",
    "Ustensiles"
@@ -1747,7 +1849,15 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": 565
+  "prix_eur": 565,
+  "lecture_v": 2,
+  "sortie_page": null,
+  "description_fr": {
+   "texte": "Le préparateur de matcha REN à commande manuelle de Weber Workshops simplifie la tâche de votre main.",
+   "empreinte": "43417a1634",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "73027c872bb8",
@@ -2182,7 +2292,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -2243,7 +2353,28 @@
    "interet": "pas encore de signal mesuré",
    "pret": "site de la marque trouvé"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "lecture_v": 2,
+  "sortie_page": {
+   "texte": "Déjà disponible",
+   "precision": "disponible",
+   "tri": "2026-12-01",
+   "source": "https://sprudge.com/lefty-a-left-hand-spiral-of-stainless-steel-that-reimagines-pour-over-brewing-makes-its-debut-1674126.html",
+   "extrait": "The Lefty brewer is out now."
+  },
+  "sortie": {
+   "texte": "Déjà disponible",
+   "precision": "disponible",
+   "tri": "2026-12-01",
+   "source": "https://sprudge.com/lefty-a-left-hand-spiral-of-stainless-steel-that-reimagines-pour-over-brewing-makes-its-debut-1674126.html",
+   "extrait": "The Lefty brewer is out now."
+  },
+  "description_fr": {
+   "texte": "La Lefty Brewer est maintenant disponible.",
+   "empreinte": "f2e714e86a",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "35930909d1ec",
@@ -2259,7 +2390,7 @@
   "editeur": "",
   "date_publication": "2026-11-20T20:39:22+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2322,7 +2453,28 @@
    "interet": "pas encore de signal mesuré",
    "pret": "site de la marque trouvé, cherche des revendeurs"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "lecture_v": 2,
+  "sortie_page": {
+   "texte": "20 novembre 2026",
+   "precision": "jour",
+   "tri": "2026-11-20",
+   "source": "https://sprudge.com/tea-huntress-bestseller-gets-its-own-brand-sarah-scarborough-launches-stardust-teas-1654474.html",
+   "extrait": "Press Releases November 20, 2026 by Press Release Previous Post Bad Bunny, Great Coffee: Brewing On Tour With The International Superstar Exclusives November 19, 2026 Next Post SourceOS Brings the Fractional Model To Green Coffee Sourcing Press Releases November 20, 2026 Proudly Partnered With 8th &"
+  },
+  "sortie": {
+   "texte": "20 novembre 2026",
+   "precision": "jour",
+   "tri": "2026-11-20",
+   "source": "https://sprudge.com/tea-huntress-bestseller-gets-its-own-brand-sarah-scarborough-launches-stardust-teas-1654474.html",
+   "extrait": "Press Releases November 20, 2026 by Press Release Previous Post Bad Bunny, Great Coffee: Brewing On Tour With The International Superstar Exclusives November 19, 2026 Next Post SourceOS Brings the Fractional Model To Green Coffee Sourcing Press Releases November 20, 2026 Proudly Partnered With 8th &"
+  },
+  "description_fr": {
+   "texte": "Un vétéran de l’industrie du thé, fort de 30 ans d’expérience, lance une gamme de boissons instantanées rituelles comprenant le Moon Milk, boisson culte prisée, et son produit frère, le Sun Chai, pour un bien-être quotidien sans effort.",
+   "empreinte": "26ed01b613",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "a5921e12ee73",
@@ -2407,7 +2559,7 @@
   "editeur": "Home-Barista.com",
   "date_publication": "2026-11-19T08:00:00+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -2747,7 +2899,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Kailash Patra, entrepreneur d’Hyderabad, présente TAVAAN, une marque d’ustensiles de cuisine en fonte conçus pour la cuisine indienne de tous les jours.",
+   "empreinte": "4303025feb",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "bf502e4e91d4",
@@ -2763,7 +2921,7 @@
   "editeur": "LEE",
   "date_publication": "2026-11-30T18:11:33+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2881,7 +3039,7 @@
   "editeur": "PR TIMES",
   "date_publication": "2026-11-26T08:00:01+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T18:15:43+00:00",
+  "vu_dernier": "2026-12-01T18:33:46+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2997,7 +3155,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "La poêle à frire en titane pur à 4 couches « Titapan », sans revêtement en résine fluorée, fait son apparition sur la table des YouTubeurs spécialisés dans l'art de vivre.",
+   "empreinte": "a0fd205061",
+   "traduit": true,
+   "langue": "ja"
+  }
  },
  {
   "id": "9f45c638cd2d",
