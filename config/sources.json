@@ -559,7 +559,7 @@
     ],
     "es": [
       "(Kickstarter OR Verkami OR startup) (cocina OR café) nuevo producto",
-      "(cafetera OR molinillo OR sartén OR cuchillo) (lanzamiento OR \"nueva marca\")"
+      "(cafetera OR molinillo OR sartén OR \"cuchillo de cocina\") (lanzamiento OR \"nueva marca\")"
     ],
     "ja": [
       "(キッチン家電 OR キッチン用品) 新発売",
@@ -581,7 +581,7 @@
     ],
     "fr": [
       "(Ulule OR KissKissBankBank OR Kickstarter) (cuisine OR café OR ustensile)",
-      "(\"machine à café\" OR moulin OR poêle OR couteau) (lancement OR \"nouvelle marque\")"
+      "(\"machine à café\" OR \"moulin à café\" OR poêle OR \"couteau de cuisine\") (lancement OR \"nouvelle marque\")"
     ],
     "en-GB": [
       "(\"kitchen gadget\" OR coffee OR cookware) (Kickstarter OR crowdfunding OR \"new brand\")"
