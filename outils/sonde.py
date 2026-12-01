@@ -3,7 +3,11 @@ import os, sys, urllib.request, re
 AG = "Mozilla/5.0 (compatible; RadarCuisine/1.0; veille produits personnelle)"
 for url in (sys.argv[1:] or os.environ.get("URLS", "").split()):
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": AG, "Accept": "*/*"})
+        corps = None
+        if url.startswith("POST:"):
+            url, _, brut = url[5:].partition("#")
+            corps = brut.encode()
+        req = urllib.request.Request(url, data=corps, headers={"User-Agent": AG, "Accept": "*/*", "Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=30) as r:
             b = r.read(); final = r.geturl(); code = r.status
         t = b.decode("utf-8", "replace")
