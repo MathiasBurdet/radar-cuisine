@@ -40,6 +40,7 @@ CONSERVATION_JOURS = 180
 FENETRE_DOUBLON_JOURS = 21
 SEUIL_SCORE = 20
 RE_LEVEE = re.compile(r"\b(raises?|raised|secures?|closes?)\s+(an?\s+)?(\$|€|£|us\$)?\s?[\d.,]+\s?(m|mn|million|b|bn|billion)\b|\bseries [a-e]\b|\bseed round\b|\bfunding round\b|\blève\s+[\d.,]+\s?millions?")
+RE_CROWD = re.compile(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund|マクアケ|クラウドファンディング|クラファン|応援購入|와디즈|펀딩|嘖嘖|募資")
 BONUS_SOURCE = {"media design": 12, "media gadgets": 12, "media cuisine": 6, "media café": 6, "lancements": 10, "media tendances": 12, "financement participatif": 15}
 MAINTENANT = dt.datetime.now(dt.timezone.utc)
 DIAGNOSTIC = [d.strip() for d in os.environ.get("DIAGNOSTIC", "").split(",") if d.strip()]
@@ -223,13 +224,23 @@ def flux_google_news(requete: str, langue: str, fenetre: str = "7d") -> str:
 # ---------------------------------------------------------------- notation
 
 
+class MotExclu:
+    """Un mot de la liste « a_exclure » et son motif de recherche (garde le mot pour expliquer l'exclusion)."""
+
+    def __init__(self, mot: str, motif: re.Pattern):
+        self.mot, self.motif, self.pattern = mot, motif, motif.pattern
+
+    def search(self, texte: str):
+        return self.motif.search(texte)
+
+
 class Noteur:
     def __init__(self, mots: dict):
-        self.categories = {c: [self._motif(m) for m in l] for c, l in mots["categories"].items()}
-        self.contexte = [self._motif(m) for m in mots["contexte_cuisine"]]
+        self.categories = {c: [self._motif(m, pluriel=True) for m in l] for c, l in mots["categories"].items()}
+        self.contexte = [self._motif(m, pluriel=True) for m in mots["contexte_cuisine"]]
         self.lancement = [self._motif(m) for m in mots["signaux_lancement"]]
         self.interet = [self._motif(m) for m in mots["signaux_interet"]]
-        self.exclure = [self._motif(m) for m in mots["a_exclure"]]
+        self.exclure = [MotExclu(m.strip(), self._motif(m)) for m in mots["a_exclure"]]
         connues = []
         chemin = CONFIG / "marques-connues.txt"
         if chemin.exists():
@@ -237,21 +248,25 @@ class Noteur:
         self.groupes = [(g, self._motif(g)) for g in mots["grands_groupes"]]
         # marques connues : respect des majuscules (« Global », « Tiger », « Niche » sont aussi des mots courants)
         ambigus = {"Global", "Tiger", "Niche", "Sage", "Kai", "Ember", "Buck", "Princess", "Eureka", "Fellow", "Lodge", "Weber", "Niche", "Graef", "Shun", "Thermos", "Peugeot", "Sistema", "Taurus", "Solac"}
-        self.connues = [(g, re.compile(r"(?<![\w])" + re.escape(g) + r"(?![\w])", 0 if g in ambigus else re.I)) for g in connues]
+        # (noms japonais, coréens, chinois : pas d'espace entre les mots, donc pas de limite de mot)
+        self.connues = [(g, re.compile(re.escape(g)) if RE_CJK.search(g) else
+                         re.compile(r"(?<![\w])" + re.escape(g) + r"(?![\w])", 0 if g in ambigus else re.I)) for g in connues]
         self.couteaux = [self._motif(m) for m in ("knife", "knives", "couteau", "messer", "包丁", "칼")]
         self.couteaux_ctx = [self._motif(m) for m in mots.get("couteaux_contexte", [])]
-        self.objets = [self._motif(m) for m in mots.get("objets", [])]
+        self.objets = [self._motif(m, pluriel=True) for m in mots.get("objets", [])]
         generiques = {g.lower() for g in mots.get("objets_generiques", [])}
-        self.objets_precis = [self._motif(m) for m in mots.get("objets", []) if m.lower() not in generiques]
+        self.objets_precis = [self._motif(m, pluriel=True) for m in mots.get("objets", []) if m.lower() not in generiques]
         self.aliments = [self._motif(m) for m in mots.get("aliments", [])]
         self.mots_bruts = [*mots["categories"].values(), mots.get("objets", [])]
 
     @staticmethod
-    def _motif(mot: str):
-        mot = mot.lower()
+    def _motif(mot: str, pluriel: bool = False):
+        """pluriel=True : « tool » reconnaît aussi « tools », « pan » aussi « pans » (mots de cuisine et objets seulement)."""
+        mot = mot.lower().strip()
         if RE_CJK.search(mot):
             return re.compile(re.escape(mot))
-        return re.compile(r"(?<![a-z0-9])" + re.escape(mot.strip()) + (r"(?![a-z0-9])" if not mot.endswith(("carbonat", "brew")) else ""))
+        fin = "(?:s|es)?" if pluriel and re.search(r"[a-z]$", mot) else ""
+        return re.compile(r"(?<![a-z0-9])" + re.escape(mot) + fin + (r"(?![a-z0-9])" if not mot.endswith(("carbonat", "brew")) else ""))
 
     @staticmethod
     def _compte(motifs, texte) -> int:
@@ -270,7 +285,7 @@ class Noteur:
         financement = sorted({m.group(0) for m in RE_FINANCEMENT.finditer(art["resume_html"] + " " + art["lien"])})
         lancement = self._compte(self.lancement, tout)
         interet = self._compte(self.interet, tout)
-        exclusions = [m.pattern for m in self.exclure if m.search(titre)]
+        exclusions = [f"mot exclu « {m.mot} »" for m in self.exclure if m.search(titre)]
         if re.search(r"\$\d+ off|\d+\s?% off|\bdeal\b|\bsave \$|walmart|costco", titre):
             exclusions.append("promotion")
         if re.search(r"\bpage \d+\s*$", titre) or re.match(r"^(\d+|top \d+|ten|five|seven)\s", titre):
@@ -281,11 +296,11 @@ class Noteur:
         if self._compte(self.aliments, titre) and not self._compte(self.objets_precis, titre):
             exclusions.append("aliment ou boisson")
         # levée de fonds d'entreprise (et non campagne de financement participatif)
-        if RE_LEVEE.search(titre) and not re.search(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund", tout):
+        if RE_LEVEE.search(titre) and not RE_CROWD.search(tout):
             exclusions.append("levée de fonds d'entreprise")
         groupe = next((g for g, m in self.groupes if m.search(titre)), "") or next((g for g, m in self.connues if m.search(art["titre"])), "")
         score = min(pertinence, 8) * 4 + min(lancement, 4) * 6 + min(interet, 3) * 5 + BONUS_SOURCE.get(type_source, 0)
-        if financement or re.search(r"kickstarter|indiegogo|backerkit|ulule|makuake|wadiz|crowdfund", tout):
+        if financement or RE_CROWD.search(tout):
             score += 18
         if exclusions:
             score -= 35
@@ -300,6 +315,7 @@ class Noteur:
             "financement": financement,
             "grand_groupe": groupe,
             "exclu": bool(exclusions),
+            "raisons_exclusion": exclusions,
             "prix": sorted(set(p.strip().rstrip(".,") for p in RE_PRIX.findall(art["resume"] + " " + art["titre"])))[:5],
         }
 
@@ -381,6 +397,7 @@ def fusionner(base: list[dict], nouveau: dict) -> bool:
         "prix": nouveau["prix"],
         "grand_groupe": nouveau["grand_groupe"],
         "exclu": nouveau["exclu"],
+        "raisons_exclusion": nouveau.get("raisons_exclusion", []),
         "deja_cite": nouveau["deja_cite"],
         "score_base": nouveau["score"],
         "score": nouveau["score"],
@@ -440,7 +457,13 @@ def renoter(base: list[dict], noteur: "Noteur", deja_vus: list[str]) -> None:
         item["score_base"] = note["score"]
         item["score"] = min(100, note["score"] + 6 * (len(sources) - 1))
         item["grand_groupe"] = note["grand_groupe"]
-        item["exclu"] = note["exclu"] or note["score"] < SEUIL_SCORE or potentiel.etat_campagne(item.get("fonds") or {}) == "echec"
+        raisons = list(note["raisons_exclusion"])
+        if note["score"] < SEUIL_SCORE:
+            raisons.append(f"note trop basse ({note['score']} sur 100, minimum {SEUIL_SCORE})")
+        if potentiel.etat_campagne(item.get("fonds") or {}) == "echec":
+            raisons.append("campagne annulée ou échouée")
+        item["exclu"] = bool(raisons)
+        item["raisons_exclusion"] = raisons
         item["categories"] = note["categories"] or item["categories"]
         titre_min = item["titre"].lower()
         item["deja_cite"] = any(re.search(r"(?<!\w)" + re.escape(n) + r"(?!\w)", titre_min) for n in deja_vus)
@@ -518,10 +541,17 @@ def collecter_pledgebox(conf: dict, base: list[dict], noteur: "Noteur", deja_vus
     mots = sorted({m.lower().replace(" ", "-") for l in noteur.mots_bruts for m in l if len(m) >= 4 and not RE_CJK.search(m)}, key=len, reverse=True)
     motif_cuisine = re.compile("|".join(re.escape(m) for m in mots))
     toute_la_categorie = set(conf.get("lire_toute_la_categorie", []))
-    a_lire = [s for s, cat in slugs if s not in connus and (cat in toute_la_categorie or motif_cuisine.search(s))]
+    toute_la_liste = set(conf.get("lire_toute_la_liste", ["bientôt lancés"]))
+    # Projets à ouvrir : nom qui parle de cuisine, ou catégorie/liste lue en entier (les projets « bientôt lancés »
+    # ont souvent un nom de marque seul, comme « kagerou »). Ceux qu'on n'a pas le temps d'ouvrir aujourd'hui
+    # restent « à lire » pour les collectes suivantes, au lieu d'être oubliés.
+    for s, cat, liste in slugs:
+        if s in connus:
+            continue
+        a_ouvrir = cat in toute_la_categorie or liste in toute_la_liste or bool(motif_cuisine.search(s))
+        connus[s] = {"vu": MAINTENANT.date().isoformat(), "pertinent": None, **({"a_lire": True} if a_ouvrir else {})}
+    a_lire = [s for s, v in connus.items() if isinstance(v, dict) and v.get("a_lire")]
     nouveautes, lus = 0, 0
-    for s, _ in slugs:
-        connus.setdefault(s, {"vu": MAINTENANT.date().isoformat(), "pertinent": None})
     for slug in a_lire[: int(conf.get("max_par_collecte", 30))]:
         try:
             p = financement.lire_projet_pledgebox(telecharger, slug)
@@ -529,6 +559,7 @@ def collecter_pledgebox(conf: dict, base: list[dict], noteur: "Noteur", deja_vus
             print(f"[erreur] PledgeBox {slug}: {exc}", file=sys.stderr)
             continue
         finally:
+            connus[slug].pop("a_lire", None)
             time.sleep(2)
         lus += 1
         if not p:

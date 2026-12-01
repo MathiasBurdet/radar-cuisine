@@ -142,8 +142,8 @@ def main() -> int:
     mots_slug = sorted({m.lower().replace(" ", "-") for l in noteur.mots_bruts for m in l if len(m) >= 4 and not C.RE_CJK.search(m)}, key=len, reverse=True)
     motif_cuisine = re.compile("|".join(re.escape(m) for m in mots_slug))
     print(f"PledgeBox : {len(slugs)} projets listés")
-    for slug, cat in slugs:
-        ouvert_par_radar = bool(motif_cuisine.search(slug))
+    for slug, cat, liste in slugs:
+        ouvert_par_radar = liste in set(conf.get("lire_toute_la_liste", ["bientôt lancés"])) or bool(motif_cuisine.search(slug))
         try:
             p = financement.lire_projet_pledgebox(C.telecharger, slug)
         except Exception as exc:  # noqa: BLE001

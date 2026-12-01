@@ -1,11 +1,10 @@
 name: Audit des exclusions (lecture seule)
+# Relance une collecte « à blanc » sur 30 jours et note, pour chaque article, la règle qui l'a gardé ou écarté.
+# Ne modifie pas le radar. Résultat : fichier « audit » à télécharger en bas de la page du lancement.
 on:
-  push:
-    branches: [claude/project-thread-7pdmhu]
-    paths: [outils/audit_exclusions.py, .github/workflows/audit.yml]
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   audit:
     runs-on: ubuntu-latest
@@ -16,9 +15,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python outils/audit_exclusions.py
-      - name: Enregistrer le résultat sur la branche de l'audit (pas sur main)
-        run: |
-          git config user.name "radar-cuisine"
-          git config user.email "radar-cuisine@users.noreply.github.com"
-          git add -f audit/
-          git commit -m "Résultat de l'audit des exclusions" && git pull --rebase -q origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audit
+          path: audit/
