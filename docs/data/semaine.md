@@ -63,7 +63,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Extrait d'origine : 【Toffy】5カップアロマコーヒーメーカーはお値段以上！コーヒー好き40代の日々を豊かにしてくれています【40代の推し家電】 LEE
 11. **The REN Matcha Maker Swaps Wrist Flicks for a Brass Knob** [29ca40eeb649] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.yankodesign.com/2026/11/30/the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob/?utm_source=rss&utm_medium=rss&utm_campaign=the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob
-   - Prix repérés : $20,000, $325, $649 (environ 565 €)
+   - Prix repérés : $20,000, $325, $649 (environ 595 €)
    - Description (traduite automatiquement) : Le préparateur de matcha REN à commande manuelle de Weber Workshops simplifie la tâche de votre main.
    - Extrait d'origine : https://www.youtube.com/watch?v=wu75S_QuDWI Making matcha calls for two ingredients, which hardly seems like enough for anything to go wrong. Then you pick up a bamboo whisk and find out just how much depends on your wrist. Weber Workshops’
 

@@ -1,8 +1,17 @@
 {
- "date": "2026-12-01T18:51:20+00:00",
+ "date": "2026-12-01T18:59:54+00:00",
  "nouveautes": 0,
  "total": 38,
  "sources": [
+  {
+   "nom": "Taux de change (Banque centrale européenne)",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+   "ok": true,
+   "articles": 29,
+   "retenus": 29,
+   "echecs": 0,
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
+  },
   {
    "nom": "Yanko Design",
    "url": "https://www.yankodesign.com/feed/",
@@ -10,7 +19,7 @@
    "articles": 16,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Yanko Design (page 2)",
@@ -19,7 +28,7 @@
    "articles": 16,
    "retenus": 1,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Yanko Design (page 3)",
@@ -28,7 +37,7 @@
    "articles": 16,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Gadget Flow",
@@ -37,7 +46,7 @@
    "articles": 20,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Gadget Flow (page 2)",
@@ -46,7 +55,7 @@
    "articles": 20,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Gadget Flow (page 3)",
@@ -55,7 +64,7 @@
    "articles": 20,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "The Kitchn",
@@ -64,7 +73,7 @@
    "articles": 20,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "The Verge",
@@ -73,7 +82,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Product Hunt",
@@ -82,7 +91,7 @@
    "articles": 50,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "New Atlas",
@@ -91,7 +100,7 @@
    "articles": 60,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Designboom",
@@ -100,7 +109,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Designboom (page 2)",
@@ -109,7 +118,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Designboom (page 3)",
@@ -118,7 +127,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Dezeen",
@@ -127,7 +136,7 @@
    "articles": 50,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Dezeen (page 2)",
@@ -136,7 +145,7 @@
    "articles": 50,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Dezeen (page 3)",
@@ -145,7 +154,7 @@
    "articles": 50,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Gearpatrol",
@@ -154,7 +163,7 @@
    "articles": 75,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Gearpatrol (page 2)",
@@ -163,7 +172,7 @@
    "articles": 75,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Gearpatrol (page 3)",
@@ -172,7 +181,7 @@
    "articles": 75,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Daily Coffee News",
@@ -181,7 +190,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Daily Coffee News (page 2)",
@@ -190,7 +199,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Daily Coffee News (page 3)",
@@ -199,7 +208,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Sprudge",
@@ -208,7 +217,7 @@
    "articles": 10,
    "retenus": 1,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Sprudge (page 2)",
@@ -217,7 +226,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Sprudge (page 3)",
@@ -226,14 +235,14 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Perfect Daily Grind",
    "url": "https://perfectdailygrind.com/feed/",
    "ok": false,
    "erreur": "HTTPError: HTTP Error 502: Bad Gateway",
-   "echecs": 5,
+   "echecs": 6,
    "dernier_ok": null
   },
   {
@@ -241,7 +250,7 @@
    "url": "https://perfectdailygrind.com/feed/?paged=2",
    "ok": false,
    "erreur": "HTTPError: HTTP Error 502: Bad Gateway",
-   "echecs": 5,
+   "echecs": 6,
    "dernier_ok": null
   },
   {
@@ -249,7 +258,7 @@
    "url": "https://perfectdailygrind.com/feed/?paged=3",
    "ok": false,
    "erreur": "HTTPError: HTTP Error 502: Bad Gateway",
-   "echecs": 5,
+   "echecs": 6,
    "dernier_ok": null
   },
   {
@@ -259,7 +268,7 @@
    "articles": 20,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "PR Newswire - Alimentation",
@@ -268,16 +277,16 @@
    "articles": 20,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Business Wire - Grand public",
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
    "ok": true,
-   "articles": 834,
+   "articles": 836,
    "retenus": 1,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "The Spoon (food tech)",
@@ -286,7 +295,7 @@
    "articles": 500,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "The Spoon (food tech) (page 2)",
@@ -295,7 +304,7 @@
    "articles": 500,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "The Spoon (food tech) (page 3)",
@@ -304,7 +313,7 @@
    "articles": 500,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Engadget",
@@ -313,7 +322,7 @@
    "articles": 20,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Wired Gear",
@@ -322,7 +331,7 @@
    "articles": 20,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Design Milk",
@@ -331,7 +340,7 @@
    "articles": 12,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Design Milk (page 2)",
@@ -340,7 +349,7 @@
    "articles": 12,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Design Milk (page 3)",
@@ -349,7 +358,7 @@
    "articles": 12,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Digital Trends",
@@ -358,7 +367,7 @@
    "articles": 30,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "PR TIMES (Japon, communiqués)",
@@ -367,7 +376,7 @@
    "articles": 200,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "CoffeeGeek + Home-Barista (Kickstarter)",
@@ -376,7 +385,7 @@
    "articles": 3,
    "retenus": 1,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "HomeCrux",
@@ -385,7 +394,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "HomeCrux (page 2)",
@@ -394,7 +403,7 @@
    "articles": 10,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Geeky Gadgets",
@@ -403,7 +412,7 @@
    "articles": 50,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "9to5Toys",
@@ -412,7 +421,7 @@
    "articles": 50,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « kickstarter (kitchen OR cookware OR knife OR pizza) »",
@@ -421,7 +430,7 @@
    "articles": 13,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « kickstarter (coffee OR espresso OR grinder OR tea) »",
@@ -430,7 +439,7 @@
    "articles": 11,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « (indiegogo OR backerkit OR makuake) (kitchen OR coffee OR cooking) »",
@@ -439,7 +448,7 @@
    "articles": 0,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « crowdfunding (kitchen gadget OR coffee maker OR cookware) »",
@@ -448,7 +457,7 @@
    "articles": 0,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « (\"kitchen gadget\" OR \"kitchen tool\" OR \"countertop appliance\") launch »",
@@ -457,7 +466,7 @@
    "articles": 3,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « (\"coffee grinder\" OR \"espresso machine\" OR \"pour-over\") new brand launches »",
@@ -466,7 +475,7 @@
    "articles": 16,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « (cookware OR \"frying pan\" OR \"cast iron\") startup launches »",
@@ -475,7 +484,7 @@
    "articles": 0,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « (\"air fryer\" OR \"pizza oven\" OR \"ice cream maker\" OR blender) startup new »",
@@ -484,16 +493,16 @@
    "articles": 6,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « (\"food storage\" OR \"vacuum sealer\" OR fermentation) new product launch »",
    "url": "https://news.google.com/rss/search?q=%28%22food%20storage%22%20OR%20%22vacuum%20sealer%22%20OR%20fermentation%29%20new%20product%20launch%20when%3A14d&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "articles": 28,
+   "articles": 29,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (en) « (Ambiente OR \"Inspired Home Show\" OR \"HOST Milano\" OR IFA) kitchen new product »",
@@ -502,7 +511,7 @@
    "articles": 1,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (de) « (Kickstarter OR Startnext) (Küche OR Kaffee) »",
@@ -511,7 +520,7 @@
    "articles": 2,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (de) « (Küchengerät OR Kaffeemühle OR Küchen-Gadget) neu Startup »",
@@ -520,16 +529,16 @@
    "articles": 3,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (it) « (Kickstarter OR startup) (cucina OR caffè) nuovo prodotto »",
    "url": "https://news.google.com/rss/search?q=%28Kickstarter%20OR%20startup%29%20%28cucina%20OR%20caff%C3%A8%29%20nuovo%20prodotto%20when%3A14d&hl=it&gl=IT&ceid=IT:it",
    "ok": true,
-   "articles": 3,
+   "articles": 2,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (es) « (Kickstarter OR Verkami OR startup) (cocina OR café) nuevo producto »",
@@ -538,7 +547,7 @@
    "articles": 6,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
@@ -547,25 +556,25 @@
    "articles": 11,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
    "url": "https://news.google.com/rss/search?q=%28%E3%83%9E%E3%82%AF%E3%82%A2%E3%82%B1%20OR%20Makuake%20OR%20%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%95%E3%82%A1%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%29%20%28%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%20OR%20%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%20OR%20%E8%AA%BF%E7%90%86%29%20when%3A14d&hl=ja&gl=JP&ceid=JP:ja",
    "ok": true,
-   "articles": 17,
+   "articles": 24,
    "retenus": 1,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
    "url": "https://news.google.com/rss/search?q=%28%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%20OR%20%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%9F%E3%83%AB%29%20%E6%96%B0%E8%A3%BD%E5%93%81%20when%3A14d&hl=ja&gl=JP&ceid=JP:ja",
    "ok": true,
-   "articles": 24,
+   "articles": 23,
    "retenus": 1,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (ko) « (주방가전 OR 주방용품) 신제품 출시 »",
@@ -574,7 +583,7 @@
    "articles": 2,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (ko) « (와디즈 OR 펀딩) (주방 OR 커피) »",
@@ -583,16 +592,16 @@
    "articles": 1,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (zh-TW) « (嘖嘖 OR 募資) (廚房 OR 咖啡) »",
    "url": "https://news.google.com/rss/search?q=%28%E5%98%96%E5%98%96%20OR%20%E5%8B%9F%E8%B3%87%29%20%28%E5%BB%9A%E6%88%BF%20OR%20%E5%92%96%E5%95%A1%29%20when%3A14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
    "ok": true,
-   "articles": 5,
+   "articles": 4,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Google Actualités (fr) « (Ulule OR KissKissBankBank OR Kickstarter) (cuisine OR café OR ustensile) »",
@@ -601,7 +610,7 @@
    "articles": 4,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "PledgeBox : pages de projets lues",
@@ -609,7 +618,7 @@
    "articles": 0,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Ulule « cuisine »",
@@ -618,7 +627,7 @@
    "articles": 40,
    "retenus": 4,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Ulule « café »",
@@ -627,7 +636,7 @@
    "articles": 40,
    "retenus": 11,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Ulule « ustensile »",
@@ -636,7 +645,7 @@
    "articles": 40,
    "retenus": 4,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Ulule « kitchen »",
@@ -645,7 +654,7 @@
    "articles": 40,
    "retenus": 3,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Ulule « coffee »",
@@ -654,7 +663,7 @@
    "articles": 40,
    "retenus": 9,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Ulule « cucina »",
@@ -663,7 +672,7 @@
    "articles": 40,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Ulule « cocina »",
@@ -672,7 +681,7 @@
    "articles": 40,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Ulule « küche »",
@@ -681,7 +690,7 @@
    "articles": 18,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   },
   {
    "nom": "Traduction des descriptions (MyMemory)",
@@ -690,7 +699,7 @@
    "articles": 0,
    "retenus": 19,
    "echecs": 0,
-   "dernier_ok": "2026-12-01T18:51:20+00:00"
+   "dernier_ok": "2026-12-01T18:59:54+00:00"
   }
  ]
 }
