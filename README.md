@@ -13,12 +13,16 @@ Outil de veille gratuit qui repère les nouveaux produits de cuisine et de petit
    - **PledgeBox** (`radar/financement.py`) : environ 240 projets Kickstarter par jour (en cours, les plus soutenus, les plus financés, bientôt lancés), dont on ouvre seulement ceux qui parlent de cuisine ;
    - **Ulule** (API publique) : projets européens récents en cuisine et café.
 2. **Tri** : ne garde que les objets de cuisine ; écarte recettes, promotions, forums, listes, lieux (cafés, restaurants), couteaux de poche, aliments et boissons (liste `aliments` de `config/mots-cles.json`), levées de fonds d'entreprise, campagnes annulées ; lit les montants de financement écrits en japonais ou en coréen (« 1億900万円 », « 2억 원 ») ; retire les points d'intérêt d'une campagne en difficulté (moins de 25 % de l'objectif après 3 jours) ; signale les marques déjà installées en France (`config/marques-connues.txt`) et les produits déjà cités dans un rapport (`config/deja-vus.txt`).
-3. **Lecture de l'article d'origine** (`radar/enrichir.py`) : photo, description, prix, lien de campagne, site de la marque, mots « revendeurs » ou « livraison en Europe ».
+3. **Lecture de l'article d'origine** (`radar/enrichir.py`) : photo, description, prix, lien de campagne, site de la marque, mots « revendeurs » ou « livraison en Europe ». Les liens Google Actualités sont d'abord traduits en adresse réelle de l'article. Sur le site de la marque (si son robots.txt l'autorise) : e-mail public, page contact, page revendeurs, Instagram, LinkedIn.
 4. **Regroupement** : un même produit vu dans plusieurs articles ou campagnes devient une seule fiche.
 5. **Note « potentiel agent »** (`radar/potentiel.py`) sur 100, en 5 sous-notes sur 20 : taille de la marque, absence en France, potentiel en boutique (prix 30 à 400 €), intérêt du public (montants collectés, presse), prête à démarcher (site, contact, revendeurs, campagne réussie).
 6. **Suivi dans le temps** : chaque jour, nombre de sources et montant collecté ; une fiche passe « en hausse » si elle gagne des sources ou 20 % de collecte en une semaine.
-7. **Alertes** (`outils/alertes.py`) : un produit qui atteint 60/100 crée une « issue » GitHub, envoyée sur ton téléphone par l'application GitHub. Une source en panne 3 fois de suite crée aussi une alerte.
+7. **Alertes** (`outils/alertes.py`) : un produit qui atteint 60/100 crée une « issue » GitHub, envoyée sur ton téléphone par l'application GitHub. Une source en panne 3 fois de suite crée aussi une alerte, de même qu'une collecte qui échoue (l'alerte se ferme seule à la collecte réussie suivante). Si deux collectes se chevauchent, la seconde est refaite sur la dernière version au lieu d'être perdue.
 8. **Résumé de la semaine** (`docs/data/semaine.md`) : lu chaque lundi par le rapport IA, qui vérifie la présence en France, la taille, le contact et le prix, puis renvoie ses vérifications dans `docs/data/verifications.json`.
+
+## Garde-fou des réglages du lundi
+
+Le rapport du lundi peut ajouter au plus 5 réglages, sans rien supprimer ni modifier. `outils/verifier_reglages.py` le contrôle : sources existantes inchangées (y compris « actif » et « filtre »), nouvelles sources qui répondent, et aucun bon produit (40/100 ou plus) caché par un ajout. Ce contrôle tourne aussi sur GitHub à chaque enregistrement du rapport (`garde-fou.yml`) : en cas de problème, les fichiers fautifs reviennent à leur version précédente et une alerte arrive sur le téléphone. Tes propres modifications et les pull requests ne sont pas contrôlées.
 
 ## Le tableau de bord
 
