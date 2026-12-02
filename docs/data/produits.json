@@ -1,5 +1,122 @@
 [
  {
+  "id": "71f66c8c7d03",
+  "titre": "忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは",
+  "resume": "ハリオのワンカップコーヒーメーカー170mlは、粉とお湯を入れて3分待つだけで手軽に本格的なコーヒーを楽しめる耐熱ガラス製の器具であり、価格は1400円。",
+  "lien": "https://www.lifehacker.jp/article/2612-amazon-sale-26-hario-coffee-wbz/",
+  "liens": [
+   "https://lifehacker.jp/article/2612-amazon-sale-26-hario-coffee-wbz"
+  ],
+  "image": "https://media.loom-app.com/loom/2026/01/29/17834c28-a4a1-4a5a-a202-2da1c16eabea/original.png?w=1200",
+  "source": "Lifehacker Japan",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-02T03:00:00+00:00",
+  "vu_le": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [
+   "400円",
+   "1,400円",
+   "1,200 円",
+   "500円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 28,
+  "score": 28,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Lifehacker Japan",
+    "editeur": "",
+    "titre": "忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは",
+    "lien": "https://www.lifehacker.jp/article/2612-amazon-sale-26-hario-coffee-wbz/",
+    "date": "2026-12-02T03:00:00+00:00"
+   }
+  ],
+  "cle": [
+   "00",
+   "0円",
+   "14",
+   "40",
+   "、美",
+   "。こ",
+   "「1",
+   "」に",
+   "いた",
+   "いコ",
+   "い朝",
+   "うま",
+   "この",
+   "しい",
+   "た。",
+   "てい",
+   "では",
+   "に出",
+   "の「",
+   "のカ",
+   "は諦",
+   "まで",
+   "めて",
+   "カッ",
+   "コー",
+   "ップ",
+   "ヒー",
+   "プ」",
+   "ーは",
+   "ーヒ",
+   "会う",
+   "円の",
+   "出会",
+   "味し",
+   "忙し",
+   "朝、",
+   "美味",
+   "諦め"
+  ],
+  "nom_produit": "忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは",
+  "enrichi": "2026-12-02",
+  "lecture_v": 3,
+  "description": "ハリオのワンカップコーヒーメーカー170mlは、粉とお湯を入れて3分待つだけで手軽に本格的なコーヒーを楽しめる耐熱ガラス製の器具であり、価格は1400円。",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 32,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 6,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 7 € : hors de la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 7,
+  "description_fr": {
+   "texte": "Lors des matinées chargées, j'avais renoncé à boire un bon café.",
+   "empreinte": "67116ca8c4",
+   "traduit": true,
+   "langue": "ja"
+  }
+ },
+ {
   "id": "1a025f1e6891",
   "titre": "How a Japanese Grill Puts Out Coals Without Moving Them",
   "resume": "How a Japanese Grill Puts Out Coals Without Moving Them The last skewer comes off, someone starts collecting plates, and the fire hasn’t gotten the memo. That’s the awkward part of cooking over charcoal. Dinner...",
@@ -13,7 +130,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T22:30:20+00:00",
   "vu_le": "2026-12-02T02:35:16+00:00",
-  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1590,7 +1707,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1716,7 +1833,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1831,7 +1948,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1940,7 +2057,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2440,7 +2557,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T13:30:00+00:00",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -3995,7 +4112,7 @@
   "editeur": "",
   "date_publication": "2026-11-30T11:07:25+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
   "categories": [
    "Café et thé",
    "Ustensiles"
@@ -4558,7 +4675,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -4843,7 +4960,7 @@
   "editeur": "Home-Barista.com",
   "date_publication": "2026-11-19T08:00:00+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T06:24:57+00:00",
   "categories": [
    "Boissons",
    "Café et thé"

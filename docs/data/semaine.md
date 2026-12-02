@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 02/12/2026)
 
-31 nouveautés repérées en 7 jours, dont 30 candidates (hors marques connues et produits déjà cités).
+32 nouveautés repérées en 7 jours, dont 31 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -160,7 +160,13 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 3,300 円 (environ 19 €)
    - Description (traduite automatiquement) : Avis sur la « tasse théière et cafetière » de Hario.
    - Extrait d'origine : 仕事中に1杯だけおいしいコーヒーを飲みたい方必見！ハリオの「ティー&コーヒーメーカーマグ」をレビュー。茶こし付きでドリッパー不要、保温・保冷効果やセラミック加工の飲み口、片づけやすい工夫まで、毎日愛用する筆者が使い勝手を詳しく紹介します
-30. **The REN Matcha Maker Swaps Wrist Flicks for a Brass Knob** [29ca40eeb649] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+30. **忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは** [71f66c8c7d03] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.lifehacker.jp/article/2612-amazon-sale-26-hario-coffee-wbz/
+   - Produit / marque devinés : 忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは /  
+   - Prix repérés : 400円, 1,400円, 1,200 円, 500円 (environ 7 €)
+   - Description (traduite automatiquement) : Lors des matinées chargées, j'avais renoncé à boire un bon café.
+   - Extrait d'origine : ハリオのワンカップコーヒーメーカー170mlは、粉とお湯を入れて3分待つだけで手軽に本格的なコーヒーを楽しめる耐熱ガラス製の器具であり、価格は1400円。
+31. **The REN Matcha Maker Swaps Wrist Flicks for a Brass Knob** [29ca40eeb649] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.yankodesign.com/2026/11/30/the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob/?utm_source=rss&utm_medium=rss&utm_campaign=the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob
    - Prix repérés : $20,000, $325, $649 (environ 595 €)
    - Description (traduite automatiquement) : Le préparateur de matcha REN à commande manuelle de Weber Workshops simplifie la tâche de votre main.
