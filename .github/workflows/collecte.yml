@@ -21,9 +21,13 @@ concurrency:
 jobs:
   collecte:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
+      # « ref: main » : une collecte qui a attendu son tour repart de la toute dernière base,
+      # pas de celle du moment où elle a été demandée (sinon conflit et collecte perdue)
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -33,18 +37,41 @@ jobs:
           DIAGNOSTIC: ${{ github.event.inputs.diagnostic }}
           ALERTES: ${{ runner.temp }}/alertes.json
       - name: Enregistrer la base
+        env:
+          DIAGNOSTIC: ${{ github.event.inputs.diagnostic }}
+          ALERTES: ${{ runner.temp }}/alertes.json
         run: |
           git config user.name "radar-cuisine"
           git config user.email "radar-cuisine@users.noreply.github.com"
-          git add docs/data config/taux-de-change.json
-          if git diff --cached --quiet; then
-            echo "Rien de nouveau."
-          else
-            git commit -m "Collecte du $(date -u +%Y-%m-%d)"
-            git pull --rebase -q origin main
-            git push
-          fi
+          # Si quelqu'un a enregistré entre-temps et que les deux versions se contredisent, on ne jette rien :
+          # on reprend la dernière version et on refait la collecte dessus (3 essais au plus).
+          for essai in 1 2 3; do
+            git add docs/data config/taux-de-change.json
+            if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+            git commit -q -m "Collecte du $(date -u +%Y-%m-%d)"
+            if git pull --rebase -q origin main && git push -q origin HEAD:main; then echo "Base enregistrée (essai $essai)."; exit 0; fi
+            echo "::warning::Conflit avec un autre enregistrement (essai $essai) : collecte refaite sur la dernière version."
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            python radar/collecte.py
+          done
+          exit 1
       - name: Envoyer les alertes
-        run: python outils/alertes.py "${{ runner.temp }}/alertes.json"
+        run: |
+          python outils/alertes.py "${{ runner.temp }}/alertes.json"
+          for n in $(gh issue list --label echec --state open --json number -q '.[].number'); do
+            gh issue close "$n" -c "La collecte fonctionne de nouveau ($(date -u +%Y-%m-%d\ %H:%M) UTC)."
+          done
         env:
           GH_TOKEN: ${{ github.token }}
+      - name: Prévenir si la collecte a échoué
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(gh issue list --label echec --state open --json number -q '.[].number')" ]; then
+            gh label create echec --force --color b91c1c
+            gh issue create --label echec --title "❌ La collecte automatique a échoué" --body "La collecte du $(date -u +%Y-%m-%d) à $(date -u +%H:%M) UTC n'a pas pu se terminer. Détail : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+          Si elle échoue encore aux prochaines collectes (toutes les 4 heures), demande à Claude de regarder ce lien. Cette alerte se fermera seule dès qu'une collecte réussira."
+          fi

@@ -25,6 +25,7 @@
 <div class="barre">
  <a class="btn" href="./">← Tableau de bord</a>
  <button class="btn acc" onclick="print()">Imprimer ou enregistrer en PDF</button>
+ <button class="btn" id="ecrire">✉ Écrire à la marque</button>
  <button class="btn" id="copier">Copier le texte (e-mail)</button>
 </div>
 <main class="fiche" id="fiche"><p class="empty">Chargement…</p></main>
@@ -42,17 +43,27 @@ const NV = `<span class="nv">non vérifié</span>`;
   const prix = v.prix_eur ? euros(v.prix_eur) : p.prix_eur ? `≈ ${euros(p.prix_eur)} (repéré dans un article)` : NV;
   const campagne = f.collecte ? `${euros(serieCollecte(p).at(-1) ?? null) || (f.collecte + " " + (f.devise || ""))} collectés, ${f.pourcentage ?? "?"} % de l'objectif, ${f.contributeurs ?? "?"} contributeurs` : (p.financement?.length ? "campagne en ligne (montant non lu)" : "");
   const serie = serieCollecte(p);
-  const sources = p.mentions.map(m => `<li><a href="${esc(m.lien)}">${esc(m.editeur || m.source)}</a> : ${esc(m.titre)}${m.date ? " (" + fmtDate(m.date) + ")" : ""}</li>`).join("");
+  const sources = p.mentions.map(m => `<li><a href="${escLien(m.lien)}">${esc(m.editeur || m.source)}</a> : ${esc(m.titre)}${m.date ? " (" + fmtDate(m.date) + ")" : ""}</li>`).join("");
   const s = suivi[p.id] || {};
+  // contact : celui vérifié par le rapport du lundi d'abord, puis ce que le radar a trouvé sur le site de la marque
+  const c = p.contacts || {};
+  const emailVerifie = (v.contact || "").match(/[\w.+-]+@[\w.-]+\.\w{2,}/)?.[0];
+  const email = emailVerifie || c.email?.[0] || "";
+  const contactHtml = [v.contact ? esc(v.contact) : "",
+    !emailVerifie && c.email?.length ? c.email.map(e => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join(", ") + ` <span class="aide">(trouvé automatiquement)</span>` : "",
+    c.page_contact ? `<a href="${escLien(c.page_contact)}">page contact</a>` : "",
+    c.page_revendeurs ? `<a href="${escLien(c.page_revendeurs)}">page revendeurs</a>` : "",
+    c.instagram ? `<a href="${escLien(c.instagram)}">Instagram</a>` : "",
+    c.linkedin ? `<a href="${escLien(c.linkedin)}">LinkedIn</a>` : ""].filter(Boolean).join(" · ");
   $("#fiche").innerHTML = `
   <div class="entete">
-   ${p.image ? `<img src="${esc(p.image)}" alt="" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">` : `<div class="ph" style="width:100%;aspect-ratio:1;border-radius:10px"></div>`}
+   ${p.image ? `<img src="${escLien(p.image)}" alt="" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">` : `<div class="ph" style="width:100%;aspect-ratio:1;border-radius:10px"></div>`}
    <div>
     <div class="aide">Fiche produit · ${new Date().toLocaleDateString("fr-FR", {day: "numeric", month: "long", year: "numeric"})}</div>
     <h1>${esc(nom)}</h1>
     ${titreFr ? `<p class="trad">« ${esc(titreFr)} »</p>` : ""}
     ${descriptionFr(p) ? `<p><b>${esc(descriptionFr(p))}</b>${!p.verif?.description_fr && p.description_fr?.traduit ? ` <span class="aide">(traduit automatiquement)</span>` : ""}</p>` : ""}
-    ${infosSortie(p) ? `<p>📅 <b>${esc(sortieTexte(p))}</b> <span class="aide">(<a href="${esc(infosSortie(p).source)}">source</a>)</span></p>` : ""}
+    ${infosSortie(p) ? `<p>📅 <b>${esc(sortieTexte(p))}</b> <span class="aide">(<a href="${escLien(infosSortie(p).source)}">source</a>)</span></p>` : ""}
     <p>${esc(v.argumentaire || (descriptionFr(p) ? "" : p.description || p.resume) || "")}</p>
     <div class="tags">${p.categories.map(c => `<span class="tag">${esc(c)}</span>`).join("")}${p.tendance === "hausse" ? `<span class="tag up">↑ en hausse</span>` : ""}</div>
    </div>
@@ -68,17 +79,17 @@ const NV = `<span class="nv">non vérifié</span>`;
    <tr><th>Marque</th><td>${esc(v.marque || p.marque || "") || NV}</td></tr>
    <tr><th>Pays</th><td>${esc(v.pays || p.pays || "") || NV}</td></tr>
    <tr><th>Taille</th><td>${v.salaries ? "environ " + esc(v.salaries) + " salariés" : esc(p.raisons?.taille || "") + (v.salaries ? "" : " (" + NV + ")")}</td></tr>
-   <tr><th>Site</th><td>${v.site || p.site_marque ? `<a href="${esc(v.site || p.site_marque)}">${esc(v.site || p.site_marque)}</a>` : NV}</td></tr>
-   <tr><th>Contact</th><td>${esc(v.contact || "") || NV}</td></tr>
+   <tr><th>Site</th><td>${v.site || p.site_marque ? `<a href="${escLien(v.site || p.site_marque)}">${esc(v.site || p.site_marque)}</a>` : NV}</td></tr>
+   <tr><th>Contact</th><td>${contactHtml || NV}</td></tr>
   </table>
   <h2>Le produit et le marché français</h2>
   <table>
    <tr><th>Prix public</th><td>${prix}</td></tr>
-   ${infosSortie(p) ? `<tr><th>Date de sortie</th><td>${esc(sortieTexte(p))}${PRECISIONS[infosSortie(p).precision] ? ` (précision : ${PRECISIONS[infosSortie(p).precision]})` : ""} · <a href="${esc(infosSortie(p).source)}">source</a><br><span class="aide">« ${esc(infosSortie(p).extrait)} »</span></td></tr>` : ""}
-   <tr><th>Présence en France</th><td>${v.france ? esc(v.france) + (v.preuve_france ? ` (<a href="${esc(v.preuve_france)}">preuve</a>)` : "") : NV}</td></tr>
+   ${infosSortie(p) ? `<tr><th>Date de sortie</th><td>${esc(sortieTexte(p))}${PRECISIONS[infosSortie(p).precision] ? ` (précision : ${PRECISIONS[infosSortie(p).precision]})` : ""} · <a href="${escLien(infosSortie(p).source)}">source</a><br><span class="aide">« ${esc(infosSortie(p).extrait)} »</span></td></tr>` : ""}
+   <tr><th>Présence en France</th><td>${v.france ? esc(v.france) + (v.preuve_france ? ` (<a href="${escLien(v.preuve_france)}">preuve</a>)` : "") : NV}</td></tr>
    <tr><th>Contraintes pour la France</th><td>${esc(v.contraintes || "") || NV + " : marquage CE, contact alimentaire, prise électrique, éco-contribution à vérifier"}</td></tr>
-   <tr><th>Campagne</th><td>${campagne ? esc(campagne) + (p.financement?.[0] ? ` · <a href="${esc(p.financement[0])}">voir la campagne</a>` : "") : "–"}${serie.length > 1 ? sparkline(serie, 220, 40) : ""}</td></tr>
-   <tr><th>Article d'origine</th><td><a href="${esc(p.lien)}">${esc(p.editeur || p.source)}</a>, repéré le ${fmtDate(p.vu_le)}</td></tr>
+   <tr><th>Campagne</th><td>${campagne ? esc(campagne) + (p.financement?.[0] ? ` · <a href="${escLien(p.financement[0])}">voir la campagne</a>` : "") : "–"}${serie.length > 1 ? sparkline(serie, 220, 40) : ""}</td></tr>
+   <tr><th>Article d'origine</th><td><a href="${escLien(p.lien_reel || p.lien)}">${esc(p.editeur || p.source)}</a>, repéré le ${fmtDate(p.vu_le)}</td></tr>
   </table>
   <h2>Pourquoi ce produit</h2>
   <div class="raisons">${SOUS_NOTES.map(([k, l]) => `<span class="lib">${l}</span><span>${esc(p.raisons?.[k] || "")}</span><span class="v">${sn[k] ?? "–"}/20</span>`).join("")}</div>
@@ -86,6 +97,26 @@ const NV = `<span class="nv">non vérifié</span>`;
   <h2>Sources</h2><ul>${sources}</ul>
   <div class="pied">${esc(reglages.signature || "")}${reglages.signature ? "<br>" : ""}Informations publiques rassemblées automatiquement ; les mentions « non vérifié » restent à confirmer auprès de la marque.</div>`;
   document.title = nom + " · fiche produit";
+  // e-mail prêt à envoyer (en anglais, compris par la plupart des marques étrangères), avec ta signature
+  const produit = v.nom || (nonLatin(p.titre) ? titreFr : p.nom_produit) || p.titre;
+  const marque = v.marque || p.marque || "your brand";
+  const message = `Hello ${marque} team,
+
+I discovered ${produit} and I think it would do very well in French kitchen and design shops.
+
+I am an independent sales agent in France: I introduce new products from small international brands to French retailers, paid on commission only, with no upfront cost for you.
+
+Would you be open to a short call about distribution in France? Could you also share your wholesale price list and whether the product is CE-marked?
+
+Best regards,
+${reglages.signature || ""}`;
+  $("#ecrire").onclick = async () => {
+    try { await navigator.clipboard.writeText(message) } catch {}
+    if (email) location.href = `mailto:${email}?subject=${encodeURIComponent(`Distribution of ${produit} in France`)}&body=${encodeURIComponent(message)}`;
+    else { const page = c.page_contact || c.instagram || c.linkedin || v.site || p.site_marque; if (page) open(page, "_blank", "noopener"); }
+    $("#ecrire").textContent = email ? "✉ E-mail ouvert · statut « Marque contactée »" : "Message copié : colle-le sur leur page contact";
+    if (s.statut !== "Marque contactée") await majSuivi(p, {statut: "Marque contactée", note: [s.note, `Contactée le ${new Date().toLocaleDateString("fr-FR")}`].filter(Boolean).join("\n")});
+  };
   $("#copier").onclick = async () => {
     const texte = $("#fiche").innerText;
     try { await navigator.clipboard.writeText(texte); $("#copier").textContent = "Texte copié ✓" } catch { $("#copier").textContent = "Copie impossible" }

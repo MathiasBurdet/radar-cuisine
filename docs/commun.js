@@ -7,6 +7,8 @@ const SOUS_NOTES = [["taille", "Taille de la marque"], ["france", "Absente de Fr
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+// lien sûr : seulement http(s) ou mailto (un flux piégé ne peut pas glisser un lien « javascript: »)
+const escLien = u => esc(/^(https?:\/\/|mailto:)/i.test(String(u ?? "").trim()) ? u : "#");
 const fmtDate = s => s ? new Date(s).toLocaleDateString("fr-FR", {day: "numeric", month: "short"}) : "";
 const euros = n => n == null ? "" : Math.round(n).toLocaleString("fr-FR") + " €";
 const lireJSON = (cle, defaut) => { try { return JSON.parse(localStorage.getItem(cle)) ?? defaut } catch { return defaut } };
@@ -36,31 +38,52 @@ async function traduire(texte) {
 // ---- suivi de prospection (dans le navigateur, et dans Google Sheets si l'adresse est réglée)
 function sauverSuivi() { localStorage.setItem(CLE_SUIVI, JSON.stringify(suivi)) }
 
+// Chaque changement est marqué « en attente » jusqu'à ce qu'on le RELISE dans la feuille : le navigateur ne peut pas voir
+// la réponse de Google à un envoi, donc on ne dit « Synchronisé » qu'après vérification. Ce qui n'est pas parti
+// (pas de réseau, feuille injoignable) est renvoyé automatiquement à la prochaine ouverture du tableau de bord.
+const adresseSync = () => reglages.sync + (reglages.cle ? "?cle=" + encodeURIComponent(reglages.cle) : "");
+async function lireFeuille() {
+  const d = await (await fetch(adresseSync())).json();
+  if (!Array.isArray(d)) throw new Error(d?.erreur || "réponse inattendue");
+  return d;
+}
+
 async function majSuivi(p, champs) {
   const s = suivi[p.id] ||= {};
-  Object.assign(s, champs, {maj: new Date().toISOString(), titre: p.titre, lien: p.lien});
+  Object.assign(s, champs, {maj: new Date().toISOString(), titre: p.titre, lien: p.lien, attente: true});
   sauverSuivi();
-  if (reglages.sync) {
-    try {
-      await fetch(reglages.sync, {method: "POST", mode: "no-cors", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({id: p.id, ...s})});
-      etatSync("Synchronisé");
-    } catch { etatSync("Synchronisation impossible : modifications gardées sur cet appareil") }
+  await envoyerAttente();
+}
+
+async function envoyerAttente() {
+  const enAttente = Object.entries(suivi).filter(([, s]) => s.attente);
+  if (!reglages.sync || !enAttente.length) return;
+  for (const [id, s] of enAttente) {
+    const {attente, ...ligne} = s;
+    await fetch(reglages.sync, {method: "POST", mode: "no-cors", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({id, ...ligne, cle: reglages.cle || ""})}).catch(() => {});
   }
+  try {
+    const feuille = Object.fromEntries((await lireFeuille()).map(l => [l.id, l]));
+    for (const [id, s] of enAttente) if (feuille[id] && feuille[id].maj === s.maj) delete suivi[id].attente;
+    sauverSuivi();
+  } catch {}
+  const reste = Object.values(suivi).filter(s => s.attente).length;
+  etatSync(reste ? `⚠ ${reste} modification${reste > 1 ? "s" : ""} pas encore enregistrée${reste > 1 ? "s" : ""} dans Google Sheets (gardée${reste > 1 ? "s" : ""} ici, nouvel essai à la prochaine ouverture).` : "✓ Synchronisé avec Google Sheets (vérifié).");
 }
 
 async function recupererSuivi() {
   if (!reglages.sync) return;
   try {
-    const r = await fetch(reglages.sync);
-    const lignes = await r.json();
-    for (const l of lignes) {
+    for (const l of await lireFeuille()) {
       if (!l.id) continue;
       const local = suivi[l.id];
+      if (local?.attente) continue;  // une modification pas encore envoyée passe avant la feuille
       if (!local || (l.maj || "") > (local.maj || "")) suivi[l.id] = {statut: l.statut, note: l.note, maj: l.maj, titre: l.titre, lien: l.lien};
     }
     sauverSuivi();
-    etatSync("Synchronisé avec Google Sheets");
-  } catch { etatSync("Google Sheets injoignable : suivi de cet appareil affiché") }
+    etatSync("✓ Synchronisé avec Google Sheets");
+  } catch (e) { etatSync(/secret/i.test(e.message) ? "✕ Code secret refusé par ta feuille Google : vérifie-le dans ⚙︎." : "Google Sheets injoignable : suivi de cet appareil affiché") }
+  await envoyerAttente();
 }
 // Teste l'adresse Google Sheets et renvoie un message clair (affiché dans ⚙︎ après « Enregistrer »)
 async function testerSync(url) {
@@ -68,9 +91,9 @@ async function testerSync(url) {
   if (!/^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec$/.test(url))
     return "✕ Adresse incorrecte : elle doit commencer par https://script.google.com/macros/s/ et finir par /exec (copie l'« URL de l'application Web », pas l'ID de déploiement ni l'adresse de l'éditeur).";
   try {
-    const r = await fetch(url);
+    const r = await fetch(adresseSync());
     const t = await r.text();
-    try { const l = JSON.parse(t); if (Array.isArray(l)) return `✓ Connexion à Google Sheets réussie (${l.length} produit${l.length > 1 ? "s" : ""} dans ta feuille).`; } catch {}
+    try { const l = JSON.parse(t); if (l?.erreur) return "✕ Ta feuille refuse le code secret : mets dans ⚙︎ exactement le même code que dans le script (ligne CLE)."; if (Array.isArray(l)) return `✓ Connexion à Google Sheets réussie (${l.length} produit${l.length > 1 ? "s" : ""} dans ta feuille).`; } catch {}
     return "✕ Google répond, mais pas avec ton suivi. Vérifie que tu as collé tout le programme puis refait « Déployer > Nouveau déploiement ».";
   } catch {
     return "✕ Google Sheets refuse la connexion. Le plus souvent : « Qui peut accéder » n'est pas réglé sur « Tout le monde » (pas « Tout utilisateur disposant d'un compte Google »). Refais « Déployer > Nouveau déploiement » avec ce réglage et colle la nouvelle adresse.";
@@ -102,6 +125,6 @@ function infosSortie(p) {
 function sortieTexte(p) { const s = infosSortie(p); return !s ? "" : s.precision === "disponible" ? "Déjà disponible" : "Sortie : " + s.texte }
 function sortieTag(p) {
   const s = infosSortie(p); if (!s) return "";
-  return `<a class="tag sortie" href="${esc(s.source)}" target="_blank" rel="noopener" title="Précision : ${PRECISIONS[s.precision] || s.precision}. Phrase trouvée : « ${esc(s.extrait)} »">📅 ${esc(sortieTexte(p))}</a>`;
+  return `<a class="tag sortie" href="${escLien(s.source)}" target="_blank" rel="noopener" title="Précision : ${PRECISIONS[s.precision] || s.precision}. Phrase trouvée : « ${esc(s.extrait)} »">📅 ${esc(sortieTexte(p))}</a>`;
 }
 function descriptionFr(p) { return p.verif?.description_fr || p.description_fr?.texte || "" }
