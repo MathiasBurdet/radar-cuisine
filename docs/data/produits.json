@@ -1,5 +1,88 @@
 [
  {
+  "id": "656ef3a5054e",
+  "titre": "Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation",
+  "resume": "Different people will have different takes on this set of five tables. At first glance, the organic, extending shapes remind us of an amoeba, as if the pieces are reaching out to connect with pseudopodia-like forms. Others might see weathered sea stones, uncut gemstones, or even LEGO pieces. That is the beauty of perspective. However, [...] This article, Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation , originally appeared on Homecrux and is syndicated here with full permission.",
+  "lien": "https://www.homecrux.com/pietra-nesting-coffee-tables-by-studio-terrarasa/438024/",
+  "liens": [
+   "https://homecrux.com/pietra-nesting-coffee-tables-by-studio-terrarasa/438024"
+  ],
+  "image": "https://cdn.homecrux.com/wp-content/uploads/2026/12/Pietra-Tables-by-Studio-Terrarasa-6-1200x675.jpg",
+  "source": "HomeCrux",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-02T10:20:33+00:00",
+  "vu_le": "2026-12-02T10:48:11+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 30,
+  "score": 30,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "HomeCrux",
+    "editeur": "",
+    "titre": "Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation",
+    "lien": "https://www.homecrux.com/pietra-nesting-coffee-tables-by-studio-terrarasa/438024/",
+    "date": "2026-12-02T10:20:33+00:00"
+   }
+  ],
+  "cle": [
+   "coffee",
+   "cue",
+   "excavation",
+   "formations",
+   "geological",
+   "nesting",
+   "pietra",
+   "tables",
+   "take"
+  ],
+  "nom_produit": "Pietra Nesting Coffee",
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
+  "description": "Handcrafted ceramic Pietra nesting coffee tables by Studio Terrarasa, debuting with Todd Merrill Studio at Design Miami.",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 36,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Tables basses gigognes Pietra en céramique artisanale par Studio Terrarasa, présentées pour la première fois avec Todd Merrill Studio à Design Miami.",
+   "empreinte": "fd967330a4",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "71f66c8c7d03",
   "titre": "忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは",
   "resume": "ハリオのワンカップコーヒーメーカー170mlは、粉とお湯を入れて3分待つだけで手軽に本格的なコーヒーを楽しめる耐熱ガラス製の器具であり、価格は1400円。",
@@ -13,7 +96,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T03:00:00+00:00",
   "vu_le": "2026-12-02T06:24:57+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -82,7 +165,7 @@
   ],
   "nom_produit": "忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは",
   "enrichi": "2026-12-02",
-  "lecture_v": 3,
+  "lecture_v": 4,
   "description": "ハリオのワンカップコーヒーメーカー170mlは、粉とお湯を入れて3分待つだけで手軽に本格的なコーヒーを楽しめる耐熱ガラス製の器具であり、価格は1400円。",
   "sortie_page": null,
   "historique": {
@@ -130,7 +213,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T22:30:20+00:00",
   "vu_le": "2026-12-02T02:35:16+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -140,7 +223,8 @@
    "$100",
    "$20,000",
    "¥21,890",
-   "$649"
+   "$649",
+   "$75"
   ],
   "grand_groupe": "",
   "exclu": false,
@@ -170,7 +254,7 @@
   ],
   "nom_produit": "How",
   "enrichi": "2026-12-02",
-  "lecture_v": 3,
+  "lecture_v": 4,
   "description": "The last skewer comes off, someone starts collecting plates, and the fire hasn’t gotten the memo. That’s the awkward part of cooking over charcoal. Dinner can be over well before the coals are, and saving what’s left for another meal takes a little forethought. I’m all for taking my time over a fire when there’s",
   "signaux_prets": [
    "revendeurs"
@@ -195,11 +279,11 @@
   "raisons": {
    "taille": "taille inconnue",
    "france": "non vérifié",
-   "boutique": "prix d'environ 126 € : dans la cible 30 à 400 €",
+   "boutique": "prix d'environ 92 € : dans la cible 30 à 400 €",
    "interet": "pas encore de signal mesuré",
    "pret": "cherche des revendeurs"
   },
-  "prix_eur": 126,
+  "prix_eur": 92,
   "description_fr": {
    "texte": "Comment un grill japonais éteint les braises sans les déplacer La dernière brochette est retirée, quelqu'un commence à ramasser les assiettes, et le feu n'a pas été informé.",
    "empreinte": "fee0a78528",
@@ -285,8 +369,8 @@
    "驚く"
   ],
   "nom_produit": "洗い物は最小限。「茶こし付きマグカップ」で、コーヒー1杯が驚くほど手軽になる",
-  "enrichi": "2026-12-01",
-  "lecture_v": 3,
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
   "description": "仕事中に1杯だけおいしいコーヒーを飲みたい方必見！ハリオの「ティー&コーヒーメーカーマグ」をレビュー。茶こし付きでドリッパー不要、保温・保冷効果やセラミック加工の飲み口、片づけやすい工夫まで、毎日愛用する筆者が使い勝手を詳しく紹介します",
   "sortie_page": null,
   "historique": {
@@ -406,7 +490,9 @@
    "empreinte": "d700dd9a1a",
    "traduit": true,
    "langue": "en"
-  }
+  },
+  "enrichi": "2026-12-02",
+  "lecture_v": 4
  },
  {
   "id": "51a95a7a26b4",
@@ -429,11 +515,14 @@
   "financement": [],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "exclu": true,
+  "raisons_exclusion": [
+   "aucune annonce de produit (article de recherche Google)",
+   "note trop basse (0 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 24,
-  "score": 24,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -495,7 +584,7 @@
   "liens": [
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSlFaNHRFVFdfQTBnWUhfWllMSmxzdGs0QU9FcEtUU3B0NG1aS1dLVGxGcUI5X0V4NVlwYVlQWllDc3FVOWtLQktMcXhrSy1RaV9pUHFQM21ZQXhjLTRuYWdLSWEyOXUxS0tUWDgxOGhIVC0yMHc?oc=5"
   ],
-  "image": "",
+  "image": "https://www.visto.tv/wp-content/uploads/2026/11/pillole-di-gusto-visto-rubrica-food.webp",
   "source": "Google Actualités (it) « (\"macchina caffè\" OR macinacaffè OR moka OR padella OR coltello) novità lancio »",
   "type_source": "recherche locale",
   "editeur": "VISTO TV",
@@ -506,7 +595,9 @@
    "Cuisson"
   ],
   "financement": [],
-  "prix": [],
+  "prix": [
+   "€ 100.000,00"
+  ],
   "grand_groupe": "",
   "exclu": false,
   "raisons_exclusion": [],
@@ -564,10 +655,16 @@
   },
   "prix_eur": null,
   "description_fr": {
-   "texte": "Céréal, 4 Salti in Padella e Bauer: tre novità per la tavola.",
-   "empreinte": "07bfeed3a0",
-   "traduit": false
-  }
+   "texte": "Trois nouveautés pour la table : les Mini Cakes sans sucre de Céréal, les nouvelles recettes de 4 Salti in Padella pour ses 30 ans et le bouillon cube…",
+   "empreinte": "0aea7a2b4d",
+   "traduit": true,
+   "langue": "it"
+  },
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
+  "description": "Tre novità per la tavola: le Mini Cake senza zuccheri di Céréal, le nuove ricette di 4 Salti in Padella per i suoi 30 anni e il Dado Vegetale Bio Bauer. Dalla colazione ai piatti delle Feste, tre proposte pensate per accompagnare momenti diversi della cucina quotidiana.",
+  "lien_reel": "https://www.visto.tv/cucina/cereal-4-salti-in-padella-bauer-novita/",
+  "sortie_page": null
  },
  {
   "id": "ab7196de211b",
@@ -591,11 +688,14 @@
   "financement": [],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "exclu": true,
+  "raisons_exclusion": [
+   "aucune annonce de produit (article de recherche Google)",
+   "note trop basse (0 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 32,
-  "score": 32,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -661,7 +761,7 @@
   "liens": [
    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzRwU28xWEUzbHVUYVRyRC1LUFFDV3hzNnNjWXNNbWRrdk1GbWJBZGFWODdRY1dtLUpXY2pHaHA5ajhxZkYxbHNtTFpSanRZaDNvdlFkQ2lNeTFIX3h3NHBwdXBoR2docllmOUlEMV9hdlEzT3J6WWZ1aGt2Tjg2cHFRdDZPZE45czRxOVJvNTQyLTZ1SVZtbnV5ZnpZb05rV0hxM3l3elF5ZW9VNlR3ampsTDRhYnF0UmZSeWxNR2VKWXRlNlBzT3JmcHBwQmNqTERqQ01GYVBrV0kzTTBWMFljMVNhZ0lKTV9FMUpkSmNWYVFu0gGIAkFVX3lxTFB1U0g4YjhIMVk5eWZOdmNuYXA5UTR1QTFYQmhvSVZrc3lJR2hCc3JLU2Z6NnUxcVJyaWoyQk43U3d4VXhkMEVtM29HcmZqaF92bXRlalo5Zno5YWpObFdOQ29ES0J1b0M3MjhkNnZFZ3NhUEtYSGtHdTV2NS0xZDh0b3FtZjdidDMxRXQ0WG94UklqYmM5YW5OR2V1RFNfRDlYb1pfVkUzajhUMTExUF81ZVdyd1JGdGlQMnpFdWxXYXhvM21kY1Q3LVRqRUV6QTFwX2hFVHBrb1FNdmZPd2pfaWJXaHdyOHA3azhwYVFWYnhzc0UyOFZELUJuWnFHUnBaUU1RR2pvWg?oc=5"
   ],
-  "image": "",
+  "image": "https://tn.com.ar/resizer/v2/poka-snack-es-un-utensilio-reutilizable-disenado-para-facilitar-la-preparacion-y-manipulacion-de-bananas-y-otras-frutas-congeladas-foto-pokasnack-editada-con-ia-ZXWYVF4DFZAKVMCYGRVPKQH4SE.png?auth=40364a4530f2a8919ec718f602a34bf0adcb1c3cb265447d51b12ad33c38bf3b&width=1023",
   "source": "Google Actualités (es) « (Kickstarter OR Verkami OR startup) (cocina OR café) nuevo producto »",
   "type_source": "recherche locale",
   "editeur": "TN",
@@ -741,151 +841,12 @@
    "empreinte": "ae759d903b",
    "traduit": true,
    "langue": "es"
-  }
- },
- {
-  "id": "fc315a1ba291",
-  "titre": "ニトリとToffyのコラボ家電が登場！5,490円の食パン1枚サイズのトースターやハーフサイズのホットサンドメーカー、限定色「スモーキーリーフ」",
-  "resume": "ニトリとToffyのコラボ家電が登場！5,490円の食パン1枚サイズのトースターやハーフサイズのホットサンドメーカー、限定色「スモーキーリーフ」 えんウチ",
-  "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kWXhDYzIxc1prWFhiTXYtQVdHOU8xcDdvTG5NclJvOXlSRFMxT0NhYXJvNG5FXzZwVXZxUHJJNUlsWTVnYVhWUEkxZ2lZZXJnNkt3M2Q2eWZFZ2tuMEs5YtIBZkFVX3lxTE5BOXJRTFpNb0RqdDJXemRkU0oyRXpteUFYQUJzenRlMWwxVnRHREFGWTQyWUJGVktMUEx5XzZpNVZjVk51SUdwa2g4c2Nud2pXNHVqZXdwQkR1cjFoc1pBS21qREhDdw?oc=5",
-  "liens": [
-   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kWXhDYzIxc1prWFhiTXYtQVdHOU8xcDdvTG5NclJvOXlSRFMxT0NhYXJvNG5FXzZwVXZxUHJJNUlsWTVnYVhWUEkxZ2lZZXJnNkt3M2Q2eWZFZ2tuMEs5YtIBZkFVX3lxTE5BOXJRTFpNb0RqdDJXemRkU0oyRXpteUFYQUJzenRlMWwxVnRHREFGWTQyWUJGVktMUEx5XzZpNVZjVk51SUdwa2g4c2Nud2pXNHVqZXdwQkR1cjFoc1pBS21qREhDdw?oc=5",
-   "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhbDVta1pVbk9oT2RTSFFLWFRUbTdwNnhCamhxd0ZEdHNyTHNXVm9rM3pDR3EtMGhRX1ZZZjQyZXBTdXVwOF9IWHNMbUZrNk93bktPWi1LeGlEdGthWk5PRNIBZkFVX3lxTFBOLTNPLVI3SndZS3NFZ1JhQ3BCNTFvQ2VlRllIcXc5TmpnZGRjSGNCczBDeE5ibHFjSDJQNDJSME1iSjFWdHZ1NnRxa3NrUjhRZi1XeUw4NmxqaTdwYkdYN2NxMFBvQQ?oc=5"
-  ],
-  "image": "",
-  "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
-  "type_source": "recherche locale",
-  "editeur": "えんウチ",
-  "date_publication": "2026-11-20T03:00:00+00:00",
-  "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
-  "categories": [
-   "Cuisson"
-  ],
-  "financement": [],
-  "prix": [],
-  "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
-  "deja_cite": false,
-  "score_base": 32,
-  "score": 38,
-  "nb_sources": 2,
-  "mentions": [
-   {
-    "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
-    "editeur": "えんウチ",
-    "titre": "ニトリとToffyのコラボ家電が登場！5,490円の食パン1枚サイズのトースターやハーフサイズのホットサンドメーカー、限定色「スモーキーリーフ」",
-    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kWXhDYzIxc1prWFhiTXYtQVdHOU8xcDdvTG5NclJvOXlSRFMxT0NhYXJvNG5FXzZwVXZxUHJJNUlsWTVnYVhWUEkxZ2lZZXJnNkt3M2Q2eWZFZ2tuMEs5YtIBZkFVX3lxTE5BOXJRTFpNb0RqdDJXemRkU0oyRXpteUFYQUJzenRlMWwxVnRHREFGWTQyWUJGVktMUEx5XzZpNVZjVk51SUdwa2g4c2Nud2pXNHVqZXdwQkR1cjFoc1pBS21qREhDdw?oc=5",
-    "date": "2026-11-20T03:00:00+00:00"
-   },
-   {
-    "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
-    "editeur": "リアルサウンド",
-    "titre": "食パン1枚サイズのトースターやホットサンドメーカーも ニトリ×Toffyのコラボキッチン家電が限定カラーで登場",
-    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhbDVta1pVbk9oT2RTSFFLWFRUbTdwNnhCamhxd0ZEdHNyTHNXVm9rM3pDR3EtMGhRX1ZZZjQyZXBTdXVwOF9IWHNMbUZrNk93bktPWi1LeGlEdGthWk5PRNIBZkFVX3lxTFBOLTNPLVI3SndZS3NFZ1JhQ3BCNTFvQ2VlRllIcXc5TmpnZGRjSGNCczBDeE5ibHFjSDJQNDJSME1iSjFWdHZ1NnRxa3NrUjhRZi1XeUw4NmxqaTdwYkdYN2NxMFBvQQ?oc=5",
-    "date": "2026-11-22T08:00:00+00:00"
-   }
-  ],
-  "cle": [
-   ",4",
-   "0円",
-   "1枚",
-   "49",
-   "5,",
-   "90",
-   "ff",
-   "fy",
-   "of",
-   "to",
-   "yの",
-   "、限",
-   "「ス",
-   "が登",
-   "とt",
-   "のコ",
-   "のト",
-   "のホ",
-   "の食",
-   "やハ",
-   "イズ",
-   "カー",
-   "キー",
-   "コラ",
-   "サイ",
-   "サン",
-   "スタ",
-   "スモ",
-   "ズの",
-   "ター",
-   "ット",
-   "トサ",
-   "トリ",
-   "トー",
-   "ドメ",
-   "ニト",
-   "ハー",
-   "パン",
-   "フ」",
-   "フサ",
-   "ホッ",
-   "ボ家",
-   "メー",
-   "モー",
-   "ラボ",
-   "リと",
-   "リー",
-   "ン1",
-   "ンド",
-   "ー、",
-   "ーや",
-   "ーカ",
-   "ーキ",
-   "ース",
-   "ーフ",
-   "ーリ",
-   "円の",
-   "場！",
-   "定色",
-   "家電",
-   "枚サ",
-   "登場",
-   "色「",
-   "限定",
-   "電が",
-   "食パ",
-   "！5"
-  ],
-  "nom_produit": "ニトリとToffyのコラボ家電が登場！5",
-  "historique": {
-   "2026-12-01": {
-    "sources": 2,
-    "collecte_eur": null,
-    "contributeurs": null
-   },
-   "2026-12-02": {
-    "sources": 2,
-    "collecte_eur": null,
-    "contributeurs": null
-   }
   },
-  "tendance": "",
-  "potentiel": 36,
-  "sous_notes": {
-   "taille": 10,
-   "france": 10,
-   "boutique": 10,
-   "interet": 4,
-   "pret": 2
-  },
-  "raisons": {
-   "taille": "taille inconnue",
-   "france": "non vérifié",
-   "boutique": "prix inconnu",
-   "interet": "vu dans 2 sources",
-   "pret": "aucune information pour l'instant"
-  },
-  "prix_eur": null
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
+  "description": "Richard Brown, especialista en medicina nuclear, diseñó un producto reutilizable para congelar frutas tras detectar un problema cotidiano. Aprendió sobre diseño, fabricación y ventas mientras combinaba su carrera médica con el nuevo proyecto.",
+  "lien_reel": "https://tn.com.ar/sociedad/2026/11/20/tiene-71-anos-es-medico-y-creo-un-utensilio-de-cocina-que-nacio-de-una-frustracion-domestica-habia-probado-40-disenos-antes/",
+  "sortie_page": null
  },
  {
   "id": "24a7aa3b7aa0",
@@ -908,11 +869,14 @@
   "financement": [],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "exclu": true,
+  "raisons_exclusion": [
+   "aucune annonce de produit (article de recherche Google)",
+   "note trop basse (0 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 32,
-  "score": 32,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -1037,11 +1001,14 @@
   "financement": [],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "exclu": true,
+  "raisons_exclusion": [
+   "aucune annonce de produit (article de recherche Google)",
+   "note trop basse (0 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 32,
-  "score": 32,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -1160,7 +1127,7 @@
   "liens": [
    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNl9LUks0cTM4czhmTHpPTXlGeGVPN3liNlUyaU5HV1UwOWtQbGtGendSQzdsVWZGaGwxQ0JfMG1ERV9NS21IWkd2OUJYNDUyMk9PNTlOOHZnd084Zk15U3UzNDJjVm9jZXc?oc=5"
   ],
-  "image": "",
+  "image": "https://prcdn.freetls.fastly.net/release_image/1231/240/1231-240-891bb2836038249d7eb75cfe45f170cc-1500x1000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
   "type_source": "recherche locale",
   "editeur": "PR TIMES",
@@ -1171,7 +1138,9 @@
    "Préparation"
   ],
   "financement": [],
-  "prix": [],
+  "prix": [
+   "7,567,010円"
+  ],
   "grand_groupe": "",
   "exclu": false,
   "raisons_exclusion": [],
@@ -1270,22 +1239,30 @@
    }
   },
   "tendance": "",
-  "potentiel": 42,
+  "potentiel": 47,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
    "interet": 4,
-   "pret": 2
+   "pret": 7
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
    "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "pret": "cherche des revendeurs"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
+  "description": "株式会社ラドンナのプレスリリース（2026年11月18日 11時00分）Makuakeで目標2,522％達成！話題の「Toffy オートスープブレンダー〈ガラスタイプ〉」 新色グレージュが12月より一般発売開始！",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "lien_reel": "https://prtimes.jp/main/html/rd/p/000000240.000001231.html",
+  "sortie_page": null
  },
  {
   "id": "499f9af82825",
@@ -1308,11 +1285,14 @@
   "financement": [],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "exclu": true,
+  "raisons_exclusion": [
+   "aucune annonce de produit (article de recherche Google)",
+   "note trop basse (0 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 20,
-  "score": 20,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -1404,11 +1384,14 @@
   "financement": [],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "exclu": true,
+  "raisons_exclusion": [
+   "aucune annonce de produit (article de recherche Google)",
+   "note trop basse (0 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 20,
-  "score": 20,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -1608,7 +1591,11 @@
    "empreinte": "5456637cb3",
    "traduit": true,
    "langue": "ko"
-  }
+  },
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
+  "lien_reel": "https://m.gosiweek.com/amp/1065574365673840",
+  "sortie_page": null
  },
  {
   "id": "b0eae04eded5",
@@ -1618,7 +1605,7 @@
   "liens": [
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa3VMRExRbFRUZktTNUpFV1hQeW1QTl9OdlExeGExd0d0THBNQzVaVi1uVnhGckZSMnRsWmxEclN6bnd2U0c2V0NUbENlOThhSTMxWUF1dFJfNUNhSlNkZDNVbkduS1NTeVFZWXB0XzdhTmFFQVJjc2d2Rk5GWEhvR2lUMGwyOW92MVQ5MENWaFkyeS1ZRDF4YWtR?oc=5"
   ],
-  "image": "",
+  "image": "https://campaignbrief.com/wp-content/uploads/2026/11/SMOCO-IMPACT-1024x695.jpg",
   "source": "Google Actualités (en-GB) « (\"kitchen gadget\" OR coffee OR cookware) (Kickstarter OR crowdfunding OR \"new brand\") »",
   "type_source": "recherche",
   "editeur": "Campaign Brief",
@@ -1629,7 +1616,9 @@
    "Café et thé"
   ],
   "financement": [],
-  "prix": [],
+  "prix": [
+   "$44.99"
+  ],
   "grand_groupe": "",
   "exclu": false,
   "raisons_exclusion": [],
@@ -1670,28 +1659,46 @@
    }
   },
   "tendance": "",
-  "potentiel": 36,
+  "potentiel": 62,
   "sous_notes": {
    "taille": 10,
    "france": 10,
-   "boutique": 10,
+   "boutique": 20,
    "interet": 4,
-   "pret": 2
+   "pret": 18
   },
   "raisons": {
    "taille": "taille inconnue",
    "france": "non vérifié",
-   "boutique": "prix inconnu",
+   "boutique": "prix d'environ 41 € : dans la cible 30 à 400 €",
    "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "pret": "site de la marque trouvé, e-mail de la marque trouvé automatiquement, cherche des revendeurs"
   },
-  "prix_eur": null,
+  "prix_eur": 41,
   "description_fr": {
-   "texte": "La nouvelle marque de tasses à café Smoco fait appel à Impact PR en Nouvelle-Zélande pour son lancement en Australie.",
-   "empreinte": "f9db68ff40",
+   "texte": "La nouvelle marque de gobelets à café réutilisables Smoco a choisi l'agence de relations publiques néo-zélandaise Impact PR pour gérer son lancement en Australie, en présentant un gobelet à café isotherme en instance de brevet doté de…",
+   "empreinte": "a8ff92b394",
    "traduit": true,
    "langue": "en"
-  }
+  },
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
+  "description": "New reusable coffee cup brand Smoco has appointed New Zealand public relations agency Impact PR to manage its Australian launch, introducing a patent-pending insulated coffee cup featuring what its developers believe is a world-first detachable handle design.   Developed by the team behind international drinkware company Huski, Smoco marks the company's expansion into the hot",
+  "site_marque": "https://smoco.com.au",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "contacts": {
+   "email": [
+    "team@smoco.com.au"
+   ],
+   "page_revendeurs": "https://smoco.com.au/pages/wholesale",
+   "page_contact": "https://smoco.com.au/pages/contact",
+   "instagram": "https://www.instagram.com/smococup/"
+  },
+  "lien_reel": "https://campaignbrief.com/new-smoco-coffee-cup-brand-taps-nzs-impact-pr-for-australian-launch/",
+  "sortie_page": null,
+  "alerte": "2026-12-02T10:48:11+00:00"
  },
  {
   "id": "5194e12ea9fa",
@@ -1707,7 +1714,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1776,8 +1783,8 @@
    "contributeurs": 2.0,
    "pourcentage": 98.0
   },
-  "enrichi": "2026-12-01",
-  "lecture_v": 3,
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
   "description": "刀鍛冶の技術を受け継ぎ、日本の伝統工芸を世界へ。切れ味に妥協せず造形にこだわった鍛造包丁【KIKUICHI RYU】一生ものの包丁で料理の質を高め、食材の美しさを引き出します。",
   "signaux_prets": [
    "revendeurs"
@@ -1833,7 +1840,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1894,8 +1901,8 @@
   ],
   "nom_produit": "純チタンだから、錆びない・臭わない。一生モノの軽量まな板",
   "pays": "JP",
-  "enrichi": "2026-12-01",
-  "lecture_v": 3,
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
   "description": "金属イオンが気になるプラスチック、手入れが大変な木。どちらの悩みからも解放される、純チタン製のまな板です。約96gからの軽さで、食洗機もOK。キッチンからキャンプまで清潔に長く使えます。",
   "sortie_page": null,
   "historique": {
@@ -1948,7 +1955,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2003,8 +2010,8 @@
   ],
   "nom_produit": "MILA OOH 58mm",
   "pays": "TW",
-  "enrichi": "2026-12-01",
-  "lecture_v": 3,
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
   "description": "想喝杯自己特調的 Espresso，不必再受限於大型義式咖啡機！專業義式沖煮規格，從水量、預浸、壓力都由你掌控，隨時現萃理想風味！",
   "sortie_page": null,
   "historique": {
@@ -2057,7 +2064,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2124,8 +2131,8 @@
   ],
   "nom_produit": "今天開始，安心煮一輩子【韓國 KOOZA 316Ti 航太不鏽鋼鍋具組】",
   "pays": "TW",
-  "enrichi": "2026-12-01",
-  "lecture_v": 3,
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
   "description": "KOOZA 採用全球僅前 1% 頂級餐廚指定的頂級不鏽鋼材料，用最好的材質，製作最安心的鍋具。",
   "signaux_prets": [
    "revendeurs"
@@ -2540,6 +2547,7 @@
    "mot exclu « browser »",
    "mot exclu « gtm »",
    "mot exclu « engineer »",
+   "aucune annonce de produit (article de recherche Google)",
    "note trop basse (0 sur 100, minimum 20)"
   ]
  },
@@ -2557,7 +2565,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T13:30:00+00:00",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -2595,7 +2603,7 @@
    "withme"
   ],
   "nom_produit": "WithMe Launches Coffee",
-  "enrichi": "2026-12-01",
+  "enrichi": "2026-12-02",
   "historique": {
    "2026-12-01": {
     "sources": 1,
@@ -2625,7 +2633,7 @@
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": null,
-  "lecture_v": 3,
+  "lecture_v": 4,
   "description_fr": {
    "texte": "élargit sa gamme d'équipements à café entièrement gérés avec une nouvelle machine proposant un véritable expresso, un café filtre fraîchement préparé, ainsi que du chai ou du matcha.",
    "empreinte": "4deaa2c113",
@@ -2640,9 +2648,11 @@
   "resume": "ニトリ、キッチン家電ブランド「Toffy」とのコラボ家電を発売 ホットサンドメーカーやコーヒーメーカーなど3機種 AMP[アンプ]",
   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5neHhKeXpyakhCRXd6c18xTlRvX25NWlQwWG5pcmVzaVl3N2l0SnlnS21mcVp6NnhnRVRlb21NVS1UZUt4eTRGMG1JWFN4MWVzZFFldWRFcw?oc=5",
   "liens": [
-   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5neHhKeXpyakhCRXd6c18xTlRvX25NWlQwWG5pcmVzaVl3N2l0SnlnS21mcVp6NnhnRVRlb21NVS1UZUt4eTRGMG1JWFN4MWVzZFFldWRFcw?oc=5"
+   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5neHhKeXpyakhCRXd6c18xTlRvX25NWlQwWG5pcmVzaVl3N2l0SnlnS21mcVp6NnhnRVRlb21NVS1UZUt4eTRGMG1JWFN4MWVzZFFldWRFcw?oc=5",
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kWXhDYzIxc1prWFhiTXYtQVdHOU8xcDdvTG5NclJvOXlSRFMxT0NhYXJvNG5FXzZwVXZxUHJJNUlsWTVnYVhWUEkxZ2lZZXJnNkt3M2Q2eWZFZ2tuMEs5YtIBZkFVX3lxTE5BOXJRTFpNb0RqdDJXemRkU0oyRXpteUFYQUJzenRlMWwxVnRHREFGWTQyWUJGVktMUEx5XzZpNVZjVk51SUdwa2g4c2Nud2pXNHVqZXdwQkR1cjFoc1pBS21qREhDdw?oc=5",
+   "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhbDVta1pVbk9oT2RTSFFLWFRUbTdwNnhCamhxd0ZEdHNyTHNXVm9rM3pDR3EtMGhRX1ZZZjQyZXBTdXVwOF9IWHNMbUZrNk93bktPWi1LeGlEdGthWk5PRNIBZkFVX3lxTFBOLTNPLVI3SndZS3NFZ1JhQ3BCNTFvQ2VlRllIcXc5TmpnZGRjSGNCczBDeE5ibHFjSDJQNDJSME1iSjFWdHZ1NnRxa3NrUjhRZi1XeUw4NmxqaTdwYkdYN2NxMFBvQQ?oc=5"
   ],
-  "image": "",
+  "image": "https://ampmedia.jp/wp-content/uploads/2026/11/73913-1756-efded1a9fbce1876f73d48c27a0edb0b-2245x934-2.jpg",
   "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
   "type_source": "recherche",
   "editeur": "AMP[アンプ]",
@@ -2653,13 +2663,20 @@
    "Café et thé"
   ],
   "financement": [],
-  "prix": [],
+  "prix": [
+   "7,990円",
+   "8,990円",
+   "5,490円",
+   "5,000円",
+   "10,000円",
+   "20,000円"
+  ],
   "grand_groupe": "",
   "exclu": false,
   "deja_cite": false,
   "score_base": 38,
   "score": 38,
-  "nb_sources": 1,
+  "nb_sources": 3,
   "mentions": [
    {
     "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
@@ -2667,6 +2684,20 @@
     "titre": "ニトリ、キッチン家電ブランド「Toffy」とのコラボ家電を発売 ホットサンドメーカーやコーヒーメーカーなど3機種",
     "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5neHhKeXpyakhCRXd6c18xTlRvX25NWlQwWG5pcmVzaVl3N2l0SnlnS21mcVp6NnhnRVRlb21NVS1UZUt4eTRGMG1JWFN4MWVzZFFldWRFcw?oc=5",
     "date": "2026-11-19T08:00:00+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
+    "editeur": "えんウチ",
+    "titre": "ニトリとToffyのコラボ家電が登場！5,490円の食パン1枚サイズのトースターやハーフサイズのホットサンドメーカー、限定色「スモーキーリーフ」",
+    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kWXhDYzIxc1prWFhiTXYtQVdHOU8xcDdvTG5NclJvOXlSRFMxT0NhYXJvNG5FXzZwVXZxUHJJNUlsWTVnYVhWUEkxZ2lZZXJnNkt3M2Q2eWZFZ2tuMEs5YtIBZkFVX3lxTE5BOXJRTFpNb0RqdDJXemRkU0oyRXpteUFYQUJzenRlMWwxVnRHREFGWTQyWUJGVktMUEx5XzZpNVZjVk51SUdwa2g4c2Nud2pXNHVqZXdwQkR1cjFoc1pBS21qREhDdw?oc=5",
+    "date": "2026-11-20T03:00:00+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
+    "editeur": "リアルサウンド",
+    "titre": "食パン1枚サイズのトースターやホットサンドメーカーも ニトリ×Toffyのコラボキッチン家電が限定カラーで登場",
+    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhbDVta1pVbk9oT2RTSFFLWFRUbTdwNnhCamhxd0ZEdHNyTHNXVm9rM3pDR3EtMGhRX1ZZZjQyZXBTdXVwOF9IWHNMbUZrNk93bktPWi1LeGlEdGthWk5PRNIBZkFVX3lxTFBOLTNPLVI3SndZS3NFZ1JhQ3BCNTFvQ2VlRllIcXc5TmpnZGRjSGNCczBDeE5ibHFjSDJQNDJSME1iSjFWdHZ1NnRxa3NrUjhRZi1XeUw4NmxqaTdwYkdYN2NxMFBvQQ?oc=5",
+    "date": "2026-11-22T08:00:00+00:00"
    }
   ],
   "cle": [
@@ -2728,35 +2759,40 @@
     "contributeurs": null
    },
    "2026-12-02": {
-    "sources": 1,
+    "sources": 3,
     "collecte_eur": null,
     "contributeurs": null
    }
   },
-  "tendance": "",
-  "potentiel": 36,
+  "tendance": "hausse",
+  "potentiel": 53,
   "sous_notes": {
    "taille": 10,
    "france": 10,
-   "boutique": 10,
-   "interet": 4,
+   "boutique": 20,
+   "interet": 11,
    "pret": 2
   },
   "raisons": {
    "taille": "taille inconnue",
    "france": "non vérifié",
-   "boutique": "prix inconnu",
-   "interet": "pas encore de signal mesuré",
+   "boutique": "prix d'environ 52 € : dans la cible 30 à 400 €",
+   "interet": "vu dans 3 sources, en hausse cette semaine",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null,
+  "prix_eur": 52,
   "description_fr": {
    "texte": "Nitori lance des appareils électroménagers en collaboration avec la marque d'appareils électroménagers de cuisine « Toffy » : 3 modèles, dont un appareil à croque-monsieur et une machine à café.",
    "empreinte": "9c23b3f1e6",
    "traduit": true,
    "langue": "ja"
   },
-  "raisons_exclusion": []
+  "raisons_exclusion": [],
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
+  "lien_reel": "https://ampmedia.jp/2026/11/19/nitori-toffy/",
+  "sortie_page": null,
+  "description": "ニトリとToffyがコラボしたキッチン家電3機種が、一部のニトリ店舗とニトリネットで発売されました。ニトリだけで買える限定カラー「スモーキーリーフ」のホットサンドメーカー、コーヒーメーカー、トースターです。"
  },
  {
   "id": "9a3966212151",
@@ -3624,6 +3660,7 @@
   "prix_eur": 92,
   "raisons_exclusion": [
    "promotion",
+   "aucune annonce de produit (article de recherche Google)",
    "note trop basse (0 sur 100, minimum 20)"
   ]
  },
@@ -4112,16 +4149,20 @@
   "editeur": "",
   "date_publication": "2026-11-30T11:07:25+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Café et thé",
    "Ustensiles"
   ],
-  "financement": [],
+  "financement": [
+   "https://kickstarter.com/projects/yellowleafhammocks/the-hammock-throne"
+  ],
   "prix": [
    "$20,000",
    "$325",
-   "$649"
+   "$649",
+   "$13",
+   "$100"
   ],
   "grand_groupe": "",
   "exclu": false,
@@ -4148,7 +4189,7 @@
    "swaps",
    "wrist"
   ],
-  "enrichi": "2026-12-01",
+  "enrichi": "2026-12-02",
   "description": "https://www.youtube.com/watch?v=wu75S_QuDWI Making matcha calls for two ingredients, which hardly seems like enough for anything to go wrong. Then you pick up a bamboo whisk and find out just how much depends on your wrist. Weber Workshops’ hand-powered REN matcha maker gives your hand a simpler assignment. It starts with water instead of powder, and a",
   "historique": {
    "2026-12-01": {
@@ -4163,23 +4204,23 @@
    }
   },
   "tendance": "",
-  "potentiel": 32,
+  "potentiel": 48,
   "sous_notes": {
-   "taille": 10,
+   "taille": 16,
    "france": 10,
-   "boutique": 6,
+   "boutique": 16,
    "interet": 4,
    "pret": 2
   },
   "raisons": {
-   "taille": "taille inconnue",
+   "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
-   "boutique": "prix d'environ 595 € : hors de la cible 30 à 400 €",
+   "boutique": "prix d'environ 298 € : dans la cible 30 à 400 €",
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": 595,
-  "lecture_v": 3,
+  "prix_eur": 298,
+  "lecture_v": 4,
   "sortie_page": null,
   "description_fr": {
    "texte": "Le préparateur de matcha REN à commande manuelle de Weber Workshops simplifie la tâche de votre main.",
@@ -4675,7 +4716,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -4710,7 +4751,7 @@
    "stainless",
    "steel"
   ],
-  "enrichi": "2026-12-01",
+  "enrichi": "2026-12-02",
   "description": "The Lefty brewer is out now.",
   "site_marque": "https://leftycoils.com",
   "historique": {
@@ -4726,27 +4767,27 @@
    }
   },
   "tendance": "",
-  "potentiel": 45,
+  "potentiel": 51,
   "sous_notes": {
    "taille": 14,
    "france": 10,
    "boutique": 10,
    "interet": 4,
-   "pret": 7
+   "pret": 13
   },
   "raisons": {
    "taille": "l'article parle d'une jeune marque ou d'un fondateur",
    "france": "non vérifié",
    "boutique": "prix inconnu",
    "interet": "pas encore de signal mesuré",
-   "pret": "site de la marque trouvé"
+   "pret": "site de la marque trouvé, e-mail de la marque trouvé automatiquement"
   },
   "prix_eur": null,
-  "lecture_v": 3,
+  "lecture_v": 4,
   "sortie_page": {
    "texte": "Déjà disponible",
    "precision": "disponible",
-   "tri": "2026-12-01",
+   "tri": "2026-12-02",
    "source": "https://sprudge.com/lefty-a-left-hand-spiral-of-stainless-steel-that-reimagines-pour-over-brewing-makes-its-debut-1674126.html",
    "extrait": "The Lefty brewer is out now."
   },
@@ -4763,7 +4804,13 @@
    "traduit": true,
    "langue": "en"
   },
-  "raisons_exclusion": []
+  "raisons_exclusion": [],
+  "contacts": {
+   "email": [
+    "support@leftycoils.com"
+   ],
+   "page_contact": "https://leftycoils.com/contact-us/"
+  }
  },
  {
   "id": "35930909d1ec",
@@ -4960,7 +5007,7 @@
   "editeur": "Home-Barista.com",
   "date_publication": "2026-11-19T08:00:00+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-02T06:24:57+00:00",
+  "vu_dernier": "2026-12-02T10:48:11+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -5178,6 +5225,7 @@
   "prix_eur": null,
   "raisons_exclusion": [
    "mot exclu « legacy »",
+   "aucune annonce de produit (article de recherche Google)",
    "note trop basse (0 sur 100, minimum 20)"
   ]
  },
@@ -5270,7 +5318,7 @@
   "liens": [
    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ3pfT1FJVjVFZlNOUFJzVGstOFI2R1FtMXdFb2xZNDc1S2RkUU1FUWw5MzRJQ2FfMzd4UEV5Mi1GVkdhaEpZMm1PUzR3ZWhzLU9PRUZTVzJxamJPbV9aeWoyZE02ME1XdzB4ZXVBUnhNYWt2OFVpQUU0aFQxejJxZkYxTm01X25tMHRRMnJVdnVFSkRzZVNST0tzNUVqQ0pERV9haW1fSm03ZUhtQTByT1B2M0NackRXV1U0ZHRtMkhESFJVOHdsUTVTa0xJSTJIcnROaURoVWc1c1hjZDF1YjdyUmkyNXhhOTVyZHFxekFBUQ?oc=5"
   ],
-  "image": "",
+  "image": "https://chitra-api.kreatio.com/api/v1/wps/f13c88a/bff0db07-50db-42a3-8af2-8ce46b74084c/0/MDU1ZGFmOWItMjQ-600x315.jpg",
   "source": "Google Actualités (en) « cookware brand launches »",
   "type_source": "recherche",
   "editeur": "India's News.Net",
@@ -5281,7 +5329,9 @@
    "Cuisson"
   ],
   "financement": [],
-  "prix": [],
+  "prix": [
+   "$49"
+  ],
   "grand_groupe": "",
   "exclu": false,
   "deja_cite": false,
@@ -5326,29 +5376,37 @@
    }
   },
   "tendance": "",
-  "potentiel": 36,
+  "potentiel": 51,
   "sous_notes": {
    "taille": 10,
    "france": 10,
-   "boutique": 10,
+   "boutique": 20,
    "interet": 4,
-   "pret": 2
+   "pret": 7
   },
   "raisons": {
    "taille": "taille inconnue",
    "france": "non vérifié",
-   "boutique": "prix inconnu",
+   "boutique": "prix d'environ 45 € : dans la cible 30 à 400 €",
    "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "pret": "cherche des revendeurs"
   },
-  "prix_eur": null,
+  "prix_eur": 45,
   "description_fr": {
-   "texte": "Kailash Patra, entrepreneur d’Hyderabad, présente TAVAAN, une marque d’ustensiles de cuisine en fonte conçus pour la cuisine indienne de tous les jours.",
-   "empreinte": "4303025feb",
+   "texte": "VMPL Hyderabad (Telangana), 30 novembre : Kailash Patra, un entrepreneur basé à Hyderabad, a lancé TAVAAN, une nouvelle marque d’ustensiles de cuisine en fonte conçus pour la cuisine indienne de tous les jours.",
+   "empreinte": "25821c4cfa",
    "traduit": true,
    "langue": "en"
   },
-  "raisons_exclusion": []
+  "raisons_exclusion": [],
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
+  "description": "VMPL Hyderabad (Telangana) [India], November 30: Hyderabad-based entrepreneur Kailash Patra has introduced TAVAAN, a new cookware brand manufacturing cast iron kitchenware engineered for everyday Indian cooking. Combining traditional culinary durability with practical versatility, TAVAAN's product range includes cast iron kadais, dosa tawas, paniyaram pans, and essential cookware designed to support a wide variety of daily dishes and cooking methods. Rooted in the realities of modern Indian kitc",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "lien_reel": "https://www.indiasnews.net/news/279474944/hyderabad-entrepreneur-kailash-patra-introduces-tavaan-a-cast-iron-kitchenware-brand-built-for-everyday-indian-cooking",
+  "sortie_page": null
  },
  {
   "id": "bf502e4e91d4",
@@ -5371,10 +5429,10 @@
   "financement": [],
   "prix": [],
   "grand_groupe": "",
-  "exclu": false,
+  "exclu": true,
   "deja_cite": false,
-  "score_base": 32,
-  "score": 32,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -5472,7 +5530,10 @@
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": null,
-  "raisons_exclusion": []
+  "raisons_exclusion": [
+   "aucune annonce de produit (article de recherche Google)",
+   "note trop basse (0 sur 100, minimum 20)"
+  ]
  },
  {
   "id": "fc7c65215142",
@@ -5482,7 +5543,7 @@
   "liens": [
    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCdXI3cjZCZ2YzaTRSdWd2bVdseXMyUmRSdGVQM3duRENrbFpBSFFSNmQzSFo0WlFsUnhMbnlHUkZ5RGJ2bFdIM295M2RpbU83MzBIYnZIUFpzM2xuemM0Zk1DT2Q1OWtSV3c?oc=5"
   ],
-  "image": "",
+  "image": "https://prcdn.freetls.fastly.net/release_image/90955/165/90955-165-3c6e32d475c21e4ddb03f6aa03b1269a-640x480.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "source": "Google Actualités (ja) « マクアケ キッチン »",
   "type_source": "recherche",
   "editeur": "PR TIMES",
@@ -5492,8 +5553,12 @@
   "categories": [
    "Cuisson"
   ],
-  "financement": [],
-  "prix": [],
+  "financement": [
+   "https://makuake.com/project/titan-fryingpan"
+  ],
+  "prix": [
+   "109,502,600円"
+  ],
   "grand_groupe": "",
   "exclu": false,
   "deja_cite": false,
@@ -5594,30 +5659,38 @@
    }
   },
   "tendance": "",
-  "potentiel": 62,
+  "potentiel": 67,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
    "interet": 20,
-   "pret": 6
+   "pret": 11
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
    "interet": "625 107 € collectés",
-   "pret": "financement participatif réussi au Japon ou en Corée"
+   "pret": "cherche des revendeurs, financement participatif réussi au Japon ou en Corée"
   },
   "prix_eur": null,
   "description_fr": {
-   "texte": "La poêle à frire en titane pur à 4 couches « Titapan », sans revêtement en résine fluorée, fait son apparition sur la table des YouTubeurs spécialisés dans l'art de vivre.",
-   "empreinte": "a0fd205061",
+   "texte": "Communiqué de presse de Shin-Yo Trading Co., Ltd. (26 novembre 2026, 17 h 00) Titanium pur sans revêtement en résine fluorée…",
+   "empreinte": "4855728718",
    "traduit": true,
    "langue": "ja"
   },
   "alerte": "2026-12-01T18:51:20+00:00",
-  "raisons_exclusion": []
+  "raisons_exclusion": [],
+  "enrichi": "2026-12-02",
+  "lecture_v": 4,
+  "description": "株式会社新陽トレーディングのプレスリリース（2026年11月26日 17時00分）【Makuake応援購入総額1億900万円突破】フッ素樹脂コーティング不使用の純チタン4層フライパン「チタパン」が暮らし系YouTuberの食卓に。",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "lien_reel": "https://prtimes.jp/main/html/rd/p/000000165.000090955.html",
+  "sortie_page": null
  },
  {
   "id": "9f45c638cd2d",
@@ -5642,8 +5715,8 @@
   "grand_groupe": "휴롬",
   "exclu": true,
   "deja_cite": false,
-  "score_base": 7,
-  "score": 7,
+  "score_base": 0,
+  "score": 0,
   "nb_sources": 1,
   "mentions": [
    {
@@ -5713,7 +5786,8 @@
   },
   "prix_eur": null,
   "raisons_exclusion": [
-   "note trop basse (7 sur 100, minimum 20)"
+   "aucune annonce de produit (article de recherche Google)",
+   "note trop basse (0 sur 100, minimum 20)"
   ]
  }
 ]
