@@ -1,5 +1,96 @@
 [
  {
+  "id": "1a025f1e6891",
+  "titre": "How a Japanese Grill Puts Out Coals Without Moving Them",
+  "resume": "How a Japanese Grill Puts Out Coals Without Moving Them The last skewer comes off, someone starts collecting plates, and the fire hasn’t gotten the memo. That’s the awkward part of cooking over charcoal. Dinner...",
+  "lien": "https://www.yankodesign.com/2026/12/01/how-a-japanese-grill-puts-out-coals-without-moving-them/?utm_source=rss&utm_medium=rss&utm_campaign=how-a-japanese-grill-puts-out-coals-without-moving-them",
+  "liens": [
+   "https://yankodesign.com/2026/12/01/how-a-japanese-grill-puts-out-coals-without-moving-them"
+  ],
+  "image": "https://www.yankodesign.com/images/design_news/2026/12/how-a-japanese-grill-puts-out-coals-without-moving-them/yoka-shichirin-01.jpg",
+  "source": "Yanko Design",
+  "type_source": "media design",
+  "editeur": "",
+  "date_publication": "2026-12-01T22:30:20+00:00",
+  "vu_le": "2026-12-02T02:35:16+00:00",
+  "vu_dernier": "2026-12-02T02:35:16+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [
+   "$13",
+   "$100",
+   "$20,000",
+   "¥21,890",
+   "$649"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 28,
+  "score": 28,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Yanko Design",
+    "editeur": "",
+    "titre": "How a Japanese Grill Puts Out Coals Without Moving Them",
+    "lien": "https://www.yankodesign.com/2026/12/01/how-a-japanese-grill-puts-out-coals-without-moving-them/?utm_source=rss&utm_medium=rss&utm_campaign=how-a-japanese-grill-puts-out-coals-without-moving-them",
+    "date": "2026-12-01T22:30:20+00:00"
+   }
+  ],
+  "cle": [
+   "coals",
+   "grill",
+   "japanese",
+   "moving",
+   "out",
+   "puts",
+   "them",
+   "without"
+  ],
+  "nom_produit": "How",
+  "enrichi": "2026-12-02",
+  "lecture_v": 3,
+  "description": "The last skewer comes off, someone starts collecting plates, and the fire hasn’t gotten the memo. That’s the awkward part of cooking over charcoal. Dinner can be over well before the coals are, and saving what’s left for another meal takes a little forethought. I’m all for taking my time over a fire when there’s",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "sortie_page": null,
+  "historique": {
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 51,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 7
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 126 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "cherche des revendeurs"
+  },
+  "prix_eur": 126,
+  "description_fr": {
+   "texte": "Comment un grill japonais éteint les braises sans les déplacer La dernière brochette est retirée, quelqu'un commence à ramasser les assiettes, et le feu n'a pas été informé.",
+   "empreinte": "fee0a78528",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "3364c31b063a",
   "titre": "洗い物は最小限。「茶こし付きマグカップ」で、コーヒー1杯が驚くほど手軽になる",
   "resume": "仕事中に1杯だけおいしいコーヒーを飲みたい方必見！ハリオの「ティー&コーヒーメーカーマグ」をレビュー。茶こし付きでドリッパー不要、保温・保冷効果やセラミック加工の飲み口、片づけやすい工夫まで、毎日愛用する筆者が使い勝手を詳しく紹介します",
@@ -86,6 +177,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -161,6 +257,11 @@
   "nom_produit": "Araven",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -244,6 +345,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -313,6 +419,11 @@
   "nom_produit": "Céréal",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -391,6 +502,11 @@
   "nom_produit": "Forno Brisa",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -476,6 +592,11 @@
   "nom_produit": "Tiene 71 años",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -624,6 +745,11 @@
     "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 2,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -745,6 +871,11 @@
   "nom_produit": "「キッチンに立つ、私が好き。」アンバーカラーが特徴の超耐熱ガラス鍋『VISIONS（ビジョン）』が新ブランドムービーを公開",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -879,6 +1010,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1009,6 +1145,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1091,6 +1232,11 @@
   "nom_produit": "東西食品、カヌのコーヒーマシンとカプセル拡充",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -1212,6 +1358,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1311,6 +1462,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1389,6 +1545,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1429,7 +1590,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
+  "vu_dernier": "2026-12-02T02:35:16+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1510,6 +1671,11 @@
     "sources": 1,
     "collecte_eur": 282,
     "contributeurs": 2.0
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": 282,
+    "contributeurs": 2.0
    }
   },
   "tendance": "",
@@ -1550,7 +1716,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
+  "vu_dernier": "2026-12-02T02:35:16+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1620,6 +1786,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1660,7 +1831,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
+  "vu_dernier": "2026-12-02T02:35:16+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1724,6 +1895,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1764,7 +1940,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
+  "vu_dernier": "2026-12-02T02:35:16+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1843,6 +2019,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1917,6 +2098,11 @@
   "description": "Upgraded foam, reimagined geometry and a new name come together in the latest version of the brand's popular lightweight runner.",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -2021,6 +2207,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -2111,6 +2302,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -2193,6 +2389,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -2239,7 +2440,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T13:30:00+00:00",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
+  "vu_dernier": "2026-12-02T02:35:16+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -2280,6 +2481,11 @@
   "enrichi": "2026-12-01",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -2403,6 +2609,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -2492,6 +2703,11 @@
   "pledgebox": "uji-matcha-and-rare-hojicha-from-kyoto-japan",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": 823,
+    "contributeurs": 11
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": 823,
     "contributeurs": 11
@@ -2591,6 +2807,11 @@
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
    }
   },
   "tendance": "",
@@ -2686,6 +2907,11 @@
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
    }
   },
   "tendance": "",
@@ -2772,11 +2998,16 @@
    "debut": "2026-11-27 04:14:19",
    "fin": "2027-01-01 04:14:19",
    "collecte_usd": 1355.03,
-   "maj": "2026-12-01"
+   "maj": "2026-12-02"
   },
   "pledgebox": "flipper-grill-grill-smarter-every-time-anywhere",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": 1239,
+    "contributeurs": 7
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": 1239,
     "contributeurs": 7
@@ -2865,11 +3096,16 @@
    "debut": "2026-11-23 04:47:56",
    "fin": "2026-12-23 04:47:56",
    "collecte_usd": 125270.0,
-   "maj": "2026-12-01"
+   "maj": "2026-12-02"
   },
   "pledgebox": "max-espresso-champion-guided-3-in-1-portable-coffee-machine",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": 114853,
+    "contributeurs": 825
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": 114853,
     "contributeurs": 825
@@ -2957,11 +3193,16 @@
    "debut": "2026-10-27 03:52:24",
    "fin": "2026-12-11 06:59:00",
    "collecte_usd": 70486.79,
-   "maj": "2026-12-01"
+   "maj": "2026-12-02"
   },
   "pledgebox": "maruichi-knife-sharper-stronger-reforged",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": 63414,
+    "contributeurs": 223
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": 63414,
     "contributeurs": 223
@@ -3051,11 +3292,16 @@
    "debut": null,
    "fin": null,
    "collecte_usd": 0.0,
-   "maj": "2026-12-01"
+   "maj": "2026-12-02"
   },
   "pledgebox": "lifecode-the-2-in-1-wet-dry-vacuum-and-heat-sealer-in-8-secs",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -3142,11 +3388,16 @@
    "debut": "2026-11-11 05:00:00",
    "fin": "2026-12-11 05:00:00",
    "collecte_usd": 46239.97,
-   "maj": "2026-12-01"
+   "maj": "2026-12-02"
   },
   "pledgebox": "abslow-milkyway-absolutely-hands-free-barista-microfoam",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": 42424,
+    "contributeurs": 850
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": 42424,
     "contributeurs": 850
@@ -3227,6 +3478,11 @@
   "nom_produit": "Walmart",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -3320,23 +3576,28 @@
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
    }
   },
   "tendance": "",
-  "potentiel": 42,
+  "potentiel": 36,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
-   "interet": 4,
-   "pret": 2
+   "interet": 0,
+   "pret": 0
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "interet": "campagne en difficulté : 0 % de l'objectif, 0 contributeurs",
+   "pret": "campagne annulée ou en difficulté : rien à démarcher pour l'instant"
   },
   "prix_eur": null,
   "raisons_exclusion": [
@@ -3405,6 +3666,11 @@
   "pledgebox": "fw26-the-warm-up-drop-1-1-by-innova-coffee-club",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": 875,
+    "contributeurs": 10
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": 875,
     "contributeurs": 10
@@ -3499,6 +3765,11 @@
     "sources": 1,
     "collecte_eur": 30,
     "contributeurs": 1
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": 30,
+    "contributeurs": 1
    }
   },
   "tendance": "",
@@ -3585,6 +3856,11 @@
   "pledgebox": "crust-issues-fxbg-the-food-trailer-up-roll",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": 642,
+    "contributeurs": 2
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": 642,
     "contributeurs": 2
@@ -3676,6 +3952,11 @@
     "sources": 1,
     "collecte_eur": 274,
     "contributeurs": 1
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": 274,
+    "contributeurs": 1
    }
   },
   "tendance": "",
@@ -3714,7 +3995,7 @@
   "editeur": "",
   "date_publication": "2026-11-30T11:07:25+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
+  "vu_dernier": "2026-12-02T02:35:16+00:00",
   "categories": [
    "Café et thé",
    "Ustensiles"
@@ -3754,6 +4035,11 @@
   "description": "https://www.youtube.com/watch?v=wu75S_QuDWI Making matcha calls for two ingredients, which hardly seems like enough for anything to go wrong. Then you pick up a bamboo whisk and find out just how much depends on your wrist. Weber Workshops’ hand-powered REN matcha maker gives your hand a simpler assignment. It starts with water instead of powder, and a",
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -3835,6 +4121,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -3911,6 +4202,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -3978,6 +4274,11 @@
   ],
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -4059,6 +4360,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4134,6 +4440,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4205,6 +4516,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4242,7 +4558,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
+  "vu_dernier": "2026-12-02T02:35:16+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -4285,6 +4601,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4315,7 +4636,7 @@
   "sortie": {
    "texte": "Déjà disponible",
    "precision": "disponible",
-   "tri": "2026-12-01",
+   "tri": "2026-12-02",
    "source": "https://sprudge.com/lefty-a-left-hand-spiral-of-stainless-steel-that-reimagines-pour-over-brewing-makes-its-debut-1674126.html",
    "extrait": "The Lefty brewer is out now."
   },
@@ -4383,6 +4704,11 @@
   ],
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -4473,6 +4799,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4512,7 +4843,7 @@
   "editeur": "Home-Barista.com",
   "date_publication": "2026-11-19T08:00:00+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
+  "vu_dernier": "2026-12-02T02:35:16+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -4544,6 +4875,11 @@
   ],
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -4619,6 +4955,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4691,6 +5032,11 @@
   ],
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -4771,6 +5117,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4847,6 +5198,11 @@
   ],
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -4972,6 +5328,11 @@
   ],
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -5108,6 +5469,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-02": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -5202,6 +5568,11 @@
   ],
   "historique": {
    "2026-12-01": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-02": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null

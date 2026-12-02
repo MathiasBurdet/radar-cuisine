@@ -6,10 +6,24 @@
    "articles": 48,
    "retenus": 1,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 3,
+   "echecs": 0,
+   "articles": 48,
+   "retenus": 2,
+   "nouvelles": 1
   }
  },
  "Gadget Flow": {
   "2026-12-01": {
+   "lectures": 3,
+   "echecs": 0,
+   "articles": 60,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 3,
    "echecs": 0,
    "articles": 60,
@@ -24,10 +38,24 @@
    "articles": 20,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "The Verge": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 10,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 10,
@@ -42,10 +70,24 @@
    "articles": 50,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 50,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "New Atlas": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 60,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 60,
@@ -60,10 +102,24 @@
    "articles": 30,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 3,
+   "echecs": 0,
+   "articles": 30,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Dezeen": {
   "2026-12-01": {
+   "lectures": 3,
+   "echecs": 0,
+   "articles": 150,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 3,
    "echecs": 0,
    "articles": 150,
@@ -78,10 +134,24 @@
    "articles": 195,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 3,
+   "echecs": 0,
+   "articles": 195,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Daily Coffee News": {
   "2026-12-01": {
+   "lectures": 3,
+   "echecs": 0,
+   "articles": 30,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 3,
    "echecs": 0,
    "articles": 30,
@@ -96,10 +166,24 @@
    "articles": 30,
    "retenus": 1,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 3,
+   "echecs": 0,
+   "articles": 30,
+   "retenus": 1,
+   "nouvelles": 0
   }
  },
  "PR Newswire - Consommation": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 20,
@@ -114,6 +198,13 @@
    "articles": 20,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Business Wire - Grand public": {
@@ -123,10 +214,24 @@
    "articles": 889,
    "retenus": 1,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 909,
+   "retenus": 1,
+   "nouvelles": 0
   }
  },
  "The Spoon (food tech)": {
   "2026-12-01": {
+   "lectures": 3,
+   "echecs": 0,
+   "articles": 1500,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 3,
    "echecs": 0,
    "articles": 1500,
@@ -141,10 +246,24 @@
    "articles": 20,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Wired Gear": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 20,
@@ -159,10 +278,24 @@
    "articles": 36,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 3,
+   "echecs": 0,
+   "articles": 36,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Digital Trends": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 30,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 30,
@@ -177,10 +310,24 @@
    "articles": 200,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 200,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "CoffeeGeek + Home-Barista (Kickstarter)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 3,
+   "retenus": 1,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 3,
@@ -195,10 +342,24 @@
    "articles": 20,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 2,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Geeky Gadgets": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 50,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 50,
@@ -213,10 +374,24 @@
    "articles": 50,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 50,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "IT之家 / IThome (Chine)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 60,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 60,
@@ -231,10 +406,24 @@
    "articles": 0,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 0,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "少数派 / sspai (Chine)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 10,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 10,
@@ -249,10 +438,24 @@
    "articles": 0,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 0,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "T客邦 / Techbang (Taïwan)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 12,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 12,
@@ -267,10 +470,24 @@
    "articles": 30,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 30,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "뉴스와이어 / Newswire (Corée, communiqués)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 15,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 15,
@@ -285,10 +502,24 @@
    "articles": 100,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 100,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "GetNavi web (Japon)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 30,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 30,
@@ -303,6 +534,13 @@
    "articles": 20,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Lifehacker Japan": {
@@ -312,10 +550,24 @@
    "articles": 20,
    "retenus": 1,
    "nouvelles": 1
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "HDblog (Italie)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 20,
@@ -330,10 +582,24 @@
    "articles": 30,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 30,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Comunicaffè (Italie)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 10,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 10,
@@ -348,10 +614,24 @@
    "articles": 12,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 12,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Directo al Paladar (Espagne)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 20,
@@ -366,10 +646,24 @@
    "articles": 40,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Journal du Geek (France)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 30,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 30,
@@ -384,10 +678,24 @@
    "articles": 15,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 15,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Coffeeness (Allemagne)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 0,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 0,
@@ -402,10 +710,24 @@
    "articles": 24,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 24,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Scandinavia Standard (Scandinavie)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 20,
@@ -420,10 +742,24 @@
    "articles": 0,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 1,
+   "articles": 0,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Global Coffee Report": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 10,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 10,
@@ -438,10 +774,24 @@
    "articles": 20,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Trend Hunter": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 1,
+   "articles": 0,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 1,
    "articles": 0,
@@ -456,10 +806,24 @@
    "articles": 10,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 10,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "GearMoose": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 25,
@@ -474,10 +838,24 @@
    "articles": 10,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 10,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "PRWeb (communiqués de petites entreprises)": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 20,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 20,
@@ -960,10 +1338,24 @@
    "articles": 0,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 0,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Ulule « cuisine »": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 5,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 40,
@@ -978,10 +1370,24 @@
    "articles": 40,
    "retenus": 11,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 11,
+   "nouvelles": 0
   }
  },
  "Ulule « ustensile »": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 4,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 40,
@@ -996,10 +1402,24 @@
    "articles": 40,
    "retenus": 3,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 3,
+   "nouvelles": 0
   }
  },
  "Ulule « coffee »": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 9,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 40,
@@ -1014,10 +1434,24 @@
    "articles": 40,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "Ulule « cocina »": {
   "2026-12-01": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 1,
    "echecs": 0,
    "articles": 40,
@@ -1032,10 +1466,24 @@
    "articles": 18,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 18,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "CAMPFIRE « product », nouveaux projets": {
   "2026-12-01": {
+   "lectures": 2,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 2,
    "echecs": 0,
    "articles": 40,
@@ -1050,10 +1498,24 @@
    "articles": 40,
    "retenus": 0,
    "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 2,
+   "echecs": 0,
+   "articles": 40,
+   "retenus": 0,
+   "nouvelles": 0
   }
  },
  "flyingV (Taïwan), nouveaux projets": {
   "2026-12-01": {
+   "lectures": 2,
+   "echecs": 0,
+   "articles": 23,
+   "retenus": 0,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
    "lectures": 2,
    "echecs": 0,
    "articles": 23,
@@ -1067,6 +1529,130 @@
    "echecs": 0,
    "articles": 10,
    "retenus": 30,
+   "nouvelles": 0
+  },
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 1,
+   "retenus": 31,
+   "nouvelles": 0
+  }
+ },
+ "Taux de change (Banque centrale européenne)": {
+  "2026-12-02": {
+   "lectures": 1,
+   "echecs": 0,
+   "articles": 29,
+   "retenus": 29,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « food », en cours": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « food », plus de contributeurs": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « food », plus financés": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « food », bientôt lancés": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « design », en cours": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « design », plus de contributeurs": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « design », plus financés": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « design », bientôt lancés": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « technology », en cours": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « technology », plus de contributeurs": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « technology », plus financés": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
+   "nouvelles": 0
+  }
+ },
+ "PledgeBox / Kickstarter « technology », bientôt lancés": {
+  "2026-12-02": {
+   "lectures": 5,
+   "echecs": 0,
+   "articles": 25,
+   "retenus": 0,
    "nouvelles": 0
   }
  }
