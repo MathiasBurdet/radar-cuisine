@@ -72,6 +72,7 @@
   <h2>Synchroniser mon suivi (Google Sheets, gratuit)</h2>
   <div class="reglage">
    <input id="syncUrl" placeholder="https://script.google.com/macros/s/…/exec" inputmode="url">
+   <input id="syncCle" placeholder="Code secret (le même que la ligne CLE du script)" autocomplete="off">
    <p class="aide">Colle ici l'adresse de ton script Google Sheets (mode d'emploi dans le fichier <a href="https://github.com/MathiasBurdet/radar-cuisine/blob/main/outils/LISEZMOI-google-sheets.md" target="_blank" rel="noopener">LISEZMOI-google-sheets</a>). Fais-le une fois sur chaque appareil.</p>
   </div>
   <h2>Mes coordonnées pour les fiches</h2>
@@ -97,7 +98,9 @@ async function demarrer() {
   const cats = [...new Set(produits.flatMap(p => p.categories))].sort();
   $("#cat").insertAdjacentHTML("beforeend", cats.map(c => `<option>${esc(c)}</option>`).join(""));
   $("#statutFiltre").innerHTML = `<option value="">Tous mes produits suivis</option>` + STATUTS.filter(s => s !== "À trier").map(s => `<option>${s}</option>`).join("");
-  $("#syncUrl").value = reglages.sync || ""; $("#signature").value = reglages.signature || "";
+  if (etat.date && Date.now() - new Date(etat.date) > 10 * 36e5)
+    $("#maj").insertAdjacentHTML("afterend", `<p class="alerte">⚠ Pas de collecte depuis ${Math.round((Date.now() - new Date(etat.date)) / 36e5)} heures (normalement toutes les 4 heures). Le radar est peut-être arrêté : regarde les alertes GitHub ou demande à Claude.</p>`);
+  $("#syncUrl").value = reglages.sync || ""; $("#syncCle").value = reglages.cle || ""; $("#signature").value = reglages.signature || "";
   kpis(); liste(); graphe(); sources();
   await recupererSuivi(); kpis(); liste();
 }
@@ -117,8 +120,8 @@ function carte(p) {
   const f = p.fonds || {};
   const sn = p.sous_notes || {};
   const tags = [];
-  if (f.collecte) tags.push(`<a class="tag cf" href="${esc(p.financement?.[0] || p.lien)}" target="_blank" rel="noopener">${f.pourcentage != null ? f.pourcentage + " % · " : ""}${f.contributeurs ?? "?"} contrib.</a>`);
-  else if (p.financement?.length) tags.push(`<a class="tag cf" href="${esc(p.financement[0])}" target="_blank" rel="noopener">${esc(new URL(p.financement[0]).hostname.replace("www.", ""))}</a>`);
+  if (f.collecte) tags.push(`<a class="tag cf" href="${escLien(p.financement?.[0] || p.lien)}" target="_blank" rel="noopener">${f.pourcentage != null ? f.pourcentage + " % · " : ""}${f.contributeurs ?? "?"} contrib.</a>`);
+  else if (p.financement?.length) tags.push(`<a class="tag cf" href="${escLien(p.financement[0])}" target="_blank" rel="noopener">${esc(new URL(p.financement[0]).hostname.replace("www.", ""))}</a>`);
   if (infosSortie(p)) tags.push(sortieTag(p));
   if (p.prix_eur) tags.push(`<span class="tag">≈ ${euros(p.prix_eur)}</span>`);
   if (p.tendance === "hausse") tags.push(`<span class="tag up">↑ en hausse</span>`);
@@ -129,13 +132,13 @@ function carte(p) {
   p.categories.slice(0, 2).forEach(c => tags.push(`<span class="tag">${esc(c)}</span>`));
   const serie = serieCollecte(p);
   const raisons = SOUS_NOTES.map(([k, l]) => `<span class="lib">${l}</span><span>${esc(p.raisons?.[k] || "")}</span><span class="v">${sn[k] ?? "–"}/20</span>`).join("");
-  const mentions = p.mentions.map(m => `<li><a href="${esc(m.lien)}" target="_blank" rel="noopener">${esc(m.editeur || m.source)}</a> : ${esc(m.titre)}</li>`).join("");
+  const mentions = p.mentions.map(m => `<li><a href="${escLien(m.lien)}" target="_blank" rel="noopener">${esc(m.editeur || m.source)}</a> : ${esc(m.titre)}</li>`).join("");
   const rapide = [["Intéressant", "★ Intéressant"], ["Marque contactée", "✉ Contactée"], ["Écarté", "✕"]]
     .map(([s, l]) => `<button class="st" data-id="${p.id}" data-s="${s}" aria-pressed="${st === s}" title="${s}" aria-label="${s}">${l}</button>`).join("");
   return `<article class="item" id="p-${p.id}">
    <div class="item-haut">
-    ${p.image ? `<img class="vignette" src="${esc(p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=ph></div>'">` : `<div class="ph"></div>`}
-    <div><h3><a href="${esc(p.lien)}" target="_blank" rel="noopener">${esc(p.titre)}</a></h3>
+    ${p.image ? `<img class="vignette" src="${escLien(p.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=ph></div>'">` : `<div class="ph"></div>`}
+    <div><h3><a href="${escLien(p.lien_reel || p.lien)}" target="_blank" rel="noopener">${esc(p.titre)}</a></h3>
      ${nonLatin(p.titre) && !descriptionFr(p) ? `<p class="trad" data-trad="${esc(p.titre)}">traduction…</p>` : ""}
      ${descriptionFr(p) ? `<p class="desc-fr" title="${p.verif?.description_fr ? "Vérifié par le rapport du lundi" : p.description_fr?.traduit ? "Traduit automatiquement" : "Texte d'origine"}">${esc(descriptionFr(p))}</p>` : ""}
      <div class="meta">${esc(p.editeur || p.source)} · ${fmtDate(p.vu_le)}${p.nb_sources > 1 ? ` · ${p.nb_sources} sources` : ""}${p.pays ? ` · ${esc(p.pays)}` : ""}</div>
@@ -148,7 +151,7 @@ function carte(p) {
     <div class="raisons">${raisons}</div>
     ${serie.length > 1 ? `<div class="aide">Montant collecté jour après jour (≈ ${euros(serie.at(-1))})</div>${sparkline(serie)}` : ""}
     ${p.description || p.resume ? `<p>${esc((p.description || p.resume).slice(0, 400))}</p>` : ""}
-    ${p.site_marque ? `<p>Site de la marque (deviné) : <a href="${esc(p.site_marque)}" target="_blank" rel="noopener">${esc(p.site_marque)}</a></p>` : ""}
+    ${p.site_marque ? `<p>Site de la marque (deviné) : <a href="${escLien(p.site_marque)}" target="_blank" rel="noopener">${esc(p.site_marque)}</a></p>` : ""}
     <select data-id="${p.id}" class="stSel" aria-label="Statut">${STATUTS.map(s => `<option${st === s ? " selected" : ""}>${s}</option>`).join("")}</select>
     <textarea data-id="${p.id}" class="nt" rows="2" placeholder="Note : contact, prix, boutique…">${esc(suivi[p.id]?.note || "")}</textarea>
     <ul>${mentions}</ul>
@@ -196,7 +199,7 @@ function suiviListe() {
   const f = $("#statutFiltre").value;
   const ids = Object.entries(suivi).filter(([, v]) => v.statut && v.statut !== "À trier" && (!f || v.statut === f)).sort((a, b) => (b[1].maj || "").localeCompare(a[1].maj || ""));
   const z = $("#listeSuivi");
-  z.innerHTML = ids.length ? ids.map(([id, v]) => { const p = produits.find(x => x.id === id); return p ? carte(p) : `<article class="item"><h3><a href="${esc(v.lien)}" target="_blank" rel="noopener">${esc(v.titre || id)}</a></h3><div class="meta">${esc(v.statut)} · plus dans la base</div><p>${esc(v.note || "")}</p></article>` }).join("") : `<div class="empty">Touche « ★ Intéressant » ou « ✉ Contactée » sur un produit pour le retrouver ici.</div>`;
+  z.innerHTML = ids.length ? ids.map(([id, v]) => { const p = produits.find(x => x.id === id); return p ? carte(p) : `<article class="item"><h3><a href="${escLien(v.lien)}" target="_blank" rel="noopener">${esc(v.titre || id)}</a></h3><div class="meta">${esc(v.statut)} · plus dans la base</div><p>${esc(v.note || "")}</p></article>` }).join("") : `<div class="empty">Touche « ★ Intéressant » ou « ✉ Contactée » sur un produit pour le retrouver ici.</div>`;
   brancher(z);
 }
 function rafraichir() { kpis(); if (!$("#tab-suivi").hidden) suiviListe(); else liste() }
@@ -228,7 +231,7 @@ function sources() {
   bilanSources();
   const s = etat.sources || [];
   $("#sourcesResume").textContent = s.length ? `${s.filter(x => x.ok).length} sur ${s.length} sans erreur · ${etat.nouveautes ?? 0} nouveautés à la dernière collecte.` : "Aucune collecte pour l'instant.";
-  $("#sourcesBody").innerHTML = s.map(x => `<tr><td>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.nom)}</a>` : esc(x.nom)}</td><td>${x.pas_relu ? '<small>lu une fois par jour</small> ' : ""}${x.ok ? '<span class="ok">✓</span>' : `<span class="ko">✕ ${x.echecs > 1 ? x.echecs + " fois" : ""}</span> <small>${esc(x.erreur)}</small>`}</td><td class="n">${x.articles ?? "–"}</td><td class="n">${x.retenus ?? "–"}</td></tr>`).join("");
+  $("#sourcesBody").innerHTML = s.map(x => `<tr><td>${x.url ? `<a href="${escLien(x.url)}" target="_blank" rel="noopener">${esc(x.nom)}</a>` : esc(x.nom)}</td><td>${x.pas_relu ? '<small>lu une fois par jour</small> ' : ""}${x.ok ? '<span class="ok">✓</span>' : `<span class="ko">✕ ${x.echecs > 1 ? x.echecs + " fois" : ""}</span> <small>${esc(x.erreur)}</small>`}</td><td class="n">${x.articles ?? "–"}</td><td class="n">${x.retenus ?? "–"}</td></tr>`).join("");
 }
 
 function telechargerFichier(nom, contenu, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([contenu], {type})); a.download = nom; a.click() }
@@ -239,9 +242,9 @@ $("#exportCsv").onclick = () => {
 $("#exportJson").onclick = () => telechargerFichier(`suivi-radar-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(suivi, null, 1), "application/json");
 $("#importJson").onchange = async e => { try { suivi = {...suivi, ...JSON.parse(await e.target.files[0].text())}; sauverSuivi(); rafraichir() } catch { etatSync("Fichier illisible") } };
 $("#btnFiltres").onclick = () => { const f = $("#filtres"); f.hidden = !f.hidden; $("#btnFiltres").setAttribute("aria-expanded", !f.hidden) };
-$("#sauverReglages").onclick = async () => { reglages.sync = $("#syncUrl").value.trim(); reglages.signature = $("#signature").value.trim(); localStorage.setItem(CLE_REGLAGES, JSON.stringify(reglages)); $("#reglagesOk").textContent = "Enregistré. Test de la connexion…"; const test = await testerSync(reglages.sync); $("#reglagesOk").textContent = "Enregistré. " + test; await recupererSuivi();
-  // envoie tout le suivi déjà présent sur cet appareil vers la feuille
-  if (test.startsWith("✓")) for (const [id, s] of Object.entries(suivi)) if (s.statut && s.statut !== "À trier") await fetch(reglages.sync, {method: "POST", mode: "no-cors", headers: {"Content-Type": "text/plain"}, body: JSON.stringify({id, ...s})}).catch(() => {}) };
+$("#sauverReglages").onclick = async () => { reglages.sync = $("#syncUrl").value.trim(); reglages.cle = $("#syncCle").value.trim(); reglages.signature = $("#signature").value.trim(); localStorage.setItem(CLE_REGLAGES, JSON.stringify(reglages)); $("#reglagesOk").textContent = "Enregistré. Test de la connexion…"; const test = await testerSync(reglages.sync); $("#reglagesOk").textContent = "Enregistré. " + test; await recupererSuivi();
+  // envoie tout le suivi déjà présent sur cet appareil vers la feuille (puis vérifie qu'il y est bien)
+  if (test.startsWith("✓")) { for (const s of Object.values(suivi)) if (s.statut && s.statut !== "À trier") s.attente = true; sauverSuivi(); await envoyerAttente() } };
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => { document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b)); ["produits", "suivi", "sources", "reglages"].forEach(t => $("#tab-" + t).hidden = t !== b.dataset.tab); $("#kpis").hidden = b.dataset.tab === "reglages"; if (b.dataset.tab === "suivi") suiviListe(); scrollTo(0, 0) });
 ["q", "periode", "cat", "tri", "cf", "dateConnue", "masquer"].forEach(i => $("#" + i).addEventListener("input", liste));
 $("#statutFiltre").onchange = suiviListe;

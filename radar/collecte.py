@@ -68,6 +68,10 @@ RE_FINANCEMENT = re.compile(
     r"|eppela\.com/projects/\d+[\w\-]*|verkami\.com/projects/\d+[\w\-]*|catarse\.me/[\w\-]+|tumblbug\.com/[\w\-]+|pledgebox\.com/projects/[\w\-]+)",
     re.I,
 )
+# Article de recherche Google sans annonce de produit (test, avis, prix reçu, ouverture d'un café…) : il faut au moins
+# un signe de lancement, de financement participatif ou de création d'un objet.
+RE_CREATION = re.compile(r"\b(?:created?|invent(?:s|ed|or|ó|a|e)?|designed|to market|creó|crea|ideó|inventato|ha creato|erfunden|entwickelt)\b"
+                         r"|開発|考案|登場|発売|販売開始|개발|선보|출시")
 RE_PRIX = re.compile(r"(?:[$€£]\s?\d[\d,.]*|\d[\d,.]*\s?(?:€|eur|euros|usd|dollars))", re.I)
 RE_BALISE = re.compile(r"<[^>]+>")
 RE_IMG = re.compile(r"<img[^>]+src=[\"']([^\"']+)[\"']", re.I)
@@ -154,6 +158,11 @@ def meme_sujet(a: set[str], b: set[str], mots_courants: set[str]) -> bool:
     if not a or not b:
         return False
     communs = a & b
+    # titres japonais, coréens, chinois : comparés par paires de caractères, et souvent écrits très différemment
+    # d'un site à l'autre (« ニトリとToffyのコラボ家電が登場 » / « ニトリ、キッチン家電ブランド「Toffy」とのコラボ家電を発売 ») :
+    # il suffit d'un tiers de paires communes, à condition d'en avoir beaucoup
+    if any(RE_CJK.search(x) for x in a) and any(RE_CJK.search(x) for x in b):
+        return len(communs) >= 10 and len(communs) / min(len(a), len(b)) >= 0.35 and bool(communs - mots_courants)
     if len(communs) < 3 or len(communs) / min(len(a), len(b)) < 0.6:
         return False
     return bool(communs - mots_courants)
@@ -309,6 +318,8 @@ class Noteur:
         # levée de fonds d'entreprise (et non campagne de financement participatif)
         if RE_LEVEE.search(titre) and not RE_CROWD.search(tout):
             exclusions.append("levée de fonds d'entreprise")
+        if type_source.startswith("recherche") and not lancement and not financement and not RE_CROWD.search(tout) and not RE_CREATION.search(tout):
+            exclusions.append("aucune annonce de produit (article de recherche Google)")
         groupe = next((g for g, m in self.groupes if m.search(titre)), "") or next((g for g, m in self.connues if m.search(art["titre"])), "")
         score = min(pertinence, 8) * 4 + min(lancement, 4) * 6 + min(interet, 3) * 5 + BONUS_SOURCE.get(type_source, 0)
         if financement or RE_CROWD.search(tout):
@@ -350,8 +361,8 @@ MOTS_COURANTS: set[str] = set()
 
 
 CHAMPS_EN_PLUS = ("nom_produit", "marque", "pays", "fonds", "pledgebox", "description", "site_marque", "signaux_prets", "enrichi", "prix_eur",
-                  "sortie_page", "livraison")
-VERSION_LECTURE = 3  # passer à 3 pour relire toutes les pages quand on ajoute une information à chercher
+                  "sortie_page", "livraison", "contacts", "lien_reel")
+VERSION_LECTURE = 4  # passer à 3 pour relire toutes les pages quand on ajoute une information à chercher
 
 
 def mention(nouveau: dict) -> dict:
@@ -566,11 +577,16 @@ def collecter_pledgebox(conf: dict, base: list[dict], noteur: "Noteur", deja_vus
     for slug in a_lire[: int(conf.get("max_par_collecte", 30))]:
         try:
             p = financement.lire_projet_pledgebox(telecharger, slug)
+            connus[slug].pop("a_lire", None)
+            connus[slug].pop("essais", None)
         except Exception as exc:  # noqa: BLE001
-            print(f"[erreur] PledgeBox {slug}: {exc}", file=sys.stderr)
+            # une coupure passagère ne doit pas faire perdre le projet : il reste « à lire », jusqu'à 3 essais
+            connus[slug]["essais"] = connus[slug].get("essais", 0) + 1
+            if connus[slug]["essais"] >= 3:
+                connus[slug].pop("a_lire", None)
+            print(f"[erreur] PledgeBox {slug} (essai {connus[slug]['essais']}/3): {exc}", file=sys.stderr)
             continue
         finally:
-            connus[slug].pop("a_lire", None)
             time.sleep(2)
         lus += 1
         if not p:
@@ -663,7 +679,7 @@ def collecter_plateformes(conf: dict, base: list[dict], noteur: "Noteur", deja_v
 def enrichir_base(base: list[dict], conf: dict) -> None:
     """Lit la page d'origine des candidates encore jamais lues."""
     a_faire = [i for i in base if (not i.get("enrichi") or i.get("lecture_v", 1) < VERSION_LECTURE) and not i["exclu"] and not i["grand_groupe"]
-               and i["score"] >= SEUIL_SCORE and "news.google." not in i["lien"] and not i.get("pledgebox")]
+               and i["score"] >= SEUIL_SCORE and not i.get("pledgebox")]
     a_faire.sort(key=lambda i: (bool(i.get("enrichi")), -i["score"]))  # les jamais lues d'abord
     for item in a_faire[: int(conf.get("max_par_collecte", 30))]:
         item["enrichi"] = MAINTENANT.date().isoformat()
@@ -681,7 +697,7 @@ def enrichir_base(base: list[dict], conf: dict) -> None:
             item["description"] = e["description"]
         if e.get("financement"):
             item["financement"] = sorted(set(item.get("financement", [])) | set(norm_financement(e["financement"])))
-        for k in ("site_marque", "signaux_prets"):
+        for k in ("site_marque", "signaux_prets", "contacts", "lien_reel"):
             if e.get(k):
                 item[k] = e[k]
         item["sortie_page"] = e.get("sortie_page")
@@ -711,6 +727,11 @@ def fusionner_doublons(base: list[dict]) -> list[dict]:
     par_lien, garde = {}, []
     for item in sorted(base, key=lambda i: i["vu_le"]):
         cible = next((par_lien[l] for l in item.get("financement", []) if l in par_lien), None)
+        if cible is None and RE_CJK.search(item["titre"]):
+            # même annonce japonaise, coréenne ou chinoise reprise par plusieurs sites avec des titres différents
+            cle = mots_titre(item["titre"])
+            cible = next((g for g in garde if RE_CJK.search(g["titre"]) and abs(dt.datetime.fromisoformat(g["vu_le"]) - dt.datetime.fromisoformat(item["vu_le"])).days <= FENETRE_DOUBLON_JOURS
+                          and meme_sujet(cle, mots_titre(g["titre"]), MOTS_COURANTS)), None)
         if cible is None:
             garde.append(item)
             for l in item.get("financement", []):

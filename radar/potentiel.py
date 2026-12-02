@@ -178,9 +178,16 @@ def calculer(item: dict, taux: dict, maintenant: str = "") -> dict:
     if item.get("site_marque") or v.get("site"):
         pret += 5
         details.append("site de la marque trouvé")
+    auto = item.get("contacts") or {}
     if v.get("contact"):
         pret += 6
         details.append("contact public trouvé")
+    elif auto.get("email"):
+        pret += 6
+        details.append("e-mail de la marque trouvé automatiquement")
+    elif auto.get("page_contact") or auto.get("instagram") or auto.get("linkedin"):
+        pret += 3
+        details.append("page contact ou réseau social de la marque trouvé")
     if "revendeurs" in item.get("signaux_prets", []):
         pret += 5
         details.append("cherche des revendeurs")

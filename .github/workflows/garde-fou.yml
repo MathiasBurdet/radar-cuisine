@@ -1,0 +1,70 @@
+name: Garde-fou des réglages
+# Relance le contrôle des réglages à chaque enregistrement fait par le rapport du lundi (ou par Claude hors pull request).
+# Si un ajout ne respecte pas les règles (suppression, plus de 5 ajouts, source qui ne répond pas, bons produits cachés),
+# les fichiers en faute reviennent à leur version précédente et une alerte arrive sur le téléphone.
+# Les modifications faites par Mathias lui-même, ou fusionnées par pull request « (#…) », ne sont pas contrôlées.
+on:
+  push:
+    branches: [main]
+    paths:
+      - config/sources.json
+      - config/mots-cles.json
+      - config/marques-connues.txt
+      - config/deja-vus.txt
+      - config/reglages.json
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: garde-fou
+  cancel-in-progress: false
+
+jobs:
+  controle:
+    if: >-
+      !contains(github.event.head_commit.message, '(#') &&
+      (github.event.head_commit.author.name == 'Claude' || startsWith(github.event.head_commit.message, 'Vérifications et améliorations'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Contrôler les ajouts
+        id: controle
+        env:
+          REF: ${{ github.event.before }}
+          FICHIERS_FAUTIFS: ${{ runner.temp }}/fautifs.txt
+        run: |
+          set +e
+          python outils/verifier_reglages.py | tee "${{ runner.temp }}/rapport.txt"
+          echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+      - name: Annuler les réglages en faute et prévenir
+        if: steps.controle.outputs.code != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AVANT: ${{ github.event.before }}
+        run: |
+          git config user.name "radar-cuisine"
+          git config user.email "radar-cuisine@users.noreply.github.com"
+          for essai in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            for f in $(cat "${{ runner.temp }}/fautifs.txt"); do git checkout "$AVANT" -- "$f"; done
+            git add config
+            if git diff --cached --quiet; then break; fi
+            git commit -q -m "Garde-fou : annulation des réglages refusés"
+            git push -q origin HEAD:main && break
+          done
+          gh label create garde-fou --force --color 7c3aed
+          gh issue create --label garde-fou --title "🛡️ Réglages du lundi refusés par le garde-fou" --body "Le contrôle automatique a refusé des ajouts aux réglages ; les fichiers concernés sont revenus à leur version précédente : $(tr '\n' ' ' < "${{ runner.temp }}/fautifs.txt")
+
+          \`\`\`
+          $(cat "${{ runner.temp }}/rapport.txt")
+          \`\`\`
+
+          Rien d'autre à faire : le radar continue avec les réglages précédents. Détail : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

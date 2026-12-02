@@ -1,13 +1,18 @@
 """Lecture de l'article d'origine : photo, description, prix, liens de campagne, site de la marque.
 
-Les liens Google Actualités ne sont pas suivis (Google bloque les programmes sur ces liens).
+Les liens Google Actualités sont d'abord traduits en adresse réelle de l'article (même méthode que le site
+de Google Actualités), puis l'article est lu comme les autres. Sur le site de la marque, on cherche un contact public
+(e-mail, page contact, page revendeurs, Instagram, LinkedIn), en respectant son fichier robots.txt.
 """
 from __future__ import annotations
 
 import datetime as dt
 import html
+import json
 import re
 import urllib.parse
+import urllib.request
+import urllib.robotparser
 
 import sortie
 
@@ -35,6 +40,105 @@ MOTS_PRETS = {
     "revendeurs": r"wholesale|retailers?|stockists?|distributors?|b2b|dealer|revendeur|grossiste|händler|代理店|卸",
     "europe": r"ships? (?:to )?(?:europe|eu\b|worldwide|internationally)|worldwide shipping|livraison (?:en )?(?:europe|france)|eu warehouse|ce certified|ce mark",
 }
+
+
+AGENT = "Mozilla/5.0 (compatible; RadarCuisine/1.0; veille produits personnelle)"
+RE_EMAIL = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
+EMAILS_IGNORES = re.compile(r"\.(png|jpe?g|gif|webp|svg)$|example\.|sentry|wixpress|noreply|no-reply|privacy|gdpr|abuse|webmaster", re.I)
+RE_PAGE_CONTACT = re.compile(r"contact|お問い合わせ|問い合わせ|문의|聯絡|联系")
+RE_PAGE_REVENDEURS = re.compile(r"wholesale|retailers?|stockists?|distributors?|dealers?|b2b|revendeurs?|grossiste|händler|卸|代理店|取扱店|販売店|입점|도매|經銷|批發")
+
+
+def decoder_google_news(lien: str) -> str:
+    """Adresse réelle d'un article derrière un lien news.google.com/rss/articles/… ("" si Google refuse)."""
+    m = re.search(r"/articles/([A-Za-z0-9_\-]+)", lien)
+    if not m:
+        return ""
+    ident = m.group(1)
+    req = urllib.request.Request(f"https://news.google.com/rss/articles/{ident}", headers={"User-Agent": AGENT})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        page = r.read().decode("utf-8", "replace")
+    sg = re.search(r'data-n-a-sg="([^"]+)"', page)
+    ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+    if not (sg and ts):
+        return ""
+    demande = ["garturlreq", [["X", "X", ["X", "X"], None, None, 1, 1, "US:en", None, 1, None, None, None, None, None, 0, 1], "X", "X", 1,
+                              [1, 1, 1], 1, 1, None, 0, 0, None, 0], ident, int(ts.group(1)), sg.group(1)]
+    corps = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", json.dumps(demande), None, "generic"]]])}).encode()
+    req = urllib.request.Request("https://news.google.com/_/DotsSplashUi/data/batchexecute", data=corps,
+                                 headers={"User-Agent": AGENT, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        reponse = r.read().decode("utf-8", "replace")
+    try:
+        bloc = json.loads(reponse.split("\n\n", 1)[1])[0][2]
+        adresse = json.loads(bloc)[1]
+    except (IndexError, ValueError, TypeError):
+        return ""
+    return adresse if isinstance(adresse, str) and adresse.startswith("http") else ""
+
+
+def autorise(url: str) -> bool:
+    """Le site autorise-t-il les programmes sur cette page (robots.txt) ? Sans robots.txt lisible : oui."""
+    p = urllib.parse.urlsplit(url)
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        req = urllib.request.Request(f"{p.scheme}://{p.netloc}/robots.txt", headers={"User-Agent": AGENT})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            rp.parse(r.read().decode("utf-8", "replace").splitlines())
+    except Exception:  # noqa: BLE001 - pas de robots.txt : pas d'interdiction
+        return True
+    return rp.can_fetch(AGENT, url)
+
+
+def racine(domaine: str) -> str:
+    """« shop.marque.co.jp » → « marque.co.jp », « www.marque.com » → « marque.com »."""
+    parts = domaine.lower().removeprefix("www.").split(".")
+    n = 3 if len(parts) >= 3 and len(parts[-1]) == 2 and parts[-2] in {"co", "com", "ne", "or", "ac", "org", "net"} else 2
+    return ".".join(parts[-n:])
+
+
+def emails(page: str, domaine: str = "") -> list[str]:
+    """E-mails publics d'une page ; avec domaine, seulement ceux de ce domaine (pas ceux du journal)."""
+    trouves = re.findall(r'mailto:([^"\'?>\s]+)', page, re.I) + RE_EMAIL.findall(texte_visible(page))
+    out = []
+    for e in trouves:
+        e = urllib.parse.unquote(e).strip().strip(".").lower()
+        if not RE_EMAIL.fullmatch(e) or EMAILS_IGNORES.search(e) or e in out:
+            continue
+        if domaine and racine(e.split("@")[1]) != racine(domaine):
+            continue
+        out.append(e)
+    return out[:3]
+
+
+def contacts_marque(telecharger, site: str) -> dict:
+    """Contact public sur le site de la marque : page d'accueil, puis page contact si l'e-mail n'y est pas."""
+    if not site or not autorise(site):
+        return {}
+    page = telecharger(site, essais=1)[:1_500_000].decode("utf-8", "replace")
+    domaine = urllib.parse.urlsplit(site).netloc.lower().removeprefix("www.")
+    c = {"email": emails(page, domaine)}
+    liens = re.findall(r'<a\s[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', page, re.I | re.S)
+    for href, texte in liens:
+        url = urllib.parse.urljoin(site + "/", html.unescape(href))
+        if not url.startswith("http"):
+            continue
+        cible = (href + " " + re.sub(r"<[^>]+>", " ", texte)).lower()
+        if "instagram.com/" in url and not c.get("instagram") and not re.search(r"instagram\.com/(p|reel|explore)/", url):
+            c["instagram"] = url.split("?")[0]
+        elif "linkedin.com/company/" in url and not c.get("linkedin"):
+            c["linkedin"] = url.split("?")[0]
+        elif domaine in urllib.parse.urlsplit(url).netloc.lower():
+            if not c.get("page_revendeurs") and RE_PAGE_REVENDEURS.search(cible):
+                c["page_revendeurs"] = url
+            elif not c.get("page_contact") and RE_PAGE_CONTACT.search(cible):
+                c["page_contact"] = url
+    if not c["email"] and c.get("page_contact") and autorise(c["page_contact"]):
+        try:
+            c["email"] = emails(telecharger(c["page_contact"], essais=1)[:1_500_000].decode("utf-8", "replace"), domaine)
+        except Exception:  # noqa: BLE001
+            pass
+    return {k: v for k, v in c.items() if v}
 
 
 def texte_visible(page: str) -> str:
@@ -68,8 +172,12 @@ def nom_produit(titre: str) -> str:
 def enrichir_article(telecharger, item: dict) -> dict:
     """Lit la page de l'article et renvoie les champs trouvés."""
     lien = item["lien"]
+    lien_reel = ""
     if "news.google." in lien:
-        return {}
+        lien_reel = item.get("lien_reel") or decoder_google_news(lien)
+        if not lien_reel:
+            raise RuntimeError("adresse réelle introuvable derrière le lien Google Actualités")
+        lien = lien_reel
     page = telecharger(lien, essais=1)[:1_500_000].decode("utf-8", "replace")
     m = metas(page)
     texte = texte_visible(page)
@@ -92,7 +200,17 @@ def enrichir_article(telecharger, item: dict) -> dict:
         if p not in prix:
             prix.append(p)
     signaux = [cle for cle, motif in MOTS_PRETS.items() if re.search(motif, corps, re.I)]
+    contacts = {}
+    if site:
+        try:
+            contacts = contacts_marque(telecharger, site)
+        except Exception:  # noqa: BLE001 - site injoignable : pas de contact, sans bloquer le reste
+            contacts = {}
+        if contacts.get("page_revendeurs") and "revendeurs" not in signaux:
+            signaux.append("revendeurs")
     return {
+        "lien_reel": lien_reel,
+        "contacts": contacts,
         "image": m.get("og:image") or m.get("twitter:image") or "",
         "description": (m.get("og:description") or m.get("description") or "")[:500],
         "financement": financement,
