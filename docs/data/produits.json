@@ -1,5 +1,390 @@
 [
  {
+  "id": "e4f0262b6443",
+  "titre": "The Mavo Lumicurve: A $100 Coffee Scale With Brew Curves",
+  "resume": "The Mavo Lumicurve: A $100 Coffee Scale With Brew Curves CoffeeGeek",
+  "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGtNVUFWMlRQV0daR2VIYUNpWUxyT3dibXJhckJCMHBDd3pLdHBkM1B3eGF3SnhsVjBXRWo5VlVqVy1IeS1US2lHVS1VS2hwYUZraEhwTmRMWmJZRloyemFTamZtM19abHpUcU5xZGhOM2wxWnNNZGljSm1lZHNzOFpzUGZxUnd3ZEhPNER6YXcwelNnWGlzQkFRTS1mT3AyUThQbl8xZ3AzZmJG?oc=5",
+  "liens": [
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGtNVUFWMlRQV0daR2VIYUNpWUxyT3dibXJhckJCMHBDd3pLdHBkM1B3eGF3SnhsVjBXRWo5VlVqVy1IeS1US2lHVS1VS2hwYUZraEhwTmRMWmJZRloyemFTamZtM19abHpUcU5xZGhOM2wxWnNNZGljSm1lZHNzOFpzUGZxUnd3ZEhPNER6YXcwelNnWGlzQkFRTS1mT3AyUThQbl8xZ3AzZmJG?oc=5"
+  ],
+  "image": "https://coffeegeek.com/wp-content/uploads/2026/11/Mavo-Lumicurve-Hero-1.jpg",
+  "source": "CoffeeGeek + Home-Barista (Kickstarter)",
+  "type_source": "media café",
+  "editeur": "CoffeeGeek",
+  "date_publication": "2026-11-20T08:00:00+00:00",
+  "vu_le": "2026-12-03T22:05:43+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
+  "categories": [
+   "Café et thé",
+   "Préparation",
+   "Boissons"
+  ],
+  "financement": [],
+  "prix": [
+   "$100",
+   "$50",
+   "$90",
+   "$85"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 38,
+  "score": 38,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "CoffeeGeek + Home-Barista (Kickstarter)",
+    "editeur": "CoffeeGeek",
+    "titre": "The Mavo Lumicurve: A $100 Coffee Scale With Brew Curves",
+    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGtNVUFWMlRQV0daR2VIYUNpWUxyT3dibXJhckJCMHBDd3pLdHBkM1B3eGF3SnhsVjBXRWo5VlVqVy1IeS1US2lHVS1VS2hwYUZraEhwTmRMWmJZRloyemFTamZtM19abHpUcU5xZGhOM2wxWnNNZGljSm1lZHNzOFpzUGZxUnd3ZEhPNER6YXcwelNnWGlzQkFRTS1mT3AyUThQbl8xZ3AzZmJG?oc=5",
+    "date": "2026-11-20T08:00:00+00:00"
+   }
+  ],
+  "cle": [
+   "100",
+   "brew",
+   "coffee",
+   "curves",
+   "lumicurve",
+   "mavo",
+   "scale"
+  ],
+  "nom_produit": "The Mavo Lumicurve",
+  "enrichi": "2026-12-03",
+  "lecture_v": 4,
+  "description": "The $100 Mavo Lumicurve brings onboard brew curves, a rotating colour display, and a full accessory kit to mid-tier coffee scales. Read our early look.",
+  "site_marque": "https://mavocoffee.com",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "contacts": {
+   "page_revendeurs": "https://mavocoffee.com/pages/wholesale-partnership",
+   "instagram": "https://www.instagram.com/mavocoffee.official"
+  },
+  "lien_reel": "https://coffeegeek.com/blog/new-products/meet-the-mavo-lumicurve-a-100-dollar-coffee-scale-with-brew-curves/",
+  "sortie_page": {
+   "texte": "Déjà disponible",
+   "precision": "disponible",
+   "tri": "2026-12-03",
+   "source": "https://coffeegeek.com/blog/new-products/meet-the-mavo-lumicurve-a-100-dollar-coffee-scale-with-brew-curves/",
+   "extrait": "We’ll save the definitive call for our forthcoming review, but for now, here is an introduction to the Mavo Lumicurve, available today on Amazon for around $100 USD (as of November 19, 2026, it is under $90)."
+  },
+  "historique": {
+   "2026-12-03": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 59,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 15
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 83 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "site de la marque trouvé, page contact ou réseau social de la marque trouvé, cherche des revendeurs"
+  },
+  "prix_eur": 83,
+  "sortie": {
+   "texte": "Déjà disponible",
+   "precision": "disponible",
+   "tri": "2026-12-03",
+   "source": "https://coffeegeek.com/blog/new-products/meet-the-mavo-lumicurve-a-100-dollar-coffee-scale-with-brew-curves/",
+   "extrait": "We’ll save the definitive call for our forthcoming review, but for now, here is an introduction to the Mavo Lumicurve, available today on Amazon for around $100 USD (as of November 19, 2026, it is under $90)."
+  },
+  "description_fr": {
+   "texte": "La Mavo Lumicurve, au prix de 100 $, apporte des courbes d’infusion intégrées, un écran couleur rotatif et un kit d’accessoires complet aux balances à café de milieu de gamme. Lisez notre premier aperçu.",
+   "empreinte": "29db95bb85",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
+  "id": "3cd067dd5861",
+  "titre": "Dehesa El Molinillo presenta en un estuche los aceites más saludables y el mejor del mundo",
+  "resume": "Dehesa El Molinillo presenta en un estuche los aceites más saludables y el mejor del mundo Radio Intereconomía",
+  "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVo1WmlhVEtHVTRNWGMzSnpEUVJYSUFCM2Y4ajVjTnRhbzROT3BNalFIOVJrUy1fZUxzeUFsNUlxQ1o1VUhNYlRyWVNWRmlvNEFFV3pUUldfWlFQd1ZweWtDelpGOUU4alF2cUZzX2s2X0tfUzZoVjkybDd0X1JMRkdudF9pZ2gtTV9UaE43QmZFdld1U2pPRGUwWXhUNlljSmZXZVZjWlNYT1lqNUFVYWNLejBPdmE3dmtTa0tUMUFzUHJtQmZpbHByNm9ZZGZiM2dOV0h30gHbAUFVX3lxTE9Sa3RCNmFWTDhaS0VaRHFmcldWdWt2NHlJU2tyVFZYM25LRGtKMGJ1VDFVUmFVcWhGcEZCYTF1Vm10NHJRdnllVU8xcjVLOXZJVGxydXZqZUhOcTZJTEZ3WHItcDhTeTdIeHFMQXhmWktTVVV4aWxLRWRMU3BfY21XUVZqUlpWTmk4OHBqd3JMaVdhZUpQeDktNmxHbnExYl9XcVhTdUtReEZKeGJHcmo3ekxUTS1GUWdlVVRXZXFaUzdfdTJNMmZxdnQtN1B0QVJNcTBSRkcxYWNCVQ?oc=5",
+  "liens": [
+   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVo1WmlhVEtHVTRNWGMzSnpEUVJYSUFCM2Y4ajVjTnRhbzROT3BNalFIOVJrUy1fZUxzeUFsNUlxQ1o1VUhNYlRyWVNWRmlvNEFFV3pUUldfWlFQd1ZweWtDelpGOUU4alF2cUZzX2s2X0tfUzZoVjkybDd0X1JMRkdudF9pZ2gtTV9UaE43QmZFdld1U2pPRGUwWXhUNlljSmZXZVZjWlNYT1lqNUFVYWNLejBPdmE3dmtTa0tUMUFzUHJtQmZpbHByNm9ZZGZiM2dOV0h30gHbAUFVX3lxTE9Sa3RCNmFWTDhaS0VaRHFmcldWdWt2NHlJU2tyVFZYM25LRGtKMGJ1VDFVUmFVcWhGcEZCYTF1Vm10NHJRdnllVU8xcjVLOXZJVGxydXZqZUhOcTZJTEZ3WHItcDhTeTdIeHFMQXhmWktTVVV4aWxLRWRMU3BfY21XUVZqUlpWTmk4OHBqd3JMaVdhZUpQeDktNmxHbnExYl9XcVhTdUtReEZKeGJHcmo3ekxUTS1GUWdlVVRXZXFaUzdfdTJNMmZxdnQtN1B0QVJNcTBSRkcxYWNCVQ?oc=5"
+  ],
+  "image": "https://intereconomia.com/wp-content/uploads/2026/12/Pack-AOVEs-Dehesa-el-Molinillo-scaled.jpeg",
+  "source": "Google Actualités (es) « (cafetera OR molinillo OR sartén OR \"cuchillo de cocina\") (lanzamiento OR \"nueva marca\") »",
+  "type_source": "recherche locale",
+  "editeur": "Radio Intereconomía",
+  "date_publication": "2026-12-03T10:18:45+00:00",
+  "vu_le": "2026-12-03T22:05:43+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [
+   "45 €"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 26,
+  "score": 26,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Google Actualités (es) « (cafetera OR molinillo OR sartén OR \"cuchillo de cocina\") (lanzamiento OR \"nueva marca\") »",
+    "editeur": "Radio Intereconomía",
+    "titre": "Dehesa El Molinillo presenta en un estuche los aceites más saludables y el mejor del mundo",
+    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVo1WmlhVEtHVTRNWGMzSnpEUVJYSUFCM2Y4ajVjTnRhbzROT3BNalFIOVJrUy1fZUxzeUFsNUlxQ1o1VUhNYlRyWVNWRmlvNEFFV3pUUldfWlFQd1ZweWtDelpGOUU4alF2cUZzX2s2X0tfUzZoVjkybDd0X1JMRkdudF9pZ2gtTV9UaE43QmZFdld1U2pPRGUwWXhUNlljSmZXZVZjWlNYT1lqNUFVYWNLejBPdmE3dmtTa0tUMUFzUHJtQmZpbHByNm9ZZGZiM2dOV0h30gHbAUFVX3lxTE9Sa3RCNmFWTDhaS0VaRHFmcldWdWt2NHlJU2tyVFZYM25LRGtKMGJ1VDFVUmFVcWhGcEZCYTF1Vm10NHJRdnllVU8xcjVLOXZJVGxydXZqZUhOcTZJTEZ3WHItcDhTeTdIeHFMQXhmWktTVVV4aWxLRWRMU3BfY21XUVZqUlpWTmk4OHBqd3JMaVdhZUpQeDktNmxHbnExYl9XcVhTdUtReEZKeGJHcmo3ekxUTS1GUWdlVVRXZXFaUzdfdTJNMmZxdnQtN1B0QVJNcTBSRkcxYWNCVQ?oc=5",
+    "date": "2026-12-03T10:18:45+00:00"
+   }
+  ],
+  "cle": [
+   "aceites",
+   "dehesa",
+   "del",
+   "estuche",
+   "los",
+   "mejor",
+   "molinillo",
+   "mundo",
+   "presenta",
+   "saludables"
+  ],
+  "nom_produit": "Dehesa El Molinillo",
+  "enrichi": "2026-12-03",
+  "lecture_v": 4,
+  "description": "Dehesa El Molinillo presenta en un estuche los aceites más saludables y el mejor del mundo - Noticias",
+  "lien_reel": "https://intereconomia.com/noticia/dehesa-el-molinillo-presenta-en-un-estuche-los-aceites-mas-saludables-y-el-mejor-del-mundo-20261203-1112/",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-03": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 46,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 45 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 45,
+  "description_fr": {
+   "texte": "Dehesa El Molinillo présente dans un coffret les huiles les plus saines et les meilleures au monde - Actualités.",
+   "empreinte": "6d65c5a515",
+   "traduit": true,
+   "langue": "es"
+  }
+ },
+ {
+  "id": "9332b150d64f",
+  "titre": "Dehesa El Molinillo une diversidad varietal y gastronomía en su nuevo estuche de AOVEs Premium",
+  "resume": "Dehesa El Molinillo une diversidad varietal y gastronomía en su nuevo estuche de AOVEs Premium Mercacei",
+  "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZnQta3dSZWdxbmRSMS1SSDJTZWJRdUZ5aGhvQTNHTk8tcVh6Q3JQUklHYjR4VTh5amtiWGQyVVJ6eWdBU1o5YXY0MFZiaWY4VW4xTldfOExGRnoxWm5sczRTOE9KVExZZ3kzS0lCVktnTU1LYThFQzdMT1VIQ3JPci0wSTZEVzNFVUItY3J4NVZJaHQ2dV8tcG16bzBJVXBYckVDY2pOQ1VCR0FrcWdqeV9ZX2MtOXNXWmVBMjJVLXM1ZWNfVXlSRk9tME9QNnJhWVBFM0hKbThoTlNfRk9EX1JEZw?oc=5",
+  "liens": [
+   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZnQta3dSZWdxbmRSMS1SSDJTZWJRdUZ5aGhvQTNHTk8tcVh6Q3JQUklHYjR4VTh5amtiWGQyVVJ6eWdBU1o5YXY0MFZiaWY4VW4xTldfOExGRnoxWm5sczRTOE9KVExZZ3kzS0lCVktnTU1LYThFQzdMT1VIQ3JPci0wSTZEVzNFVUItY3J4NVZJaHQ2dV8tcG16bzBJVXBYckVDY2pOQ1VCR0FrcWdqeV9ZX2MtOXNXWmVBMjJVLXM1ZWNfVXlSRk9tME9QNnJhWVBFM0hKbThoTlNfRk9EX1JEZw?oc=5"
+  ],
+  "image": "https://www.mercacei.com/fotos/2015/em_dehesamolinillo-d8105c683d00_BD085B8CD8.jpg",
+  "source": "Google Actualités (es) « (cafetera OR molinillo OR sartén OR \"cuchillo de cocina\") (lanzamiento OR \"nueva marca\") »",
+  "type_source": "recherche locale",
+  "editeur": "Mercacei",
+  "date_publication": "2026-12-03T13:11:34+00:00",
+  "vu_le": "2026-12-03T22:05:43+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 26,
+  "score": 26,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Google Actualités (es) « (cafetera OR molinillo OR sartén OR \"cuchillo de cocina\") (lanzamiento OR \"nueva marca\") »",
+    "editeur": "Mercacei",
+    "titre": "Dehesa El Molinillo une diversidad varietal y gastronomía en su nuevo estuche de AOVEs Premium",
+    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZnQta3dSZWdxbmRSMS1SSDJTZWJRdUZ5aGhvQTNHTk8tcVh6Q3JQUklHYjR4VTh5amtiWGQyVVJ6eWdBU1o5YXY0MFZiaWY4VW4xTldfOExGRnoxWm5sczRTOE9KVExZZ3kzS0lCVktnTU1LYThFQzdMT1VIQ3JPci0wSTZEVzNFVUItY3J4NVZJaHQ2dV8tcG16bzBJVXBYckVDY2pOQ1VCR0FrcWdqeV9ZX2MtOXNXWmVBMjJVLXM1ZWNfVXlSRk9tME9QNnJhWVBFM0hKbThoTlNfRk9EX1JEZw?oc=5",
+    "date": "2026-12-03T13:11:34+00:00"
+   }
+  ],
+  "cle": [
+   "aoves",
+   "dehesa",
+   "diversidad",
+   "estuche",
+   "gastronom",
+   "molinillo",
+   "nuevo",
+   "premium",
+   "varietal"
+  ],
+  "nom_produit": "Dehesa El Molinillo",
+  "enrichi": "2026-12-03",
+  "lecture_v": 4,
+  "description": "Dehesa El Molinillo ha presentado su nuevo estuche de aceites de oliva vírgenes extra Premium, un pack regalo concebido para descubrir la singularidad de cuatro referencias y disfrutar de sus posibilidades en la cocina. Una propuesta ",
+  "site_marque": "https://dehesaelmolinillo.com",
+  "contacts": {
+   "email": [
+    "info@dehesaelmolinillo.com"
+   ],
+   "page_contact": "https://dehesaelmolinillo.com/contacto/",
+   "instagram": "https://www.instagram.com/dehesa_el_molinillo",
+   "linkedin": "https://www.linkedin.com/company/dehesa-el-molinillo"
+  },
+  "lien_reel": "https://www.mercacei.com/noticia/66329/actualidad/dehesa-el-molinillo-une-diversidad-varietal-y-gastronomia-en-su-nuevo-estuche-de-aoves-premium.html",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-03": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 47,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 13
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "site de la marque trouvé, e-mail de la marque trouvé automatiquement"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Dehesa El Molinillo a présenté son nouvel assortiment d’huiles d’olive vierges extra Premium, un coffret cadeau conçu pour découvrir le caractère unique de quatre références et en profiter…",
+   "empreinte": "b75378a41e",
+   "traduit": true,
+   "langue": "es"
+  }
+ },
+ {
+  "id": "288fda0d3be0",
+  "titre": "테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시",
+  "resume": "테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시 비욘드포스트",
+  "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZ3laRmRlajlEam5kem1HdG1oLWtSNFUwYlNfZW1zLWNTQ1A0U2pfZnNySGxJbHNpbFRnRGJ6MEZlVEtrcXluZFNyVzBsemVDekl3RF83b3o1aENRb1l2VFFKVFlFQTZqOWIzQnB4TjN2bUs1eEJLVTh2TDI?oc=5",
+  "liens": [
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZ3laRmRlajlEam5kem1HdG1oLWtSNFUwYlNfZW1zLWNTQ1A0U2pfZnNySGxJbHNpbFRnRGJ6MEZlVEtrcXluZFNyVzBsemVDekl3RF83b3o1aENRb1l2VFFKVFlFQTZqOWIzQnB4TjN2bUs1eEJLVTh2TDI?oc=5"
+  ],
+  "image": "https://cgeimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=2026120310404306612046a9e4dd7f220867377.jpg&nmt=30",
+  "source": "Google Actualités (ko) « (주방가전 OR 주방용품) 신제품 출시 »",
+  "type_source": "recherche locale",
+  "editeur": "비욘드포스트",
+  "date_publication": "2026-12-03T01:41:44+00:00",
+  "vu_le": "2026-12-03T22:05:43+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 26,
+  "score": 26,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Google Actualités (ko) « (주방가전 OR 주방용품) 신제품 출시 »",
+    "editeur": "비욘드포스트",
+    "titre": "테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시",
+    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZ3laRmRlajlEam5kem1HdG1oLWtSNFUwYlNfZW1zLWNTQ1A0U2pfZnNySGxJbHNpbFRnRGJ6MEZlVEtrcXluZFNyVzBsemVDekl3RF83b3o1aENRb1l2VFFKVFlFQTZqOWIzQnB4TjN2bUs1eEJLVTh2TDI?oc=5",
+    "date": "2026-12-03T01:41:44+00:00"
+   }
+  ],
+  "cle": [
+   ",신",
+   "7세",
+   "규코",
+   "기술",
+   "대프",
+   "라이",
+   "세대",
+   "술적",
+   "신규",
+   "용한",
+   "이팬",
+   "적용",
+   "출시",
+   "코팅",
+   "테팔",
+   "팅기",
+   "팔,",
+   "팬출",
+   "프라",
+   "한7"
+  ],
+  "nom_produit": "테팔",
+  "enrichi": "2026-12-03",
+  "lecture_v": 4,
+  "description": "테팔이 프라이팬의 코팅 구조를 변경하고 제품별 내구성을 비교할 수 있는 새로운 등급 체계를 도입했다. 올해 브랜드 창립 70주년을 맞은 테팔은 신규 기술을 적용한 ‘7세대 프라이팬’을 이마트에서 단독 선출시한다고 3일 밝혔다.핵심 기술인 ‘퓨전코어(Fusion Core)’는 프라이팬 바",
+  "lien_reel": "https://www.beyondpost.co.kr/view.php?ud=20261203103915899046a9e4dd7f_30",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-03": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 36,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Tefal lance sa 7e génération de poêles dotées d'une nouvelle technologie de revêtement.",
+   "empreinte": "bc97a2a3f2",
+   "traduit": true,
+   "langue": "ko"
+  }
+ },
+ {
   "id": "d78470174e0a",
   "titre": "Le temps perdu en cuisine, c’est fini ! Voici le robot pâtissier multifonction qui vous fera gagner un temps fou pour les fêtes de fin d’année",
   "resume": "Les fêtes de fin d’année approchent à grands pas et vous pensez déjà au menu ? Voici l’appareil multifonction qui devrait vous faire gagner du temps derrière les fourneaux. Présentation.",
@@ -106,7 +491,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-03T10:55:26+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -233,7 +618,7 @@
   "editeur": "",
   "date_publication": "2026-12-03T01:00:16+00:00",
   "vu_le": "2026-12-03T02:48:18+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -609,7 +994,7 @@
   "editeur": "Dellows News",
   "date_publication": "2026-12-02T04:00:02+00:00",
   "vu_le": "2026-12-02T22:11:39+00:00",
-  "vu_dernier": "2026-12-02T22:11:39+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1001,7 +1386,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T11:58:21+00:00",
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1111,7 +1496,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1224,7 +1609,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T10:20:33+00:00",
   "vu_le": "2026-12-02T10:48:11+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1434,7 +1819,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T22:30:20+00:00",
   "vu_le": "2026-12-02T02:35:16+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1831,7 +2216,7 @@
   "editeur": "VISTO TV",
   "date_publication": "2026-11-22T12:06:14+00:00",
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T22:11:39+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2018,7 +2403,7 @@
   "editeur": "TN",
   "date_publication": "2026-11-20T08:00:00+00:00",
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T22:11:39+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2897,7 +3282,7 @@
   "editeur": "Campaign Brief",
   "date_publication": "2026-11-23T05:43:56+00:00",
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-02T22:11:39+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3005,7 +3390,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -3257,7 +3642,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3371,7 +3756,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3995,7 +4380,7 @@
   "editeur": "AMP[アンプ]",
   "date_publication": "2026-11-19T08:00:00+00:00",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-02T22:11:39+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -6163,7 +6548,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-03T18:15:09+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
@@ -7041,7 +7426,7 @@
   "editeur": "PR TIMES",
   "date_publication": "2026-11-26T08:00:01+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-02T22:11:39+00:00",
+  "vu_dernier": "2026-12-03T22:05:43+00:00",
   "categories": [
    "Cuisson"
   ],
