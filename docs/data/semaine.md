@@ -1,6 +1,6 @@
-# Radar cuisine : base de la semaine (au 02/12/2026)
+# Radar cuisine : base de la semaine (au 03/12/2026)
 
-33 nouveautés repérées en 7 jours, dont 32 candidates (hors marques connues et produits déjà cités).
+34 nouveautés repérées en 7 jours, dont 32 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -22,14 +22,14 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 3. **Maruichi Knife: Sharper, Stronger, Reforged** [528ca483e44d] : potentiel 61/100 (taille 16, France 10, boutique 10, intérêt 19, prête 6)
    - Lien : https://www.kickstarter.com/projects/maruichi-works/maruichi-knife-sharper-stronger-reforged
    - Produit / marque devinés : Maruichi Knife / MARUICHI WORKS 
-   - Campagne : 11057480.0 JPY collectés sur 300000.0 (3686 %), 223 contributeurs, fin 2026-12-11
+   - Campagne : 10972890.0 JPY collectés sur 300000.0 (3658 %), 221 contributeurs, fin 2026-12-11
    - Financement participatif : https://kickstarter.com/projects/maruichi-works/maruichi-knife-sharper-stronger-reforged
    - Description (traduite automatiquement) : Une collection de couteaux de cuisine très appréciée fait son retour avec un acier 10Cr15MoV amélioré, conçu pour offrir un tranchant et un contrôle exceptionnels.
    - Extrait d'origine : A beloved kitchen knife collection returns with upgraded 10Cr15MoV steel, built for outstanding sharpness and control
 4. **SilkyWave — Hands-Free Barista Microfoamer** [462e200226ae] : potentiel 57/100 (taille 16, France 10, boutique 10, intérêt 15, prête 6)
    - Lien : https://www.kickstarter.com/projects/2115481410/abslow-milkyway-absolutely-hands-free-barista-microfoam
    - Produit / marque devinés : SilkyWave / MilkyWay 
-   - Campagne : 362670.0 HKD collectés sur 7000.0 (5181 %), 850 contributeurs, fin 2026-12-11
+   - Campagne : 366674.0 HKD collectés sur 7000.0 (5238 %), 859 contributeurs, fin 2026-12-11
    - Financement participatif : https://kickstarter.com/projects/2115481410/abslow-milkyway-absolutely-hands-free-barista-microfoam
    - Description (traduite automatiquement) : Flowix™ Déviateur de flux · Mains libres · Micro-mousse pour latte art · 1 à 100 niveaux de vitesse · Reproducible — pas de buse vapeur, pas besoin d’être barista.
    - Extrait d'origine : Flowix™ Flow Diverter · Hands-free · Latte-art microfoam · 1–100 speed levels · Repeatable — no steam wand, no barista skills
@@ -38,13 +38,13 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Produit / marque devinés : 伝統技法を受け継ぐ熊本の鍛造包丁『KIKUICHI RYU』 /  (JP)
    - Campagne : 49176.0 JPY collectés sur None (98.0 %), 2.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/960672/view
-   - Prix repérés : 49,176 円, 50,000円, 50,000 円, 228円 (environ 282 €)
+   - Prix repérés : 49,176 円, 50,000円, 50,000 円, 228円 (environ 281 €)
    - Description (traduite automatiquement) : Héritiers du savoir-faire des forgerons de sabres, nous faisons rayonner l'artisanat traditionnel japonais dans le monde.
    - Extrait d'origine : 刀鍛冶の技術を受け継ぎ、日本の伝統工芸を世界へ。切れ味に妥協せず造形にこだわった鍛造包丁【KIKUICHI RYU】一生ものの包丁で料理の質を高め、食材の美しさを引き出します。
 6. **ニトリ、キッチン家電ブランド「Toffy」とのコラボ家電を発売 ホットサンドメーカーやコーヒーメーカーなど3機種** [1aaaa293898e] : potentiel 53/100 (taille 10, France 10, boutique 20, intérêt 11, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiV0FVX3lxTE5neHhKeXpyakhCRXd6c18xTlRvX25NWlQwWG5pcmVzaVl3N2l0SnlnS21mcVp6NnhnRVRlb21NVS1UZUt4eTRGMG1JWFN4MWVzZFFldWRFcw?oc=5
    - Produit / marque devinés : ニトリ、キッチン家電ブランド「Toffy」とのコラボ家電を発売 ホットサンドメーカーやコーヒーメーカーなど3機種 /  
-   - Prix repérés : 7,990円, 8,990円, 5,490円, 5,000円 (environ 52 €)
+   - Prix repérés : 7,990円, 8,990円, 5,490円, 5,000円 (environ 51 €)
    - Description (traduite automatiquement) : Nitori lance des appareils électroménagers en collaboration avec la marque d'appareils électroménagers de cuisine « Toffy » : 3 modèles, dont un appareil à croque-monsieur et une machine à café.
    - Extrait d'origine : ニトリとToffyがコラボしたキッチン家電3機種が、一部のニトリ店舗とニトリネットで発売されました。ニトリだけで買える限定カラー「スモーキーリーフ」のホットサンドメーカー、コーヒーメーカー、トースターです。
    - Aussi dans : えんウチ : https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kWXhDYzIxc1prWFhiTXYtQVdHOU8xcDdvTG5NclJvOXlSRFMxT0NhYXJvNG5FXzZwVXZxUHJJNUlsWTVnYVhWUEkxZ2lZZXJnNkt3M2Q2eWZFZ2tuMEs5YtIBZkFVX3lxTE5BOXJRTFpNb0RqdDJXemRkU0oyRXpteUFYQUJzenRlMWwxVnRHREFGWTQyWUJGVktMUEx5XzZpNVZjVk51SUdwa2g4c2Nud2pXNHVqZXdwQkR1cjFoc1pBS21qREhDdw?oc=5
@@ -76,7 +76,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 11. **The REN Matcha Maker Swaps Wrist Flicks for a Brass Knob** [29ca40eeb649] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.yankodesign.com/2026/11/30/the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob/?utm_source=rss&utm_medium=rss&utm_campaign=the-ren-matcha-maker-swaps-wrist-flicks-for-a-brass-knob
    - Financement participatif : https://kickstarter.com/projects/yellowleafhammocks/the-hammock-throne
-   - Prix repérés : $20,000, $325, $649, $13 (environ 298 €)
+   - Prix repérés : $20,000, $325, $649, $13 (environ 299 €)
    - Description (traduite automatiquement) : Le préparateur de matcha REN à commande manuelle de Weber Workshops simplifie la tâche de votre main.
    - Extrait d'origine : https://www.youtube.com/watch?v=wu75S_QuDWI Making matcha calls for two ingredients, which hardly seems like enough for anything to go wrong. Then you pick up a bamboo whisk and find out just how much depends on your wrist. Weber Workshops’
 12. **Makuakeで目標2,522％達成！話題の「Toffy オートスープブレンダー〈ガラスタイプ〉」 新色グレージュが12月より一般発売開始！** [24d7c130ce49] : potentiel 47/100 (taille 16, France 10, boutique 10, intérêt 4, prête 7)
@@ -118,7 +118,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Lien : https://www.flyingv.cc/projects/37624
    - Produit / marque devinés : 今天開始，安心煮一輩子【韓國 KOOZA 316Ti 航太不鏽鋼鍋具組】 /  (TW)
    - Financement participatif : https://flyingv.cc/projects/37624
-   - Prix repérés : $13,270, $6,380, $16,060, $7,670 (environ 4392 €)
+   - Prix repérés : $13,270, $6,380, $16,060, $7,670 (environ 4412 €)
    - Extrait d'origine : KOOZA 採用全球僅前 1% 頂級餐廚指定的頂級不鏽鋼材料，用最好的材質，製作最安心的鍋具。
 19. **코나에코홈, 11월 19일 와디즈서 전자동 커피 그라인더 첫 공개…홈카페 시장 공략** [d62a783b3529] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hdHEtdVVFMGh6QS0wYldSdlFkZDRmVW5DNFI1UTlUYndfeFFqQnB0UkVhZzBiRTlWWmdySC1XeXpXNFlmel84bkJiQ0RaZDkxdlhrT1hR?oc=5
@@ -140,7 +140,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Lien : https://www.homecrux.com/airseekers-new-aranix-robot-lawn-mower-on-kickstarter/438587/
    - Produit / marque devinés : Airseekers New Aranix /  
    - Financement participatif : https://kickstarter.com/projects/airseekers/aranix-the-worlds-first-4wd-4ws-all-terrain-robotic-mower
-   - Prix repérés : $3,199, $1,899, $5,000, $3,000 (environ 2933 €)
+   - Prix repérés : $3,199, $1,899, $5,000, $3,000 (environ 2947 €)
    - Description (traduite automatiquement) : Le robot tondeuse tout-terrain Aranix récemment lancé par Airseekers est doté de quatre roues motrices (4RM) et de quatre roues directrices (4RD).
    - Sortie : 4 septembre 2026 (source : https://www.homecrux.com/airseekers-new-aranix-robot-lawn-mower-on-kickstarter/438587/ ; phrase : « Related Posts TerraMow X AWD Tackles Steep, Obstacle-Heavy Yards Without Wrecking the Turf By Atish Sharma July 11, 2026 Sunseeker Elite Showcases X8 Plus Robot »)
    - Extrait d'origine : Airseekers newly launched Aranix all-terrain robotic lawn mower featured four-wheel drive (4WD), four-wheel steering (4WS).
@@ -203,4 +203,5 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 
 ## Écartées automatiquement (marque connue ou déjà cité)
 
+- Breville the Spiral Luxe Auto Pour Over Coffee Maker (marque connue : breville) : https://thegadgetflow.com/product/breville-spiral-luxe-auto-pour-over-coffee-maker/
 - MAX ESPRESSO: Champion-Guided 3-in-1 Portable Coffee Machine (déjà cité) : https://www.kickstarter.com/projects/flextail/max-espresso-champion-guided-3-in-1-portable-coffee-machine
