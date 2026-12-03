@@ -12,35 +12,35 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 109,502,600円 (environ None €)
    - Description (traduite automatiquement) : Communiqué de presse de Shin-Yo Trading Co., Ltd. (26 novembre 2026, 17 h 00) Titanium pur sans revêtement en résine fluorée…
    - Extrait d'origine : 株式会社新陽トレーディングのプレスリリース（2026年11月26日 17時00分）【Makuake応援購入総額1億900万円突破】フッ素樹脂コーティング不使用の純チタン4層フライパン「チタパン」が暮らし系YouTuberの食卓に。
-2. **New Smoco coffee cup brand taps NZ’s Impact PR for Australian launch** [b0eae04eded5] : potentiel 62/100 (taille 10, France 10, boutique 20, intérêt 4, prête 18)
+2. **伝統技法を受け継ぐ熊本の鍛造包丁『KIKUICHI RYU』** [5194e12ea9fa] : potentiel 66/100 (taille 16, France 10, boutique 16, intérêt 13, prête 11)
+   - Lien : https://camp-fire.jp/projects/960672/view
+   - Produit / marque devinés : 伝統技法を受け継ぐ熊本の鍛造包丁『KIKUICHI RYU』 /  (JP)
+   - Campagne : 93638.0 JPY collectés sur None (187.0 %), 3.0 contributeurs, fin ?
+   - Financement participatif : https://camp-fire.jp/projects/960672/view
+   - Prix repérés : 49,176 円, 50,000円, 50,000 円, 228円 (environ 281 €)
+   - Description (traduite automatiquement) : Héritiers du savoir-faire des forgerons de sabres, nous faisons rayonner l'artisanat traditionnel japonais dans le monde.
+   - Extrait d'origine : 刀鍛冶の技術を受け継ぎ、日本の伝統工芸を世界へ。切れ味に妥協せず造形にこだわった鍛造包丁【KIKUICHI RYU】一生ものの包丁で料理の質を高め、食材の美しさを引き出します。
+3. **New Smoco coffee cup brand taps NZ’s Impact PR for Australian launch** [b0eae04eded5] : potentiel 62/100 (taille 10, France 10, boutique 20, intérêt 4, prête 18)
    - Lien : https://news.google.com/rss/articles/CBMimgFBVV95cUxOa3VMRExRbFRUZktTNUpFV1hQeW1QTl9OdlExeGExd0d0THBNQzVaVi1uVnhGckZSMnRsWmxEclN6bnd2U0c2V0NUbENlOThhSTMxWUF1dFJfNUNhSlNkZDNVbkduS1NTeVFZWXB0XzdhTmFFQVJjc2d2Rk5GWEhvR2lUMGwyOW92MVQ5MENWaFkyeS1ZRDF4YWtR?oc=5
    - Produit / marque devinés : New Smoco /  
    - Site de la marque (deviné) : https://smoco.com.au
    - Prix repérés : $44.99 (environ 41 €)
    - Description (traduite automatiquement) : La nouvelle marque de gobelets à café réutilisables Smoco a choisi l'agence de relations publiques néo-zélandaise Impact PR pour gérer son lancement en Australie, en présentant un gobelet à café isotherme en instance de brevet doté de…
    - Extrait d'origine : New reusable coffee cup brand Smoco has appointed New Zealand public relations agency Impact PR to manage its Australian launch, introducing a patent-pending insulated coffee cup featuring what its developers believe is a world-first detach
-3. **Maruichi Knife: Sharper, Stronger, Reforged** [528ca483e44d] : potentiel 61/100 (taille 16, France 10, boutique 10, intérêt 19, prête 6)
+4. **Maruichi Knife: Sharper, Stronger, Reforged** [528ca483e44d] : potentiel 61/100 (taille 16, France 10, boutique 10, intérêt 19, prête 6)
    - Lien : https://www.kickstarter.com/projects/maruichi-works/maruichi-knife-sharper-stronger-reforged
    - Produit / marque devinés : Maruichi Knife / MARUICHI WORKS 
    - Campagne : 10972890.0 JPY collectés sur 300000.0 (3658 %), 221 contributeurs, fin 2026-12-11
    - Financement participatif : https://kickstarter.com/projects/maruichi-works/maruichi-knife-sharper-stronger-reforged
    - Description (traduite automatiquement) : Une collection de couteaux de cuisine très appréciée fait son retour avec un acier 10Cr15MoV amélioré, conçu pour offrir un tranchant et un contrôle exceptionnels.
    - Extrait d'origine : A beloved kitchen knife collection returns with upgraded 10Cr15MoV steel, built for outstanding sharpness and control
-4. **SilkyWave — Hands-Free Barista Microfoamer** [462e200226ae] : potentiel 57/100 (taille 16, France 10, boutique 10, intérêt 15, prête 6)
+5. **SilkyWave — Hands-Free Barista Microfoamer** [462e200226ae] : potentiel 57/100 (taille 16, France 10, boutique 10, intérêt 15, prête 6)
    - Lien : https://www.kickstarter.com/projects/2115481410/abslow-milkyway-absolutely-hands-free-barista-microfoam
    - Produit / marque devinés : SilkyWave / MilkyWay 
    - Campagne : 366674.0 HKD collectés sur 7000.0 (5238 %), 859 contributeurs, fin 2026-12-11
    - Financement participatif : https://kickstarter.com/projects/2115481410/abslow-milkyway-absolutely-hands-free-barista-microfoam
    - Description (traduite automatiquement) : Flowix™ Déviateur de flux · Mains libres · Micro-mousse pour latte art · 1 à 100 niveaux de vitesse · Reproducible — pas de buse vapeur, pas besoin d’être barista.
    - Extrait d'origine : Flowix™ Flow Diverter · Hands-free · Latte-art microfoam · 1–100 speed levels · Repeatable — no steam wand, no barista skills
-5. **伝統技法を受け継ぐ熊本の鍛造包丁『KIKUICHI RYU』** [5194e12ea9fa] : potentiel 55/100 (taille 16, France 10, boutique 16, intérêt 6, prête 7)
-   - Lien : https://camp-fire.jp/projects/960672/view
-   - Produit / marque devinés : 伝統技法を受け継ぐ熊本の鍛造包丁『KIKUICHI RYU』 /  (JP)
-   - Campagne : 49176.0 JPY collectés sur None (98.0 %), 2.0 contributeurs, fin ?
-   - Financement participatif : https://camp-fire.jp/projects/960672/view
-   - Prix repérés : 49,176 円, 50,000円, 50,000 円, 228円 (environ 281 €)
-   - Description (traduite automatiquement) : Héritiers du savoir-faire des forgerons de sabres, nous faisons rayonner l'artisanat traditionnel japonais dans le monde.
-   - Extrait d'origine : 刀鍛冶の技術を受け継ぎ、日本の伝統工芸を世界へ。切れ味に妥協せず造形にこだわった鍛造包丁【KIKUICHI RYU】一生ものの包丁で料理の質を高め、食材の美しさを引き出します。
 6. **ニトリ、キッチン家電ブランド「Toffy」とのコラボ家電を発売 ホットサンドメーカーやコーヒーメーカーなど3機種** [1aaaa293898e] : potentiel 53/100 (taille 10, France 10, boutique 20, intérêt 11, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiV0FVX3lxTE5neHhKeXpyakhCRXd6c18xTlRvX25NWlQwWG5pcmVzaVl3N2l0SnlnS21mcVp6NnhnRVRlb21NVS1UZUt4eTRGMG1JWFN4MWVzZFFldWRFcw?oc=5
    - Produit / marque devinés : ニトリ、キッチン家電ブランド「Toffy」とのコラボ家電を発売 ホットサンドメーカーやコーヒーメーカーなど3機種 /  
@@ -145,7 +145,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 23. **切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販** [0c86bd0454aa] : potentiel 40/100 (taille 16, France 10, boutique 6, intérêt 6, prête 2)
    - Lien : https://camp-fire.jp/projects/999009/view
    - Produit / marque devinés : 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 /  (JP)
-   - Campagne : 127600.0 JPY collectés sur None (12.0 %), 4.0 contributeurs, fin ?
+   - Campagne : 223300.0 JPY collectés sur None (22.0 %), 7.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/999009/view
    - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 728 €)
    - Description (traduite automatiquement) : Shusaku Toba du restaurant « sio », Masashi Fujiwara, aiguiseur de couteaux, et Tetsuya Onishi, animateur culinaire, expliquent ce qui est vraiment nécessaire dans les foyers d'aujourd'hui...
