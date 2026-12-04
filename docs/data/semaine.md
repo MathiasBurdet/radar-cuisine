@@ -182,43 +182,43 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Financement participatif : https://flyingv.cc/projects/37624
    - Prix repérés : $13,270, $6,380, $16,060, $7,670 (environ 4424 €)
    - Extrait d'origine : KOOZA 採用全球僅前 1% 頂級餐廚指定的頂級不鏽鋼材料，用最好的材質，製作最安心的鍋具。
-28. **코나에코홈, 11월 19일 와디즈서 전자동 커피 그라인더 첫 공개…홈카페 시장 공략** [d62a783b3529] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
+28. **切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販** [0c86bd0454aa] : potentiel 43/100 (taille 16, France 10, boutique 6, intérêt 9, prête 2)
+   - Lien : https://camp-fire.jp/projects/999009/view
+   - Produit / marque devinés : 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 /  (JP)
+   - Campagne : 350900.0 JPY collectés sur None (35.0 %), 11.0 contributeurs, fin ?
+   - Financement participatif : https://camp-fire.jp/projects/999009/view
+   - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 735 €)
+   - Description (traduite automatiquement) : Shusaku Toba du restaurant « sio », Masashi Fujiwara, aiguiseur de couteaux, et Tetsuya Onishi, animateur culinaire, expliquent ce qui est vraiment nécessaire dans les foyers d'aujourd'hui...
+   - Extrait d'origine : レストラン「sio」鳥羽周作、包丁研ぎ師 藤原将志、クッキングエンターテイナー 大西哲也の3人が『現代の家庭に本当に必要な包丁』は何かを考えて到達した、プロ仕様の家庭用包丁『kireaji』。圧倒的な切れ味の良さに加え、絶妙なサイズやフィット感のあるグリップなど、今までなかった包丁が完成しました。
+29. **코나에코홈, 11월 19일 와디즈서 전자동 커피 그라인더 첫 공개…홈카페 시장 공략** [d62a783b3529] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hdHEtdVVFMGh6QS0wYldSdlFkZDRmVW5DNFI1UTlUYndfeFFqQnB0UkVhZzBiRTlWWmdySC1XeXpXNFlmel84bkJiQ0RaZDkxdlhrT1hR?oc=5
    - Produit / marque devinés : 코나에코홈 /  
    - Description (traduite automatiquement) : Kona Eco Home dévoile son moulin à café entièrement automatique pour la première fois sur Wadiz le 19 novembre… Conquête du marché du café à domicile.
    - Extrait d'origine : 코나에코홈, 11월 19일 와디즈서 전자동 커피 그라인더 첫 공개…홈카페 시장 공략 피앤피뉴스
-29. **MILA OOH 58mm 便攜義式咖啡機｜專業義式 ☕️ 隨時開萃** [c24f74a95a87] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
+30. **MILA OOH 58mm 便攜義式咖啡機｜專業義式 ☕️ 隨時開萃** [c24f74a95a87] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.flyingv.cc/projects/37682
    - Produit / marque devinés : MILA OOH 58mm /  (TW)
    - Financement participatif : https://flyingv.cc/projects/37682
    - Description (traduite automatiquement) : Machine à expresso portable MILA OOH 58 mm | Expresso professionnel, extraction à tout moment.
    - Extrait d'origine : 想喝杯自己特調的 Espresso，不必再受限於大型義式咖啡機！專業義式沖煮規格，從水量、預浸、壓力都由你掌控，隨時現萃理想風味！
-30. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
+31. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Produit / marque devinés :  / coffeeswimmingpool 
    - Campagne : 0.0 HKD collectés sur 4300.0 (0 %), 0 contributeurs, fin 2027-01-31
    - Financement participatif : https://kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Description (traduite automatiquement) : une affiche conçue pour aider chacun à découvrir facilement les saveurs et à apprécier chaque tasse de café.
    - Extrait d'origine : a poster designed to help everyone easily discover flavors and appreciate every cup of coffee
-31. **Le temps perdu en cuisine, c’est fini ! Voici le robot pâtissier multifonction qui vous fera gagner un temps fou pour les fêtes de fin d’année** [d78470174e0a] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+32. **Le temps perdu en cuisine, c’est fini ! Voici le robot pâtissier multifonction qui vous fera gagner un temps fou pour les fêtes de fin d’année** [d78470174e0a] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lesnumeriques.com/robot-patissier/le-temps-perdu-en-cuisine-c-est-fini-voici-le-robot-patissier-multifonction-qui-vous-fera-gagner-un-temps-fou-pour-les-fetes-de-fin-d-annee-na267636.html
    - Produit / marque devinés : Le /  
    - Prix repérés : 399 euros, 15 000 € (environ 399 €)
    - Description (traduite automatiquement) : Voici l’appareil multifonction qui devrait vous faire gagner du temps derrière les fourneaux.
    - Extrait d'origine : Les fêtes de fin d’année approchent à grands pas et vous pensez déjà au menu ? Voici l’appareil multifonction qui devrait vous faire gagner du temps derrière les fourneaux. Présentation.
-32. **La qualità del caffè si costruisce ogni giorno: ne parliamo con Leonardo Colombo di Evoca Group** [37918434e902] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+33. **La qualità del caffè si costruisce ogni giorno: ne parliamo con Leonardo Colombo di Evoca Group** [37918434e902] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.comunicaffe.it/macchine-caffe-pulizia-manutenzione-evoca-group/
    - Produit / marque devinés : La /  
    - Description (traduite automatiquement) : MILAN – La qualité d’un expresso dépend de nombreux facteurs, mais il y en a un qui passe souvent inaperçu : l’état de la machine qui le prépare.
    - Extrait d'origine : MILANO – La qualità di un espresso dipende da numerosi fattori, ma ce n’è uno che spesso passa inosservato: le condizioni della macchina che lo prepara. Pulizia, manutenzione e scelta dei prodotti adeguati possono fare la differenza, sia ne
-33. **切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販** [0c86bd0454aa] : potentiel 40/100 (taille 16, France 10, boutique 6, intérêt 6, prête 2)
-   - Lien : https://camp-fire.jp/projects/999009/view
-   - Produit / marque devinés : 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 /  (JP)
-   - Campagne : 319000.0 JPY collectés sur None (31.0 %), 10.0 contributeurs, fin ?
-   - Financement participatif : https://camp-fire.jp/projects/999009/view
-   - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 735 €)
-   - Description (traduite automatiquement) : Shusaku Toba du restaurant « sio », Masashi Fujiwara, aiguiseur de couteaux, et Tetsuya Onishi, animateur culinaire, expliquent ce qui est vraiment nécessaire dans les foyers d'aujourd'hui...
-   - Extrait d'origine : レストラン「sio」鳥羽周作、包丁研ぎ師 藤原将志、クッキングエンターテイナー 大西哲也の3人が『現代の家庭に本当に必要な包丁』は何かを考えて到達した、プロ仕様の家庭用包丁『kireaji』。圧倒的な切れ味の良さに加え、絶妙なサイズやフィット感のあるグリップなど、今までなかった包丁が完成しました。
 34. **Airseekers New Aranix Robot Lawn Mower Steers All Four Wheels and Moves Sideways** [f68498eb315b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/airseekers-new-aranix-robot-lawn-mower-on-kickstarter/438587/
    - Produit / marque devinés : Airseekers New Aranix /  
