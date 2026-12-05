@@ -1,5 +1,127 @@
 [
  {
+  "id": "ed06528622cf",
+  "titre": "250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具",
+  "resume": "カインズの目玉焼き＆温泉卵メーカーはレンジで約1分加熱するだけで卵料理が作れる調理器具。フライパンを使わず洗い物も減るため、料理に手軽に卵を添えられる。",
+  "lien": "https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/",
+  "liens": [
+   "https://gizmodo.jp/article/cainz_microwave-egg-cooker"
+  ],
+  "image": "https://media.loom-app.com/loom/2026/11/27/8261a6d3-edf5-48a3-8479-5188523418bf/original.jpg?w=1200",
+  "source": "Gizmodo Japan",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-05T09:00:00+00:00",
+  "vu_le": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "categories": [
+   "Ustensiles",
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [
+   "250円",
+   "248円",
+   "2,247円",
+   "5,500円",
+   "8.6円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 32,
+  "score": 32,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Gizmodo Japan",
+    "editeur": "",
+    "titre": "250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具",
+    "lien": "https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/",
+    "date": "2026-12-05T09:00:00+00:00"
+   }
+  ],
+  "cle": [
+   "0円",
+   "1分",
+   "25",
+   "50",
+   "…。",
+   "。わ",
+   "かレ",
+   "が作",
+   "きや",
+   "ずか",
+   "で目",
+   "のコ",
+   "の調",
+   "や温",
+   "よ…",
+   "るカ",
+   "れる",
+   "わず",
+   "イン",
+   "カイ",
+   "コス",
+   "スパ",
+   "ズの",
+   "チン",
+   "パよ",
+   "レン",
+   "ン1",
+   "ンズ",
+   "ンチ",
+   "作れ",
+   "円の",
+   "分で",
+   "卵が",
+   "器具",
+   "泉卵",
+   "温泉",
+   "焼き",
+   "玉焼",
+   "理器",
+   "目玉",
+   "調理"
+  ],
+  "nom_produit": "250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具",
+  "enrichi": "2026-12-05",
+  "lecture_v": 4,
+  "description": "カインズの目玉焼き＆温泉卵メーカーはレンジで約1分加熱するだけで卵料理が作れる調理器具。フライパンを使わず洗い物も減るため、料理に手軽に卵を添えられる。",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-05": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 42,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 16,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 32 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 32,
+  "description_fr": {
+   "texte": "L'appareil à œufs au plat et à œufs mollets de CAINZ est un ustensile de cuisine qui permet de préparer des plats à base d'œufs en les chauffant simplement au micro-ondes pendant environ 1 minute.",
+   "empreinte": "b39e9da137",
+   "traduit": true,
+   "langue": "ja"
+  }
+ },
+ {
   "id": "2433fb38b916",
   "titre": "【新発売】切った食材も水気もこぼさない。燕三条の純チタンまな板「燕煌 Ti-Slate」本日11時よりMakuakeで先行販売、先着順で最大32%OFF",
   "resume": "【新発売】切った食材も水気もこぼさない。燕三条の純チタンまな板「燕煌 Ti-Slate」本日11時よりMakuakeで先行販売、先着順で最大32%OFF PR TIMES",
@@ -357,7 +479,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T17:00:00+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-05T05:20:59+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -451,7 +573,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-05T05:20:59+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -563,7 +685,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T01:00:04+00:00",
   "vu_le": "2026-12-04T02:40:05+00:00",
-  "vu_dernier": "2026-12-05T05:20:59+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
   "categories": [
    "Conservation",
    "Cuisson"
@@ -1774,7 +1896,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-03T10:55:26+00:00",
-  "vu_dernier": "2026-12-05T05:20:59+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2879,7 +3001,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-05T05:20:59+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -4943,7 +5065,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-05T05:20:59+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -5215,7 +5337,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-05T05:20:59+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -5339,7 +5461,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-05T05:20:59+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -8411,7 +8533,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-05T05:20:59+00:00",
+  "vu_dernier": "2026-12-05T09:11:51+00:00",
   "categories": [
    "Boissons",
    "Café et thé"

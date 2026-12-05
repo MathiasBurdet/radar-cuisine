@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 05/12/2026)
 
-52 nouveautés repérées en 7 jours, dont 50 candidates (hors marques connues et produits déjà cités).
+53 nouveautés repérées en 7 jours, dont 51 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -229,24 +229,30 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Financement participatif : https://flyingv.cc/projects/37682
    - Description (traduite automatiquement) : Machine à expresso portable MILA OOH 58 mm | Expresso professionnel, extraction à tout moment.
    - Extrait d'origine : 想喝杯自己特調的 Espresso，不必再受限於大型義式咖啡機！專業義式沖煮規格，從水量、預浸、壓力都由你掌控，隨時現萃理想風味！
-35. **Le temps perdu en cuisine, c’est fini ! Voici le robot pâtissier multifonction qui vous fera gagner un temps fou pour les fêtes de fin d’année** [d78470174e0a] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+35. **250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具** [ed06528622cf] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+   - Lien : https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/
+   - Produit / marque devinés : 250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具 /  
+   - Prix repérés : 250円, 248円, 2,247円, 5,500円 (environ 32 €)
+   - Description (traduite automatiquement) : L'appareil à œufs au plat et à œufs mollets de CAINZ est un ustensile de cuisine qui permet de préparer des plats à base d'œufs en les chauffant simplement au micro-ondes pendant environ 1 minute.
+   - Extrait d'origine : カインズの目玉焼き＆温泉卵メーカーはレンジで約1分加熱するだけで卵料理が作れる調理器具。フライパンを使わず洗い物も減るため、料理に手軽に卵を添えられる。
+36. **Le temps perdu en cuisine, c’est fini ! Voici le robot pâtissier multifonction qui vous fera gagner un temps fou pour les fêtes de fin d’année** [d78470174e0a] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lesnumeriques.com/robot-patissier/le-temps-perdu-en-cuisine-c-est-fini-voici-le-robot-patissier-multifonction-qui-vous-fera-gagner-un-temps-fou-pour-les-fetes-de-fin-d-annee-na267636.html
    - Produit / marque devinés : Le /  
    - Prix repérés : 399 euros, 15 000 € (environ 399 €)
    - Description (traduite automatiquement) : Voici l’appareil multifonction qui devrait vous faire gagner du temps derrière les fourneaux.
    - Extrait d'origine : Les fêtes de fin d’année approchent à grands pas et vous pensez déjà au menu ? Voici l’appareil multifonction qui devrait vous faire gagner du temps derrière les fourneaux. Présentation.
-36. **La qualità del caffè si costruisce ogni giorno: ne parliamo con Leonardo Colombo di Evoca Group** [37918434e902] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+37. **La qualità del caffè si costruisce ogni giorno: ne parliamo con Leonardo Colombo di Evoca Group** [37918434e902] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.comunicaffe.it/macchine-caffe-pulizia-manutenzione-evoca-group/
    - Produit / marque devinés : La /  
    - Description (traduite automatiquement) : MILAN – La qualité d’un expresso dépend de nombreux facteurs, mais il y en a un qui passe souvent inaperçu : l’état de la machine qui le prépare.
    - Extrait d'origine : MILANO – La qualità di un espresso dipende da numerosi fattori, ma ce n’è uno che spesso passa inosservato: le condizioni della macchina che lo prepara. Pulizia, manutenzione e scelta dei prodotti adeguati possono fare la differenza, sia ne
-37. **테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시** [288fda0d3be0] : potentiel 39/100 (taille 10, France 10, boutique 10, intérêt 7, prête 2)
+38. **테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시** [288fda0d3be0] : potentiel 39/100 (taille 10, France 10, boutique 10, intérêt 7, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZ3laRmRlajlEam5kem1HdG1oLWtSNFUwYlNfZW1zLWNTQ1A0U2pfZnNySGxJbHNpbFRnRGJ6MEZlVEtrcXluZFNyVzBsemVDekl3RF83b3o1aENRb1l2VFFKVFlFQTZqOWIzQnB4TjN2bUs1eEJLVTh2TDI?oc=5
    - Produit / marque devinés : 테팔 /  
    - Description (traduite automatiquement) : Tefal lance sa 7e génération de poêles dotées d'une nouvelle technologie de revêtement.
    - Extrait d'origine : 테팔이 프라이팬의 코팅 구조를 변경하고 제품별 내구성을 비교할 수 있는 새로운 등급 체계를 도입했다. 올해 브랜드 창립 70주년을 맞은 테팔은 신규 기술을 적용한 ‘7세대 프라이팬’을 이마트에서 단독 선출시한다고 3일 밝혔다.핵심 기술인 ‘퓨전코어(Fusion Core)’는 프라이팬 바
    - Aussi dans : 아시아투데이 : https://news.google.com/rss/articles/CBMibkFVX3lxTFBBakFRYUVXdERTakdNYmF6cGRWU1VuTU1EcWd5a1hCOERVMF9CdTNaZzlEajU1RHdMa2xUdlYtRkN6M1pfbGZXSnJ4WXFocldodUh3bEh6Q0tlM1R0S0xQRWFzNjY3WkEyQUdlcU1B?oc=5
-38. **Airseekers New Aranix Robot Lawn Mower Steers All Four Wheels and Moves Sideways** [f68498eb315b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+39. **Airseekers New Aranix Robot Lawn Mower Steers All Four Wheels and Moves Sideways** [f68498eb315b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/airseekers-new-aranix-robot-lawn-mower-on-kickstarter/438587/
    - Produit / marque devinés : Airseekers New Aranix /  
    - Financement participatif : https://kickstarter.com/projects/airseekers/aranix-the-worlds-first-4wd-4ws-all-terrain-robotic-mower
@@ -254,71 +260,71 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Description (traduite automatiquement) : Le robot tondeuse tout-terrain Aranix récemment lancé par Airseekers est doté de quatre roues motrices (4RM) et de quatre roues directrices (4RD).
    - Sortie : 4 septembre 2026 (source : https://www.homecrux.com/airseekers-new-aranix-robot-lawn-mower-on-kickstarter/438587/ ; phrase : « Related Posts TerraMow X AWD Tackles Steep, Obstacle-Heavy Yards Without Wrecking the Turf By Atish Sharma July 11, 2026 Sunseeker Elite Showcases X8 Plus Robot »)
    - Extrait d'origine : Airseekers newly launched Aranix all-terrain robotic lawn mower featured four-wheel drive (4WD), four-wheel steering (4WS).
-39. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+40. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Produit / marque devinés :  / coffeeswimmingpool 
    - Campagne : 0.0 HKD collectés sur 4300.0 (0 %), 0 contributeurs, fin 2027-01-31
    - Financement participatif : https://kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Description (traduite automatiquement) : une affiche conçue pour aider chacun à découvrir facilement les saveurs et à apprécier chaque tasse de café.
    - Extrait d'origine : a poster designed to help everyone easily discover flavors and appreciate every cup of coffee
-40. **Cabega: Grill covers that aren't ugly and don't suck.** [967947ddd94f] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+41. **Cabega: Grill covers that aren't ugly and don't suck.** [967947ddd94f] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/cabegacovers/cabega-grill-covers-that-arent-ugly-and-dont-suck
    - Produit / marque devinés : Cabega / Cabega Covers 
    - Campagne : 121.0 USD collectés sur 60000.0 (0 %), 2 contributeurs, fin 2026-12-23
    - Financement participatif : https://kickstarter.com/projects/cabegacovers/cabega-grill-covers-that-arent-ugly-and-dont-suck
    - Description (traduite automatiquement) : Nous avons repensé la housse de barbecue en utilisant des matériaux durables et résistants, ainsi que des couleurs élégantes pour les personnes qui apprécient les belles choses.
    - Extrait d'origine : We redesigned the grill cover with durable, sustainable materials, and stylish colors for people who like good things.
-41. **Flipper Grill: Grill Smarter. Every Time. Anywhere.** [a3c26a7e9b1b] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+42. **Flipper Grill: Grill Smarter. Every Time. Anywhere.** [a3c26a7e9b1b] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/peaktrekker/flipper-grill-grill-smarter-every-time-anywhere
    - Produit / marque devinés : Flipper Grill / PeakTrekker 
    - Campagne : 2110.0 CAD collectés sur 18449.0 (11 %), 8 contributeurs, fin 2027-01-01
    - Financement participatif : https://kickstarter.com/projects/peaktrekker/flipper-grill-grill-smarter-every-time-anywhere
    - Description (traduite automatiquement) : Flipper Grill est un système de gril synchronisé, portable, à plusieurs brochettes et léger. Une innovation proposée par PeakTrekker.
    - Extrait d'origine : Flipper Grill is a synchronized portable, multi-skewer and lightweight grilling system. An innovation brought to you by PeakTrekker.
-42. **WithMe Launches Coffee Machine Offering True Espresso and Fresh-Brewed Drip Coffee, Plus Chai or Matcha** [fb5b7db61e16] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+43. **WithMe Launches Coffee Machine Offering True Espresso and Fresh-Brewed Drip Coffee, Plus Chai or Matcha** [fb5b7db61e16] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261201123135/en/WithMe-Launches-Coffee-Machine-Offering-True-Espresso-and-Fresh-Brewed-Drip-Coffee-Plus-Chai-or-Matcha/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : WithMe Launches Coffee /  
    - Description (traduite automatiquement) : élargit sa gamme d'équipements à café entièrement gérés avec une nouvelle machine proposant un véritable expresso, un café filtre fraîchement préparé, ainsi que du chai ou du matcha.
    - Extrait d'origine : CHICAGO--(BUSINESS WIRE)--WithMe, Inc. expands fully managed coffee amenity lineup with a new machine offering true espresso, fresh-brewed drip coffee, plus chai or matcha.
-43. **DAILY WORKS、電動コーヒーミルなど2製品を発売へ** [dbdec59f7889] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+44. **DAILY WORKS、電動コーヒーミルなど2製品を発売へ** [dbdec59f7889] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WMUtKUUV1VWVTN2ZlTURFQWhWYWI1UzBkVU9aQ0U2djFNb0VtOHF5RW5oR01tX0o3ZTB3a0RVZ0xJYWtMZGo4?oc=5
    - Produit / marque devinés : DAILY WORKS、電動コーヒーミルなど2製品を発売へ /  
    - Description (traduite automatiquement) : « DAILY WORKS », la marque lifestyle développée par YOCABITŌ Inc., propose une cafetière électrique...
    - Extrait d'origine : 株式会社ＹＯＣＡＢＩTＯが展開するライフスタイルブランド「DAILY WORKS（デイリーワークス）」は、「電動コーヒーミル」と「電動ミルクフォーマー」の販売を2026年12月上旬より開始する。電動コ
-44. **Araven introduces BPA-free food storage containers for kitchens** [89a7b73df860] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+45. **Araven introduces BPA-free food storage containers for kitchens** [89a7b73df860] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMinAFBVV95cUxOdy1LOENJU2xHUjNCVjZlenN1NmdoekhkSmE4YXpvVUNwTllQb21sREd5RzdCc1laNVMxUXVFNTViRlFlaVJaaFd3VjljUV9BM3ZCc1VKX2tqdFV6Zi1ScE5rb3l5d3lRTFd5QWtneVNITjVSemJyVVJHQ1BiUjBJRW1ldnJsQ09TeEZfNXJEdW9odmRUdk9RbXNNOTM?oc=5
    - Produit / marque devinés : Araven /  
    - Description (traduite automatiquement) : Araven présente des boîtes de conservation des aliments sans BPA pour la cuisine.
    - Extrait d'origine : Araven introduces BPA-free food storage containers for kitchens Catering Insight
-45. **Tiene 71 años, es médico y creó un utensilio de cocina que nació de una frustración doméstica: probó 40 diseños antes de encontrar el definitivo** [df5562538406] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+46. **Tiene 71 años, es médico y creó un utensilio de cocina que nació de una frustración doméstica: probó 40 diseños antes de encontrar el definitivo** [df5562538406] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzRwU28xWEUzbHVUYVRyRC1LUFFDV3hzNnNjWXNNbWRrdk1GbWJBZGFWODdRY1dtLUpXY2pHaHA5ajhxZkYxbHNtTFpSanRZaDNvdlFkQ2lNeTFIX3h3NHBwdXBoR2docllmOUlEMV9hdlEzT3J6WWZ1aGt2Tjg2cHFRdDZPZE45czRxOVJvNTQyLTZ1SVZtbnV5ZnpZb05rV0hxM3l3elF5ZW9VNlR3ampsTDRhYnF0UmZSeWxNR2VKWXRlNlBzT3JmcHBwQmNqTERqQ01GYVBrV0kzTTBWMFljMVNhZ0lKTV9FMUpkSmNWYVFu0gGIAkFVX3lxTFB1U0g4YjhIMVk5eWZOdmNuYXA5UTR1QTFYQmhvSVZrc3lJR2hCc3JLU2Z6NnUxcVJyaWoyQk43U3d4VXhkMEVtM29HcmZqaF92bXRlalo5Zno5YWpObFdOQ29ES0J1b0M3MjhkNnZFZ3NhUEtYSGtHdTV2NS0xZDh0b3FtZjdidDMxRXQ0WG94UklqYmM5YW5OR2V1RFNfRDlYb1pfVkUzajhUMTExUF81ZVdyd1JGdGlQMnpFdWxXYXhvM21kY1Q3LVRqRUV6QTFwX2hFVHBrb1FNdmZPd2pfaWJXaHdyOHA3azhwYVFWYnhzc0UyOFZELUJuWnFHUnBaUU1RR2pvWg?oc=5
    - Produit / marque devinés : Tiene 71 años /  
    - Description (traduite automatiquement) : Âgé de 71 ans, il est médecin et a créé un ustensile de cuisine né d’une frustration domestique : il a testé 40 modèles avant de trouver le modèle définitif.
    - Extrait d'origine : Richard Brown, especialista en medicina nuclear, diseñó un producto reutilizable para congelar frutas tras detectar un problema cotidiano. Aprendió sobre diseño, fabricación y ventas mientras combinaba su carrera médica con el nuevo proyect
-46. **Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation** [656ef3a5054e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+47. **Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation** [656ef3a5054e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/pietra-nesting-coffee-tables-by-studio-terrarasa/438024/
    - Produit / marque devinés : Pietra Nesting Coffee /  
    - Description (traduite automatiquement) : Tables basses gigognes Pietra en céramique artisanale par Studio Terrarasa, présentées pour la première fois avec Todd Merrill Studio à Design Miami.
    - Extrait d'origine : Handcrafted ceramic Pietra nesting coffee tables by Studio Terrarasa, debuting with Todd Merrill Studio at Design Miami.
-47. **Céréal, 4 Salti in Padella e Bauer: tre novità per la tavola** [30247e459752] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+48. **Céréal, 4 Salti in Padella e Bauer: tre novità per la tavola** [30247e459752] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSlFaNHRFVFdfQTBnWUhfWllMSmxzdGs0QU9FcEtUU3B0NG1aS1dLVGxGcUI5X0V4NVlwYVlQWllDc3FVOWtLQktMcXhrSy1RaV9pUHFQM21ZQXhjLTRuYWdLSWEyOXUxS0tUWDgxOGhIVC0yMHc?oc=5
    - Produit / marque devinés : Céréal /  
    - Prix repérés : € 100.000,00 (environ None €)
    - Description (traduite automatiquement) : Trois nouveautés pour la table : les Mini Cakes sans sucre de Céréal, les nouvelles recettes de 4 Salti in Padella pour ses 30 ans et le bouillon cube…
    - Extrait d'origine : Tre novità per la tavola: le Mini Cake senza zuccheri di Céréal, le nuove ricette di 4 Salti in Padella per i suoi 30 anni e il Dado Vegetale Bio Bauer. Dalla colazione ai piatti delle Feste, tre proposte pensate per accompagnare momenti di
-48. **洗い物は最小限。「茶こし付きマグカップ」で、コーヒー1杯が驚くほど手軽になる** [3364c31b063a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+49. **洗い物は最小限。「茶こし付きマグカップ」で、コーヒー1杯が驚くほど手軽になる** [3364c31b063a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2611-businessinsider-hario-tcm-fmt/
    - Produit / marque devinés : 洗い物は最小限。「茶こし付きマグカップ」で、コーヒー1杯が驚くほど手軽になる /  
    - Prix repérés : 3,300 円 (environ 19 €)
    - Description (traduite automatiquement) : Avis sur la « tasse théière et cafetière » de Hario.
    - Extrait d'origine : 仕事中に1杯だけおいしいコーヒーを飲みたい方必見！ハリオの「ティー&コーヒーメーカーマグ」をレビュー。茶こし付きでドリッパー不要、保温・保冷効果やセラミック加工の飲み口、片づけやすい工夫まで、毎日愛用する筆者が使い勝手を詳しく紹介します
-49. **忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは** [71f66c8c7d03] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+50. **忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは** [71f66c8c7d03] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-amazon-sale-26-hario-coffee-wbz/
    - Produit / marque devinés : 忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは /  
    - Prix repérés : 400円, 1,400円, 1,200 円, 500円 (environ 7 €)
    - Description (traduite automatiquement) : Lors des matinées chargées, j'avais renoncé à boire un bon café.
    - Extrait d'origine : ハリオのワンカップコーヒーメーカー170mlは、粉とお湯を入れて3分待つだけで手軽に本格的なコーヒーを楽しめる耐熱ガラス製の器具であり、価格は1400円。
-50. **Winter With a Kick: Bad Ass Coffee of Hawaii Fuels Your Inner Badass with Three Limited-Time Holiday Drinks** [cea4433d4137] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+51. **Winter With a Kick: Bad Ass Coffee of Hawaii Fuels Your Inner Badass with Three Limited-Time Holiday Drinks** [cea4433d4137] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/winter-with-a-kick-bad-ass-coffee-of-hawaii-fuels-your-inner-badass-with-three-limited-time-holiday-drinks-302955674.html
    - Produit / marque devinés : Winter With a Kick /  
    - Prix repérés : $7.10, $7.00, $6.30 (environ 6 €)
