@@ -1,5 +1,119 @@
 [
  {
+  "id": "2aeb0040c6b8",
+  "titre": "全自動スープメーカーを「炊飯器」感覚で使ったら、夕飯作りの段取りが変わった。",
+  "resume": "シロカのヒーター付きブレンダー『おうちシェフブレンダー（SM-S251）』を数週間使った体験レビュー。ポットと土台が分かれる分離型構造による洗いやすさや、スイッチひとつでスープが作れる調理のリアルを紹介する。",
+  "lien": "https://www.lifehacker.jp/article/2612-siroca-ouchi-chef-blender-review/",
+  "liens": [
+   "https://lifehacker.jp/article/2612-siroca-ouchi-chef-blender-review"
+  ],
+  "image": "https://media.loom-app.com/loom/2026/12/04/4b43bbc4-408e-4d76-ba5d-37383a095b91/original.png?w=1200",
+  "source": "Lifehacker Japan",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-05T12:45:00+00:00",
+  "vu_le": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "categories": [
+   "Cuisson",
+   "Préparation"
+  ],
+  "financement": [],
+  "prix": [
+   "12,980 円",
+   "15,980 円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 28,
+  "score": 28,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Lifehacker Japan",
+    "editeur": "",
+    "titre": "全自動スープメーカーを「炊飯器」感覚で使ったら、夕飯作りの段取りが変わった。",
+    "lien": "https://www.lifehacker.jp/article/2612-siroca-ouchi-chef-blender-review/",
+    "date": "2026-12-05T12:45:00+00:00"
+   }
+  ],
+  "cle": [
+   "、夕",
+   "「炊",
+   "」感",
+   "が変",
+   "た。",
+   "たら",
+   "った",
+   "で使",
+   "の段",
+   "ら、",
+   "りが",
+   "りの",
+   "わっ",
+   "を「",
+   "カー",
+   "スー",
+   "プメ",
+   "メー",
+   "ーを",
+   "ーカ",
+   "ープ",
+   "作り",
+   "使っ",
+   "全自",
+   "動ス",
+   "取り",
+   "器」",
+   "変わ",
+   "夕飯",
+   "感覚",
+   "段取",
+   "炊飯",
+   "自動",
+   "覚で",
+   "飯作",
+   "飯器"
+  ],
+  "nom_produit": "全自動スープメーカーを「炊飯器」感覚で使ったら、夕飯作りの段取りが変わった。",
+  "enrichi": "2026-12-05",
+  "lecture_v": 4,
+  "description": "シロカのヒーター付きブレンダー『おうちシェフブレンダー（SM-S251）』を数週間使った体験レビュー。ポットと土台が分かれる分離型構造による洗いやすさや、スイッチひとつでスープが作れる調理のリアルを紹介する。",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-05": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 46,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 92 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 92,
+  "description_fr": {
+   "texte": "En utilisant le cuiseur à soupe entièrement automatique comme un « cuiseur à riz », la façon de préparer le dîner a changé.",
+   "empreinte": "c59b491d3a",
+   "traduit": true,
+   "langue": "ja"
+  }
+ },
+ {
   "id": "ed06528622cf",
   "titre": "250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具",
   "resume": "カインズの目玉焼き＆温泉卵メーカーはレンジで約1分加熱するだけで卵料理が作れる調理器具。フライパンを使わず洗い物も減るため、料理に手軽に卵を添えられる。",
@@ -13,7 +127,7 @@
   "editeur": "",
   "date_publication": "2026-12-05T09:00:00+00:00",
   "vu_le": "2026-12-05T09:11:51+00:00",
-  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
   "categories": [
    "Ustensiles",
    "Cuisson"
@@ -479,7 +593,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T17:00:00+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -573,7 +687,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -685,7 +799,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T01:00:04+00:00",
   "vu_le": "2026-12-04T02:40:05+00:00",
-  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
   "categories": [
    "Conservation",
    "Cuisson"
@@ -1896,7 +2010,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-03T10:55:26+00:00",
-  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -3001,7 +3115,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5337,7 +5451,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -5461,7 +5575,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -8533,7 +8647,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-05T09:11:51+00:00",
+  "vu_dernier": "2026-12-05T13:26:51+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
