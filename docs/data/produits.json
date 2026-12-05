@@ -13,7 +13,7 @@
   "editeur": "",
   "date_publication": "2026-12-05T12:45:00+00:00",
   "vu_le": "2026-12-05T13:26:51+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Cuisson",
    "Préparation"
@@ -127,7 +127,7 @@
   "editeur": "",
   "date_publication": "2026-12-05T09:00:00+00:00",
   "vu_le": "2026-12-05T09:11:51+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Ustensiles",
    "Cuisson"
@@ -593,7 +593,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T17:00:00+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -687,7 +687,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -799,7 +799,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T01:00:04+00:00",
   "vu_le": "2026-12-04T02:40:05+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Conservation",
    "Cuisson"
@@ -2010,7 +2010,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-03T10:55:26+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2084,9 +2084,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 414700.0,
-   "contributeurs": 13.0,
-   "pourcentage": 41.0
+   "collecte": 446600.0,
+   "contributeurs": 14.0,
+   "pourcentage": 44.0
   },
   "enrichi": "2026-12-03",
   "lecture_v": 4,
@@ -2105,8 +2105,8 @@
    },
    "2026-12-05": {
     "sources": 1,
-    "collecte_eur": 2384,
-    "contributeurs": 13.0
+    "collecte_eur": 2567,
+    "contributeurs": 14.0
    }
   },
   "tendance": "hausse",
@@ -2122,7 +2122,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 734 € : hors de la cible 30 à 400 €",
-   "interet": "2 384 € collectés, en hausse cette semaine",
+   "interet": "2 567 € collectés, en hausse cette semaine",
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 734,
@@ -3115,7 +3115,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5451,7 +5451,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -5575,7 +5575,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -8647,7 +8647,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-05T13:26:51+00:00",
+  "vu_dernier": "2026-12-05T17:07:29+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
