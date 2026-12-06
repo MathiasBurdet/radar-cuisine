@@ -1,5 +1,90 @@
 [
  {
+  "id": "103da5f5308b",
+  "titre": "The Moka Armchair Lets You Sit Inside Italy’s Favorite Coffee Maker",
+  "resume": "The Moka Armchair Lets You Sit Inside Italy’s Favorite Coffee Maker There are two ways to spend an afternoon with an AI image generator. One ends with a cat in a spacesuit. The other, if you’re...",
+  "lien": "https://www.yankodesign.com/2026/12/06/the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker/?utm_source=rss&utm_medium=rss&utm_campaign=the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker",
+  "liens": [
+   "https://yankodesign.com/2026/12/06/the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker"
+  ],
+  "image": "https://www.yankodesign.com/images/design_news/2026/12/663452/moka_armchair_1.jpg",
+  "source": "Yanko Design",
+  "type_source": "media design",
+  "editeur": "",
+  "date_publication": "2026-12-06T20:15:07+00:00",
+  "vu_le": "2026-12-06T21:06:05+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [
+   "$199"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 36,
+  "score": 36,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Yanko Design",
+    "editeur": "",
+    "titre": "The Moka Armchair Lets You Sit Inside Italy’s Favorite Coffee Maker",
+    "lien": "https://www.yankodesign.com/2026/12/06/the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker/?utm_source=rss&utm_medium=rss&utm_campaign=the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker",
+    "date": "2026-12-06T20:15:07+00:00"
+   }
+  ],
+  "cle": [
+   "armchair",
+   "coffee",
+   "favorite",
+   "inside",
+   "italy",
+   "lets",
+   "maker",
+   "moka",
+   "sit"
+  ],
+  "nom_produit": "The Moka Armchair",
+  "enrichi": "2026-12-06",
+  "lecture_v": 4,
+  "description": "There are two ways to spend an afternoon with an AI image generator. One ends with a cat in a spacesuit. The other, if you’re Jane Morelli, ends with Italian artisans building an armchair shaped like a Bialetti moka pot. Morelli shared the Moka Armchair as an AI concept in May 2026, with the thought",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-06": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 46,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 184 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 184,
+  "description_fr": {
+   "texte": "L'autre, si vous êtes Jane Morelli, se termine avec des artisans italiens fabriquant un fauteuil en forme de cafetière moka Bialetti.",
+   "empreinte": "301a19f18d",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "a16c7dd05c8e",
   "titre": "Keeper 14 oz Water Bottle",
   "resume": "Water bottles are as commodified as energy bars. But we’ve settled on the Purist Keeper for two reasons. First, its functional top seals tight and lets you sip any liquid, cold or …",
@@ -13,7 +98,7 @@
   "editeur": "",
   "date_publication": "2026-12-06T11:57:35+00:00",
   "vu_le": "2026-12-06T13:20:43+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Boissons"
   ],
@@ -97,7 +182,7 @@
   "editeur": "",
   "date_publication": "2026-12-06T08:02:21+00:00",
   "vu_le": "2026-12-06T09:09:40+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1326,7 +1411,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T17:00:00+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1426,7 +1511,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1550,7 +1635,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T01:00:04+00:00",
   "vu_le": "2026-12-04T02:40:05+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Conservation",
    "Cuisson"
@@ -2821,7 +2906,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-03T10:55:26+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -3976,7 +4061,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6407,7 +6492,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -6536,7 +6621,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -7781,7 +7866,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -9761,7 +9846,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-06T17:05:22+00:00",
+  "vu_dernier": "2026-12-06T21:06:05+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
