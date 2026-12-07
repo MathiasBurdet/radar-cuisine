@@ -566,7 +566,8 @@
       "(マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理)",
       "(コーヒーメーカー OR コーヒーミル) 新製品",
       "(CAMPFIRE OR \"GREEN FUNDING\" OR キャンプファイヤー) (キッチン OR コーヒー OR 調理)",
-      "site:kaden.watch.impress.co.jp (キッチン OR 調理 OR コーヒー OR 炊飯)"
+      "site:kaden.watch.impress.co.jp (キッチン OR 調理 OR コーヒー OR 炊飯)",
+      "(\"GREEN FUNDING\" OR グリーンファンディング) (フライパン OR 鍋 OR 包丁 OR ケトル OR 家電)"
     ],
     "ko": [
       "(주방가전 OR 주방용품) 신제품 출시",

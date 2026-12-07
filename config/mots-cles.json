@@ -995,7 +995,10 @@
     "tatung",
     "大同",
     "tramontina",
-    "bi̇m"
+    "bi̇m",
+    "nitori",
+    "ニトリ",
+    "lidl"
   ],
   "objets": [
     "machine",
@@ -1233,7 +1236,8 @@
     "믹서기",
     "착즙기",
     "오븐",
-    "도시락"
+    "도시락",
+    "シェイカー"
   ],
   "_aide_objets": "'objets' : noms d'objets. Un article qui n'en cite aucun (ni lien de financement participatif) est fortement pénalisé : il parle sans doute d'actualité, pas d'un produit.",
   "couteaux_contexte": [
