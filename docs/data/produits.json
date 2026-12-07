@@ -99,7 +99,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Corina (représentée par Nam Mi-ran), un fabricant spécialisé dans les éviers en acier inoxydable, a amélioré l'hygiène de la cuisine et l'optimisation de l'espace.",
+   "empreinte": "03c0ca8821",
+   "traduit": true,
+   "langue": "ko"
+  }
  },
  {
   "id": "103da5f5308b",
@@ -115,7 +121,7 @@
   "editeur": "",
   "date_publication": "2026-12-06T20:15:07+00:00",
   "vu_le": "2026-12-06T21:06:05+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -205,7 +211,7 @@
   "editeur": "",
   "date_publication": "2026-12-06T11:57:35+00:00",
   "vu_le": "2026-12-06T13:20:43+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Boissons"
   ],
@@ -294,7 +300,7 @@
   "editeur": "",
   "date_publication": "2026-12-06T08:02:21+00:00",
   "vu_le": "2026-12-06T09:09:40+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1578,7 +1584,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T17:00:00+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1683,7 +1689,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3151,7 +3157,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-03T10:55:26+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -4356,7 +4362,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6882,7 +6888,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -7016,7 +7022,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -8311,7 +8317,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -10381,7 +10387,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-07T05:34:38+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
