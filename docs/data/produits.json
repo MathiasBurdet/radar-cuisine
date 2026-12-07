@@ -1,5 +1,291 @@
 [
  {
+  "id": "9a070a110247",
+  "titre": "ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム",
+  "resume": "OXOの「クイック濃縮コーヒーメーカー」は、5分で水出し、2分でホットコーヒーが楽しめるアイテム。シンプルな操作と高いデザイン性でアウトドアでも使え、濃縮タイプだからアレンジも豊富です。",
+  "lien": "https://www.lifehacker.jp/article/2612-amazon-oxo-coffeemaker-ttd/",
+  "liens": [
+   "https://lifehacker.jp/article/2612-amazon-oxo-coffeemaker-ttd"
+  ],
+  "image": "https://media.loom-app.com/loom/2025/09/19/f3ca82c2-caf9-4feb-90d1-827fe19e913b/original.jpg?w=1200",
+  "source": "Lifehacker Japan",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-07T13:00:00+00:00",
+  "vu_le": "2026-12-07T13:42:40+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [
+   "5,491 円",
+   "6,600 円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 28,
+  "score": 28,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Lifehacker Japan",
+    "editeur": "",
+    "titre": "ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム",
+    "lien": "https://www.lifehacker.jp/article/2612-amazon-oxo-coffeemaker-ttd/",
+    "date": "2026-12-07T13:00:00+00:00"
+   }
+  ],
+  "cle": [
+   "。電",
+   "〜っ",
+   "じゅ",
+   "たコ",
+   "ちょ",
+   "った",
+   "っと",
+   "でじ",
+   "でち",
+   "と変",
+   "と抽",
+   "ゅわ",
+   "ょっ",
+   "わ〜",
+   "わっ",
+   "ィル",
+   "イム",
+   "コー",
+   "タイ",
+   "ター",
+   "ヒー",
+   "フィ",
+   "プで",
+   "ポン",
+   "ルタ",
+   "ンプ",
+   "・フ",
+   "ータ",
+   "ーヒ",
+   "ー不",
+   "不要",
+   "出。",
+   "変わ",
+   "抽出",
+   "源・",
+   "要で",
+   "電源"
+  ],
+  "nom_produit": "ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム",
+  "enrichi": "2026-12-07",
+  "lecture_v": 4,
+  "description": "OXOの「クイック濃縮コーヒーメーカー」は、5分で水出し、2分でホットコーヒーが楽しめるアイテム。シンプルな操作と高いデザイン性でアウトドアでも使え、濃縮タイプだからアレンジも豊富です。",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-07": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 42,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 16,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 38 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 38,
+  "description_fr": {
+   "texte": "La « cafetière à concentration rapide » d'OXO est un appareil qui permet de préparer un café infusé à froid en 5 minutes et un café chaud en 2 minutes.",
+   "empreinte": "d46d14ebda",
+   "traduit": true,
+   "langue": "ja"
+  }
+ },
+ {
+  "id": "d661966a208e",
+  "titre": "Basta un sensore di vibrazioni per rendere smart alcuni elettrodomestici",
+  "resume": "Un sensore di vibrazioni Zigbee economico permette di avere notifiche di fine ciclo e routine automatiche su lavatrice, lavastoviglie e macinino del caffè senza cambiare elettrodomestici.",
+  "lien": "https://www.hdblog.it/domotica/articoli/n679508/sensore-vibrazioni-zigbee-elettrodomestici-smart/",
+  "liens": [
+   "https://hdblog.it/domotica/articoli/n679508/sensore-vibrazioni-zigbee-elettrodomestici-smart"
+  ],
+  "image": "",
+  "source": "HDblog (Italie)",
+  "type_source": "media tech",
+  "editeur": "",
+  "date_publication": "2026-12-07T12:25:00+00:00",
+  "vu_le": "2026-12-07T13:42:40+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 20,
+  "score": 20,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "HDblog (Italie)",
+    "editeur": "",
+    "titre": "Basta un sensore di vibrazioni per rendere smart alcuni elettrodomestici",
+    "lien": "https://www.hdblog.it/domotica/articoli/n679508/sensore-vibrazioni-zigbee-elettrodomestici-smart/",
+    "date": "2026-12-07T12:25:00+00:00"
+   }
+  ],
+  "cle": [
+   "alcuni",
+   "basta",
+   "elettrodomestici",
+   "per",
+   "rendere",
+   "sensore",
+   "smart",
+   "vibrazioni"
+  ],
+  "nom_produit": "Basta",
+  "enrichi": "2026-12-07",
+  "lecture_v": 4,
+  "historique": {
+   "2026-12-07": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 36,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Un seul capteur de vibrations suffit pour rendre certains appareils électroménagers intelligents.",
+   "empreinte": "de4384446e",
+   "traduit": true,
+   "langue": "it"
+  }
+ },
+ {
+  "id": "0b86cc9c9669",
+  "titre": "bolttech Teams Up with AWS, Bain to Scale AI Across Insurance Operations",
+  "resume": "Singapore-based insurtech bolttech is working with Amazon Web Services (AWS) and Bain & Company to expand the use of AI across its insurance operations, accordig to an announcement. The collaboration will focus on developing an AI-native operating model that incorporates agentic AI into product development,... Read More",
+  "lien": "https://www.crowdfundinsider.com/2026/12/327429-bolttech-teams-up-with-aws-bain-to-scale-ai-across-insurance-operations/",
+  "liens": [
+   "https://crowdfundinsider.com/2026/12/327429-bolttech-teams-up-with-aws-bain-to-scale-ai-across-insurance-operations"
+  ],
+  "image": "https://www.crowdfundinsider.com/wp-content/uploads/2016/11/Insurance-Department-State-of-New-York-880x1024.jpg",
+  "source": "Crowdfund Insider",
+  "type_source": "lancements",
+  "editeur": "",
+  "date_publication": "2026-12-07T07:16:59+00:00",
+  "vu_le": "2026-12-07T13:42:40+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
+  "categories": [
+   "Préparation"
+  ],
+  "financement": [],
+  "prix": [
+   "$75",
+   "$938.8",
+   "$20",
+   "$0.001",
+   "$776.2",
+   "$124"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 22,
+  "score": 22,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Crowdfund Insider",
+    "editeur": "",
+    "titre": "bolttech Teams Up with AWS, Bain to Scale AI Across Insurance Operations",
+    "lien": "https://www.crowdfundinsider.com/2026/12/327429-bolttech-teams-up-with-aws-bain-to-scale-ai-across-insurance-operations/",
+    "date": "2026-12-07T07:16:59+00:00"
+   }
+  ],
+  "cle": [
+   "across",
+   "aws",
+   "bain",
+   "bolttech",
+   "insurance",
+   "operations",
+   "scale",
+   "teams"
+  ],
+  "nom_produit": "",
+  "enrichi": "2026-12-07",
+  "lecture_v": 4,
+  "description": "Singapore-based insurtech bolttech is working with Amazon Web Services (AWS) and Bain & Company to expand the use of AI across its insurance operations,",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "sortie_page": null,
+  "historique": {
+   "2026-12-07": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 51,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 7
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 115 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "cherche des revendeurs"
+  },
+  "prix_eur": 115,
+  "description_fr": {
+   "texte": "La société d'insurtech singapourienne bolttech collabore avec Amazon Web Services (AWS) et Bain & Company pour étendre l'utilisation de l'IA à l'ensemble de ses activités d'assurance.",
+   "empreinte": "e8e45e3f82",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "52f0e460a1f9",
   "titre": "Rechargeable Smart Smoker Infuses Whiskey and Food With Real Wood Chip Smoke in Two Ways",
   "resume": "Infusing rich wood smoke into your whiskey and meaty food turns an ordinary feast into a sensory ritual. But bulky traditional smoke guns and fire alarms spoil the fun. To resolve these issues, New York-based boutique studio ZH Design launched the lightweight, portable, and rechargeable ZH Smoker. Unlike regular whiskey smokers, this smart smoker offers [...] This article, Rechargeable Smart Smoker Infuses Whiskey and Food With Real Wood Chip Smoke in Two Ways , originally appeared on Homecrux and is syndicated here with full permission.",
@@ -13,7 +299,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T06:09:43+00:00",
   "vu_le": "2026-12-07T09:43:32+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -27,8 +313,8 @@
   "exclu": false,
   "raisons_exclusion": [],
   "deja_cite": false,
-  "score_base": 48,
-  "score": 48,
+  "score_base": 66,
+  "score": 66,
   "nb_sources": 1,
   "mentions": [
    {
@@ -103,7 +389,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T09:15:00+00:00",
   "vu_le": "2026-12-07T09:43:32+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Préparation"
   ],
@@ -226,7 +512,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T08:00:00+00:00",
   "vu_le": "2026-12-07T09:43:32+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -441,7 +727,7 @@
   "editeur": "",
   "date_publication": "2026-12-06T20:15:07+00:00",
   "vu_le": "2026-12-06T21:06:05+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -531,7 +817,7 @@
   "editeur": "",
   "date_publication": "2026-12-06T11:57:35+00:00",
   "vu_le": "2026-12-06T13:20:43+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Boissons"
   ],
@@ -1921,7 +2207,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T17:00:00+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2026,7 +2312,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3541,7 +3827,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-03T10:55:26+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -3615,9 +3901,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 797500.0,
-   "contributeurs": 25.0,
-   "pourcentage": 79.0
+   "collecte": 957000.0,
+   "contributeurs": 30.0,
+   "pourcentage": 95.0
   },
   "enrichi": "2026-12-03",
   "lecture_v": 4,
@@ -3646,8 +3932,8 @@
    },
    "2026-12-07": {
     "sources": 1,
-    "collecte_eur": 4585,
-    "contributeurs": 25.0
+    "collecte_eur": 5502,
+    "contributeurs": 30.0
    }
   },
   "tendance": "hausse",
@@ -3663,7 +3949,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 734 € : hors de la cible 30 à 400 €",
-   "interet": "4 585 € collectés, en hausse cette semaine",
+   "interet": "5 502 € collectés, en hausse cette semaine",
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 734,
@@ -4746,7 +5032,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -7288,7 +7574,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -7422,7 +7708,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -8726,7 +9012,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -10833,7 +11119,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-07T09:43:32+00:00",
+  "vu_dernier": "2026-12-07T13:42:40+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
