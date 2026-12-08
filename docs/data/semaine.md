@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 08/12/2026)
 
-74 nouveautés repérées en 7 jours, dont 68 candidates (hors marques connues et produits déjà cités).
+75 nouveautés repérées en 7 jours, dont 69 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -67,7 +67,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 9. **切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販** [0c86bd0454aa] : potentiel 51/100 (taille 16, France 10, boutique 6, intérêt 13, prête 6)
    - Lien : https://camp-fire.jp/projects/999009/view
    - Produit / marque devinés : 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 /  (JP)
-   - Campagne : 1052700.0 JPY collectés sur None (105.0 %), 33.0 contributeurs, fin ?
+   - Campagne : 1116500.0 JPY collectés sur None (111.0 %), 35.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/999009/view
    - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 732 €)
    - Description (traduite automatiquement) : Shusaku Toba du restaurant « sio », Masashi Fujiwara, aiguiseur de couteaux, et Tetsuya Onishi, animateur culinaire, expliquent ce qui est vraiment nécessaire dans les foyers d'aujourd'hui...
@@ -305,14 +305,21 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Description (traduite automatiquement) : Le robot tondeuse tout-terrain Aranix récemment lancé par Airseekers est doté de quatre roues motrices (4RM) et de quatre roues directrices (4RD).
    - Sortie : 4 septembre 2026 (source : https://www.homecrux.com/airseekers-new-aranix-robot-lawn-mower-on-kickstarter/438587/ ; phrase : « Related Posts TerraMow X AWD Tackles Steep, Obstacle-Heavy Yards Without Wrecking the Turf By Atish Sharma July 11, 2026 Sunseeker Elite Showcases X8 Plus Robot »)
    - Extrait d'origine : Airseekers newly launched Aranix all-terrain robotic lawn mower featured four-wheel drive (4WD), four-wheel steering (4WS).
-48. **The Viking Seax Chef Knife** [d94309b61429] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+48. **AOTI ​AI 電動真空海王杯 💦 毫秒級動態辨識・影片怎麼動・它就怎麼動** [6becc7e8650c] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.flyingv.cc/projects/37554
+   - Produit / marque devinés : AOTI /  (TW)
+   - Financement participatif : https://flyingv.cc/projects/37554
+   - Prix repérés : $6,880, $2,000, $13,760, $5,780 (environ 1841 €)
+   - Description (traduite automatiquement) : AOTI AI Coupe Neptune à vide électrique Reconnaissance dynamique de niveau milliseconde ; comment la vidéo bouge ; c'est ainsi qu'elle bouge.
+   - Extrait d'origine : 別再當螢幕前的觀眾！AOTI 海王杯以 AI 毫秒偵測，片中女神怎麼動、它就怎麼動，一鍵連線App，自由調配百種玩法，等你來解鎖！
+49. **The Viking Seax Chef Knife** [d94309b61429] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/honeywinesaustralia/the-viking-seax-chef-knife
    - Produit / marque devinés : The Viking Seax / Honey Wines Australia 
    - Campagne : 901.0 AUD collectés sur 20000.0 (5 %), 3 contributeurs, fin 2027-01-02
    - Financement participatif : https://kickstarter.com/projects/honeywinesaustralia/the-viking-seax-chef-knife
    - Description (traduite automatiquement) : Un couteau de chef de 20 cm en acier de Damas gravé de runes ou en cuivre, avec un manche en bois sculpté à la main et un étui assorti.
    - Extrait d'origine : An 8-inch chef knife in rune-engraved or copper Damascus, with a hand-carved wooden handle and matching sheath.
-49. **Flipper Grill: Grill Smarter. Every Time. Anywhere.** [a3c26a7e9b1b] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+50. **Flipper Grill: Grill Smarter. Every Time. Anywhere.** [a3c26a7e9b1b] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/peaktrekker/flipper-grill-grill-smarter-every-time-anywhere
    - Produit / marque devinés : Flipper Grill / PeakTrekker 
    - Campagne : 2293.0 CAD collectés sur 18449.0 (12 %), 9 contributeurs, fin 2027-01-01
@@ -320,67 +327,62 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Description (traduite automatiquement) : Si vous aimez l'idée de faire des grillades sur les terrains de camping plus que le résultat de votre travail, ce nouvel engin peut vous aider.
    - Extrait d'origine : If you love the idea of grilling at campsites more than the results of your labor, this new contraption can help with that. It cooks your ingredients more evenly and greatly reduces your workload in flipping them over the fire too.
    - Aussi dans : New Atlas : https://newatlas.com/outdoor-cooking/geared-flipper-grill-peaktrekker/
-50. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+51. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Produit / marque devinés :  / coffeeswimmingpool 
    - Campagne : 0.0 HKD collectés sur 4300.0 (0 %), 0 contributeurs, fin 2027-01-31
    - Financement participatif : https://kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Description (traduite automatiquement) : une affiche conçue pour aider chacun à découvrir facilement les saveurs et à apprécier chaque tasse de café.
    - Extrait d'origine : a poster designed to help everyone easily discover flavors and appreciate every cup of coffee
-51. **Cabega: Grill covers that aren't ugly and don't suck.** [967947ddd94f] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+52. **Cabega: Grill covers that aren't ugly and don't suck.** [967947ddd94f] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/cabegacovers/cabega-grill-covers-that-arent-ugly-and-dont-suck
    - Produit / marque devinés : Cabega / Cabega Covers 
    - Campagne : 491.0 USD collectés sur 60000.0 (1 %), 5 contributeurs, fin 2026-12-23
    - Financement participatif : https://kickstarter.com/projects/cabegacovers/cabega-grill-covers-that-arent-ugly-and-dont-suck
    - Description (traduite automatiquement) : Nous avons repensé la housse de barbecue en utilisant des matériaux durables et résistants, ainsi que des couleurs élégantes pour les personnes qui apprécient les belles choses.
    - Extrait d'origine : We redesigned the grill cover with durable, sustainable materials, and stylish colors for people who like good things.
-52. **WithMe Launches Coffee Machine Offering True Espresso and Fresh-Brewed Drip Coffee, Plus Chai or Matcha** [fb5b7db61e16] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+53. **WithMe Launches Coffee Machine Offering True Espresso and Fresh-Brewed Drip Coffee, Plus Chai or Matcha** [fb5b7db61e16] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261201123135/en/WithMe-Launches-Coffee-Machine-Offering-True-Espresso-and-Fresh-Brewed-Drip-Coffee-Plus-Chai-or-Matcha/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : WithMe Launches Coffee /  
    - Description (traduite automatiquement) : élargit sa gamme d'équipements à café entièrement gérés avec une nouvelle machine proposant un véritable expresso, un café filtre fraîchement préparé, ainsi que du chai ou du matcha.
    - Extrait d'origine : CHICAGO--(BUSINESS WIRE)--WithMe, Inc. expands fully managed coffee amenity lineup with a new machine offering true espresso, fresh-brewed drip coffee, plus chai or matcha.
-53. **코리나, 국산 304 스테인리스 도마 출시…주방 위생·공간 활용성 높여** [ae05aa122674] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+54. **코리나, 국산 304 스테인리스 도마 출시…주방 위생·공간 활용성 높여** [ae05aa122674] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nX0lSOS1keXd5THRtVGpEazRuWDZQcWJ0VGlXeVZyanBRT3NPd1VJaUw1SkQ1akI4Vl82MWdXSkd1ZkxQQ2lLTVBMbEM4Zw?oc=5
    - Produit / marque devinés : 코리나 /  
    - Prix repérés : 000원, 950원 (environ None €)
    - Description (traduite automatiquement) : Corina (représentée par Nam Mi-ran), un fabricant spécialisé dans les éviers en acier inoxydable, a amélioré l'hygiène de la cuisine et l'optimisation de l'espace.
    - Extrait d'origine : 스테인리스 싱크볼 전문 제조기업 코리나(대표 남미란)가 주방 위생 관리와 공간 활용성을 높인 
-54. **DAILY WORKS、電動コーヒーミルなど2製品を発売へ** [dbdec59f7889] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+55. **DAILY WORKS、電動コーヒーミルなど2製品を発売へ** [dbdec59f7889] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WMUtKUUV1VWVTN2ZlTURFQWhWYWI1UzBkVU9aQ0U2djFNb0VtOHF5RW5oR01tX0o3ZTB3a0RVZ0xJYWtMZGo4?oc=5
    - Produit / marque devinés : DAILY WORKS、電動コーヒーミルなど2製品を発売へ /  
    - Description (traduite automatiquement) : « DAILY WORKS », la marque lifestyle développée par YOCABITŌ Inc., propose une cafetière électrique...
    - Extrait d'origine : 株式会社ＹＯＣＡＢＩTＯが展開するライフスタイルブランド「DAILY WORKS（デイリーワークス）」は、「電動コーヒーミル」と「電動ミルクフォーマー」の販売を2026年12月上旬より開始する。電動コ
-55. **Araven introduces BPA-free food storage containers for kitchens** [89a7b73df860] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+56. **Araven introduces BPA-free food storage containers for kitchens** [89a7b73df860] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMinAFBVV95cUxOdy1LOENJU2xHUjNCVjZlenN1NmdoekhkSmE4YXpvVUNwTllQb21sREd5RzdCc1laNVMxUXVFNTViRlFlaVJaaFd3VjljUV9BM3ZCc1VKX2tqdFV6Zi1ScE5rb3l5d3lRTFd5QWtneVNITjVSemJyVVJHQ1BiUjBJRW1ldnJsQ09TeEZfNXJEdW9odmRUdk9RbXNNOTM?oc=5
    - Produit / marque devinés : Araven /  
    - Description (traduite automatiquement) : Araven présente des boîtes de conservation des aliments sans BPA pour la cuisine.
    - Extrait d'origine : Araven introduces BPA-free food storage containers for kitchens Catering Insight
-56. **Tiene 71 años, es médico y creó un utensilio de cocina que nació de una frustración doméstica: probó 40 diseños antes de encontrar el definitivo** [df5562538406] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+57. **Tiene 71 años, es médico y creó un utensilio de cocina que nació de una frustración doméstica: probó 40 diseños antes de encontrar el definitivo** [df5562538406] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzRwU28xWEUzbHVUYVRyRC1LUFFDV3hzNnNjWXNNbWRrdk1GbWJBZGFWODdRY1dtLUpXY2pHaHA5ajhxZkYxbHNtTFpSanRZaDNvdlFkQ2lNeTFIX3h3NHBwdXBoR2docllmOUlEMV9hdlEzT3J6WWZ1aGt2Tjg2cHFRdDZPZE45czRxOVJvNTQyLTZ1SVZtbnV5ZnpZb05rV0hxM3l3elF5ZW9VNlR3ampsTDRhYnF0UmZSeWxNR2VKWXRlNlBzT3JmcHBwQmNqTERqQ01GYVBrV0kzTTBWMFljMVNhZ0lKTV9FMUpkSmNWYVFu0gGIAkFVX3lxTFB1U0g4YjhIMVk5eWZOdmNuYXA5UTR1QTFYQmhvSVZrc3lJR2hCc3JLU2Z6NnUxcVJyaWoyQk43U3d4VXhkMEVtM29HcmZqaF92bXRlalo5Zno5YWpObFdOQ29ES0J1b0M3MjhkNnZFZ3NhUEtYSGtHdTV2NS0xZDh0b3FtZjdidDMxRXQ0WG94UklqYmM5YW5OR2V1RFNfRDlYb1pfVkUzajhUMTExUF81ZVdyd1JGdGlQMnpFdWxXYXhvM21kY1Q3LVRqRUV6QTFwX2hFVHBrb1FNdmZPd2pfaWJXaHdyOHA3azhwYVFWYnhzc0UyOFZELUJuWnFHUnBaUU1RR2pvWg?oc=5
    - Produit / marque devinés : Tiene 71 años /  
    - Description (traduite automatiquement) : Âgé de 71 ans, il est médecin et a créé un ustensile de cuisine né d’une frustration domestique : il a testé 40 modèles avant de trouver le modèle définitif.
    - Extrait d'origine : Richard Brown, especialista en medicina nuclear, diseñó un producto reutilizable para congelar frutas tras detectar un problema cotidiano. Aprendió sobre diseño, fabricación y ventas mientras combinaba su carrera médica con el nuevo proyect
-57. **Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation** [656ef3a5054e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+58. **Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation** [656ef3a5054e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/pietra-nesting-coffee-tables-by-studio-terrarasa/438024/
    - Produit / marque devinés : Pietra Nesting Coffee /  
    - Description (traduite automatiquement) : Tables basses gigognes Pietra en céramique artisanale par Studio Terrarasa, présentées pour la première fois avec Todd Merrill Studio à Design Miami.
    - Extrait d'origine : Handcrafted ceramic Pietra nesting coffee tables by Studio Terrarasa, debuting with Todd Merrill Studio at Design Miami.
-58. **Céréal, 4 Salti in Padella e Bauer: tre novità per la tavola** [30247e459752] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+59. **Céréal, 4 Salti in Padella e Bauer: tre novità per la tavola** [30247e459752] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSlFaNHRFVFdfQTBnWUhfWllMSmxzdGs0QU9FcEtUU3B0NG1aS1dLVGxGcUI5X0V4NVlwYVlQWllDc3FVOWtLQktMcXhrSy1RaV9pUHFQM21ZQXhjLTRuYWdLSWEyOXUxS0tUWDgxOGhIVC0yMHc?oc=5
    - Produit / marque devinés : Céréal /  
    - Prix repérés : € 100.000,00 (environ None €)
    - Description (traduite automatiquement) : Trois nouveautés pour la table : les Mini Cakes sans sucre de Céréal, les nouvelles recettes de 4 Salti in Padella pour ses 30 ans et le bouillon cube…
    - Extrait d'origine : Tre novità per la tavola: le Mini Cake senza zuccheri di Céréal, le nuove ricette di 4 Salti in Padella per i suoi 30 anni e il Dado Vegetale Bio Bauer. Dalla colazione ai piatti delle Feste, tre proposte pensate per accompagnare momenti di
-59. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+60. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html
    - Produit / marque devinés : Park Systems Launches VectorScan /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Park Systems Corp., l'un des principaux fabricants de microscopes à force atomique (MFA) et d'instruments de métrologie avancée à l'échelle nanométrique, a annoncé aujourd'hui le lancement de son nouveau produit.
    - Extrait d'origine : /PRNewswire/ -- Park Systems Corp., a leading manufacturer of atomic force microscopes (AFM) and advanced nanoscale metrology instruments, today announced the...
-60. **Game Play Academy launches nonprofit foundation to scale access to youth soccer** [697a12dc6e94] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.prnewswire.com/news-releases/game-play-academy-launches-nonprofit-foundation-to-scale-access-to-youth-soccer-302959603.html
-   - Produit / marque devinés : Game Play Academy /  
-   - Description (traduite automatiquement) : /PRNewswire/ -- Les familles de La Nouvelle-Orléans sont confrontées à d'importants obstacles économiques pour accéder aux sports organisés, un défi que la Game Play Academy s'efforce de relever grâce à l'arbitre.
-   - Extrait d'origine : /PRNewswire/ -- New Orleans families face significant economic barriers to organized sports, a challenge Game Play Academy is addressing through the official...
 
 ## Écartées automatiquement (marque connue ou déjà cité)
 
