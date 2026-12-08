@@ -4,6 +4,8 @@ Outil de veille gratuit qui repère les nouveaux produits de cuisine et de petit
 
 **Tableau de bord :** https://mathiasburdet.github.io/radar-cuisine/
 
+**Carnet de suivi (historique, tâche du lundi, comment reprendre) :** [SUIVI.md](SUIVI.md)
+
 ## Ce que fait le logiciel, toutes les 4 heures
 
 1. **Collecte** (`radar/collecte.py`) :
