@@ -1,5 +1,90 @@
 [
  {
+  "id": "57ec1748a18a",
+  "titre": "Dopo Specchi e Bomboniera, il Rex. L’espresso Segafredo fa suo il terzo locale storico nel cuore di Trieste, “città del caffè”",
+  "resume": "TRIESTE – Da fine novembre, al Caffè Rex di piazza della Borsa, l’espresso parla Segafredo. Con l’installazione della macchina nel locale all’ingresso di Galleria Protti, il marchio del Massimo Zanetti Beverage Group aggiunge un nuovo indirizzo alla propria presenza nel centro di Trieste: la città che del caffè ha fatto un pezzo della propria identità […] L'articolo Dopo Specchi e Bomboniera, il Rex. L’espresso Segafredo fa suo il terzo locale storico nel cuore di Trieste, “città del caffè” sembra essere il primo su Comunicaffè .",
+  "lien": "https://www.comunicaffe.it/dopo-gli-specchi-e-la-bomboniera-il-rex-lespresso-segafredo-conquista-il-terzo-locale-storico-nel-cuore-di-trieste-citta-del-caffe/",
+  "liens": [
+   "https://comunicaffe.it/dopo-gli-specchi-e-la-bomboniera-il-rex-lespresso-segafredo-conquista-il-terzo-locale-storico-nel-cuore-di-trieste-citta-del-caffe"
+  ],
+  "image": "",
+  "source": "Comunicaffè (Italie)",
+  "type_source": "media café",
+  "editeur": "",
+  "date_publication": "2026-12-08T07:14:30+00:00",
+  "vu_le": "2026-12-08T09:31:14+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [
+   "430.500 euro"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 36,
+  "score": 36,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Comunicaffè (Italie)",
+    "editeur": "",
+    "titre": "Dopo Specchi e Bomboniera, il Rex. L’espresso Segafredo fa suo il terzo locale storico nel cuore di Trieste, “città del caffè”",
+    "lien": "https://www.comunicaffe.it/dopo-gli-specchi-e-la-bomboniera-il-rex-lespresso-segafredo-conquista-il-terzo-locale-storico-nel-cuore-di-trieste-citta-del-caffe/",
+    "date": "2026-12-08T07:14:30+00:00"
+   }
+  ],
+  "cle": [
+   "bomboniera",
+   "caffè",
+   "città",
+   "cuore",
+   "del",
+   "dopo",
+   "espresso",
+   "locale",
+   "nel",
+   "rex",
+   "segafredo",
+   "specchi",
+   "storico",
+   "suo",
+   "terzo",
+   "trieste"
+  ],
+  "nom_produit": "Dopo Specchi e Bomboniera",
+  "enrichi": "2026-12-08",
+  "lecture_v": 4,
+  "sortie_page": null,
+  "historique": {
+   "2026-12-08": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 36,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null
+ },
+ {
   "id": "6becc7e8650c",
   "titre": "AOTI ​AI 電動真空海王杯 💦 毫秒級動態辨識・影片怎麼動・它就怎麼動",
   "resume": "",
@@ -13,7 +98,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Conservation"
   ],
@@ -126,7 +211,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T14:00:41+00:00",
   "vu_le": "2026-12-08T01:39:29+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -374,7 +459,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T19:20:23+00:00",
   "vu_le": "2026-12-07T21:16:36+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -554,7 +639,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -650,7 +735,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T15:00:00+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -734,7 +819,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:00:00+00:00",
   "vu_le": "2026-12-07T13:42:40+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1035,7 +1120,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T06:09:43+00:00",
   "vu_le": "2026-12-07T09:43:32+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1130,7 +1215,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T09:15:00+00:00",
   "vu_le": "2026-12-07T09:43:32+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1483,7 +1568,7 @@
   "editeur": "",
   "date_publication": "2026-12-06T20:15:07+00:00",
   "vu_le": "2026-12-06T21:06:05+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1578,7 +1663,7 @@
   "editeur": "",
   "date_publication": "2026-12-06T11:57:35+00:00",
   "vu_le": "2026-12-06T13:20:43+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Boissons"
   ],
@@ -1779,7 +1864,7 @@
   "editeur": "",
   "date_publication": "2026-12-03T15:00:00+00:00",
   "vu_le": "2026-12-06T09:09:40+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1891,7 +1976,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T08:00:00+00:00",
   "vu_le": "2026-12-06T09:09:40+00:00",
-  "vu_dernier": "2026-12-07T01:40:10+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3138,7 +3223,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3290,7 +3375,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T01:00:04+00:00",
   "vu_le": "2026-12-04T02:40:05+00:00",
-  "vu_dernier": "2026-12-06T21:06:05+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Conservation",
    "Cuisson"
@@ -4718,7 +4803,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-03T10:55:26+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -4792,9 +4877,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 1116500.0,
-   "contributeurs": 35.0,
-   "pourcentage": 111.0
+   "collecte": 1180300.0,
+   "contributeurs": 37.0,
+   "pourcentage": 118.0
   },
   "enrichi": "2026-12-03",
   "lecture_v": 4,
@@ -4828,8 +4913,8 @@
    },
    "2026-12-08": {
     "sources": 1,
-    "collecte_eur": 6405,
-    "contributeurs": 35.0
+    "collecte_eur": 6771,
+    "contributeurs": 37.0
    }
   },
   "tendance": "hausse",
@@ -4845,7 +4930,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 732 € : hors de la cible 30 à 400 €",
-   "interet": "6 405 € collectés, objectif atteint à 111.0 %, en hausse cette semaine",
+   "interet": "6 771 € collectés, objectif atteint à 118.0 %, en hausse cette semaine",
    "pret": "campagne réussie : production probable"
   },
   "prix_eur": 732,
@@ -4870,7 +4955,7 @@
   "editeur": "",
   "date_publication": "2026-12-03T01:00:16+00:00",
   "vu_le": "2026-12-03T02:48:18+00:00",
-  "vu_dernier": "2026-12-04T21:08:12+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -5973,7 +6058,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -8610,7 +8695,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -8749,7 +8834,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -10103,7 +10188,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -12300,7 +12385,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-08T05:23:07+00:00",
+  "vu_dernier": "2026-12-08T09:31:14+00:00",
   "categories": [
    "Boissons",
    "Café et thé"

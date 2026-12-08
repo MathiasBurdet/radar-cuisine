@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 08/12/2026)
 
-75 nouveautés repérées en 7 jours, dont 69 candidates (hors marques connues et produits déjà cités).
+76 nouveautés repérées en 7 jours, dont 70 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -67,7 +67,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 9. **切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販** [0c86bd0454aa] : potentiel 51/100 (taille 16, France 10, boutique 6, intérêt 13, prête 6)
    - Lien : https://camp-fire.jp/projects/999009/view
    - Produit / marque devinés : 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 /  (JP)
-   - Campagne : 1116500.0 JPY collectés sur None (111.0 %), 35.0 contributeurs, fin ?
+   - Campagne : 1180300.0 JPY collectés sur None (118.0 %), 37.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/999009/view
    - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 732 €)
    - Description (traduite automatiquement) : Shusaku Toba du restaurant « sio », Masashi Fujiwara, aiguiseur de couteaux, et Tetsuya Onishi, animateur culinaire, expliquent ce qui est vraiment nécessaire dans les foyers d'aujourd'hui...
@@ -362,27 +362,27 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Produit / marque devinés : Araven /  
    - Description (traduite automatiquement) : Araven présente des boîtes de conservation des aliments sans BPA pour la cuisine.
    - Extrait d'origine : Araven introduces BPA-free food storage containers for kitchens Catering Insight
-57. **Tiene 71 años, es médico y creó un utensilio de cocina que nació de una frustración doméstica: probó 40 diseños antes de encontrar el definitivo** [df5562538406] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+57. **Dopo Specchi e Bomboniera, il Rex. L’espresso Segafredo fa suo il terzo locale storico nel cuore di Trieste, “città del caffè”** [57ec1748a18a] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+   - Lien : https://www.comunicaffe.it/dopo-gli-specchi-e-la-bomboniera-il-rex-lespresso-segafredo-conquista-il-terzo-locale-storico-nel-cuore-di-trieste-citta-del-caffe/
+   - Produit / marque devinés : Dopo Specchi e Bomboniera /  
+   - Prix repérés : 430.500 euro (environ None €)
+   - Extrait d'origine : TRIESTE – Da fine novembre, al Caffè Rex di piazza della Borsa, l’espresso parla Segafredo. Con l’installazione della macchina nel locale all’ingresso di Galleria Protti, il marchio del Massimo Zanetti Beverage Group aggiunge un nuovo indir
+58. **Tiene 71 años, es médico y creó un utensilio de cocina que nació de una frustración doméstica: probó 40 diseños antes de encontrar el definitivo** [df5562538406] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzRwU28xWEUzbHVUYVRyRC1LUFFDV3hzNnNjWXNNbWRrdk1GbWJBZGFWODdRY1dtLUpXY2pHaHA5ajhxZkYxbHNtTFpSanRZaDNvdlFkQ2lNeTFIX3h3NHBwdXBoR2docllmOUlEMV9hdlEzT3J6WWZ1aGt2Tjg2cHFRdDZPZE45czRxOVJvNTQyLTZ1SVZtbnV5ZnpZb05rV0hxM3l3elF5ZW9VNlR3ampsTDRhYnF0UmZSeWxNR2VKWXRlNlBzT3JmcHBwQmNqTERqQ01GYVBrV0kzTTBWMFljMVNhZ0lKTV9FMUpkSmNWYVFu0gGIAkFVX3lxTFB1U0g4YjhIMVk5eWZOdmNuYXA5UTR1QTFYQmhvSVZrc3lJR2hCc3JLU2Z6NnUxcVJyaWoyQk43U3d4VXhkMEVtM29HcmZqaF92bXRlalo5Zno5YWpObFdOQ29ES0J1b0M3MjhkNnZFZ3NhUEtYSGtHdTV2NS0xZDh0b3FtZjdidDMxRXQ0WG94UklqYmM5YW5OR2V1RFNfRDlYb1pfVkUzajhUMTExUF81ZVdyd1JGdGlQMnpFdWxXYXhvM21kY1Q3LVRqRUV6QTFwX2hFVHBrb1FNdmZPd2pfaWJXaHdyOHA3azhwYVFWYnhzc0UyOFZELUJuWnFHUnBaUU1RR2pvWg?oc=5
    - Produit / marque devinés : Tiene 71 años /  
    - Description (traduite automatiquement) : Âgé de 71 ans, il est médecin et a créé un ustensile de cuisine né d’une frustration domestique : il a testé 40 modèles avant de trouver le modèle définitif.
    - Extrait d'origine : Richard Brown, especialista en medicina nuclear, diseñó un producto reutilizable para congelar frutas tras detectar un problema cotidiano. Aprendió sobre diseño, fabricación y ventas mientras combinaba su carrera médica con el nuevo proyect
-58. **Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation** [656ef3a5054e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+59. **Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation** [656ef3a5054e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/pietra-nesting-coffee-tables-by-studio-terrarasa/438024/
    - Produit / marque devinés : Pietra Nesting Coffee /  
    - Description (traduite automatiquement) : Tables basses gigognes Pietra en céramique artisanale par Studio Terrarasa, présentées pour la première fois avec Todd Merrill Studio à Design Miami.
    - Extrait d'origine : Handcrafted ceramic Pietra nesting coffee tables by Studio Terrarasa, debuting with Todd Merrill Studio at Design Miami.
-59. **Céréal, 4 Salti in Padella e Bauer: tre novità per la tavola** [30247e459752] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+60. **Céréal, 4 Salti in Padella e Bauer: tre novità per la tavola** [30247e459752] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSlFaNHRFVFdfQTBnWUhfWllMSmxzdGs0QU9FcEtUU3B0NG1aS1dLVGxGcUI5X0V4NVlwYVlQWllDc3FVOWtLQktMcXhrSy1RaV9pUHFQM21ZQXhjLTRuYWdLSWEyOXUxS0tUWDgxOGhIVC0yMHc?oc=5
    - Produit / marque devinés : Céréal /  
    - Prix repérés : € 100.000,00 (environ None €)
    - Description (traduite automatiquement) : Trois nouveautés pour la table : les Mini Cakes sans sucre de Céréal, les nouvelles recettes de 4 Salti in Padella pour ses 30 ans et le bouillon cube…
    - Extrait d'origine : Tre novità per la tavola: le Mini Cake senza zuccheri di Céréal, le nuove ricette di 4 Salti in Padella per i suoi 30 anni e il Dado Vegetale Bio Bauer. Dalla colazione ai piatti delle Feste, tre proposte pensate per accompagnare momenti di
-60. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html
-   - Produit / marque devinés : Park Systems Launches VectorScan /  
-   - Description (traduite automatiquement) : /PRNewswire/ -- Park Systems Corp., l'un des principaux fabricants de microscopes à force atomique (MFA) et d'instruments de métrologie avancée à l'échelle nanométrique, a annoncé aujourd'hui le lancement de son nouveau produit.
-   - Extrait d'origine : /PRNewswire/ -- Park Systems Corp., a leading manufacturer of atomic force microscopes (AFM) and advanced nanoscale metrology instruments, today announced the...
 
 ## Écartées automatiquement (marque connue ou déjà cité)
 
