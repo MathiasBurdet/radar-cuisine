@@ -1,6 +1,6 @@
-# Radar cuisine : base de la semaine (au 07/12/2026)
+# Radar cuisine : base de la semaine (au 08/12/2026)
 
-71 nouveautés repérées en 7 jours, dont 65 candidates (hors marques connues et produits déjà cités).
+74 nouveautés repérées en 7 jours, dont 68 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -27,7 +27,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Produit / marque devinés : 伝統技法を受け継ぐ熊本の鍛造包丁『KIKUICHI RYU』 /  (JP)
    - Campagne : 93638.0 JPY collectés sur None (187.0 %), 3.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/960672/view
-   - Prix repérés : 49,176 円, 50,000円, 50,000 円, 228円 (environ 283 €)
+   - Prix repérés : 49,176 円, 50,000円, 50,000 円, 228円 (environ 282 €)
    - Description (traduite automatiquement) : Héritiers du savoir-faire des forgerons de sabres, nous faisons rayonner l'artisanat traditionnel japonais dans le monde.
    - Extrait d'origine : 刀鍛冶の技術を受け継ぎ、日本の伝統工芸を世界へ。切れ味に妥協せず造形にこだわった鍛造包丁【KIKUICHI RYU】一生ものの包丁で料理の質を高め、食材の美しさを引き出します。
 4. **New Smoco coffee cup brand taps NZ’s Impact PR for Australian launch** [b0eae04eded5] : potentiel 62/100 (taille 10, France 10, boutique 20, intérêt 4, prête 18)
@@ -53,7 +53,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 7. **Cazuela by Chris Finnigan** [cfd5851ec27f] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 14, prête 2)
    - Lien : https://www.kickstarter.com/projects/hefchrisfinnigan/cazuela-by-chris-finnigan
    - Produit / marque devinés : Cazuela by Chris Finnigan / Chris Finnigan 
-   - Campagne : 12956.0 GBP collectés sur 25000.0 (52 %), 112 contributeurs, fin 2027-01-04
+   - Campagne : 15816.0 GBP collectés sur 25000.0 (63 %), 127 contributeurs, fin 2027-01-04
    - Financement participatif : https://kickstarter.com/projects/hefchrisfinnigan/cazuela-by-chris-finnigan
    - Description (traduite automatiquement) : Nous savons à quel point vous aimez nos menus dégustation de tapas à l'Aioli. C'est pourquoi, avec votre aide, voici Cazuela, notre établissement frère à Birtley.
    - Extrait d'origine : We know how much you love our tapas tasting menus at aioli - so with your help here is cazuela our sister venue in birtley...
@@ -69,7 +69,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Produit / marque devinés : 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 /  (JP)
    - Campagne : 1052700.0 JPY collectés sur None (105.0 %), 33.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/999009/view
-   - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 734 €)
+   - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 732 €)
    - Description (traduite automatiquement) : Shusaku Toba du restaurant « sio », Masashi Fujiwara, aiguiseur de couteaux, et Tetsuya Onishi, animateur culinaire, expliquent ce qui est vraiment nécessaire dans les foyers d'aujourd'hui...
    - Extrait d'origine : レストラン「sio」鳥羽周作、包丁研ぎ師 藤原将志、クッキングエンターテイナー 大西哲也の3人が『現代の家庭に本当に必要な包丁』は何かを考えて到達した、プロ仕様の家庭用包丁『kireaji』。圧倒的な切れ味の良さに加え、絶妙なサイズやフィット感のあるグリップなど、今までなかった包丁が完成しました。
 10. **Lefty, A Left-Hand Spiral Of Stainless Steel That Reimagines Pour-Over Brewing, Makes Its Debut** [c918e0c4b974] : potentiel 51/100 (taille 14, France 10, boutique 10, intérêt 4, prête 13)
@@ -86,12 +86,12 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 12. **How a Japanese Grill Puts Out Coals Without Moving Them** [1a025f1e6891] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://www.yankodesign.com/2026/12/01/how-a-japanese-grill-puts-out-coals-without-moving-them/?utm_source=rss&utm_medium=rss&utm_campaign=how-a-japanese-grill-puts-out-coals-without-moving-them
    - Produit / marque devinés : How /  
-   - Prix repérés : $13, $100, $20,000, ¥21,890 (environ 93 €)
+   - Prix repérés : $13, $100, $20,000, ¥21,890 (environ 92 €)
    - Description (traduite automatiquement) : Comment un grill japonais éteint les braises sans les déplacer La dernière brochette est retirée, quelqu'un commence à ramasser les assiettes, et le feu n'a pas été informé.
    - Extrait d'origine : The last skewer comes off, someone starts collecting plates, and the fire hasn’t gotten the memo. That’s the awkward part of cooking over charcoal. Dinner can be over well before the coals are, and saving what’s left for another meal takes 
 13. **bolttech Teams Up with AWS, Bain to Scale AI Across Insurance Operations** [0b86cc9c9669] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://www.crowdfundinsider.com/2026/12/327429-bolttech-teams-up-with-aws-bain-to-scale-ai-across-insurance-operations/
-   - Prix repérés : $75, $938.8, $20, $0.001 (environ 115 €)
+   - Prix repérés : $75, $938.8, $20, $0.001 (environ 114 €)
    - Description (traduite automatiquement) : La société d'insurtech singapourienne bolttech collabore avec Amazon Web Services (AWS) et Bain & Company pour étendre l'utilisation de l'IA à l'ensemble de ses activités d'assurance.
    - Extrait d'origine : Singapore-based insurtech bolttech is working with Amazon Web Services (AWS) and Bain & Company to expand the use of AI across its insurance operations,
 14. **FermentPro Fermentation Machine** [07f016af5909] : potentiel 50/100 (taille 10, France 10, boutique 16, intérêt 4, prête 10)
@@ -163,7 +163,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 24. **The Moka Armchair Lets You Sit Inside Italy’s Favorite Coffee Maker** [103da5f5308b] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.yankodesign.com/2026/12/06/the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker/?utm_source=rss&utm_medium=rss&utm_campaign=the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker
    - Produit / marque devinés : The Moka Armchair /  
-   - Prix repérés : $199 (environ 184 €)
+   - Prix repérés : $199 (environ 183 €)
    - Description (traduite automatiquement) : L'autre, si vous êtes Jane Morelli, se termine avec des artisans italiens fabriquant un fauteuil en forme de cafetière moka Bialetti.
    - Extrait d'origine : There are two ways to spend an afternoon with an AI image generator. One ends with a cat in a spacesuit. The other, if you’re Jane Morelli, ends with Italian artisans building an armchair shaped like a Bialetti moka pot. Morelli shared the 
 25. **Oster launches three new blenders: Price, features, and where to buy** [85a96098ad7a] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
@@ -181,7 +181,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 27. **Keeper 14 oz Water Bottle** [a16c7dd05c8e] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://coolhunting.com/buy/keeper-14-oz-water-bottle/
    - Produit / marque devinés : Keeper 14 /  
-   - Prix repérés : $50, $ 66.00, $ 1,650.00, $ 59.00 (environ 138 €)
+   - Prix repérés : $50, $ 66.00, $ 1,650.00, $ 59.00 (environ 137 €)
    - Description (traduite automatiquement) : Mais nous avons opté pour le Purist Keeper pour deux raisons.
    - Extrait d'origine : Water bottles are as commodified as energy bars. But we’ve settled on the Purist Keeper for two reasons. First, its functional top seals tight and lets you sip any liquid, cold or hot, with a simpl…
 28. **「コーヒーは手淹れ派」の私が、全自動メーカーを買ったらもっとコーヒーが好きになった** [f6f79d164662] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
@@ -199,7 +199,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 30. **The Gordon Ramsay-Approved Cookware Is on Major Sale for the End of the Year** [a76516c42bb0] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/hexclad-holiday-sale-2026-23857549?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : The Gordon Ramsay-Approved /  
-   - Prix repérés : $149, $139, $467, $299 (environ 184 €)
+   - Prix repérés : $149, $139, $467, $299 (environ 183 €)
    - Description (traduite automatiquement) : Les ustensiles de cuisine approuvés par Gordon Ramsay sont en grande promotion pour la fin de l'année.
    - Extrait d'origine : Score up to 52% off!
 31. **Dehesa El Molinillo presenta en un estuche los aceites más saludables y el mejor del mundo** [3cd067dd5861] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
@@ -229,7 +229,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Lien : https://www.flyingv.cc/projects/37624
    - Produit / marque devinés : 今天開始，安心煮一輩子【韓國 KOOZA 316Ti 航太不鏽鋼鍋具組】 /  (TW)
    - Financement participatif : https://flyingv.cc/projects/37624
-   - Prix repérés : $13,270, $6,380, $16,060, $7,670 (environ 4435 €)
+   - Prix repérés : $13,270, $6,380, $16,060, $7,670 (environ 4409 €)
    - Extrait d'origine : KOOZA 採用全球僅前 1% 頂級餐廚指定的頂級不鏽鋼材料，用最好的材質，製作最安心的鍋具。
 36. **테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시** [288fda0d3be0] : potentiel 43/100 (taille 10, France 10, boutique 10, intérêt 11, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZ3laRmRlajlEam5kem1HdG1oLWtSNFUwYlNfZW1zLWNTQ1A0U2pfZnNySGxJbHNpbFRnRGJ6MEZlVEtrcXluZFNyVzBsemVDekl3RF83b3o1aENRb1l2VFFKVFlFQTZqOWIzQnB4TjN2bUs1eEJLVTh2TDI?oc=5
@@ -255,58 +255,64 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 5,428 円 (environ 31 €)
    - Description (traduite automatiquement) : Nous avons adopté la casserole de table de 24 cm avec plat vapeur de CB Japan, légère (985 g) et en alliage d'aluminium, utilisable toute l'année. Elle est facile à entretenir et convient pour une famille de 4 personnes...
    - Extrait d'origine : 重さ985gと軽量でアルミ合金製のシービージャパン年中使える蒸し皿付き卓上鍋24cmを導入し、手入れが簡単なうえ家族4人での鍋料理を手軽に楽しめるようになった。
-40. **250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具** [ed06528622cf] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+40. **MAGNIFIQUE 8-in-1 Ceramic Rice Cooker** [d07b0eb778ca] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+   - Lien : https://thegadgetflow.com/product/magnifique-8-in-1-ceramic-rice-cooker/
+   - Produit / marque devinés : MAGNIFIQUE 8-in-1 Ceramic /  
+   - Prix repérés : $ 239.99 (environ 221 €)
+   - Description (traduite automatiquement) : Le cuiseur à riz 8-en-1 de MAGNIFIQUE utilise une marmite en argile kaolin non revêtue, la logique floue et des modes de cuisson lente, de braisage et de cuisson à la vapeur.
+   - Extrait d'origine : MAGNIFIQUE's 8-in-1 rice cooker uses an uncoated kaolin clay pot, fuzzy logic, and slow cook, braise, and steam modes.
+41. **250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具** [ed06528622cf] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/
    - Produit / marque devinés : 250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具 /  
    - Prix repérés : 250円, 248円, 2,247円, 5,500円 (environ 32 €)
    - Description (traduite automatiquement) : L'appareil à œufs au plat et à œufs mollets de CAINZ est un ustensile de cuisine qui permet de préparer des plats à base d'œufs en les chauffant simplement au micro-ondes pendant environ 1 minute.
    - Extrait d'origine : カインズの目玉焼き＆温泉卵メーカーはレンジで約1分加熱するだけで卵料理が作れる調理器具。フライパンを使わず洗い物も減るため、料理に手軽に卵を添えられる。
-41. **With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York** [41f2620862bc] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
+42. **With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York** [41f2620862bc] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
    - Lien : https://dailycoffeenews.com/2026/12/07/with-fun-coffee-tins-earnest-pursuit-is-giving-it-an-honest-go-in-new-york/
    - Produit / marque devinés : With Fun Coffee Tins /  
    - Site de la marque (deviné) : https://coffeeindustryjobs.com
    - Prix repérés : $23, $25, $35.5 (environ 23 €)
    - Description (traduite automatiquement) : Une nouvelle entreprise de cafés de spécialité appelée Earnest Pursuit fait ses preuves à New York en vendant des cafés fraîchement torréfiés dans des contenants amusants et réutilisables en étain.
    - Extrait d'origine : New York City roaster Earnest Pursuit is putting specialty coffee in colorful, reusable 300-gram tins.
-42. **ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム** [9a070a110247] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+43. **ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム** [9a070a110247] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-amazon-oxo-coffeemaker-ttd/
    - Produit / marque devinés : ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム /  
    - Prix repérés : 5,491 円, 6,600 円 (environ 38 €)
    - Description (traduite automatiquement) : La « cafetière à concentration rapide » d'OXO est un appareil qui permet de préparer un café infusé à froid en 5 minutes et un café chaud en 2 minutes.
    - Extrait d'origine : OXOの「クイック濃縮コーヒーメーカー」は、5分で水出し、2分でホットコーヒーが楽しめるアイテム。シンプルな操作と高いデザイン性でアウトドアでも使え、濃縮タイプだからアレンジも豊富です。
-43. **Le temps perdu en cuisine, c’est fini ! Voici le robot pâtissier multifonction qui vous fera gagner un temps fou pour les fêtes de fin d’année** [d78470174e0a] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+44. **Le temps perdu en cuisine, c’est fini ! Voici le robot pâtissier multifonction qui vous fera gagner un temps fou pour les fêtes de fin d’année** [d78470174e0a] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lesnumeriques.com/robot-patissier/le-temps-perdu-en-cuisine-c-est-fini-voici-le-robot-patissier-multifonction-qui-vous-fera-gagner-un-temps-fou-pour-les-fetes-de-fin-d-annee-na267636.html
    - Produit / marque devinés : Le /  
    - Prix repérés : 399 euros, 15 000 € (environ 399 €)
    - Description (traduite automatiquement) : Voici l’appareil multifonction qui devrait vous faire gagner du temps derrière les fourneaux.
    - Extrait d'origine : Les fêtes de fin d’année approchent à grands pas et vous pensez déjà au menu ? Voici l’appareil multifonction qui devrait vous faire gagner du temps derrière les fourneaux. Présentation.
-44. **A Recap of the Kenya Coffee Flavor Map & Origin Expo** [8510a02b9afc] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
+45. **A Recap of the Kenya Coffee Flavor Map & Origin Expo** [8510a02b9afc] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
    - Lien : https://www.baristamagazine.com/a-recap-of-the-kenya-coffee-flavor-map-origin-expo/?utm_source=rss&utm_medium=rss&utm_campaign=a-recap-of-the-kenya-coffee-flavor-map-origin-expo
    - Site de la marque (deviné) : https://campcoffeeshop.com
    - Description (traduite automatiquement) : Barista Magazine Actualités du café Barista Magazine Online Un récapitulatif de l'exposition sur la carte des saveurs et l'origine du café du Kenya.
    - Sortie : début 2027 (source : https://www.baristamagazine.com/a-recap-of-the-kenya-coffee-flavor-map-origin-expo/?utm_source=rss&utm_medium=rss&utm_campaign=a-recap-of-the-kenya-coffee-flavor-map-origin-expo ; phrase : « Nearly 3,000 visitors attended the event in Nairobi, where foundations were laid for the country’s first open-access national coffee flavor atlas, set to be rel »)
    - Extrait d'origine : Barista Magazine coffee news Barista Magazine Online A Recap of the Kenya Coffee Flavor Map & Origin Expo
-45. **La qualità del caffè si costruisce ogni giorno: ne parliamo con Leonardo Colombo di Evoca Group** [37918434e902] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+46. **La qualità del caffè si costruisce ogni giorno: ne parliamo con Leonardo Colombo di Evoca Group** [37918434e902] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.comunicaffe.it/macchine-caffe-pulizia-manutenzione-evoca-group/
    - Produit / marque devinés : La /  
    - Description (traduite automatiquement) : MILAN – La qualité d’un expresso dépend de nombreux facteurs, mais il y en a un qui passe souvent inaperçu : l’état de la machine qui le prépare.
    - Extrait d'origine : MILANO – La qualità di un espresso dipende da numerosi fattori, ma ce n’è uno che spesso passa inosservato: le condizioni della macchina che lo prepara. Pulizia, manutenzione e scelta dei prodotti adeguati possono fare la differenza, sia ne
-46. **Airseekers New Aranix Robot Lawn Mower Steers All Four Wheels and Moves Sideways** [f68498eb315b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+47. **Airseekers New Aranix Robot Lawn Mower Steers All Four Wheels and Moves Sideways** [f68498eb315b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/airseekers-new-aranix-robot-lawn-mower-on-kickstarter/438587/
    - Produit / marque devinés : Airseekers New Aranix /  
    - Financement participatif : https://kickstarter.com/projects/airseekers/aranix-the-worlds-first-4wd-4ws-all-terrain-robotic-mower
-   - Prix repérés : $3,199, $1,899, $5,000, $3,000 (environ 2962 €)
+   - Prix repérés : $3,199, $1,899, $5,000, $3,000 (environ 2944 €)
    - Description (traduite automatiquement) : Le robot tondeuse tout-terrain Aranix récemment lancé par Airseekers est doté de quatre roues motrices (4RM) et de quatre roues directrices (4RD).
    - Sortie : 4 septembre 2026 (source : https://www.homecrux.com/airseekers-new-aranix-robot-lawn-mower-on-kickstarter/438587/ ; phrase : « Related Posts TerraMow X AWD Tackles Steep, Obstacle-Heavy Yards Without Wrecking the Turf By Atish Sharma July 11, 2026 Sunseeker Elite Showcases X8 Plus Robot »)
    - Extrait d'origine : Airseekers newly launched Aranix all-terrain robotic lawn mower featured four-wheel drive (4WD), four-wheel steering (4WS).
-47. **The Viking Seax Chef Knife** [d94309b61429] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+48. **The Viking Seax Chef Knife** [d94309b61429] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/honeywinesaustralia/the-viking-seax-chef-knife
    - Produit / marque devinés : The Viking Seax / Honey Wines Australia 
-   - Campagne : 900.0 AUD collectés sur 20000.0 (4 %), 2 contributeurs, fin 2027-01-02
+   - Campagne : 901.0 AUD collectés sur 20000.0 (5 %), 3 contributeurs, fin 2027-01-02
    - Financement participatif : https://kickstarter.com/projects/honeywinesaustralia/the-viking-seax-chef-knife
    - Description (traduite automatiquement) : Un couteau de chef de 20 cm en acier de Damas gravé de runes ou en cuivre, avec un manche en bois sculpté à la main et un étui assorti.
    - Extrait d'origine : An 8-inch chef knife in rune-engraved or copper Damascus, with a hand-carved wooden handle and matching sheath.
-48. **Flipper Grill: Grill Smarter. Every Time. Anywhere.** [a3c26a7e9b1b] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+49. **Flipper Grill: Grill Smarter. Every Time. Anywhere.** [a3c26a7e9b1b] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/peaktrekker/flipper-grill-grill-smarter-every-time-anywhere
    - Produit / marque devinés : Flipper Grill / PeakTrekker 
    - Campagne : 2293.0 CAD collectés sur 18449.0 (12 %), 9 contributeurs, fin 2027-01-01
@@ -314,73 +320,67 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Description (traduite automatiquement) : Si vous aimez l'idée de faire des grillades sur les terrains de camping plus que le résultat de votre travail, ce nouvel engin peut vous aider.
    - Extrait d'origine : If you love the idea of grilling at campsites more than the results of your labor, this new contraption can help with that. It cooks your ingredients more evenly and greatly reduces your workload in flipping them over the fire too.
    - Aussi dans : New Atlas : https://newatlas.com/outdoor-cooking/geared-flipper-grill-peaktrekker/
-49. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+50. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Produit / marque devinés :  / coffeeswimmingpool 
    - Campagne : 0.0 HKD collectés sur 4300.0 (0 %), 0 contributeurs, fin 2027-01-31
    - Financement participatif : https://kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Description (traduite automatiquement) : une affiche conçue pour aider chacun à découvrir facilement les saveurs et à apprécier chaque tasse de café.
    - Extrait d'origine : a poster designed to help everyone easily discover flavors and appreciate every cup of coffee
-50. **Cabega: Grill covers that aren't ugly and don't suck.** [967947ddd94f] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+51. **Cabega: Grill covers that aren't ugly and don't suck.** [967947ddd94f] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/cabegacovers/cabega-grill-covers-that-arent-ugly-and-dont-suck
    - Produit / marque devinés : Cabega / Cabega Covers 
-   - Campagne : 490.0 USD collectés sur 60000.0 (1 %), 4 contributeurs, fin 2026-12-23
+   - Campagne : 491.0 USD collectés sur 60000.0 (1 %), 5 contributeurs, fin 2026-12-23
    - Financement participatif : https://kickstarter.com/projects/cabegacovers/cabega-grill-covers-that-arent-ugly-and-dont-suck
    - Description (traduite automatiquement) : Nous avons repensé la housse de barbecue en utilisant des matériaux durables et résistants, ainsi que des couleurs élégantes pour les personnes qui apprécient les belles choses.
    - Extrait d'origine : We redesigned the grill cover with durable, sustainable materials, and stylish colors for people who like good things.
-51. **WithMe Launches Coffee Machine Offering True Espresso and Fresh-Brewed Drip Coffee, Plus Chai or Matcha** [fb5b7db61e16] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+52. **WithMe Launches Coffee Machine Offering True Espresso and Fresh-Brewed Drip Coffee, Plus Chai or Matcha** [fb5b7db61e16] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261201123135/en/WithMe-Launches-Coffee-Machine-Offering-True-Espresso-and-Fresh-Brewed-Drip-Coffee-Plus-Chai-or-Matcha/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : WithMe Launches Coffee /  
    - Description (traduite automatiquement) : élargit sa gamme d'équipements à café entièrement gérés avec une nouvelle machine proposant un véritable expresso, un café filtre fraîchement préparé, ainsi que du chai ou du matcha.
    - Extrait d'origine : CHICAGO--(BUSINESS WIRE)--WithMe, Inc. expands fully managed coffee amenity lineup with a new machine offering true espresso, fresh-brewed drip coffee, plus chai or matcha.
-52. **코리나, 국산 304 스테인리스 도마 출시…주방 위생·공간 활용성 높여** [ae05aa122674] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+53. **코리나, 국산 304 스테인리스 도마 출시…주방 위생·공간 활용성 높여** [ae05aa122674] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nX0lSOS1keXd5THRtVGpEazRuWDZQcWJ0VGlXeVZyanBRT3NPd1VJaUw1SkQ1akI4Vl82MWdXSkd1ZkxQQ2lLTVBMbEM4Zw?oc=5
    - Produit / marque devinés : 코리나 /  
    - Prix repérés : 000원, 950원 (environ None €)
    - Description (traduite automatiquement) : Corina (représentée par Nam Mi-ran), un fabricant spécialisé dans les éviers en acier inoxydable, a amélioré l'hygiène de la cuisine et l'optimisation de l'espace.
    - Extrait d'origine : 스테인리스 싱크볼 전문 제조기업 코리나(대표 남미란)가 주방 위생 관리와 공간 활용성을 높인 
-53. **DAILY WORKS、電動コーヒーミルなど2製品を発売へ** [dbdec59f7889] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+54. **DAILY WORKS、電動コーヒーミルなど2製品を発売へ** [dbdec59f7889] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WMUtKUUV1VWVTN2ZlTURFQWhWYWI1UzBkVU9aQ0U2djFNb0VtOHF5RW5oR01tX0o3ZTB3a0RVZ0xJYWtMZGo4?oc=5
    - Produit / marque devinés : DAILY WORKS、電動コーヒーミルなど2製品を発売へ /  
    - Description (traduite automatiquement) : « DAILY WORKS », la marque lifestyle développée par YOCABITŌ Inc., propose une cafetière électrique...
    - Extrait d'origine : 株式会社ＹＯＣＡＢＩTＯが展開するライフスタイルブランド「DAILY WORKS（デイリーワークス）」は、「電動コーヒーミル」と「電動ミルクフォーマー」の販売を2026年12月上旬より開始する。電動コ
-54. **Araven introduces BPA-free food storage containers for kitchens** [89a7b73df860] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+55. **Araven introduces BPA-free food storage containers for kitchens** [89a7b73df860] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMinAFBVV95cUxOdy1LOENJU2xHUjNCVjZlenN1NmdoekhkSmE4YXpvVUNwTllQb21sREd5RzdCc1laNVMxUXVFNTViRlFlaVJaaFd3VjljUV9BM3ZCc1VKX2tqdFV6Zi1ScE5rb3l5d3lRTFd5QWtneVNITjVSemJyVVJHQ1BiUjBJRW1ldnJsQ09TeEZfNXJEdW9odmRUdk9RbXNNOTM?oc=5
    - Produit / marque devinés : Araven /  
    - Description (traduite automatiquement) : Araven présente des boîtes de conservation des aliments sans BPA pour la cuisine.
    - Extrait d'origine : Araven introduces BPA-free food storage containers for kitchens Catering Insight
-55. **Tiene 71 años, es médico y creó un utensilio de cocina que nació de una frustración doméstica: probó 40 diseños antes de encontrar el definitivo** [df5562538406] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+56. **Tiene 71 años, es médico y creó un utensilio de cocina que nació de una frustración doméstica: probó 40 diseños antes de encontrar el definitivo** [df5562538406] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbzRwU28xWEUzbHVUYVRyRC1LUFFDV3hzNnNjWXNNbWRrdk1GbWJBZGFWODdRY1dtLUpXY2pHaHA5ajhxZkYxbHNtTFpSanRZaDNvdlFkQ2lNeTFIX3h3NHBwdXBoR2docllmOUlEMV9hdlEzT3J6WWZ1aGt2Tjg2cHFRdDZPZE45czRxOVJvNTQyLTZ1SVZtbnV5ZnpZb05rV0hxM3l3elF5ZW9VNlR3ampsTDRhYnF0UmZSeWxNR2VKWXRlNlBzT3JmcHBwQmNqTERqQ01GYVBrV0kzTTBWMFljMVNhZ0lKTV9FMUpkSmNWYVFu0gGIAkFVX3lxTFB1U0g4YjhIMVk5eWZOdmNuYXA5UTR1QTFYQmhvSVZrc3lJR2hCc3JLU2Z6NnUxcVJyaWoyQk43U3d4VXhkMEVtM29HcmZqaF92bXRlalo5Zno5YWpObFdOQ29ES0J1b0M3MjhkNnZFZ3NhUEtYSGtHdTV2NS0xZDh0b3FtZjdidDMxRXQ0WG94UklqYmM5YW5OR2V1RFNfRDlYb1pfVkUzajhUMTExUF81ZVdyd1JGdGlQMnpFdWxXYXhvM21kY1Q3LVRqRUV6QTFwX2hFVHBrb1FNdmZPd2pfaWJXaHdyOHA3azhwYVFWYnhzc0UyOFZELUJuWnFHUnBaUU1RR2pvWg?oc=5
    - Produit / marque devinés : Tiene 71 años /  
    - Description (traduite automatiquement) : Âgé de 71 ans, il est médecin et a créé un ustensile de cuisine né d’une frustration domestique : il a testé 40 modèles avant de trouver le modèle définitif.
    - Extrait d'origine : Richard Brown, especialista en medicina nuclear, diseñó un producto reutilizable para congelar frutas tras detectar un problema cotidiano. Aprendió sobre diseño, fabricación y ventas mientras combinaba su carrera médica con el nuevo proyect
-56. **Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation** [656ef3a5054e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+57. **Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation** [656ef3a5054e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/pietra-nesting-coffee-tables-by-studio-terrarasa/438024/
    - Produit / marque devinés : Pietra Nesting Coffee /  
    - Description (traduite automatiquement) : Tables basses gigognes Pietra en céramique artisanale par Studio Terrarasa, présentées pour la première fois avec Todd Merrill Studio à Design Miami.
    - Extrait d'origine : Handcrafted ceramic Pietra nesting coffee tables by Studio Terrarasa, debuting with Todd Merrill Studio at Design Miami.
-57. **Céréal, 4 Salti in Padella e Bauer: tre novità per la tavola** [30247e459752] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+58. **Céréal, 4 Salti in Padella e Bauer: tre novità per la tavola** [30247e459752] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSlFaNHRFVFdfQTBnWUhfWllMSmxzdGs0QU9FcEtUU3B0NG1aS1dLVGxGcUI5X0V4NVlwYVlQWllDc3FVOWtLQktMcXhrSy1RaV9pUHFQM21ZQXhjLTRuYWdLSWEyOXUxS0tUWDgxOGhIVC0yMHc?oc=5
    - Produit / marque devinés : Céréal /  
    - Prix repérés : € 100.000,00 (environ None €)
    - Description (traduite automatiquement) : Trois nouveautés pour la table : les Mini Cakes sans sucre de Céréal, les nouvelles recettes de 4 Salti in Padella pour ses 30 ans et le bouillon cube…
    - Extrait d'origine : Tre novità per la tavola: le Mini Cake senza zuccheri di Céréal, le nuove ricette di 4 Salti in Padella per i suoi 30 anni e il Dado Vegetale Bio Bauer. Dalla colazione ai piatti delle Feste, tre proposte pensate per accompagnare momenti di
-58. **Game Play Academy launches nonprofit foundation to scale access to youth soccer** [697a12dc6e94] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+59. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+   - Lien : https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html
+   - Produit / marque devinés : Park Systems Launches VectorScan /  
+   - Description (traduite automatiquement) : /PRNewswire/ -- Park Systems Corp., l'un des principaux fabricants de microscopes à force atomique (MFA) et d'instruments de métrologie avancée à l'échelle nanométrique, a annoncé aujourd'hui le lancement de son nouveau produit.
+   - Extrait d'origine : /PRNewswire/ -- Park Systems Corp., a leading manufacturer of atomic force microscopes (AFM) and advanced nanoscale metrology instruments, today announced the...
+60. **Game Play Academy launches nonprofit foundation to scale access to youth soccer** [697a12dc6e94] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/game-play-academy-launches-nonprofit-foundation-to-scale-access-to-youth-soccer-302959603.html
    - Produit / marque devinés : Game Play Academy /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Les familles de La Nouvelle-Orléans sont confrontées à d'importants obstacles économiques pour accéder aux sports organisés, un défi que la Game Play Academy s'efforce de relever grâce à l'arbitre.
    - Extrait d'origine : /PRNewswire/ -- New Orleans families face significant economic barriers to organized sports, a challenge Game Play Academy is addressing through the official...
-59. **Basta un sensore di vibrazioni per rendere smart alcuni elettrodomestici** [d661966a208e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.hdblog.it/domotica/articoli/n679508/sensore-vibrazioni-zigbee-elettrodomestici-smart/
-   - Produit / marque devinés : Basta /  
-   - Description (traduite automatiquement) : Un seul capteur de vibrations suffit pour rendre certains appareils électroménagers intelligents.
-   - Extrait d'origine : Un sensore di vibrazioni Zigbee economico permette di avere notifiche di fine ciclo e routine automatiche su lavatrice, lavastoviglie e macinino del caffè senza cambiare elettrodomestici.
-60. **洗い物は最小限。「茶こし付きマグカップ」で、コーヒー1杯が驚くほど手軽になる** [3364c31b063a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
-   - Lien : https://www.lifehacker.jp/article/2611-businessinsider-hario-tcm-fmt/
-   - Produit / marque devinés : 洗い物は最小限。「茶こし付きマグカップ」で、コーヒー1杯が驚くほど手軽になる /  
-   - Prix repérés : 3,300 円 (environ 19 €)
-   - Description (traduite automatiquement) : Avis sur la « tasse théière et cafetière » de Hario.
-   - Extrait d'origine : 仕事中に1杯だけおいしいコーヒーを飲みたい方必見！ハリオの「ティー&コーヒーメーカーマグ」をレビュー。茶こし付きでドリッパー不要、保温・保冷効果やセラミック加工の飲み口、片づけやすい工夫まで、毎日愛用する筆者が使い勝手を詳しく紹介します
 
 ## Écartées automatiquement (marque connue ou déjà cité)
 
