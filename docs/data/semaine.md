@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 09/12/2026)
 
-66 nouveautés repérées en 7 jours, dont 63 candidates (hors marques connues et produits déjà cités).
+65 nouveautés repérées en 7 jours, dont 62 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -152,6 +152,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Lien : https://9to5toys.com/2026/12/09/goveelife-wireless-2-probe-meat-thermometer/
    - Produit / marque devinés : Magnetic design /  
    - Prix repérés : $100, $54, $275, $149 (environ 137 €)
+   - Description (traduite automatiquement) : Les deux sondes sont sans fil, et l’écran dispose d’une base magnétique qui peut se fixer sur une surface appropriée à proximité du gril.
    - Extrait d'origine : GoveeLife Wireless 2-Probe Meat Thermometer Buy for $54 (Reg. $100) What we love To my eye, this looks a whole...
 23. **「コーヒーは手淹れ派」の私が、全自動メーカーを買ったらもっとコーヒーが好きになった** [f6f79d164662] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-amazon-coffee-maker/
@@ -183,157 +184,161 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : $50 (environ 46 €)
    - Description (traduite automatiquement) : La tablette d'avion anti-turbulence utilise un cardan pour maintenir votre café droit.
    - Extrait d'origine : Researchers at the University of Reading crunched four decades of weather data and found that severe clear-air turbulence over the North Atlantic jumped 55% between 1979 and 2020. In plain English, the sky is getting bumpier, and your tomat
-28. **GTA 6 – Où trouver les 6 bouteilles à la mer et découvrir l’histoire tragique de Yonardis ?** [80e621bef38d] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.journaldugeek.com/2026/12/02/gta-6-ou-trouver-les-6-bouteilles-a-la-mer-et-decouvrir-lhistoire-tragique-de-yonardis/
-   - Produit / marque devinés : GTA 6 /  
-   - Prix repérés : 2,99 €, 168 €, 060€ (environ 60 €)
-   - Extrait d'origine : Découvrez dès maintenant les 6 bouteilles à la mer que vous devez récupérer pour compléter le 100% ultime du jeu !
-29. **La olla exprés rebajada en Carrefour perfecta para preparar guisos como los que comíamos en casa de la abuela** [2a340fd03f09] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.directoalpaladar.com/seleccion/olla-expres-rebajada-carrefour-perfecta-para-preparar-guisos-como-que-comiamos-casa-abuela
-   - Produit / marque devinés : La /  
-   - Prix repérés : 76,49 eur, 76,49 €, 89,99 eur, 89,99 € (environ 90 €)
-   - Description (traduite automatiquement) : Quand il fait froid, on a beaucoup plus envie de plats à la cuillère, comme ceux que nos grand-mères nous préparaient et pour lesquels nous redemandions.
-   - Extrait d'origine : Con el frío apetecen mucho más los platos de cuchara, como los que nos preparaban nuestras abuelas y nos hacían repetir. Para cocinarlos una buena olla a...
-30. **【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場 包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～）** [f7b42758be95] : potentiel 45/100 (taille 10, France 10, boutique 6, intérêt 4, prête 15)
+28. **Mr. Espresso Expands Ambassador Program With TCHO Chocolate’s Chief Chocolate Maker Brad Kintzer** [56f346e8aa97] : potentiel 46/100 (taille 10, France 10, boutique 4, intérêt 4, prête 18)
+   - Lien : https://sprudge.com/mr-espresso-expands-ambassador-program-with-tcho-chocolates-chief-chocolate-maker-brad-kintzer-1765138.html
+   - Produit / marque devinés : Mr /  
+   - Site de la marque (deviné) : https://mrespresso.com
+   - Prix repérés : $7.75 (environ 7 €)
+   - Description (traduite automatiquement) : Le partenariat entre une entreprise de café torréfié au bois et un chocolatier bean-to-bar réunit deux fournisseurs artisanaux emblématiques de la baie de San Francisco.
+   - Extrait d'origine : Partnership of wood-roasted coffee company and bean-to-bar chocolate maker unites two iconic Bay Area craft purveyors.
+29. **【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場 包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～）** [f7b42758be95] : potentiel 45/100 (taille 10, France 10, boutique 6, intérêt 4, prête 15)
    - Lien : https://prtimes.jp/main/html/rd/p/000001272.000008895.html
    - Produit / marque devinés : 【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場 包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～） /  
    - Site de la marque (deviné) : https://oisix.co.jp
    - Prix repérés : 1,835円 (environ 11 €)
    - Description (traduite automatiquement) : Communiqué de presse d'Oisix Inc. (9 décembre 2026, 11 h 00) Collaboration entre Oisix et le couple de cuisiniers populaires « Gucchi »…
    - Extrait d'origine : オイシックス株式会社のプレスリリース（2026年12月9日 11時00分）【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場　包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～）
-31. **테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시** [288fda0d3be0] : potentiel 43/100 (taille 10, France 10, boutique 10, intérêt 11, prête 2)
+30. **테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시** [288fda0d3be0] : potentiel 43/100 (taille 10, France 10, boutique 10, intérêt 11, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZ3laRmRlajlEam5kem1HdG1oLWtSNFUwYlNfZW1zLWNTQ1A0U2pfZnNySGxJbHNpbFRnRGJ6MEZlVEtrcXluZFNyVzBsemVDekl3RF83b3o1aENRb1l2VFFKVFlFQTZqOWIzQnB4TjN2bUs1eEJLVTh2TDI?oc=5
    - Produit / marque devinés : 테팔 /  
    - Description (traduite automatiquement) : Tefal lance sa 7e génération de poêles dotées d'une nouvelle technologie de revêtement.
    - Extrait d'origine : 테팔이 프라이팬의 코팅 구조를 변경하고 제품별 내구성을 비교할 수 있는 새로운 등급 체계를 도입했다. 올해 브랜드 창립 70주년을 맞은 테팔은 신규 기술을 적용한 ‘7세대 프라이팬’을 이마트에서 단독 선출시한다고 3일 밝혔다.핵심 기술인 ‘퓨전코어(Fusion Core)’는 프라이팬 바
    - Aussi dans : 아시아투데이 : https://news.google.com/rss/articles/CBMibkFVX3lxTFBBakFRYUVXdERTakdNYmF6cGRWU1VuTU1EcWd5a1hCOERVMF9CdTNaZzlEajU1RHdMa2xUdlYtRkN6M1pfbGZXSnJ4WXFocldodUh3bEh6Q0tlM1R0S0xQRWFzNjY3WkEyQUdlcU1B?oc=5
    - Aussi dans : 스포츠경향 : https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HTjRhTlc0T29RX1FYZWNYQXVzbUxxNU5kNnVRNHJvQVFWZmVrWHlVTm8wZFg1OTdESHlmZmJzcGtwcXNMSVl5X21xWjRfZm9xdzN5QzR5Yy1kZzRIT0dxeDFUVdIBY0FVX3lxTE5HTjRhTlc0T29RX1FYZWNYQXVzbUxxNU5kNnVRNHJvQVFWZmVrWHlVTm8wZFg1OTdESHlmZmJzcGtwcXNMSVl5X21xWjRfZm9xdzN5QzR5Yy1kZzRIT0dxeDFUVQ?oc=5
-32. **ついに鍋なし生活から脱却！軽くて蒸し料理もできる「年中使える卓上鍋」で、この冬の楽しみが増えたよ** [450133995cc0] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+31. **ついに鍋なし生活から脱却！軽くて蒸し料理もできる「年中使える卓上鍋」で、この冬の楽しみが増えたよ** [450133995cc0] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-amazon-cbjapan-takujonabe/
    - Produit / marque devinés : ついに鍋なし生活から脱却！軽くて蒸し料理もできる「年中使える卓上鍋」で、この冬の楽しみが増えたよ /  
    - Prix repérés : 5,428 円 (environ 31 €)
    - Description (traduite automatiquement) : Nous avons adopté la casserole de table de 24 cm avec plat vapeur de CB Japan, légère (985 g) et en alliage d'aluminium, utilisable toute l'année. Elle est facile à entretenir et convient pour une famille de 4 personnes...
    - Extrait d'origine : 重さ985gと軽量でアルミ合金製のシービージャパン年中使える蒸し皿付き卓上鍋24cmを導入し、手入れが簡単なうえ家族4人での鍋料理を手軽に楽しめるようになった。
-33. **This European Blender Is Way More Powerful Than the Fancy One I Got as a Wedding Gift** [3c741cdfa189] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+32. **This European Blender Is Way More Powerful Than the Fancy One I Got as a Wedding Gift** [3c741cdfa189] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/wilfa-powerfuel-xl-blender-review-23857205?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : This European Blender /  
    - Prix repérés : $350, $349.95 (environ 323 €)
+   - Description (traduite automatiquement) : Cela m’a laissé un sentiment de frustration, et, pour être honnête, je ne l’ai pas beaucoup utilisé depuis. Alors, quand j’ai eu l’occasion d’essayer le blender Powerfuel XL de Wilfa, j’étais, je l’avoue, sceptique.
    - Extrait d'origine : I use it every week.
-34. **MAGNIFIQUE 8-in-1 Ceramic Rice Cooker** [d07b0eb778ca] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+33. **MAGNIFIQUE 8-in-1 Ceramic Rice Cooker** [d07b0eb778ca] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/magnifique-8-in-1-ceramic-rice-cooker/
    - Produit / marque devinés : MAGNIFIQUE 8-in-1 Ceramic /  
    - Prix repérés : $ 239.99 (environ 221 €)
    - Description (traduite automatiquement) : Le cuiseur à riz 8-en-1 de MAGNIFIQUE utilise une marmite en argile kaolin non revêtue, la logique floue et des modes de cuisson lente, de braisage et de cuisson à la vapeur.
    - Extrait d'origine : MAGNIFIQUE's 8-in-1 rice cooker uses an uncoated kaolin clay pot, fuzzy logic, and slow cook, braise, and steam modes.
-35. **250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具** [ed06528622cf] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+34. **250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具** [ed06528622cf] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/
    - Produit / marque devinés : 250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具 /  
    - Prix repérés : 250円, 248円, 2,247円, 5,500円 (environ 32 €)
    - Description (traduite automatiquement) : L'appareil à œufs au plat et à œufs mollets de CAINZ est un ustensile de cuisine qui permet de préparer des plats à base d'œufs en les chauffant simplement au micro-ondes pendant environ 1 minute.
    - Extrait d'origine : カインズの目玉焼き＆温泉卵メーカーはレンジで約1分加熱するだけで卵料理が作れる調理器具。フライパンを使わず洗い物も減るため、料理に手軽に卵を添えられる。
-36. **With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York** [41f2620862bc] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
+35. **With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York** [41f2620862bc] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
    - Lien : https://dailycoffeenews.com/2026/12/07/with-fun-coffee-tins-earnest-pursuit-is-giving-it-an-honest-go-in-new-york/
    - Produit / marque devinés : With Fun Coffee Tins /  
    - Site de la marque (deviné) : https://coffeeindustryjobs.com
    - Prix repérés : $23, $25, $35.5 (environ 23 €)
    - Description (traduite automatiquement) : Une nouvelle entreprise de cafés de spécialité appelée Earnest Pursuit fait ses preuves à New York en vendant des cafés fraîchement torréfiés dans des contenants amusants et réutilisables en étain.
    - Extrait d'origine : New York City roaster Earnest Pursuit is putting specialty coffee in colorful, reusable 300-gram tins.
-37. **ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム** [9a070a110247] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+36. **ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム** [9a070a110247] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-amazon-oxo-coffeemaker-ttd/
    - Produit / marque devinés : ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム /  
    - Prix repérés : 5,491 円, 6,600 円 (environ 38 €)
    - Description (traduite automatiquement) : La « cafetière à concentration rapide » d'OXO est un appareil qui permet de préparer un café infusé à froid en 5 minutes et un café chaud en 2 minutes.
    - Extrait d'origine : OXOの「クイック濃縮コーヒーメーカー」は、5分で水出し、2分でホットコーヒーが楽しめるアイテム。シンプルな操作と高いデザイン性でアウトドアでも使え、濃縮タイプだからアレンジも豊富です。
-38. **Le temps perdu en cuisine, c’est fini ! Voici le robot pâtissier multifonction qui vous fera gagner un temps fou pour les fêtes de fin d’année** [d78470174e0a] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+37. **Le temps perdu en cuisine, c’est fini ! Voici le robot pâtissier multifonction qui vous fera gagner un temps fou pour les fêtes de fin d’année** [d78470174e0a] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lesnumeriques.com/robot-patissier/le-temps-perdu-en-cuisine-c-est-fini-voici-le-robot-patissier-multifonction-qui-vous-fera-gagner-un-temps-fou-pour-les-fetes-de-fin-d-annee-na267636.html
    - Produit / marque devinés : Le /  
    - Prix repérés : 399 euros, 15 000 € (environ 399 €)
    - Description (traduite automatiquement) : Voici l’appareil multifonction qui devrait vous faire gagner du temps derrière les fourneaux.
    - Extrait d'origine : Les fêtes de fin d’année approchent à grands pas et vous pensez déjà au menu ? Voici l’appareil multifonction qui devrait vous faire gagner du temps derrière les fourneaux. Présentation.
-39. **A Recap of the Kenya Coffee Flavor Map & Origin Expo** [8510a02b9afc] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
+38. **A Recap of the Kenya Coffee Flavor Map & Origin Expo** [8510a02b9afc] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
    - Lien : https://www.baristamagazine.com/a-recap-of-the-kenya-coffee-flavor-map-origin-expo/?utm_source=rss&utm_medium=rss&utm_campaign=a-recap-of-the-kenya-coffee-flavor-map-origin-expo
    - Site de la marque (deviné) : https://campcoffeeshop.com
    - Description (traduite automatiquement) : Barista Magazine Actualités du café Barista Magazine Online Un récapitulatif de l'exposition sur la carte des saveurs et l'origine du café du Kenya.
    - Sortie : début 2027 (source : https://www.baristamagazine.com/a-recap-of-the-kenya-coffee-flavor-map-origin-expo/?utm_source=rss&utm_medium=rss&utm_campaign=a-recap-of-the-kenya-coffee-flavor-map-origin-expo ; phrase : « Nearly 3,000 visitors attended the event in Nairobi, where foundations were laid for the country’s first open-access national coffee flavor atlas, set to be rel »)
    - Extrait d'origine : Barista Magazine coffee news Barista Magazine Online A Recap of the Kenya Coffee Flavor Map & Origin Expo
-40. **La qualità del caffè si costruisce ogni giorno: ne parliamo con Leonardo Colombo di Evoca Group** [37918434e902] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+39. **La qualità del caffè si costruisce ogni giorno: ne parliamo con Leonardo Colombo di Evoca Group** [37918434e902] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.comunicaffe.it/macchine-caffe-pulizia-manutenzione-evoca-group/
    - Produit / marque devinés : La /  
    - Description (traduite automatiquement) : MILAN – La qualité d’un expresso dépend de nombreux facteurs, mais il y en a un qui passe souvent inaperçu : l’état de la machine qui le prépare.
    - Extrait d'origine : MILANO – La qualità di un espresso dipende da numerosi fattori, ma ce n’è uno che spesso passa inosservato: le condizioni della macchina che lo prepara. Pulizia, manutenzione e scelta dei prodotti adeguati possono fare la differenza, sia ne
-41. **AOTI ​AI 電動真空海王杯 💦 毫秒級動態辨識・影片怎麼動・它就怎麼動** [6becc7e8650c] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+40. **AOTI ​AI 電動真空海王杯 💦 毫秒級動態辨識・影片怎麼動・它就怎麼動** [6becc7e8650c] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.flyingv.cc/projects/37554
    - Produit / marque devinés : AOTI /  (TW)
    - Financement participatif : https://flyingv.cc/projects/37554
    - Prix repérés : $6,880, $2,000, $13,760, $5,780 (environ 1844 €)
    - Description (traduite automatiquement) : AOTI AI Coupe Neptune à vide électrique Reconnaissance dynamique de niveau milliseconde ; comment la vidéo bouge ; c'est ainsi qu'elle bouge.
    - Extrait d'origine : 別再當螢幕前的觀眾！AOTI 海王杯以 AI 毫秒偵測，片中女神怎麼動、它就怎麼動，一鍵連線App，自由調配百種玩法，等你來解鎖！
-42. **The Viking Seax Chef Knife** [d94309b61429] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+41. **The Viking Seax Chef Knife** [d94309b61429] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/honeywinesaustralia/the-viking-seax-chef-knife
    - Produit / marque devinés : The Viking Seax / Honey Wines Australia 
    - Campagne : 900.0 AUD collectés sur 20000.0 (4 %), 2 contributeurs, fin 2027-01-02
    - Financement participatif : https://kickstarter.com/projects/honeywinesaustralia/the-viking-seax-chef-knife
    - Description (traduite automatiquement) : Un couteau de chef de 20 cm en acier de Damas gravé de runes ou en cuivre, avec un manche en bois sculpté à la main et un étui assorti.
    - Extrait d'origine : An 8-inch chef knife in rune-engraved or copper Damascus, with a hand-carved wooden handle and matching sheath.
-43. **분쇄 15단계·추출 온도 3단계… 키친에이드, 그라인더 일체형 반자동 커피머신 출시** [a490f2744296] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+42. **분쇄 15단계·추출 온도 3단계… 키친에이드, 그라인더 일체형 반자동 커피머신 출시** [a490f2744296] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oNjhCYmhTeFFPZEl3TWZzdWxhUXlaelg1cFljUXU0QmRBanFmNnAwTUNMUVl3RHhuYkRCREYzbW5UbkdyRkRZVjNVNDBoa2doVE8zNTRMWWNoRDlHa0g2alFlSzBLQQ?oc=5
    - Description (traduite automatiquement) : Hypercorporation (représentée par Lee Sang-seok et An Eun-cheol) a lancé le moulin de la marque d'électroménager de cuisine haut de gamme KitchenAid…
    - Extrait d'origine : 하이퍼코퍼레이션(대표 이상석·안은철)이 프리미엄 주방가전 브랜드 키친에이드(KitchenAid)의 그라인더 내장 반자동 커피머신을 국내에 정식 출시하고, 키친에이드 네이버 공식 브랜드스토어에서 신제품 런칭 기념 혜택 이벤트를 진행한다고 밝혔다.신제품의 가장 큰 특징은 추출 조건을 잘게 나눴다는 점이다. 분쇄도는 15단계, 원두량은 7~20g, 추출 온도는 3단계로 조절할 수 있다. 사용자는 원두 종류와 로스팅 정도에 따라 이 
-44. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+43. **\"What does the coffee taste like?\" Poster** [997bc8f85a1c] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Produit / marque devinés :  / coffeeswimmingpool 
    - Campagne : 28.0 HKD collectés sur 4300.0 (1 %), 1 contributeurs, fin 2027-01-31
    - Financement participatif : https://kickstarter.com/projects/1396020839/what-does-the-coffee-taste-like-poster
    - Description (traduite automatiquement) : une affiche conçue pour aider chacun à découvrir facilement les saveurs et à apprécier chaque tasse de café.
    - Extrait d'origine : a poster designed to help everyone easily discover flavors and appreciate every cup of coffee
-45. **Cabega: Grill covers that aren't ugly and don't suck.** [967947ddd94f] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+44. **Cabega: Grill covers that aren't ugly and don't suck.** [967947ddd94f] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/cabegacovers/cabega-grill-covers-that-arent-ugly-and-dont-suck
    - Produit / marque devinés : Cabega / Cabega Covers 
    - Campagne : 3990.0 USD collectés sur 60000.0 (7 %), 5 contributeurs, fin 2026-12-23
    - Financement participatif : https://kickstarter.com/projects/cabegacovers/cabega-grill-covers-that-arent-ugly-and-dont-suck
    - Description (traduite automatiquement) : Nous avons repensé la housse de barbecue en utilisant des matériaux durables et résistants, ainsi que des couleurs élégantes pour les personnes qui apprécient les belles choses.
    - Extrait d'origine : We redesigned the grill cover with durable, sustainable materials, and stylish colors for people who like good things.
-46. **코리나, 국산 304 스테인리스 도마 출시…주방 위생·공간 활용성 높여** [ae05aa122674] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+45. **코리나, 국산 304 스테인리스 도마 출시…주방 위생·공간 활용성 높여** [ae05aa122674] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nX0lSOS1keXd5THRtVGpEazRuWDZQcWJ0VGlXeVZyanBRT3NPd1VJaUw1SkQ1akI4Vl82MWdXSkd1ZkxQQ2lLTVBMbEM4Zw?oc=5
    - Produit / marque devinés : 코리나 /  
    - Prix repérés : 000원, 950원 (environ None €)
    - Description (traduite automatiquement) : Corina (représentée par Nam Mi-ran), un fabricant spécialisé dans les éviers en acier inoxydable, a amélioré l'hygiène de la cuisine et l'optimisation de l'espace.
    - Extrait d'origine : 스테인리스 싱크볼 전문 제조기업 코리나(대표 남미란)가 주방 위생 관리와 공간 활용성을 높인 
-47. **DAILY WORKS、電動コーヒーミルなど2製品を発売へ** [dbdec59f7889] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+46. **DAILY WORKS、電動コーヒーミルなど2製品を発売へ** [dbdec59f7889] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WMUtKUUV1VWVTN2ZlTURFQWhWYWI1UzBkVU9aQ0U2djFNb0VtOHF5RW5oR01tX0o3ZTB3a0RVZ0xJYWtMZGo4?oc=5
    - Produit / marque devinés : DAILY WORKS、電動コーヒーミルなど2製品を発売へ /  
    - Description (traduite automatiquement) : « DAILY WORKS », la marque lifestyle développée par YOCABITŌ Inc., propose une cafetière électrique...
    - Extrait d'origine : 株式会社ＹＯＣＡＢＩTＯが展開するライフスタイルブランド「DAILY WORKS（デイリーワークス）」は、「電動コーヒーミル」と「電動ミルクフォーマー」の販売を2026年12月上旬より開始する。電動コ
-48. **Dopo Specchi e Bomboniera, il Rex. L’espresso Segafredo fa suo il terzo locale storico nel cuore di Trieste, “città del caffè”** [57ec1748a18a] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+47. **Dopo Specchi e Bomboniera, il Rex. L’espresso Segafredo fa suo il terzo locale storico nel cuore di Trieste, “città del caffè”** [57ec1748a18a] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.comunicaffe.it/dopo-gli-specchi-e-la-bomboniera-il-rex-lespresso-segafredo-conquista-il-terzo-locale-storico-nel-cuore-di-trieste-citta-del-caffe/
    - Produit / marque devinés : Dopo Specchi e Bomboniera /  
    - Prix repérés : 430.500 euro (environ None €)
    - Description (traduite automatiquement) : Avec l’installation de la machine dans le local situé à l’entrée de la Galerie Protti, la marque du Massimo Zanetti Beverage Group ajoute une nouvelle adresse à sa présence dans le centre de Trieste…
    - Extrait d'origine : TRIESTE – Da fine novembre, al Caffè Rex di piazza della Borsa, l’espresso parla Segafredo. Con l’installazione della macchina nel locale all’ingresso di Galleria Protti, il marchio del Massimo Zanetti Beverage Group aggiunge un nuovo indir
-49. **APS Launches Managed Payroll and HR Services to Help Growing Businesses Scale** [8a0e5a8fb185] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+48. **APS Launches Managed Payroll and HR Services to Help Growing Businesses Scale** [8a0e5a8fb185] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prweb.com/releases/aps-launches-managed-payroll-and-hr-services-to-help-growing-businesses-scale-302957778.html
    - Produit / marque devinés : APS Launches Managed /  
+   - Description (traduite automatiquement) : Associez une expertise dédiée en matière de paie et de RH à votre personnel existant pour une exécution fluide et fiable.
    - Extrait d'origine : Pair dedicated payroll and HR expertise with your existing staff for seamless, reliable execution. SHREVEPORT, La., Dec. 9, 2026 /PRNewswire-PRWeb/ -- APS, a leading provider of human capital management solutions and services, today announc
-50. **富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業 「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速** [b305c8020152] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+49. **富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業 「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速** [b305c8020152] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000000252.000061382.html
    - Produit / marque devinés : 富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業 「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速 /  
    - Description (traduite automatiquement) : Communiqué de presse de Fuji Soft Inc. (8 décembre 2026, 14 h 28) Fuji Soft, Schmalz, fabricant spécialisé d'équipements sous vide…
    - Extrait d'origine : 富士ソフト株式会社のプレスリリース（2026年12月8日 14時28分）富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業　「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速
-51. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+50. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html
    - Produit / marque devinés : Park Systems Launches VectorScan /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Park Systems Corp., l'un des principaux fabricants de microscopes à force atomique (MFA) et d'instruments de métrologie avancée à l'échelle nanométrique, a annoncé aujourd'hui le lancement de son nouveau produit.
    - Extrait d'origine : /PRNewswire/ -- Park Systems Corp., a leading manufacturer of atomic force microscopes (AFM) and advanced nanoscale metrology instruments, today announced the...
-52. **Game Play Academy launches nonprofit foundation to scale access to youth soccer** [697a12dc6e94] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+51. **Game Play Academy launches nonprofit foundation to scale access to youth soccer** [697a12dc6e94] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/game-play-academy-launches-nonprofit-foundation-to-scale-access-to-youth-soccer-302959603.html
    - Produit / marque devinés : Game Play Academy /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Les familles de La Nouvelle-Orléans sont confrontées à d'importants obstacles économiques pour accéder aux sports organisés, un défi que la Game Play Academy s'efforce de relever grâce à l'arbitre.
    - Extrait d'origine : /PRNewswire/ -- New Orleans families face significant economic barriers to organized sports, a challenge Game Play Academy is addressing through the official...
-53. **Basta un sensore di vibrazioni per rendere smart alcuni elettrodomestici** [d661966a208e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+52. **Basta un sensore di vibrazioni per rendere smart alcuni elettrodomestici** [d661966a208e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.hdblog.it/domotica/articoli/n679508/sensore-vibrazioni-zigbee-elettrodomestici-smart/
    - Produit / marque devinés : Basta /  
    - Description (traduite automatiquement) : Un seul capteur de vibrations suffit pour rendre certains appareils électroménagers intelligents.
    - Extrait d'origine : Un sensore di vibrazioni Zigbee economico permette di avere notifiche di fine ciclo e routine automatiche su lavatrice, lavastoviglie e macinino del caffè senza cambiare elettrodomestici.
+53. **A Cult-Favorite Kitchen Brand Steps Into the Outdoors with Its First-Ever Grill** [86f561d801cb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.gearpatrol.com/food/our-place-electric-grill/
+   - Prix repérés : $1,000, $449, $999 (environ 921 €)
+   - Description (traduite automatiquement) : Les ustensiles de cuisine et les appareils électroménagers viraux de Our Place se dotent d'un nouvel élément pratique qui fait entrer la marque dans le jardin.
+   - Déjà disponible (source : https://www.gearpatrol.com/food/our-place-electric-grill/ ; phrase : « Our Place Pricing and availability The Our Place Electric Grill is now available starting at $449. »)
+   - Extrait d'origine : Our Place's viral kitchenware and appliances get a convenient new sibling that brings the brand into the backyard.
 54. **基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！** [add9ec5827bb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.atpress.ne.jp/news/656167
    - Produit / marque devinés : 基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！ /  
@@ -359,23 +364,23 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 600 euros, 8 euros (environ 600 €)
    - Description (traduite automatiquement) : Ces quesadillas aux légumes, composées de peu d'ingrédients, permettent d'obtenir un maïs juteux en utilisant uniquement une poêle.
    - Extrait d'origine : Pocas preparaciones rinden tanto con tan pocos ingredientes como una buena quesadilla vegetal casera. Es una opción perfecta para replicar cuando hay un...
-58. **Winter With a Kick: Bad Ass Coffee of Hawaii Fuels Your Inner Badass with Three Limited-Time Holiday Drinks** [cea4433d4137] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
-   - Lien : https://www.prnewswire.com/news-releases/winter-with-a-kick-bad-ass-coffee-of-hawaii-fuels-your-inner-badass-with-three-limited-time-holiday-drinks-302955674.html
-   - Produit / marque devinés : Winter With a Kick /  
-   - Prix repérés : $7.10, $7.00, $6.30 (environ 6 €)
-   - Description (traduite automatiquement) : établissements Le Jack's Butterscotch Latte, le Bad Ass Peppermint Mocha et le Bad Ass Crème Brûlée Latte sont les vedettes de la nouvelle gamme hivernale Les gobelets de Noël en édition limitée apportent une touche de joie festive jusqu'à la mi-janvier LEXINGTON, Kentucky, le
-   - Extrait d'origine : /PRNewswire/ -- Bad Ass Coffee of Hawaii, a renowned coffee franchise recognized for its premium Hawaiian-inspired coffees, strong community connections, and...
-59. **A Retro Toaster Oven Bakes Pizza Without a Power Outlet** [53430ae75e17] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+58. **A Retro Toaster Oven Bakes Pizza Without a Power Outlet** [53430ae75e17] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://www.yankodesign.com/2026/12/09/a-retro-toaster-oven-bakes-pizza-without-a-power-outlet/?utm_source=rss&utm_medium=rss&utm_campaign=a-retro-toaster-oven-bakes-pizza-without-a-power-outlet
    - Prix repérés : ¥33,000 (environ 189 €)
    - Description (traduite automatiquement) : La boîte vert pâle posée sur la table de pique-nique semble tout droit sortie d'un plan de travail de cuisine.
    - Sortie : 24 novembre 2026 (source : https://www.yankodesign.com/2026/12/09/a-retro-toaster-oven-bakes-pizza-without-a-power-outlet/?utm_source=rss&utm_medium=rss&utm_campaign=a-retro-toaster-oven-bakes-pizza-without-a-power-outlet ; phrase : « Aladdin released it in Japan on November 24, 2026, and its Japanese shop listed both colors at ¥33,000 as of December 9. »)
    - Extrait d'origine : The pale green box on the picnic table looks like it came straight off a kitchen counter. It has a little glass window, a shiny door handle, and a round temperature dial that wouldn’t look out of place on a vintage range. Walk around the ba
-60. **Stop-Motion LEGO Pizza Factory** [cd1b2a54dac0] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+59. **Stop-Motion LEGO Pizza Factory** [cd1b2a54dac0] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/stop-motion-lego-pizza-factory/823088/
    - Produit / marque devinés : Stop-Motion LEGO Pizza Factory /  
    - Description (traduite automatiquement) : L'animateur tomosteen a créé ce charmant court métrage en stop-motion plein d'humour qui met en scène une usine de pizzas LEGO dirigée par de minuscules canards.
    - Extrait d'origine : Animator tomosteen created this charming and playful stop-motion short film that shows off a LEGO pizza factory run by tiny ducks. The factory has
+60. **Out Now: The December 2026 + January 2027 Issue of Barista Magazine!** [9820f3c37b59] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+   - Lien : https://www.baristamagazine.com/out-now-the-december-2026-january-2027-issue-of-barista-magazine/?utm_source=rss&utm_medium=rss&utm_campaign=out-now-the-december-2026-january-2027-issue-of-barista-magazine
+   - Produit / marque devinés : Out Now /  
+   - Description (traduite automatiquement) : est paru pour la première fois dans Barista Magazine Online.
+   - Déjà disponible (source : https://www.baristamagazine.com/out-now-the-december-2026-january-2027-issue-of-barista-magazine/?utm_source=rss&utm_medium=rss&utm_campaign=out-now-the-december-2026-january-2027-issue-of-barista-magazine ; phrase : « Out Now: The December 2026 + January 2027 Issue of Barista Magazine! »)
+   - Extrait d'origine : Barista Magazine coffee news Barista Magazine Online Out Now: The December 2026 + January 2027 Issue of Barista Magazine!
 
 ## Produits plus anciens en hausse cette semaine
 
