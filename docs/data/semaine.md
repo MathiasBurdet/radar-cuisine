@@ -39,7 +39,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 5. **切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販** [0c86bd0454aa] : potentiel 51/100 (taille 16, France 10, boutique 6, intérêt 13, prête 6)
    - Lien : https://camp-fire.jp/projects/999009/view
    - Produit / marque devinés : 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 /  (JP)
-   - Campagne : 1276000.0 JPY collectés sur None (127.0 %), 40.0 contributeurs, fin ?
+   - Campagne : 1339800.0 JPY collectés sur None (133.0 %), 42.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/999009/view
    - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 732 €)
    - Description (traduite automatiquement) : Shusaku Toba du restaurant « sio », Masashi Fujiwara, aiguiseur de couteaux, et Tetsuya Onishi, animateur culinaire, expliquent ce qui est vraiment nécessaire dans les foyers d'aujourd'hui...
@@ -309,62 +309,63 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 430.500 euro (environ None €)
    - Description (traduite automatiquement) : Avec l’installation de la machine dans le local situé à l’entrée de la Galerie Protti, la marque du Massimo Zanetti Beverage Group ajoute une nouvelle adresse à sa présence dans le centre de Trieste…
    - Extrait d'origine : TRIESTE – Da fine novembre, al Caffè Rex di piazza della Borsa, l’espresso parla Segafredo. Con l’installazione della macchina nel locale all’ingresso di Galleria Protti, il marchio del Massimo Zanetti Beverage Group aggiunge un nuovo indir
-48. **Pietra Nesting Coffee Tables Take cue From Geological Formations and Excavation** [656ef3a5054e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.homecrux.com/pietra-nesting-coffee-tables-by-studio-terrarasa/438024/
-   - Produit / marque devinés : Pietra Nesting Coffee /  
-   - Description (traduite automatiquement) : Tables basses gigognes Pietra en céramique artisanale par Studio Terrarasa, présentées pour la première fois avec Todd Merrill Studio à Design Miami.
-   - Extrait d'origine : Handcrafted ceramic Pietra nesting coffee tables by Studio Terrarasa, debuting with Todd Merrill Studio at Design Miami.
-49. **富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業 「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速** [b305c8020152] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+48. **富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業 「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速** [b305c8020152] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000000252.000061382.html
    - Produit / marque devinés : 富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業 「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速 /  
    - Description (traduite automatiquement) : Communiqué de presse de Fuji Soft Inc. (8 décembre 2026, 14 h 28) Fuji Soft, Schmalz, fabricant spécialisé d'équipements sous vide…
    - Extrait d'origine : 富士ソフト株式会社のプレスリリース（2026年12月8日 14時28分）富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業　「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速
-50. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+49. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html
    - Produit / marque devinés : Park Systems Launches VectorScan /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Park Systems Corp., l'un des principaux fabricants de microscopes à force atomique (MFA) et d'instruments de métrologie avancée à l'échelle nanométrique, a annoncé aujourd'hui le lancement de son nouveau produit.
    - Extrait d'origine : /PRNewswire/ -- Park Systems Corp., a leading manufacturer of atomic force microscopes (AFM) and advanced nanoscale metrology instruments, today announced the...
-51. **Game Play Academy launches nonprofit foundation to scale access to youth soccer** [697a12dc6e94] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+50. **Game Play Academy launches nonprofit foundation to scale access to youth soccer** [697a12dc6e94] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/game-play-academy-launches-nonprofit-foundation-to-scale-access-to-youth-soccer-302959603.html
    - Produit / marque devinés : Game Play Academy /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Les familles de La Nouvelle-Orléans sont confrontées à d'importants obstacles économiques pour accéder aux sports organisés, un défi que la Game Play Academy s'efforce de relever grâce à l'arbitre.
    - Extrait d'origine : /PRNewswire/ -- New Orleans families face significant economic barriers to organized sports, a challenge Game Play Academy is addressing through the official...
-52. **Basta un sensore di vibrazioni per rendere smart alcuni elettrodomestici** [d661966a208e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+51. **Basta un sensore di vibrazioni per rendere smart alcuni elettrodomestici** [d661966a208e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.hdblog.it/domotica/articoli/n679508/sensore-vibrazioni-zigbee-elettrodomestici-smart/
    - Produit / marque devinés : Basta /  
    - Description (traduite automatiquement) : Un seul capteur de vibrations suffit pour rendre certains appareils électroménagers intelligents.
    - Extrait d'origine : Un sensore di vibrazioni Zigbee economico permette di avere notifiche di fine ciclo e routine automatiche su lavatrice, lavastoviglie e macinino del caffè senza cambiare elettrodomestici.
-53. **基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！** [add9ec5827bb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+52. **基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！** [add9ec5827bb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.atpress.ne.jp/news/656167
    - Produit / marque devinés : 基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！ /  
    - Prix repérés : 2,640円, 2,200円, 1,980円 (environ 13 €)
    - Description (traduite automatiquement) : Se concentrer sur l'essentiel et donner forme à la notion de « bien fait ».
    - Extrait d'origine : 使いやすさと統一感を追求したキッチンツール「THE TOOL」シリーズに、ステンレス製・ナイロン製のおたま、フライかえし、あくとりの全5製品が新登場。食洗機対応で手入れも簡単、フッ素樹脂加工の調理器具...
    - Aussi dans : ニコニコニュース : https://news.google.com/rss/articles/CBMic0FVX3lxTE9XazloU0liN3B1LWJHQV94NkVrUlZrQkx2QnVuc25Mc1JxY3dmM1NxOWFRTHBoZjdQVy1xQ1RHN0pIdk9rV2dYN19fSlplZzN4LXozUGszMDhkSkZXWmJwamQ1Zm91YVk4LTFzeXVzS3p4dmM?oc=5
-54. **水から3分で本格エスプレッソも！ ソロキャンプの朝が劇的に変わる最新コーヒーギア5選** [46c57c2f781b] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+53. **水から3分で本格エスプレッソも！ ソロキャンプの朝が劇的に変わる最新コーヒーギア5選** [46c57c2f781b] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://getnavi.jp/variety/1124297/
    - Produit / marque devinés : 水から3分で本格エスプレッソも！ ソロキャンプの朝が劇的に変わる最新コーヒーギア5選 /  
    - Prix repérés : 980円, ¥23,980, 490円, 000円 (environ 6 €)
    - Description (traduite automatiquement) : Les 5 nouveaux accessoires café qui vont transformer radicalement vos matins en camping solo est initialement paru sur GetNavi web ゲットナビ.
    - Extrait d'origine : これまでのキャンプではドリップ式が定番だったコーヒーも、最新の専用機があれば話は別だ。プロ級の抽出や電動ミルによる贅沢を、ソロだからこそ誰にも気兼ねせず、時間と
-55. **え、電動ケトルって持ち運べるんだ？ そう、折りたたみ式ならね** [9122a6a36e44] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+54. **え、電動ケトルって持ち運べるんだ？ そう、折りたたみ式ならね** [9122a6a36e44] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-portable-folding-electric-kettle/
    - Produit / marque devinés : え、電動ケトルって持ち運べるんだ？ そう、折りたたみ式ならね /  
    - Prix repérés : 4,932 円, 4,932円, 2,955円, 990円 (environ 28 €)
    - Description (traduite automatiquement) : La « Tabi Kettle » de ThreeR est une bouilloire électrique pliable d'une capacité de 600 ml. Elle est actuellement en vente à 4 932 yens, soit 10 % de réduction dans le cadre des promotions du Black Friday.
    - Extrait d'origine : スリーアールの「タビケトル」は容量600mlで折りたためる電動ケトル。ブラックフライデーセールで10％オフの4,932円で販売中。
-56. **Estas quesadillas vegetales de pocos ingredientes hacen que el maíz quede jugoso usando solo una sartén** [12a996502dea] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+55. **Estas quesadillas vegetales de pocos ingredientes hacen que el maíz quede jugoso usando solo una sartén** [12a996502dea] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/recetas-vegetarianas/estas-quesadillas-vegetales-pocos-ingredientes-hacen-que-maiz-quede-jugoso-usando-solo-sarten
    - Produit / marque devinés : Estas /  
    - Prix repérés : 600 euros, 8 euros (environ 600 €)
    - Description (traduite automatiquement) : Ces quesadillas aux légumes, composées de peu d'ingrédients, permettent d'obtenir un maïs juteux en utilisant uniquement une poêle.
    - Extrait d'origine : Pocas preparaciones rinden tanto con tan pocos ingredientes como una buena quesadilla vegetal casera. Es una opción perfecta para replicar cuando hay un...
-57. **Winter With a Kick: Bad Ass Coffee of Hawaii Fuels Your Inner Badass with Three Limited-Time Holiday Drinks** [cea4433d4137] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+56. **Winter With a Kick: Bad Ass Coffee of Hawaii Fuels Your Inner Badass with Three Limited-Time Holiday Drinks** [cea4433d4137] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/winter-with-a-kick-bad-ass-coffee-of-hawaii-fuels-your-inner-badass-with-three-limited-time-holiday-drinks-302955674.html
    - Produit / marque devinés : Winter With a Kick /  
    - Prix repérés : $7.10, $7.00, $6.30 (environ 6 €)
    - Description (traduite automatiquement) : établissements Le Jack's Butterscotch Latte, le Bad Ass Peppermint Mocha et le Bad Ass Crème Brûlée Latte sont les vedettes de la nouvelle gamme hivernale Les gobelets de Noël en édition limitée apportent une touche de joie festive jusqu'à la mi-janvier LEXINGTON, Kentucky, le
    - Extrait d'origine : /PRNewswire/ -- Bad Ass Coffee of Hawaii, a renowned coffee franchise recognized for its premium Hawaiian-inspired coffees, strong community connections, and...
+57. **A Retro Toaster Oven Bakes Pizza Without a Power Outlet** [53430ae75e17] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+   - Lien : https://www.yankodesign.com/2026/12/09/a-retro-toaster-oven-bakes-pizza-without-a-power-outlet/?utm_source=rss&utm_medium=rss&utm_campaign=a-retro-toaster-oven-bakes-pizza-without-a-power-outlet
+   - Prix repérés : ¥33,000 (environ 189 €)
+   - Description (traduite automatiquement) : La boîte vert pâle posée sur la table de pique-nique semble tout droit sortie d'un plan de travail de cuisine.
+   - Sortie : 24 novembre 2026 (source : https://www.yankodesign.com/2026/12/09/a-retro-toaster-oven-bakes-pizza-without-a-power-outlet/?utm_source=rss&utm_medium=rss&utm_campaign=a-retro-toaster-oven-bakes-pizza-without-a-power-outlet ; phrase : « Aladdin released it in Japan on November 24, 2026, and its Japanese shop listed both colors at ¥33,000 as of December 9. »)
+   - Extrait d'origine : The pale green box on the picnic table looks like it came straight off a kitchen counter. It has a little glass window, a shiny door handle, and a round temperature dial that wouldn’t look out of place on a vintage range. Walk around the ba
 58. **Stop-Motion LEGO Pizza Factory** [cd1b2a54dac0] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/stop-motion-lego-pizza-factory/823088/
    - Produit / marque devinés : Stop-Motion LEGO Pizza Factory /  
