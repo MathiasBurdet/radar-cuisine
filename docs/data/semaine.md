@@ -39,162 +39,163 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 5. **切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販** [0c86bd0454aa] : potentiel 51/100 (taille 16, France 10, boutique 6, intérêt 13, prête 6)
    - Lien : https://camp-fire.jp/projects/999009/view
    - Produit / marque devinés : 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 /  (JP)
-   - Campagne : 1212200.0 JPY collectés sur None (121.0 %), 38.0 contributeurs, fin ?
+   - Campagne : 1244100.0 JPY collectés sur None (124.0 %), 39.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/999009/view
    - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 732 €)
    - Description (traduite automatiquement) : Shusaku Toba du restaurant « sio », Masashi Fujiwara, aiguiseur de couteaux, et Tetsuya Onishi, animateur culinaire, expliquent ce qui est vraiment nécessaire dans les foyers d'aujourd'hui...
    - Extrait d'origine : レストラン「sio」鳥羽周作、包丁研ぎ師 藤原将志、クッキングエンターテイナー 大西哲也の3人が『現代の家庭に本当に必要な包丁』は何かを考えて到達した、プロ仕様の家庭用包丁『kireaji』。圧倒的な切れ味の良さに加え、絶妙なサイズやフィット感のあるグリップなど、今までなかった包丁が完成しました。
-6. **How a Japanese Grill Puts Out Coals Without Moving Them** [1a025f1e6891] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
-   - Lien : https://www.yankodesign.com/2026/12/01/how-a-japanese-grill-puts-out-coals-without-moving-them/?utm_source=rss&utm_medium=rss&utm_campaign=how-a-japanese-grill-puts-out-coals-without-moving-them
-   - Produit / marque devinés : How /  
-   - Prix repérés : $13, $100, $20,000, ¥21,890 (environ 92 €)
-   - Description (traduite automatiquement) : Comment un grill japonais éteint les braises sans les déplacer La dernière brochette est retirée, quelqu'un commence à ramasser les assiettes, et le feu n'a pas été informé.
-   - Extrait d'origine : The last skewer comes off, someone starts collecting plates, and the fire hasn’t gotten the memo. That’s the awkward part of cooking over charcoal. Dinner can be over well before the coals are, and saving what’s left for another meal takes 
-7. **bolttech Teams Up with AWS, Bain to Scale AI Across Insurance Operations** [0b86cc9c9669] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
+6. **bolttech Teams Up with AWS, Bain to Scale AI Across Insurance Operations** [0b86cc9c9669] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://www.crowdfundinsider.com/2026/12/327429-bolttech-teams-up-with-aws-bain-to-scale-ai-across-insurance-operations/
    - Prix repérés : $75, $938.8, $20, $0.001 (environ 114 €)
    - Description (traduite automatiquement) : La société d'insurtech singapourienne bolttech collabore avec Amazon Web Services (AWS) et Bain & Company pour étendre l'utilisation de l'IA à l'ensemble de ses activités d'assurance.
    - Extrait d'origine : Singapore-based insurtech bolttech is working with Amazon Web Services (AWS) and Bain & Company to expand the use of AI across its insurance operations,
-8. **FermentPro Fermentation Machine** [07f016af5909] : potentiel 50/100 (taille 10, France 10, boutique 16, intérêt 4, prête 10)
+7. **FermentPro Fermentation Machine** [07f016af5909] : potentiel 50/100 (taille 10, France 10, boutique 16, intérêt 4, prête 10)
    - Lien : https://thegadgetflow.com/product/fermentpro-fermentation-machine/
    - Produit / marque devinés : FermentPro Fermentation Machine /  
    - Site de la marque (deviné) : https://ferment-pro.com
    - Prix repérés : $ 349.95 (environ 322 €)
    - Description (traduite automatiquement) : FermentPro chauffe et refroidit de 50 à 115 °F (10 à 46 °C), puis passe en mode refroidissement lorsque la minuterie se termine, afin que le yaourt, le kombucha et le kimchi faits maison ne fermentent pas trop.
    - Extrait d'origine : FermentPro heats and cools from 50 to 115°F, then shifts to cooling when the timer ends, so homemade yogurt, kombucha, and kimchi don't over-ferment.
-9. **Rechargeable Smart Smoker Infuses Whiskey and Food With Real Wood Chip Smoke in Two Ways** [52f0e460a1f9] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
+8. **Rechargeable Smart Smoker Infuses Whiskey and Food With Real Wood Chip Smoke in Two Ways** [52f0e460a1f9] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/rechargeable-dual-mode-zh-smoker-kickstarter/439548/
    - Produit / marque devinés : Rechargeable Smart Smoker /  
    - Financement participatif : https://kickstarter.com/projects/zh-design/zh-smoker-instantly-infuse-whiskey-and-food-with-rich-smoke
    - Prix repérés : $40 (environ 37 €)
    - Description (traduite automatiquement) : Le ZH Smoker, rechargeable et portable, permet d’infuser de la fumée en un clin d’œil, avec deux façons d’ajouter une saveur fumée à vos boissons et à vos plats.
    - Extrait d'origine : The rechargeable, portable ZH Smoker offers one-touch masterclass smoke infusion, with two ways to add smoky flavor to your drinks and food.
-10. **Mixly Holiday Cocktail Gift Sets** [af2c9cc146d1] : potentiel 48/100 (taille 10, France 10, boutique 6, intérêt 4, prête 18)
+9. **Mixly Holiday Cocktail Gift Sets** [af2c9cc146d1] : potentiel 48/100 (taille 10, France 10, boutique 6, intérêt 4, prête 18)
    - Lien : https://theawesomer.com/mixly-holiday-cocktail-gift-sets/822979/
    - Produit / marque devinés : Mixly Holiday Cocktail /  
    - Site de la marque (deviné) : https://mixlybeverageco.com
    - Prix repérés : $14.99 (environ 14 €)
    - Description (traduite automatiquement) : Nous apprécions les raccourcis de Mixly pour préparer des spritz à la canneberge et des toddys chauds en un éclair.
    - Extrait d'origine : We appreciate Mixly’s shortcuts for mixing up cranberry spritzes and hot toddys in a flash. Each holiday cocktail gift set has a 12-ounce seasonal mixer,
-11. **【新発売】切った食材も水気もこぼさない。燕三条の純チタンまな板「燕煌 Ti-Slate」本日11時よりMakuakeで先行販売、先着順で最大32%OFF** [2433fb38b916] : potentiel 47/100 (taille 16, France 10, boutique 10, intérêt 4, prête 7)
+10. **【新発売】切った食材も水気もこぼさない。燕三条の純チタンまな板「燕煌 Ti-Slate」本日11時よりMakuakeで先行販売、先着順で最大32%OFF** [2433fb38b916] : potentiel 47/100 (taille 16, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://news.google.com/rss/articles/CBMiakFVX3lxTE1CNzlLVVRRZmlFZ1ZzYWNybkoydlBzV01zeEhZOEEwSVNITm1GUlI0aHJPMml2QUo0bGNhMDNSNXE4Y01oRXh2Y0NYX2JuaTVlYnBWcUlfNl8tX1BwUDNOdEV6SkFNaTRreEE?oc=5
    - Produit / marque devinés : 【新発売】切った食材も水気もこぼさない。燕三条の純チタンまな板「燕煌 Ti-Slate」本日11時よりMakuakeで先行販売、先着順で最大32%OFF /  
    - Financement participatif : https://makuake.com/project/enko_titan_slate
    - Description (traduite automatiquement) : Communiqué de presse de KBS (4 décembre 2026, 9 h 00) Les aliments coupés et l'eau ne se renversent pas.
    - Extrait d'origine : KBSのプレスリリース（2026年12月4日 09時00分）【新発売】切った食材も水気もこぼさない。燕三条の純チタンまな板「燕煌 Ti-Slate」本日11時よりMakuakeで先行販売、先着順で最大32%OFF
    - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kcS1odUZ0d29FRmx4ZG5TcjRHMGNUVmJtM0h5VmhRQXFGQnpsNUY3U1RGZ3JiWkNGNFB3bDBhLUlvS1VrcUdV?oc=5
-12. **Bincoo PO01 Automatic Pourover Coffee Machine** [e2bbe1dc8b73] : potentiel 47/100 (taille 16, France 10, boutique 10, intérêt 9, prête 2)
+11. **Bincoo PO01 Automatic Pourover Coffee Machine** [e2bbe1dc8b73] : potentiel 47/100 (taille 16, France 10, boutique 10, intérêt 9, prête 2)
    - Lien : https://www.kickstarter.com/projects/bincoo/bincoo-po01-automatic-pourover-coffee-machine
    - Produit / marque devinés : Bincoo PO01 Automatic / bincoo coffee 
    - Campagne : 8590.0 HKD collectés sur 15000.0 (57 %), 6 contributeurs, fin 2027-01-06
    - Financement participatif : https://kickstarter.com/projects/bincoo/bincoo-po01-automatic-pourover-coffee-machine
    - Description (traduite automatiquement) : Contrôle par application Bluetooth | Préparation en plusieurs étapes | Contrôle précis de la température et du débit | Écran tactile intelligent.
    - Extrait d'origine : Bluetooth App Control | Multi-stage Brewing | Precise Temperature and Flow Control | Smart Touchscreen
-13. **Manufacturers turning to Flavourtech’s small-scale SCC100 for aroma recovery** [9cd17fde60ce] : potentiel 47/100 (taille 10, France 10, boutique 10, intérêt 4, prête 13)
+12. **Manufacturers turning to Flavourtech’s small-scale SCC100 for aroma recovery** [9cd17fde60ce] : potentiel 47/100 (taille 10, France 10, boutique 10, intérêt 4, prête 13)
    - Lien : https://www.gcrmag.com/manufacturers-turning-to-flavourtechs-small-scale-scc100-for-aroma-recovery/
    - Produit / marque devinés : Manufacturers /  
    - Site de la marque (deviné) : https://flavourtech.com
    - Description (traduite automatiquement) : L'adoption de la colonne à cône rotatif (SCC) à petite échelle d'une entreprise technologique australienne gagne du terrain dans l'industrie du café, le fabricant Flavourtech affirmant qu'un certain nombre de fabricants de café dans le monde...
    - Déjà disponible (source : https://www.gcrmag.com/manufacturers-turning-to-flavourtechs-small-scale-scc100-for-aroma-recovery/ ; phrase : « With Flavourtech’s engineering team meeting the challenge of miniaturising their proprietary slurry processing capabilities in 2024, the SCC100 is now available »)
    - Extrait d'origine : Adoption of an Australian technology company’s small-scale Spinning Cone Column (SCC) is gaining pace across the coffee industry.
-14. **Dehesa El Molinillo une diversidad varietal y gastronomía en su nuevo estuche de AOVEs Premium** [9332b150d64f] : potentiel 47/100 (taille 10, France 10, boutique 10, intérêt 4, prête 13)
+13. **Dehesa El Molinillo une diversidad varietal y gastronomía en su nuevo estuche de AOVEs Premium** [9332b150d64f] : potentiel 47/100 (taille 10, France 10, boutique 10, intérêt 4, prête 13)
    - Lien : https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZnQta3dSZWdxbmRSMS1SSDJTZWJRdUZ5aGhvQTNHTk8tcVh6Q3JQUklHYjR4VTh5amtiWGQyVVJ6eWdBU1o5YXY0MFZiaWY4VW4xTldfOExGRnoxWm5sczRTOE9KVExZZ3kzS0lCVktnTU1LYThFQzdMT1VIQ3JPci0wSTZEVzNFVUItY3J4NVZJaHQ2dV8tcG16bzBJVXBYckVDY2pOQ1VCR0FrcWdqeV9ZX2MtOXNXWmVBMjJVLXM1ZWNfVXlSRk9tME9QNnJhWVBFM0hKbThoTlNfRk9EX1JEZw?oc=5
    - Produit / marque devinés : Dehesa El Molinillo /  
    - Site de la marque (deviné) : https://dehesaelmolinillo.com
    - Description (traduite automatiquement) : Dehesa El Molinillo a présenté son nouvel assortiment d’huiles d’olive vierges extra Premium, un coffret cadeau conçu pour découvrir le caractère unique de quatre références et en profiter…
    - Extrait d'origine : Dehesa El Molinillo ha presentado su nuevo estuche de aceites de oliva vírgenes extra Premium, un pack regalo concebido para descubrir la singularidad de cuatro referencias y disfrutar de sus posibilidades en la cocina. Una propuesta 
-15. **Serev3D Slicer | Sculpt, pose and split models for printing** [18e720d93257] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
+14. **Serev3D Slicer | Sculpt, pose and split models for printing** [18e720d93257] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
    - Lien : https://www.kickstarter.com/projects/476698132/serev3d-slicer-sculpt-pose-and-split-models-for-printing
    - Produit / marque devinés : Serev3D Slicer / Serev3D 
    - Campagne : 0.0 CAD collectés sur 0.0 (None %), 0 contributeurs, fin ?
    - Financement participatif : https://kickstarter.com/projects/476698132/serev3d-slicer-sculpt-pose-and-split-models-for-printing
    - Description (traduite automatiquement) : Modifiez un maillage, sculptez-le, peignez-le, ajustez des pièces surdimensionnées à votre imprimante et prévisualisez chaque couche sans changer de programme.
    - Extrait d'origine : Edit a mesh, sculpt it, paint it, fit oversized parts to your printer and preview every layer without switching programs.
-16. **Four Cookware Tools. More Ways to Make a Meal.** [7b1ed483b19a] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
+15. **Four Cookware Tools. More Ways to Make a Meal.** [7b1ed483b19a] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
    - Lien : https://www.kickstarter.com/projects/130654442/four-cookware-tools-more-ways-to-make-a-meal
    - Produit / marque devinés : Four Cookware Tools / Oruvastudio 
    - Campagne : 0.0 USD collectés sur 0.0 (None %), 0 contributeurs, fin ?
    - Financement participatif : https://kickstarter.com/projects/130654442/four-cookware-tools-more-ways-to-make-a-meal
    - Description (traduite automatiquement) : Des gaufres et des croque-monsieur aux légumes et aux plats principaux : des ustensiles de cuisson pour micro-ondes pour les repas de tous les jours.
    - Extrait d'origine : From waffles and toasties to vegetables and dinner — microwave cookware for everyday meals.
-17. **HiArm: A Desktop Robot Arm for Learning Real Robotics** [303ac689148e] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
+16. **HiArm: A Desktop Robot Arm for Learning Real Robotics** [303ac689148e] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
    - Lien : https://www.kickstarter.com/projects/cvweb/hiarm
    - Produit / marque devinés : HiArm / Murtaza Hassan 
    - Campagne : 0.0 USD collectés sur 0.0 (None %), 0 contributeurs, fin ?
    - Financement participatif : https://kickstarter.com/projects/cvweb/hiarm
    - Description (traduite automatiquement) : Assemblez-le, puis suivez un cours de robotique étape par étape : effectuez une simulation dans votre navigateur et exécutez le même code Python sur le bras réel.
    - Extrait d'origine : Build it, then follow a step-by-step robotics course: simulate in your browser and run the same Python code on the real arm.
-18. **頑張らない日のごちそう。レンチンで土鍋ごはんとおかずが作れる「かとはん」** [a07fb2103d14] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+17. **頑張らない日のごちそう。レンチンで土鍋ごはんとおかずが作れる「かとはん」** [a07fb2103d14] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/machi-ya-katohan-start-996804/
    - Produit / marque devinés : 頑張らない日のごちそう。レンチンで土鍋ごはんとおかずが作れる「かとはん」 /  
    - Prix repérés : 17,820 円 (environ 102 €)
    - Description (traduite automatiquement) : Le bol en terre cuite Arita-yaki « Kato-han » est un ustensile de cuisine qui permet de cuire 180 g de riz au micro-ondes.
    - Extrait d'origine : 有田焼の土鍋どんぶり「かとはん」は電子レンジで1合のごはんを炊ける調理器具。専用の中皿でおかずの同時調理ができるほか直火調理や冷蔵保存にも対応し毎日の自炊を手軽にします。
-19. **The Moka Armchair Lets You Sit Inside Italy’s Favorite Coffee Maker** [103da5f5308b] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+18. **The Moka Armchair Lets You Sit Inside Italy’s Favorite Coffee Maker** [103da5f5308b] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.yankodesign.com/2026/12/06/the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker/?utm_source=rss&utm_medium=rss&utm_campaign=the-moka-armchair-lets-you-sit-inside-italys-favorite-coffee-maker
    - Produit / marque devinés : The Moka Armchair /  
    - Prix repérés : $199 (environ 183 €)
    - Description (traduite automatiquement) : L'autre, si vous êtes Jane Morelli, se termine avec des artisans italiens fabriquant un fauteuil en forme de cafetière moka Bialetti.
    - Extrait d'origine : There are two ways to spend an afternoon with an AI image generator. One ends with a cat in a spacesuit. The other, if you’re Jane Morelli, ends with Italian artisans building an armchair shaped like a Bialetti moka pot. Morelli shared the 
-20. **Oster launches three new blenders: Price, features, and where to buy** [85a96098ad7a] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+19. **Oster launches three new blenders: Price, features, and where to buy** [85a96098ad7a] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMic0FVX3lxTE1RQklRckU5djVTOXJPbkJxSVRfcWZNM1pOM3pUR2stV3N0X2Q3WXV6cklzbXdsRGlWczFOTzYwN3BJSXhrUkkwVElZVTlqcTFCUnEzMTNMS0dVLXdQZExXQ0dRS2l2aElxemhtaVBDQmFlLTg?oc=5
    - Produit / marque devinés : Oster /  
    - Prix repérés : $49.99, $10, $249.99, $279.99 (environ 46 €)
    - Description (traduite automatiquement) : Oster lance trois nouveaux blenders : prix, caractéristiques et points de vente.
    - Extrait d'origine : Three new blenders built for people who are tired of fighting their appliances before coffee.
-21. **41％オフ！1台6役で下ごしらえを効率化するクイジナートのコードレスハンドブレンダーがオトク** [44a92a48b02f] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+20. **41％オフ！1台6役で下ごしらえを効率化するクイジナートのコードレスハンドブレンダーがオトク** [44a92a48b02f] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://getnavi.jp/appliances/1122146/
    - Produit / marque devinés : 41％オフ！1台6役で下ごしらえを効率化するクイジナートのコードレスハンドブレンダーがオトク /  
    - Prix repérés : 11,018円, ¥11,018, 000円 (environ 63 €)
    - Description (traduite automatiquement) : La grande promotion d'Amazon, « Amazon Black Friday », se déroule jusqu'au lundi 7 décembre à 23 h 59.
    - Extrait d'origine : Amazonのビッグセール「Amazonブラックフライデー」が12月7日（月）23時59分まで開催中。家電やガジェットだけでなく、日用品や食品など、あらゆるジャ
-22. **Keeper 14 oz Water Bottle** [a16c7dd05c8e] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+21. **Keeper 14 oz Water Bottle** [a16c7dd05c8e] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://coolhunting.com/buy/keeper-14-oz-water-bottle/
    - Produit / marque devinés : Keeper 14 /  
    - Prix repérés : $50, $ 66.00, $ 1,650.00, $ 59.00 (environ 137 €)
    - Description (traduite automatiquement) : Mais nous avons opté pour le Purist Keeper pour deux raisons.
    - Extrait d'origine : Water bottles are as commodified as energy bars. But we’ve settled on the Purist Keeper for two reasons. First, its functional top seals tight and lets you sip any liquid, cold or hot, with a simpl…
-23. **「コーヒーは手淹れ派」の私が、全自動メーカーを買ったらもっとコーヒーが好きになった** [f6f79d164662] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+22. **「コーヒーは手淹れ派」の私が、全自動メーカーを買ったらもっとコーヒーが好きになった** [f6f79d164662] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-amazon-coffee-maker/
    - Produit / marque devinés : 「コーヒーは手淹れ派」の私が、全自動メーカーを買ったらもっとコーヒーが好きになった /  
    - Prix repérés : 22,000 円, 99円, 3,980 円, 0円 (environ 126 €)
    - Description (traduite automatiquement) : Moi qui faisais toujours mon café à la main, j'ai commencé à aimer encore plus le café après avoir acheté une machine entièrement automatique.
    - Extrait d'origine : パナソニックの全自動コーヒーメーカーを導入した執筆者が、平日はマシンで効率化し休日はハンドドリップで楽しむ二刀流の生活様式を紹介する。
-24. **全自動スープメーカーを「炊飯器」感覚で使ったら、夕飯作りの段取りが変わった。** [2aeb0040c6b8] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+23. **全自動スープメーカーを「炊飯器」感覚で使ったら、夕飯作りの段取りが変わった。** [2aeb0040c6b8] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-siroca-ouchi-chef-blender-review/
    - Produit / marque devinés : 全自動スープメーカーを「炊飯器」感覚で使ったら、夕飯作りの段取りが変わった。 /  
    - Prix repérés : 12,980 円, 15,980 円 (environ 92 €)
    - Description (traduite automatiquement) : En utilisant le cuiseur à soupe entièrement automatique comme un « cuiseur à riz », la façon de préparer le dîner a changé.
    - Extrait d'origine : シロカのヒーター付きブレンダー『おうちシェフブレンダー（SM-S251）』を数週間使った体験レビュー。ポットと土台が分かれる分離型構造による洗いやすさや、スイッチひとつでスープが作れる調理のリアルを紹介する。
-25. **The Gordon Ramsay-Approved Cookware Is on Major Sale for the End of the Year** [a76516c42bb0] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+24. **The Gordon Ramsay-Approved Cookware Is on Major Sale for the End of the Year** [a76516c42bb0] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/hexclad-holiday-sale-2026-23857549?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : The Gordon Ramsay-Approved /  
    - Prix repérés : $149, $139, $467, $299 (environ 183 €)
    - Description (traduite automatiquement) : Les ustensiles de cuisine approuvés par Gordon Ramsay sont en grande promotion pour la fin de l'année.
    - Extrait d'origine : Score up to 52% off!
-26. **Dehesa El Molinillo presenta en un estuche los aceites más saludables y el mejor del mundo** [3cd067dd5861] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+25. **Dehesa El Molinillo presenta en un estuche los aceites más saludables y el mejor del mundo** [3cd067dd5861] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMVo1WmlhVEtHVTRNWGMzSnpEUVJYSUFCM2Y4ajVjTnRhbzROT3BNalFIOVJrUy1fZUxzeUFsNUlxQ1o1VUhNYlRyWVNWRmlvNEFFV3pUUldfWlFQd1ZweWtDelpGOUU4alF2cUZzX2s2X0tfUzZoVjkybDd0X1JMRkdudF9pZ2gtTV9UaE43QmZFdld1U2pPRGUwWXhUNlljSmZXZVZjWlNYT1lqNUFVYWNLejBPdmE3dmtTa0tUMUFzUHJtQmZpbHByNm9ZZGZiM2dOV0h30gHbAUFVX3lxTE9Sa3RCNmFWTDhaS0VaRHFmcldWdWt2NHlJU2tyVFZYM25LRGtKMGJ1VDFVUmFVcWhGcEZCYTF1Vm10NHJRdnllVU8xcjVLOXZJVGxydXZqZUhOcTZJTEZ3WHItcDhTeTdIeHFMQXhmWktTVVV4aWxLRWRMU3BfY21XUVZqUlpWTmk4OHBqd3JMaVdhZUpQeDktNmxHbnExYl9XcVhTdUtReEZKeGJHcmo3ekxUTS1GUWdlVVRXZXFaUzdfdTJNMmZxdnQtN1B0QVJNcTBSRkcxYWNCVQ?oc=5
    - Produit / marque devinés : Dehesa El Molinillo /  
    - Prix repérés : 45 € (environ 45 €)
    - Description (traduite automatiquement) : Dehesa El Molinillo présente dans un coffret les huiles les plus saines et les meilleures au monde - Actualités.
    - Extrait d'origine : Dehesa El Molinillo presenta en un estuche los aceites más saludables y el mejor del mundo - Noticias
-27. **Turbulence-proof airline tray table uses a gimbal to keep your coffee upright** [15de0bdb9a9d] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+26. **Turbulence-proof airline tray table uses a gimbal to keep your coffee upright** [15de0bdb9a9d] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.yankodesign.com/2026/12/07/turbulence-proof-airline-tray-table-uses-a-gimbal-to-keep-your-coffee-upright/?utm_source=rss&utm_medium=rss&utm_campaign=turbulence-proof-airline-tray-table-uses-a-gimbal-to-keep-your-coffee-upright
    - Produit / marque devinés : Turbulence-proof /  
    - Prix repérés : $50 (environ 46 €)
    - Description (traduite automatiquement) : La tablette d'avion anti-turbulence utilise un cardan pour maintenir votre café droit.
    - Extrait d'origine : Researchers at the University of Reading crunched four decades of weather data and found that severe clear-air turbulence over the North Atlantic jumped 55% between 1979 and 2020. In plain English, the sky is getting bumpier, and your tomat
-28. **GTA 6 – Où trouver les 6 bouteilles à la mer et découvrir l’histoire tragique de Yonardis ?** [80e621bef38d] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+27. **GTA 6 – Où trouver les 6 bouteilles à la mer et découvrir l’histoire tragique de Yonardis ?** [80e621bef38d] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.journaldugeek.com/2026/12/02/gta-6-ou-trouver-les-6-bouteilles-a-la-mer-et-decouvrir-lhistoire-tragique-de-yonardis/
    - Produit / marque devinés : GTA 6 /  
    - Prix repérés : 2,99 €, 168 €, 060€ (environ 60 €)
    - Extrait d'origine : Découvrez dès maintenant les 6 bouteilles à la mer que vous devez récupérer pour compléter le 100% ultime du jeu !
-29. **La olla exprés rebajada en Carrefour perfecta para preparar guisos como los que comíamos en casa de la abuela** [2a340fd03f09] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+28. **La olla exprés rebajada en Carrefour perfecta para preparar guisos como los que comíamos en casa de la abuela** [2a340fd03f09] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/seleccion/olla-expres-rebajada-carrefour-perfecta-para-preparar-guisos-como-que-comiamos-casa-abuela
    - Produit / marque devinés : La /  
    - Prix repérés : 76,49 eur, 76,49 €, 89,99 eur, 89,99 € (environ 90 €)
    - Description (traduite automatiquement) : Quand il fait froid, on a beaucoup plus envie de plats à la cuillère, comme ceux que nos grand-mères nous préparaient et pour lesquels nous redemandions.
    - Extrait d'origine : Con el frío apetecen mucho más los platos de cuchara, como los que nos preparaban nuestras abuelas y nos hacían repetir. Para cocinarlos una buena olla a...
+29. **【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場 包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～）** [f7b42758be95] : potentiel 45/100 (taille 10, France 10, boutique 6, intérêt 4, prête 15)
+   - Lien : https://prtimes.jp/main/html/rd/p/000001272.000008895.html
+   - Produit / marque devinés : 【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場 包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～） /  
+   - Site de la marque (deviné) : https://oisix.co.jp
+   - Prix repérés : 1,835円 (environ 11 €)
+   - Description (traduite automatiquement) : Communiqué de presse d'Oisix Inc. (9 décembre 2026, 11 h 00) Collaboration entre Oisix et le couple de cuisiniers populaires « Gucchi »…
+   - Extrait d'origine : オイシックス株式会社のプレスリリース（2026年12月9日 11時00分）【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場　包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～）
 30. **테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시** [288fda0d3be0] : potentiel 43/100 (taille 10, France 10, boutique 10, intérêt 11, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZ3laRmRlajlEam5kem1HdG1oLWtSNFUwYlNfZW1zLWNTQ1A0U2pfZnNySGxJbHNpbFRnRGJ6MEZlVEtrcXluZFNyVzBsemVDekl3RF83b3o1aENRb1l2VFFKVFlFQTZqOWIzQnB4TjN2bUs1eEJLVTh2TDI?oc=5
    - Produit / marque devinés : 테팔 /  

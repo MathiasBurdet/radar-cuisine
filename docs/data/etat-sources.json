@@ -1,17 +1,8 @@
 {
- "date": "2026-12-09T01:40:57+00:00",
- "nouveautes": 6,
- "total": 122,
+ "date": "2026-12-09T05:56:07+00:00",
+ "nouveautes": 1,
+ "total": 123,
  "sources": [
-  {
-   "nom": "Taux de change (Banque centrale européenne)",
-   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-   "ok": true,
-   "articles": 29,
-   "retenus": 29,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
   {
    "nom": "Yanko Design",
    "url": "https://www.yankodesign.com/feed/",
@@ -20,7 +11,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Yanko Design (page 2)",
@@ -30,7 +21,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Yanko Design (page 3)",
@@ -40,7 +31,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Gadget Flow",
@@ -50,7 +41,7 @@
    "retenus": 2,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Gadget Flow (page 2)",
@@ -60,7 +51,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Gadget Flow (page 3)",
@@ -70,7 +61,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "The Kitchn",
@@ -80,7 +71,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "The Verge",
@@ -90,7 +81,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Product Hunt",
@@ -100,7 +91,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "New Atlas",
@@ -110,7 +101,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Designboom",
@@ -120,7 +111,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Designboom (page 2)",
@@ -130,7 +121,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Designboom (page 3)",
@@ -140,7 +131,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Dezeen",
@@ -150,7 +141,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Dezeen (page 2)",
@@ -160,7 +151,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Dezeen (page 3)",
@@ -170,7 +161,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Gearpatrol",
@@ -180,7 +171,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Gearpatrol (page 2)",
@@ -190,7 +181,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Gearpatrol (page 3)",
@@ -200,7 +191,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Daily Coffee News",
@@ -210,7 +201,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Daily Coffee News (page 2)",
@@ -220,7 +211,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Daily Coffee News (page 3)",
@@ -230,7 +221,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Sprudge",
@@ -240,7 +231,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Sprudge (page 2)",
@@ -250,7 +241,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Sprudge (page 3)",
@@ -260,7 +251,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "PR Newswire - Consommation",
@@ -270,7 +261,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "PR Newswire - Alimentation",
@@ -280,17 +271,17 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Business Wire - Grand public",
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
    "ok": true,
-   "articles": 859,
+   "articles": 847,
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "The Spoon (food tech)",
@@ -300,7 +291,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "The Spoon (food tech) (page 2)",
@@ -310,7 +301,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "The Spoon (food tech) (page 3)",
@@ -320,7 +311,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Engadget",
@@ -330,7 +321,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Wired Gear",
@@ -340,7 +331,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Design Milk",
@@ -350,7 +341,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Design Milk (page 2)",
@@ -360,7 +351,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Design Milk (page 3)",
@@ -370,7 +361,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Digital Trends",
@@ -380,7 +371,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "PR TIMES (Japon, communiqués)",
@@ -388,9 +379,9 @@
    "ok": true,
    "articles": 200,
    "retenus": 1,
-   "nouvelles": 0,
+   "nouvelles": 1,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "CoffeeGeek + Home-Barista (Kickstarter)",
@@ -400,7 +391,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "HomeCrux",
@@ -410,7 +401,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "HomeCrux (page 2)",
@@ -420,7 +411,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Geeky Gadgets",
@@ -430,7 +421,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "9to5Toys",
@@ -440,7 +431,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "IT之家 / IThome (Chine)",
@@ -450,7 +441,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "36Kr (Chine)",
@@ -460,7 +451,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "少数派 / sspai (Chine)",
@@ -470,7 +461,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "PR Newswire Asia (Chine, Asie)",
@@ -480,7 +471,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "T客邦 / Techbang (Taïwan)",
@@ -490,7 +481,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "전자신문 / etnews (Corée)",
@@ -500,7 +491,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "뉴스와이어 / Newswire (Corée, communiqués)",
@@ -510,7 +501,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "@Press (Japon, communiqués)",
@@ -518,9 +509,9 @@
    "ok": true,
    "articles": 100,
    "retenus": 1,
-   "nouvelles": 1,
+   "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "GetNavi web (Japon)",
@@ -530,7 +521,7 @@
    "retenus": 2,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Gizmodo Japan",
@@ -540,7 +531,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Lifehacker Japan",
@@ -550,7 +541,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "HDblog (Italie)",
@@ -560,7 +551,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Dissapore (Italie)",
@@ -570,7 +561,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Comunicaffè (Italie)",
@@ -580,7 +571,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Xataka Home (Espagne)",
@@ -590,7 +581,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Directo al Paladar (Espagne)",
@@ -600,7 +591,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Les Numériques (France)",
@@ -610,7 +601,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Journal du Geek (France)",
@@ -620,7 +611,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Presseportal (Allemagne, communiqués)",
@@ -630,7 +621,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Coffeeness (Allemagne)",
@@ -640,7 +631,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Bright (Pays-Bas)",
@@ -650,7 +641,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Scandinavia Standard (Scandinavie)",
@@ -660,14 +651,14 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Barista Magazine",
    "url": "https://www.baristamagazine.com/feed/",
    "ok": false,
    "erreur": "URLError: <urlopen error timed out>",
-   "echecs": 4,
+   "echecs": 5,
    "dernier_ok": "2026-12-08T09:31:14+00:00"
   },
   {
@@ -676,9 +667,9 @@
    "ok": true,
    "articles": 10,
    "retenus": 1,
-   "nouvelles": 1,
+   "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "The Awesomer",
@@ -688,14 +679,14 @@
    "retenus": 2,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Trend Hunter",
    "url": "https://www.trendhunter.com/rss",
    "ok": false,
    "erreur": "HTTPError: HTTP Error 403: Forbidden",
-   "echecs": 44,
+   "echecs": 45,
    "dernier_ok": null
   },
   {
@@ -706,7 +697,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "GearMoose",
@@ -716,7 +707,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Crowdfund Insider",
@@ -726,7 +717,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "PRWeb (communiqués de petites entreprises)",
@@ -736,7 +727,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Google Actualités (en) « kickstarter (kitchen OR cookware OR knife OR pizza) »",
@@ -746,7 +737,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en) « kickstarter (coffee OR espresso OR grinder OR tea) »",
@@ -756,7 +748,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en) « (indiegogo OR backerkit OR makuake) (kitchen OR coffee OR cooking) »",
@@ -766,7 +759,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en) « crowdfunding (kitchen gadget OR coffee maker OR cookware) »",
@@ -776,7 +770,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en) « (\"kitchen gadget\" OR \"kitchen tool\" OR \"countertop appliance\") launch »",
@@ -786,7 +781,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en) « (\"coffee grinder\" OR \"espresso machine\" OR \"pour-over\") new brand launches »",
@@ -796,7 +792,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en) « (cookware OR \"frying pan\" OR \"cast iron\") startup launches »",
@@ -806,7 +803,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en) « (\"air fryer\" OR \"pizza oven\" OR \"ice cream maker\" OR blender) startup new »",
@@ -816,7 +814,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en) « (\"food storage\" OR \"vacuum sealer\" OR fermentation) new product launch »",
@@ -826,7 +825,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en) « (site:perfectdailygrind.com OR site:uncrate.com OR site:springwise.com OR site:homeworldbusiness.com OR site:gourmetretailer.com) (kitchen OR coffee OR cookware OR espresso OR knife) »",
@@ -836,7 +836,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (de) « (Kickstarter OR Startnext) (Küche OR Kaffee) »",
@@ -846,7 +847,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (de) « (Küchengerät OR Kaffeemühle OR Küchen-Gadget) neu Startup »",
@@ -856,7 +858,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (de) « (Kaffeemaschine OR Siebträger OR Pfanne OR Messer) neu Marke Startup »",
@@ -866,7 +869,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (it) « (Kickstarter OR startup) (cucina OR caffè) nuovo prodotto »",
@@ -876,7 +880,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (it) « (\"macchina caffè\" OR macinacaffè OR moka OR padella OR coltello) novità lancio »",
@@ -886,7 +891,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (it) « (Eppela OR crowdfunding OR startup) (cucina OR caffè) »",
@@ -896,7 +902,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (es) « (Kickstarter OR Verkami OR startup) (cocina OR café) nuevo producto »",
@@ -906,7 +913,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (es) « (cafetera OR molinillo OR sartén OR \"cuchillo de cocina\") (lanzamiento OR \"nueva marca\") »",
@@ -916,7 +924,8 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
@@ -926,7 +935,8 @@
    "retenus": 2,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
@@ -936,7 +946,8 @@
    "retenus": 5,
    "nouvelles": 1,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
@@ -946,7 +957,8 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ja) « (CAMPFIRE OR \"GREEN FUNDING\" OR キャンプファイヤー) (キッチン OR コーヒー OR 調理) »",
@@ -956,7 +968,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ja) « site:kaden.watch.impress.co.jp (キッチン OR 調理 OR コーヒー OR 炊飯) »",
@@ -966,7 +979,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ja) « (\"GREEN FUNDING\" OR グリーンファンディング) (フライパン OR 鍋 OR 包丁 OR ケトル OR 家電) »",
@@ -976,7 +990,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ko) « (주방가전 OR 주방용품) 신제품 출시 »",
@@ -986,7 +1001,8 @@
    "retenus": 3,
    "nouvelles": 1,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ko) « (와디즈 OR 펀딩) (주방 OR 커피) »",
@@ -996,7 +1012,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ko) « (\"커피 그라인더\" OR 커피머신 OR 프라이팬 OR 칼) 신제품 펀딩 »",
@@ -1006,7 +1023,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (ko) « (텀블벅 OR 와디즈) 주방 »",
@@ -1016,7 +1034,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (zh-TW) « (嘖嘖 OR 募資) (廚房 OR 咖啡) »",
@@ -1026,7 +1045,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (zh-TW) « (廚具 OR 咖啡機 OR 磨豆機 OR 鍋具) 新品 上市 »",
@@ -1036,7 +1056,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (zh-TW) « (嘖嘖 OR flyingV) 募資 (廚房 OR 咖啡 OR 鍋) »",
@@ -1046,7 +1067,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (fr) « (Ulule OR KissKissBankBank OR Kickstarter) (cuisine OR café OR ustensile) »",
@@ -1056,7 +1078,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (fr) « (\"machine à café\" OR \"moulin à café\" OR poêle OR \"couteau de cuisine\") (lancement OR \"nouvelle marque\") »",
@@ -1066,7 +1089,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en-GB) « (\"kitchen gadget\" OR coffee OR cookware) (Kickstarter OR crowdfunding OR \"new brand\") »",
@@ -1076,7 +1100,8 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en-AU) « (kitchen OR coffee) (Kickstarter OR Pozible OR startup) new »",
@@ -1086,7 +1111,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en-SG) « (\"kitchen appliance\" OR coffee) startup launch »",
@@ -1096,7 +1122,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (en-IN) « (\"kitchen appliance\" OR cookware OR coffee) startup launch »",
@@ -1106,7 +1133,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (es-419) « (cocina OR café) emprendimiento nuevo producto »",
@@ -1116,7 +1144,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (pt-BR) « (cozinha OR café) lançamento produto (Catarse OR startup OR novo) »",
@@ -1126,7 +1155,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (pt-PT) « (cozinha OR café) novo produto marca »",
@@ -1136,7 +1166,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (nl) « (keuken OR koffie) nieuw product (Kickstarter OR lancering OR startup) »",
@@ -1146,7 +1177,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (sv) « (kök OR kaffe) ny produkt (lansering OR Kickstarter OR startup) »",
@@ -1156,7 +1188,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (da) « (køkken OR kaffe) nyt produkt (lancering OR Kickstarter) »",
@@ -1166,7 +1199,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (no) « (kjøkken OR kaffe) nytt produkt lansering »",
@@ -1176,7 +1210,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (fi) « (keittiö OR kahvi) uutuus (tuote OR Kickstarter) »",
@@ -1186,7 +1221,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (pl) « (kuchnia OR kawa) nowy produkt (Kickstarter OR startup OR premiera) »",
@@ -1196,7 +1232,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (cs) « (kuchyň OR káva) novinka (Hithit OR Kickstarter OR startup) »",
@@ -1206,7 +1243,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (tr) « (mutfak OR kahve) yeni ürün girişim »",
@@ -1216,7 +1254,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (he) « (מטבח OR קפה) מוצר חדש (סטארטאפ OR קיקסטארטר) »",
@@ -1226,7 +1265,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (zh-HK) « (廚房 OR 咖啡) 新品 (眾籌 OR 集資 OR 初創) »",
@@ -1236,7 +1276,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (fr-CA) « cuisine nouveau produit startup Québec »",
@@ -1246,7 +1287,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (salon : Café Show Séoul) « 서울카페쇼 (그라인더 OR 커피머신 OR 신제품) »",
@@ -1256,7 +1298,8 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "Google Actualités (salon : Golden Pin Design Award) « 金點設計獎 (廚房 OR 咖啡 OR 廚具) »",
@@ -1266,564 +1309,25 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », en cours (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », en cours (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », en cours (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », en cours (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », en cours (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus de contributeurs (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_backers",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus de contributeurs (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_backers&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus de contributeurs (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_backers&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus de contributeurs (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_backers&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus de contributeurs (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_backers&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus financés (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_funded",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus financés (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_funded&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus financés (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_funded&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus financés (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_funded&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », plus financés (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&sort=most_funded&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », bientôt lancés (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&type=upcoming",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », bientôt lancés (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&type=upcoming&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », bientôt lancés (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&type=upcoming&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », bientôt lancés (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&type=upcoming&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « food », bientôt lancés (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=food&type=upcoming&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », en cours (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », en cours (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », en cours (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », en cours (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », en cours (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus de contributeurs (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_backers",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus de contributeurs (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_backers&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus de contributeurs (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_backers&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus de contributeurs (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_backers&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus de contributeurs (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_backers&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus financés (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_funded",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus financés (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_funded&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus financés (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_funded&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus financés (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_funded&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », plus financés (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&sort=most_funded&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », bientôt lancés (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&type=upcoming",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », bientôt lancés (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&type=upcoming&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », bientôt lancés (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&type=upcoming&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », bientôt lancés (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&type=upcoming&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « design », bientôt lancés (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=design&type=upcoming&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », en cours (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », en cours (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », en cours (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », en cours (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », en cours (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus de contributeurs (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_backers",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus de contributeurs (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_backers&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus de contributeurs (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_backers&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus de contributeurs (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_backers&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus de contributeurs (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_backers&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus financés (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_funded",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus financés (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_funded&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus financés (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_funded&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus financés (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_funded&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », plus financés (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&sort=most_funded&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », bientôt lancés (page 1)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&type=upcoming",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », bientôt lancés (page 2)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&type=upcoming&page=2",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », bientôt lancés (page 3)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&type=upcoming&page=3",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », bientôt lancés (page 4)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&type=upcoming&page=4",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
-  },
-  {
-   "nom": "PledgeBox / Kickstarter « technology », bientôt lancés (page 5)",
-   "url": "https://www.pledgebox.com/tracker-list?category=technology&type=upcoming&page=5",
-   "ok": true,
-   "articles": 5,
-   "retenus": null,
-   "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T01:40:57+00:00",
+   "pas_relu": true
   },
   {
    "nom": "PledgeBox : pages de projets lues",
    "ok": true,
-   "articles": 10,
-   "retenus": 2,
+   "articles": 0,
+   "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Ulule « cuisine »",
    "url": "https://api.ulule.com/v1/search/projects?q=cuisine&sort=new&limit=40",
    "ok": true,
    "articles": 40,
-   "retenus": 4,
+   "retenus": 5,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Ulule « café »",
@@ -1832,7 +1336,7 @@
    "articles": 40,
    "retenus": 9,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Ulule « ustensile »",
@@ -1841,7 +1345,7 @@
    "articles": 40,
    "retenus": 4,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Ulule « kitchen »",
@@ -1850,7 +1354,7 @@
    "articles": 40,
    "retenus": 3,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Ulule « coffee »",
@@ -1859,7 +1363,7 @@
    "articles": 40,
    "retenus": 9,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Ulule « cucina »",
@@ -1868,7 +1372,7 @@
    "articles": 40,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Ulule « cocina »",
@@ -1877,7 +1381,7 @@
    "articles": 40,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Ulule « küche »",
@@ -1886,7 +1390,7 @@
    "articles": 18,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "CAMPFIRE « product », nouveaux projets (page 1)",
@@ -1895,7 +1399,7 @@
    "articles": 20,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "CAMPFIRE « product », nouveaux projets (page 2)",
@@ -1904,7 +1408,7 @@
    "articles": 20,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "CAMPFIRE « technology », nouveaux projets (page 1)",
@@ -1913,7 +1417,7 @@
    "articles": 20,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "CAMPFIRE « technology », nouveaux projets (page 2)",
@@ -1922,7 +1426,7 @@
    "articles": 20,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "flyingV (Taïwan), nouveaux projets (page 1)",
@@ -1931,7 +1435,7 @@
    "articles": 12,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "flyingV (Taïwan), nouveaux projets (page 2)",
@@ -1940,16 +1444,16 @@
    "articles": 11,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   },
   {
    "nom": "Traduction des descriptions (MyMemory)",
    "url": "https://mymemory.translated.net/",
    "ok": true,
-   "articles": 5,
-   "retenus": 94,
+   "articles": 1,
+   "retenus": 95,
    "echecs": 0,
-   "dernier_ok": "2026-12-09T01:40:57+00:00"
+   "dernier_ok": "2026-12-09T05:56:07+00:00"
   }
  ]
 }
