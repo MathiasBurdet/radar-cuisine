@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 09/12/2026)
 
-65 nouveautés repérées en 7 jours, dont 62 candidates (hors marques connues et produits déjà cités).
+64 nouveautés repérées en 7 jours, dont 61 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -39,7 +39,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 5. **切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販** [0c86bd0454aa] : potentiel 51/100 (taille 16, France 10, boutique 6, intérêt 13, prête 6)
    - Lien : https://camp-fire.jp/projects/999009/view
    - Produit / marque devinés : 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 /  (JP)
-   - Campagne : 1244100.0 JPY collectés sur None (124.0 %), 39.0 contributeurs, fin ?
+   - Campagne : 1276000.0 JPY collectés sur None (127.0 %), 40.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/999009/view
    - Prix repérés : 127,600 円, 1,000,000円, 1,000,000 円, 32,885,340円 (environ 732 €)
    - Description (traduite automatiquement) : Shusaku Toba du restaurant « sio », Masashi Fujiwara, aiguiseur de couteaux, et Tetsuya Onishi, animateur culinaire, expliquent ce qui est vraiment nécessaire dans les foyers d'aujourd'hui...
@@ -347,41 +347,40 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 980円, ¥23,980, 490円, 000円 (environ 6 €)
    - Description (traduite automatiquement) : Les 5 nouveaux accessoires café qui vont transformer radicalement vos matins en camping solo est initialement paru sur GetNavi web ゲットナビ.
    - Extrait d'origine : これまでのキャンプではドリップ式が定番だったコーヒーも、最新の専用機があれば話は別だ。プロ級の抽出や電動ミルによる贅沢を、ソロだからこそ誰にも気兼ねせず、時間と
-55. **忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは** [71f66c8c7d03] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
-   - Lien : https://www.lifehacker.jp/article/2612-amazon-sale-26-hario-coffee-wbz/
-   - Produit / marque devinés : 忙しい朝、美味しいコーヒーは諦めていた。この「1400円のカップ」に出会うまでは /  
-   - Prix repérés : 400円, 1,400円, 1,200 円, 500円 (environ 7 €)
-   - Description (traduite automatiquement) : Lors des matinées chargées, j'avais renoncé à boire un bon café.
-   - Extrait d'origine : ハリオのワンカップコーヒーメーカー170mlは、粉とお湯を入れて3分待つだけで手軽に本格的なコーヒーを楽しめる耐熱ガラス製の器具であり、価格は1400円。
-56. **え、電動ケトルって持ち運べるんだ？ そう、折りたたみ式ならね** [9122a6a36e44] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+55. **え、電動ケトルって持ち運べるんだ？ そう、折りたたみ式ならね** [9122a6a36e44] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-portable-folding-electric-kettle/
    - Produit / marque devinés : え、電動ケトルって持ち運べるんだ？ そう、折りたたみ式ならね /  
    - Prix repérés : 4,932 円, 4,932円, 2,955円, 990円 (environ 28 €)
    - Description (traduite automatiquement) : La « Tabi Kettle » de ThreeR est une bouilloire électrique pliable d'une capacité de 600 ml. Elle est actuellement en vente à 4 932 yens, soit 10 % de réduction dans le cadre des promotions du Black Friday.
    - Extrait d'origine : スリーアールの「タビケトル」は容量600mlで折りたためる電動ケトル。ブラックフライデーセールで10％オフの4,932円で販売中。
-57. **Estas quesadillas vegetales de pocos ingredientes hacen que el maíz quede jugoso usando solo una sartén** [12a996502dea] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+56. **Estas quesadillas vegetales de pocos ingredientes hacen que el maíz quede jugoso usando solo una sartén** [12a996502dea] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/recetas-vegetarianas/estas-quesadillas-vegetales-pocos-ingredientes-hacen-que-maiz-quede-jugoso-usando-solo-sarten
    - Produit / marque devinés : Estas /  
    - Prix repérés : 600 euros, 8 euros (environ 600 €)
    - Description (traduite automatiquement) : Ces quesadillas aux légumes, composées de peu d'ingrédients, permettent d'obtenir un maïs juteux en utilisant uniquement une poêle.
    - Extrait d'origine : Pocas preparaciones rinden tanto con tan pocos ingredientes como una buena quesadilla vegetal casera. Es una opción perfecta para replicar cuando hay un...
-58. **Winter With a Kick: Bad Ass Coffee of Hawaii Fuels Your Inner Badass with Three Limited-Time Holiday Drinks** [cea4433d4137] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+57. **Winter With a Kick: Bad Ass Coffee of Hawaii Fuels Your Inner Badass with Three Limited-Time Holiday Drinks** [cea4433d4137] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/winter-with-a-kick-bad-ass-coffee-of-hawaii-fuels-your-inner-badass-with-three-limited-time-holiday-drinks-302955674.html
    - Produit / marque devinés : Winter With a Kick /  
    - Prix repérés : $7.10, $7.00, $6.30 (environ 6 €)
    - Description (traduite automatiquement) : établissements Le Jack's Butterscotch Latte, le Bad Ass Peppermint Mocha et le Bad Ass Crème Brûlée Latte sont les vedettes de la nouvelle gamme hivernale Les gobelets de Noël en édition limitée apportent une touche de joie festive jusqu'à la mi-janvier LEXINGTON, Kentucky, le
    - Extrait d'origine : /PRNewswire/ -- Bad Ass Coffee of Hawaii, a renowned coffee franchise recognized for its premium Hawaiian-inspired coffees, strong community connections, and...
-59. **Stop-Motion LEGO Pizza Factory** [cd1b2a54dac0] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+58. **Stop-Motion LEGO Pizza Factory** [cd1b2a54dac0] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/stop-motion-lego-pizza-factory/823088/
    - Produit / marque devinés : Stop-Motion LEGO Pizza Factory /  
    - Description (traduite automatiquement) : L'animateur tomosteen a créé ce charmant court métrage en stop-motion plein d'humour qui met en scène une usine de pizzas LEGO dirigée par de minuscules canards.
    - Extrait d'origine : Animator tomosteen created this charming and playful stop-motion short film that shows off a LEGO pizza factory run by tiny ducks. The factory has
-60. **Out Now: The December 2026 + January 2027 Issue of Barista Magazine!** [9820f3c37b59] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+59. **Out Now: The December 2026 + January 2027 Issue of Barista Magazine!** [9820f3c37b59] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://www.baristamagazine.com/out-now-the-december-2026-january-2027-issue-of-barista-magazine/?utm_source=rss&utm_medium=rss&utm_campaign=out-now-the-december-2026-january-2027-issue-of-barista-magazine
    - Produit / marque devinés : Out Now /  
    - Description (traduite automatiquement) : est paru pour la première fois dans Barista Magazine Online.
    - Déjà disponible (source : https://www.baristamagazine.com/out-now-the-december-2026-january-2027-issue-of-barista-magazine/?utm_source=rss&utm_medium=rss&utm_campaign=out-now-the-december-2026-january-2027-issue-of-barista-magazine ; phrase : « Out Now: The December 2026 + January 2027 Issue of Barista Magazine! »)
    - Extrait d'origine : Barista Magazine coffee news Barista Magazine Online Out Now: The December 2026 + January 2027 Issue of Barista Magazine!
+60. **PAR Technology Launches PAR Handheld, Built for the Speed and Scale of Quick Service and Fast Casual** [9db344e58039] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+   - Lien : http://www.businesswire.com/news/home/20261208589060/en/PAR-Technology-Launches-PAR-Handheld-Built-for-the-Speed-and-Scale-of-Quick-Service-and-Fast-Casual/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
+   - Produit / marque devinés : PAR Technology Launches /  
+   - Description (traduite automatiquement) : PAR Technology Corporation (NYSE : PAR) a annoncé aujourd’hui le lancement de PAR® Handheld, un nouveau dispositif de point de vente portable conçu pour la rapidité et l’envergure de la restauration rapide et…
+   - Extrait d'origine : NEW HARTFORD, N.Y.--(BUSINESS WIRE)--PAR Technology Corporation (NYSE: PAR) today announced the launch of PAR® Handheld, a new handheld point-of-sale device built for the speed and scale of quick service and fast casual multi-unit restauran
 
 ## Produits plus anciens en hausse cette semaine
 
