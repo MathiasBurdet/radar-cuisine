@@ -1,5 +1,96 @@
 [
  {
+  "id": "34c368eae354",
+  "titre": "French Lawmakers Propose Prison Terms for Privacy Coin and Mixer Transactions in New Bill",
+  "resume": "A group of left-wing deputies in France’s National Assembly filed a private member’s bill that would criminalize certain cryptocurrency transactions designed to conceal user identities. Led by Nicolas Sansu of the Gauche Démocrate et Républicaine (GDR) group, along with roughly two dozen co-signatories including Éric... Read More",
+  "lien": "https://www.crowdfundinsider.com/2026/12/328800-french-lawmakers-propose-prison-terms-for-privacy-coin-and-mixer-transactions-in-new-bill/",
+  "liens": [
+   "https://crowdfundinsider.com/2026/12/328800-french-lawmakers-propose-prison-terms-for-privacy-coin-and-mixer-transactions-in-new-bill"
+  ],
+  "image": "https://www.crowdfundinsider.com/wp-content/uploads/2015/02/Assembly-National-Paris-France.jpg",
+  "source": "Crowdfund Insider",
+  "type_source": "lancements",
+  "editeur": "",
+  "date_publication": "2026-12-11T10:02:50+00:00",
+  "vu_le": "2026-12-11T13:59:13+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
+  "categories": [
+   "Préparation"
+  ],
+  "financement": [],
+  "prix": [
+   "€375,000",
+   "€50,000",
+   "€100,000",
+   "$75",
+   "$4.41",
+   "$170.9"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 40,
+  "score": 40,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Crowdfund Insider",
+    "editeur": "",
+    "titre": "French Lawmakers Propose Prison Terms for Privacy Coin and Mixer Transactions in New Bill",
+    "lien": "https://www.crowdfundinsider.com/2026/12/328800-french-lawmakers-propose-prison-terms-for-privacy-coin-and-mixer-transactions-in-new-bill/",
+    "date": "2026-12-11T10:02:50+00:00"
+   }
+  ],
+  "cle": [
+   "bill",
+   "coin",
+   "french",
+   "lawmakers",
+   "mixer",
+   "prison",
+   "privacy",
+   "propose",
+   "terms",
+   "transactions"
+  ],
+  "nom_produit": "French Lawmakers Propose",
+  "enrichi": "2026-12-11",
+  "lecture_v": 4,
+  "description": "A group of left-wing deputies in France’s National Assembly filed a private member’s bill that would criminalize certain cryptocurrency transactions designed",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-11": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 46,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 69 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 69,
+  "description_fr": {
+   "texte": "Un groupe de députés de gauche à l’Assemblée nationale française a déposé une proposition de loi d’initiative parlementaire visant à ériger en infraction certaines transactions de cryptomonnaies.",
+   "empreinte": "b2e6bf54e1",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "854d8177401f",
   "titre": "ごはんを炊くついでにおかずも完成。ひとり分の自炊がぐっと気軽になる土鍋どんぶり",
   "resume": "有田焼の窯元安楽窯が手がける1合炊きの土鍋どんぶり「かとはん」。電子レンジで12分加熱し10分蒸らすだけで粒立ちのよい土鍋ごはんが炊け中皿でおかずも同時に調理できます。直火にも対応です。",
@@ -13,7 +104,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T04:00:00+00:00",
   "vu_le": "2026-12-11T05:57:23+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -532,7 +623,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:00:00+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -619,7 +710,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Boissons"
   ],
@@ -728,7 +819,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -838,7 +929,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T14:05:00+00:00",
   "vu_le": "2026-12-10T14:10:06+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Conservation"
   ],
@@ -1175,7 +1266,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1312,7 +1403,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1445,7 +1536,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T22:30:04+00:00",
   "vu_le": "2026-12-10T02:03:08+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -2306,7 +2397,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2416,7 +2507,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2817,7 +2908,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T11:07:44+00:00",
   "vu_le": "2026-12-09T14:02:26+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3246,7 +3337,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T00:06:59+00:00",
   "vu_le": "2026-12-09T01:40:57+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Préparation",
    "Café et thé"
@@ -4160,7 +4251,7 @@
   "editeur": "",
   "date_publication": "2026-12-08T10:30:00+00:00",
   "vu_le": "2026-12-08T13:39:07+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -4402,7 +4493,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Conservation"
   ],
@@ -4530,7 +4621,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T14:00:41+00:00",
   "vu_le": "2026-12-08T01:39:29+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5033,7 +5124,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -7962,7 +8053,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -10993,7 +11084,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T11:58:21+00:00",
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -14072,7 +14163,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -14226,7 +14317,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -15730,7 +15821,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -18197,7 +18288,7 @@
   "editeur": "",
   "date_publication": "2026-11-23T20:27:47+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-11T10:02:27+00:00",
+  "vu_dernier": "2026-12-11T13:59:13+00:00",
   "categories": [
    "Boissons",
    "Café et thé"
