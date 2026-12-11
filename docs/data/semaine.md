@@ -55,7 +55,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 7. **【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ** [efed74618588] : potentiel 53/100 (taille 16, France 10, boutique 6, intérêt 10, prête 11)
    - Lien : https://camp-fire.jp/projects/980996/view
    - Produit / marque devinés : 【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ /  (JP)
-   - Campagne : 683460.0 JPY collectés sur None (683.0 %), 36.0 contributeurs, fin ?
+   - Campagne : 719850.0 JPY collectés sur None (719.0 %), 38.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/980996/view
    - Prix repérés : 419,720 円, 100,000円, 100,000 円, 250円 (environ 571 €)
    - Description (traduite automatiquement) : Finition de qualité professionnelle grâce à la pierre à aiguiser coulissante fixe. Aiguisage de couteaux facile et professionnel avec réglage de l'angle de lame.
@@ -133,6 +133,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Lien : https://www.lifehacker.jp/article/machi-ya-katohan-review-996804/
    - Produit / marque devinés : ごはんを炊くついでにおかずも完成。ひとり分の自炊がぐっと気軽になる土鍋どんぶり /  
    - Prix repérés : 17,820 円, 2,000円 (environ 102 €)
+   - Description (traduite automatiquement) : Pendant que le riz cuit, les plats d'accompagnement sont prêts.
    - Extrait d'origine : 有田焼の窯元安楽窯が手がける1合炊きの土鍋どんぶり「かとはん」。電子レンジで12分加熱し10分蒸らすだけで粒立ちのよい土鍋ごはんが炊け中皿でおかずも同時に調理できます。直火にも対応です。
 19. **The Melency Deck is a Designer’s Stream Deck built for Figma, Blender, Claude and Creative Cloud** [f3fd1db06241] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.yankodesign.com/2026/12/09/the-melency-deck-is-a-designers-stream-deck-built-for-figma-blender-claude-and-creative-cloud/?utm_source=rss&utm_medium=rss&utm_campaign=the-melency-deck-is-a-designers-stream-deck-built-for-figma-blender-claude-and-creative-cloud
