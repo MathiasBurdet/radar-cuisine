@@ -24,7 +24,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 3. **【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ** [efed74618588] : potentiel 56/100 (taille 16, France 10, boutique 6, intérêt 13, prête 11)
    - Lien : https://camp-fire.jp/projects/980996/view
    - Produit / marque devinés : 【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ /  (JP)
-   - Campagne : 772730.0 JPY collectés sur None (772.0 %), 42.0 contributeurs, fin ?
+   - Campagne : 794220.0 JPY collectés sur None (794.0 %), 43.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/980996/view
    - Prix repérés : 419,720 円, 100,000円, 100,000 円, 250円 (environ 573 €)
    - Description (traduite automatiquement) : Finition de qualité professionnelle grâce à la pierre à aiguiser coulissante fixe. Aiguisage de couteaux facile et professionnel avec réglage de l'angle de lame.
