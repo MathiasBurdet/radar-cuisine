@@ -245,25 +245,24 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : $ 239.99 (environ 222 €)
    - Description (traduite automatiquement) : Le cuiseur à riz 8-en-1 de MAGNIFIQUE utilise une marmite en argile kaolin non revêtue, la logique floue et des modes de cuisson lente, de braisage et de cuisson à la vapeur.
    - Extrait d'origine : MAGNIFIQUE's 8-in-1 rice cooker uses an uncoated kaolin clay pot, fuzzy logic, and slow cook, braise, and steam modes.
-37. **250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具** [ed06528622cf] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
-   - Lien : https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/
-   - Produit / marque devinés : 250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具 /  
-   - Prix repérés : 250円, 248円, 2,247円, 5,500円 (environ 32 €)
-   - Description (traduite automatiquement) : L'appareil à œufs au plat et à œufs mollets de CAINZ est un ustensile de cuisine qui permet de préparer des plats à base d'œufs en les chauffant simplement au micro-ondes pendant environ 1 minute.
-   - Extrait d'origine : カインズの目玉焼き＆温泉卵メーカーはレンジで約1分加熱するだけで卵料理が作れる調理器具。フライパンを使わず洗い物も減るため、料理に手軽に卵を添えられる。
-38. **With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York** [41f2620862bc] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
+37. **With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York** [41f2620862bc] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
    - Lien : https://dailycoffeenews.com/2026/12/07/with-fun-coffee-tins-earnest-pursuit-is-giving-it-an-honest-go-in-new-york/
    - Produit / marque devinés : With Fun Coffee Tins /  
    - Site de la marque (deviné) : https://coffeeindustryjobs.com
    - Prix repérés : $23, $25, $35.5 (environ 23 €)
    - Description (traduite automatiquement) : Une nouvelle entreprise de cafés de spécialité appelée Earnest Pursuit fait ses preuves à New York en vendant des cafés fraîchement torréfiés dans des contenants amusants et réutilisables en étain.
    - Extrait d'origine : New York City roaster Earnest Pursuit is putting specialty coffee in colorful, reusable 300-gram tins.
-39. **ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム** [9a070a110247] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+38. **ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム** [9a070a110247] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-amazon-oxo-coffeemaker-ttd/
    - Produit / marque devinés : ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム /  
    - Prix repérés : 5,491 円, 6,600 円 (environ 38 €)
    - Description (traduite automatiquement) : La « cafetière à concentration rapide » d'OXO est un appareil qui permet de préparer un café infusé à froid en 5 minutes et un café chaud en 2 minutes.
    - Extrait d'origine : OXOの「クイック濃縮コーヒーメーカー」は、5分で水出し、2分でホットコーヒーが楽しめるアイテム。シンプルな操作と高いデザイン性でアウトドアでも使え、濃縮タイプだからアレンジも豊富です。
+39. **バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5,000円台** [eec9bd4a6180] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+   - Lien : https://www.lifehacker.jp/article/captain-stag-gas-burner-cooker-set/
+   - Produit / marque devinés : バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5 /  
+   - Prix repérés : 5,000円, 5,786 円, 9,720円, 5,600円 (environ 33 €)
+   - Extrait d'origine : キャプテンスタッグの小型ガスバーナーコンロ・クッカーセットが42％オフの5,600円に。ガスカートリッジも収まるコンパクトさや、寒い日の外遊び・防災用品の見直しにオススメ。
 40. **A Recap of the Kenya Coffee Flavor Map & Origin Expo** [8510a02b9afc] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
    - Lien : https://www.baristamagazine.com/a-recap-of-the-kenya-coffee-flavor-map-origin-expo/?utm_source=rss&utm_medium=rss&utm_campaign=a-recap-of-the-kenya-coffee-flavor-map-origin-expo
    - Site de la marque (deviné) : https://campcoffeeshop.com
