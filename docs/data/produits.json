@@ -1,5 +1,105 @@
 [
  {
+  "id": "28d32cc9efe0",
+  "titre": "Matic Droid Home Robot",
+  "resume": "Matic, maker of the Matic home robot, is teasing a new home robot under the headline “Can we lend a hand?” Its full reveal is set for spring 2027. What we know so far: The teaser shows a girl hugging.. The post Matic Droid Home Robot appeared first on Gadget Flow .",
+  "lien": "https://thegadgetflow.com/product/matic-droid/",
+  "liens": [
+   "https://thegadgetflow.com/product/matic-droid"
+  ],
+  "image": "https://thegadgetflow.com/wp-content/uploads/2026/12/matic-droid-01.jpg",
+  "source": "Gadget Flow",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-12T14:00:15+00:00",
+  "vu_le": "2026-12-12T21:27:31+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
+  "categories": [
+   "Préparation"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 36,
+  "score": 36,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Gadget Flow",
+    "editeur": "",
+    "titre": "Matic Droid Home Robot",
+    "lien": "https://thegadgetflow.com/product/matic-droid/",
+    "date": "2026-12-12T14:00:15+00:00"
+   }
+  ],
+  "cle": [
+   "droid",
+   "home",
+   "matic",
+   "robot"
+  ],
+  "nom_produit": "Matic Droid Home Robot",
+  "enrichi": "2026-12-12",
+  "lecture_v": 4,
+  "description": "Matic is teasing a new home robot with the teaser line \"Can we lend a hand?\" Here is what we know so far ahead of its full reveal in spring 2027.",
+  "site_marque": "https://maticrobots.com",
+  "contacts": {
+   "email": [
+    "hello@maticrobots.com"
+   ],
+   "page_contact": "https://maticrobots.com/contact-us",
+   "instagram": "https://www.instagram.com/maticrobots/",
+   "linkedin": "https://www.linkedin.com/company/matician"
+  },
+  "sortie_page": {
+   "texte": "printemps 2027",
+   "precision": "periode",
+   "tri": "2027-04-15",
+   "source": "https://thegadgetflow.com/product/matic-droid/",
+   "extrait": "Sign up on Matic’s droid page to hear first when the full reveal arrives in spring 2027."
+  },
+  "historique": {
+   "2026-12-12": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 47,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 13
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "site de la marque trouvé, e-mail de la marque trouvé automatiquement"
+  },
+  "prix_eur": null,
+  "sortie": {
+   "texte": "printemps 2027",
+   "precision": "periode",
+   "tri": "2027-04-15",
+   "source": "https://thegadgetflow.com/product/matic-droid/",
+   "extrait": "Sign up on Matic’s droid page to hear first when the full reveal arrives in spring 2027."
+  },
+  "description_fr": {
+   "texte": "Matic fait le teasing d'un nouveau robot domestique avec le slogan « Pouvons-nous vous donner un coup de main ? » Voici ce que nous savons jusqu’à présent, avant sa présentation complète…",
+   "empreinte": "704b867c4d",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "eec9bd4a6180",
   "titre": "バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5,000円台",
   "resume": "キャプテンスタッグの小型ガスバーナーコンロ・クッカーセットが42％オフの5,600円に。ガスカートリッジも収まるコンパクトさや、寒い日の外遊び・防災用品の見直しにオススメ。",
@@ -13,7 +113,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T09:15:00+00:00",
   "vu_le": "2026-12-12T09:43:17+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -221,7 +321,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T21:14:27+00:00",
   "vu_le": "2026-12-11T21:27:34+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Préparation"
   ],
@@ -528,7 +628,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T17:44:43+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Préparation"
   ],
@@ -632,7 +732,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T17:05:01+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Boissons"
   ],
@@ -1484,7 +1584,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Boissons"
   ],
@@ -1598,7 +1698,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -2065,7 +2165,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2141,9 +2241,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 794220.0,
-   "contributeurs": 43.0,
-   "pourcentage": 794.0
+   "collecte": 815710.0,
+   "contributeurs": 44.0,
+   "pourcentage": 815.0
   },
   "enrichi": "2026-12-10",
   "lecture_v": 4,
@@ -2165,8 +2265,8 @@
    },
    "2026-12-12": {
     "sources": 1,
-    "collecte_eur": 4553,
-    "contributeurs": 43.0
+    "collecte_eur": 4677,
+    "contributeurs": 44.0
    }
   },
   "tendance": "hausse",
@@ -2182,7 +2282,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 573 € : hors de la cible 30 à 400 €",
-   "interet": "4 553 € collectés, objectif atteint à 794.0 %, en hausse cette semaine",
+   "interet": "4 677 € collectés, objectif atteint à 815.0 %, en hausse cette semaine",
    "pret": "cherche des revendeurs, campagne réussie : production probable"
   },
   "prix_eur": 573,
@@ -2207,7 +2307,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2345,7 +2445,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T22:30:04+00:00",
   "vu_le": "2026-12-10T02:03:08+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Préparation"
   ],
@@ -3254,7 +3354,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3369,7 +3469,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3790,7 +3890,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T11:07:44+00:00",
   "vu_le": "2026-12-09T14:02:26+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -4242,7 +4342,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T00:06:59+00:00",
   "vu_le": "2026-12-09T01:40:57+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Préparation",
    "Café et thé"
@@ -5448,7 +5548,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Conservation"
   ],
@@ -5581,7 +5681,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T14:00:41+00:00",
   "vu_le": "2026-12-08T01:39:29+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6109,7 +6209,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -9155,7 +9255,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -12296,7 +12396,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T11:58:21+00:00",
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Préparation"
   ],
@@ -15475,7 +15575,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -15634,7 +15734,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -17188,7 +17288,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-12T17:25:47+00:00",
+  "vu_dernier": "2026-12-12T21:27:31+00:00",
   "categories": [
    "Cuisson"
   ],
