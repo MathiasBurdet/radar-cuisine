@@ -13,7 +13,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T09:15:00+00:00",
   "vu_le": "2026-12-12T09:43:17+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -108,7 +108,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": 33
+  "prix_eur": 33,
+  "description_fr": {
+   "texte": "Transportez le réchaud et le cuiseur ensemble.",
+   "empreinte": "1c730d94cc",
+   "traduit": true,
+   "langue": "ja"
+  }
  },
  {
   "id": "24015a0bee8a",
@@ -215,7 +221,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T21:14:27+00:00",
   "vu_le": "2026-12-11T21:27:34+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Préparation"
   ],
@@ -429,7 +435,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T15:50:00+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Préparation"
   ],
@@ -522,7 +528,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T17:44:43+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Préparation"
   ],
@@ -626,7 +632,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T17:05:01+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Boissons"
   ],
@@ -1386,7 +1392,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:00:00+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -1478,7 +1484,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Boissons"
   ],
@@ -1592,7 +1598,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -2059,7 +2065,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2135,9 +2141,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 729750.0,
-   "contributeurs": 40.0,
-   "pourcentage": 729.0
+   "collecte": 772730.0,
+   "contributeurs": 42.0,
+   "pourcentage": 772.0
   },
   "enrichi": "2026-12-10",
   "lecture_v": 4,
@@ -2159,24 +2165,24 @@
    },
    "2026-12-12": {
     "sources": 1,
-    "collecte_eur": 4184,
-    "contributeurs": 40.0
+    "collecte_eur": 4430,
+    "contributeurs": 42.0
    }
   },
-  "tendance": "",
-  "potentiel": 53,
+  "tendance": "hausse",
+  "potentiel": 56,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 6,
-   "interet": 10,
+   "interet": 13,
    "pret": 11
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 573 € : hors de la cible 30 à 400 €",
-   "interet": "4 184 € collectés, objectif atteint à 729.0 %",
+   "interet": "4 430 € collectés, objectif atteint à 772.0 %, en hausse cette semaine",
    "pret": "cherche des revendeurs, campagne réussie : production probable"
   },
   "prix_eur": 573,
@@ -2201,7 +2207,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2339,7 +2345,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T22:30:04+00:00",
   "vu_le": "2026-12-10T02:03:08+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Préparation"
   ],
@@ -3248,7 +3254,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3363,7 +3369,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3784,7 +3790,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T11:07:44+00:00",
   "vu_le": "2026-12-09T14:02:26+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -4236,7 +4242,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T00:06:59+00:00",
   "vu_le": "2026-12-09T01:40:57+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Préparation",
    "Café et thé"
@@ -5442,7 +5448,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Conservation"
   ],
@@ -5575,7 +5581,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T14:00:41+00:00",
   "vu_le": "2026-12-08T01:39:29+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6103,7 +6109,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -9149,7 +9155,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -12290,7 +12296,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T11:58:21+00:00",
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Préparation"
   ],
@@ -15469,7 +15475,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -15628,7 +15634,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -17182,7 +17188,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-12T09:43:17+00:00",
+  "vu_dernier": "2026-12-12T13:42:14+00:00",
   "categories": [
    "Cuisson"
   ],
