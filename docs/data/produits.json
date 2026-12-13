@@ -1,5 +1,99 @@
 [
  {
+  "id": "49e628c2eda8",
+  "titre": "Holiday Morning Bread Loaves - Aldi Adds L'oven Fresh Gingerbread Breakfast Bread to Roster (TrendHunter.com)",
+  "resume": "( TrendHunter.com ) Aldi is stocking L'oven Fresh Gingerbread Breakfast Bread at its stores, giving gingerbread lovers a $3.99 way to bring a usually short-season flavor into breakfast. The loaf is aimed at people who...",
+  "lien": "https://www.trendhunter.com/trends/holiday-morning-bread-loaves",
+  "liens": [
+   "https://trendhunter.com/trends/holiday-morning-bread-loaves"
+  ],
+  "image": "https://cdn.trendhunterstatic.com/phpthumbnails/661/661409/661409_1_468.jpeg",
+  "source": "Trend Hunter",
+  "type_source": "media tendances",
+  "editeur": "",
+  "date_publication": "2026-12-12T23:14:00+00:00",
+  "vu_le": "2026-12-13T06:21:43+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [
+   "$3.99",
+   "$12.99",
+   "£9.43"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 36,
+  "score": 36,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Trend Hunter",
+    "editeur": "",
+    "titre": "Holiday Morning Bread Loaves - Aldi Adds L'oven Fresh Gingerbread Breakfast Bread to Roster (TrendHunter.com)",
+    "lien": "https://www.trendhunter.com/trends/holiday-morning-bread-loaves",
+    "date": "2026-12-12T23:14:00+00:00"
+   }
+  ],
+  "cle": [
+   "adds",
+   "aldi",
+   "bread",
+   "breakfast",
+   "com",
+   "fresh",
+   "gingerbread",
+   "holiday",
+   "l'oven",
+   "loaves",
+   "morning",
+   "roster",
+   "trendhunter"
+  ],
+  "nom_produit": "Holiday Morning Bread Loaves",
+  "enrichi": "2026-12-13",
+  "lecture_v": 4,
+  "description": "Aldi is stocking L'oven Fresh Gingerbread Breakfast Bread at its stores, giving gingerbread lovers a $3.99 way to bring a usually short-season flavor into…",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "sortie_page": null,
+  "historique": {
+   "2026-12-13": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 35,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 4,
+   "interet": 4,
+   "pret": 7
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "produit alimentaire, livre ou lieu : pas un objet à distribuer",
+   "interet": "pas encore de signal mesuré",
+   "pret": "cherche des revendeurs"
+  },
+  "prix_eur": 11,
+  "description_fr": {
+   "texte": "Pains du matin des fêtes - Aldi ajoute le pain de petit-déjeuner au pain d'épices L'oven Fresh à sa gamme (TrendHunter.com).",
+   "empreinte": "cd7a4a996e",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "1429d6d0a273",
   "titre": "FEPPO Stand Mixer",
   "resume": "The FEPPO Stand Mixer handles bread dough from start to finish. It kneads with a dough hook, then lets the dough rise in the same 5.6 QT stainless steel bowl. In-bowl proofing: The dough rises at 99-113°F for up to.. The post FEPPO Stand Mixer appeared first on Gadget Flow .",
@@ -13,7 +107,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T01:00:30+00:00",
   "vu_le": "2026-12-13T02:00:46+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Préparation",
    "Cuisson"
@@ -72,7 +166,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": 157
+  "prix_eur": 157,
+  "description_fr": {
+   "texte": "Le robot pâtissier FEPPO pétrit la pâte et la laisse lever dans le même bol de 5,6 pintes, avec 8 vitesses et un écran tactile qui gère les durées prédéfinies pour vous.",
+   "empreinte": "f6cae193ce",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "9f548cfd4f55",
@@ -148,7 +248,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Dehesa El Molinillo lance un nouvel assortiment d’huiles d’olive vierges extra Premium.",
+   "empreinte": "965a73e4be",
+   "traduit": true,
+   "langue": "es"
+  }
  },
  {
   "id": "a2e389f2c1b5",
@@ -235,7 +341,13 @@
    "interet": "campagne pas encore lancée : intérêt à mesurer au lancement",
    "pret": "lancement prochain : bon moment pour contacter la marque"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Contrôle sans téléphone | Deux sondes à 6 capteurs | Molette de précision | Alertes vocales | Wi-Fi et Bluetooth | Prédictions de cuisson intelligentes.",
+   "empreinte": "011c7c4215",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "28d32cc9efe0",
@@ -251,7 +363,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T14:00:15+00:00",
   "vu_le": "2026-12-12T21:27:31+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Préparation"
   ],
@@ -356,7 +468,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T09:15:00+00:00",
   "vu_le": "2026-12-12T09:43:17+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -590,7 +702,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T21:14:27+00:00",
   "vu_le": "2026-12-11T21:27:34+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Préparation"
   ],
@@ -912,7 +1024,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T17:44:43+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1021,7 +1133,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T17:05:01+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Boissons"
   ],
@@ -1913,7 +2025,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Boissons"
   ],
@@ -2032,7 +2144,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -2519,7 +2631,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2595,9 +2707,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 878230.0,
-   "contributeurs": 47.0,
-   "pourcentage": 878.0
+   "collecte": 949280.0,
+   "contributeurs": 51.0,
+   "pourcentage": 949.0
   },
   "enrichi": "2026-12-10",
   "lecture_v": 4,
@@ -2624,8 +2736,8 @@
    },
    "2026-12-13": {
     "sources": 1,
-    "collecte_eur": 5035,
-    "contributeurs": 47.0
+    "collecte_eur": 5442,
+    "contributeurs": 51.0
    }
   },
   "tendance": "hausse",
@@ -2641,7 +2753,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 573 € : hors de la cible 30 à 400 €",
-   "interet": "5 035 € collectés, objectif atteint à 878.0 %, en hausse cette semaine",
+   "interet": "5 442 € collectés, objectif atteint à 949.0 %, en hausse cette semaine",
    "pret": "cherche des revendeurs, campagne réussie : production probable"
   },
   "prix_eur": 573,
@@ -2666,7 +2778,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2809,7 +2921,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T22:30:04+00:00",
   "vu_le": "2026-12-10T02:03:08+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Préparation"
   ],
@@ -3758,7 +3870,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3878,7 +3990,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -4786,7 +4898,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T00:06:59+00:00",
   "vu_le": "2026-12-09T01:40:57+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Préparation",
    "Café et thé"
@@ -6042,7 +6154,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Conservation"
   ],
@@ -6180,7 +6292,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T14:00:41+00:00",
   "vu_le": "2026-12-08T01:39:29+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6733,7 +6845,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -9894,7 +10006,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -13145,7 +13257,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T11:58:21+00:00",
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Préparation"
   ],
@@ -16424,7 +16536,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -16588,7 +16700,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -18192,7 +18304,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-13T06:21:43+00:00",
   "categories": [
    "Cuisson"
   ],
