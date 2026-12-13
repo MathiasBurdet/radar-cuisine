@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 13/12/2026)
 
-70 nouveautés repérées en 7 jours, dont 70 candidates (hors marques connues et produits déjà cités).
+71 nouveautés repérées en 7 jours, dont 71 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -89,7 +89,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 12. **【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ** [efed74618588] : potentiel 48/100 (taille 16, France 10, boutique 6, intérêt 9, prête 7)
    - Lien : https://camp-fire.jp/projects/980996/view
    - Produit / marque devinés : 【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ /  (JP)
-   - Campagne : 1019620.0 JPY collectés sur None (None %), 56.0 contributeurs, fin ?
+   - Campagne : 1041110.0 JPY collectés sur None (None %), 57.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/980996/view
    - Prix repérés : 419,720 円, 100,000円, 100,000 円, 250円 (environ 573 €)
    - Description (traduite automatiquement) : Finition de qualité professionnelle grâce à la pierre à aiguiser coulissante fixe. Aiguisage de couteaux facile et professionnel avec réglage de l'angle de lame.

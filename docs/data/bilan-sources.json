@@ -85,10 +85,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 12,
+   "lectures": 15,
    "echecs": 0,
-   "articles": 192,
-   "retenus": 4,
+   "articles": 240,
+   "retenus": 5,
    "nouvelles": 0
   }
  },
@@ -178,10 +178,10 @@
    "nouvelles": 1
   },
   "2026-12-13": {
-   "lectures": 12,
+   "lectures": 15,
    "echecs": 0,
-   "articles": 144,
-   "retenus": 16,
+   "articles": 180,
+   "retenus": 20,
    "nouvelles": 1
   }
  },
@@ -271,9 +271,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -364,9 +364,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 40,
+   "articles": 50,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -457,9 +457,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 200,
+   "articles": 250,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -550,10 +550,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 240,
-   "retenus": 4,
+   "articles": 300,
+   "retenus": 5,
    "nouvelles": 0
   }
  },
@@ -643,11 +643,11 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 12,
+   "lectures": 15,
    "echecs": 0,
-   "articles": 120,
-   "retenus": 0,
-   "nouvelles": 0
+   "articles": 150,
+   "retenus": 1,
+   "nouvelles": 1
   }
  },
  "Dezeen": {
@@ -736,9 +736,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 12,
+   "lectures": 15,
    "echecs": 0,
-   "articles": 600,
+   "articles": 750,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -829,10 +829,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 12,
+   "lectures": 15,
    "echecs": 0,
-   "articles": 780,
-   "retenus": 8,
+   "articles": 975,
+   "retenus": 10,
    "nouvelles": 0
   }
  },
@@ -922,10 +922,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 12,
+   "lectures": 15,
    "echecs": 0,
-   "articles": 120,
-   "retenus": 4,
+   "articles": 150,
+   "retenus": 5,
    "nouvelles": 0
   }
  },
@@ -1015,10 +1015,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 12,
+   "lectures": 15,
    "echecs": 0,
-   "articles": 120,
-   "retenus": 12,
+   "articles": 150,
+   "retenus": 15,
    "nouvelles": 0
   }
  },
@@ -1108,9 +1108,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -1201,9 +1201,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -1294,9 +1294,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 70,
+   "articles": 89,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -1387,9 +1387,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 12,
+   "lectures": 15,
    "echecs": 0,
-   "articles": 6000,
+   "articles": 7500,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -1480,9 +1480,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -1573,9 +1573,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -1666,9 +1666,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 12,
+   "lectures": 15,
    "echecs": 0,
-   "articles": 144,
+   "articles": 180,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -1759,9 +1759,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 120,
+   "articles": 150,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -1852,9 +1852,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 800,
+   "articles": 1000,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -1945,9 +1945,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 4,
+   "articles": 5,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -2038,10 +2038,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 8,
+   "lectures": 10,
    "echecs": 0,
-   "articles": 80,
-   "retenus": 2,
+   "articles": 100,
+   "retenus": 3,
    "nouvelles": 1
   }
  },
@@ -2131,10 +2131,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 200,
-   "retenus": 2,
+   "articles": 250,
+   "retenus": 3,
    "nouvelles": 1
   }
  },
@@ -2224,10 +2224,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 200,
-   "retenus": 12,
+   "articles": 250,
+   "retenus": 15,
    "nouvelles": 0
   }
  },
@@ -2317,9 +2317,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 240,
+   "articles": 300,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -2410,7 +2410,7 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
    "articles": 0,
    "retenus": 0,
@@ -2503,9 +2503,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 40,
+   "articles": 50,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -2596,7 +2596,7 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
    "articles": 0,
    "retenus": 0,
@@ -2689,9 +2689,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 48,
+   "articles": 60,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -2782,9 +2782,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 96,
+   "articles": 126,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -2875,9 +2875,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 60,
+   "articles": 75,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -2968,9 +2968,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 400,
+   "articles": 500,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -3061,9 +3061,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 120,
+   "articles": 150,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -3154,9 +3154,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -3247,10 +3247,10 @@
    "nouvelles": 1
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
-   "retenus": 4,
+   "articles": 100,
+   "retenus": 5,
    "nouvelles": 0
   }
  },
@@ -3340,9 +3340,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -3433,9 +3433,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 120,
+   "articles": 150,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -3526,9 +3526,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 40,
+   "articles": 50,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -3619,9 +3619,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 48,
+   "articles": 60,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -3712,10 +3712,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
-   "retenus": 1,
+   "articles": 100,
+   "retenus": 2,
    "nouvelles": 1
   }
  },
@@ -3805,9 +3805,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 160,
+   "articles": 200,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -3898,9 +3898,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 120,
+   "articles": 150,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -3991,9 +3991,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 60,
+   "articles": 75,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -4084,7 +4084,7 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
    "articles": 0,
    "retenus": 0,
@@ -4177,9 +4177,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 96,
+   "articles": 120,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -4270,9 +4270,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -4363,8 +4363,8 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
-   "echecs": 3,
+   "lectures": 5,
+   "echecs": 4,
    "articles": 10,
    "retenus": 2,
    "nouvelles": 0
@@ -4456,10 +4456,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 40,
-   "retenus": 4,
+   "articles": 50,
+   "retenus": 5,
    "nouvelles": 0
   }
  },
@@ -4549,9 +4549,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -4642,9 +4642,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 120,
+   "articles": 150,
    "retenus": 3,
    "nouvelles": 1
   }
@@ -4735,9 +4735,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 40,
+   "articles": 50,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -4828,9 +4828,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 100,
+   "articles": 125,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -4921,9 +4921,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 40,
+   "articles": 50,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -5014,9 +5014,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 80,
+   "articles": 100,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -9579,7 +9579,7 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
    "articles": 19,
    "retenus": 1,
@@ -9672,10 +9672,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 160,
-   "retenus": 20,
+   "articles": 200,
+   "retenus": 26,
    "nouvelles": 0
   }
  },
@@ -9765,10 +9765,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 160,
-   "retenus": 32,
+   "articles": 200,
+   "retenus": 40,
    "nouvelles": 0
   }
  },
@@ -9858,10 +9858,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 160,
-   "retenus": 16,
+   "articles": 200,
+   "retenus": 20,
    "nouvelles": 0
   }
  },
@@ -9951,10 +9951,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 160,
-   "retenus": 12,
+   "articles": 200,
+   "retenus": 15,
    "nouvelles": 0
   }
  },
@@ -10044,10 +10044,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 160,
-   "retenus": 36,
+   "articles": 200,
+   "retenus": 45,
    "nouvelles": 0
   }
  },
@@ -10137,9 +10137,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 160,
+   "articles": 200,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -10230,9 +10230,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 160,
+   "articles": 200,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -10323,9 +10323,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
+   "lectures": 5,
    "echecs": 0,
-   "articles": 72,
+   "articles": 90,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -10416,9 +10416,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 8,
+   "lectures": 10,
    "echecs": 0,
-   "articles": 160,
+   "articles": 200,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -10509,9 +10509,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 8,
+   "lectures": 10,
    "echecs": 0,
-   "articles": 160,
+   "articles": 200,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -10602,9 +10602,9 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 8,
+   "lectures": 10,
    "echecs": 0,
-   "articles": 92,
+   "articles": 115,
    "retenus": 0,
    "nouvelles": 0
   }
@@ -10695,10 +10695,10 @@
    "nouvelles": 0
   },
   "2026-12-13": {
-   "lectures": 4,
-   "echecs": 1,
+   "lectures": 5,
+   "echecs": 2,
    "articles": 7,
-   "retenus": 537,
+   "retenus": 674,
    "nouvelles": 0
   }
  },
