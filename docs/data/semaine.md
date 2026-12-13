@@ -30,29 +30,21 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Extrait d'origine : Tetra Pak’s new Bioreactor EDF aims to reduce fermentation scale-up risks and accelerate commercial production for new food manufacturers.
    - Aussi dans : Food Ingredients First : https://news.google.com/rss/articles/CBMikgFBVV95cUxONWFKbWN5WlBBVnlSZkFsT0poUHJYVUgwbHQtOFlDTE9CSk1HX01fdVBjUjVZNGxpbXA0T0NKRjhPS0NHWnRSZ0Y0SVhKc0NETERuYTFXNWE2cDBhd3NvV3FxR3lxUmZBNld5UzlRV2hkZGYwaC0yaVQ3MmtuMThsYnN1cVJ5ekRYYzN0NmJNR3JrZw?oc=5
    - Aussi dans : Wisevoter : https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUozU2FWYkZJSVNHTWg0dTV2UnlvVjFwUElzcFBDa3hmV3EtcjRvVzZ5YTIza0RRTGdaRE5mYjBWMk9XTzhKeHpWSktTWXBHbkZ0V0JjYi16Q3dhcEY1ODdxNFRiM1ZyM2Z1S0pDMzZMOTJxSml0OUQ4NThNNE1YaGMxWDVqamVueGRCYTJn?oc=5
-4. **【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ** [efed74618588] : potentiel 56/100 (taille 16, France 10, boutique 6, intérêt 13, prête 11)
-   - Lien : https://camp-fire.jp/projects/980996/view
-   - Produit / marque devinés : 【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ /  (JP)
-   - Campagne : 980670.0 JPY collectés sur None (980.0 %), 54.0 contributeurs, fin ?
-   - Financement participatif : https://camp-fire.jp/projects/980996/view
-   - Prix repérés : 419,720 円, 100,000円, 100,000 円, 250円 (environ 573 €)
-   - Description (traduite automatiquement) : Finition de qualité professionnelle grâce à la pierre à aiguiser coulissante fixe. Aiguisage de couteaux facile et professionnel avec réglage de l'angle de lame.
-   - Extrait d'origine : 【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ。EDGBLACK Fixもう包丁研ぎに迷わない！クランプ固定とスライド砥石でブレを無くしプロ級の切れ味に！角度は10～30°で無段階調整でき包丁からナイフまで対応。スライドバーを動かすだけ！刃こぼれを蘇らせます。
-5. **AMESUJI Knife: Japanese-Style Chef Knife Trio, Ebony Handles** [f93edb039ecb] : potentiel 55/100 (taille 16, France 10, boutique 10, intérêt 13, prête 6)
+4. **AMESUJI Knife: Japanese-Style Chef Knife Trio, Ebony Handles** [f93edb039ecb] : potentiel 55/100 (taille 16, France 10, boutique 10, intérêt 13, prête 6)
    - Lien : https://www.kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
    - Produit / marque devinés : AMESUJI Knife / AMESUJI 
    - Campagne : 494000.0 JPY collectés sur 100000.0 (494 %), 11 contributeurs, fin 2027-01-22
    - Financement participatif : https://kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
    - Description (traduite automatiquement) : Ensemble de couteaux de cuisine de style japonais : couteau de chef gyuto, tranchelard, couteau d’office. Lames à stries de pluie, tranchant à 15°, manches en ébène.
    - Extrait d'origine : Japanese-style kitchen knife set: gyuto chef knife, slicer, petty. Rain-streak blades, 15° edge, ebony handles. Get one or all three.
-6. **Relehano S1: The Smart Lunch Box That Heats on Your Schedule** [49df2ec2c6b8] : potentiel 55/100 (taille 16, France 10, boutique 10, intérêt 13, prête 6)
+5. **Relehano S1: The Smart Lunch Box That Heats on Your Schedule** [49df2ec2c6b8] : potentiel 55/100 (taille 16, France 10, boutique 10, intérêt 13, prête 6)
    - Lien : https://www.kickstarter.com/projects/1986249875/relehano-s1-the-smart-lunch-box-that-heats-on-your-schedule
    - Produit / marque devinés : Relehano S1 / Relehano 
    - Campagne : 8973.0 USD collectés sur 1000.0 (897 %), 79 contributeurs, fin 2027-01-06
    - Financement participatif : https://kickstarter.com/projects/1986249875/relehano-s1-the-smart-lunch-box-that-heats-on-your-schedule
    - Description (traduite automatiquement) : Chauffage programmé sans fil | Capacité de 1,5 L | Contrôle de la température de 170 à 220 °F (77 à 104 °C) | Écran tactile de 2,4 po | Batterie externe de 24 000 mAh | Rangement intégré pour les couverts.
    - Extrait d'origine : Cordless Scheduled Heating | 1.5L Capacity | 170–220°F Temp Control | 2.4″ Touchscreen| 24,000mAh Power Bank | Built-In Cutlery Storage
-7. **【おうち焼肉を快適に】ベタつき・匂い残りゼロへ 煙と油を吸い込むポータブル吸煙機** [44ba3dba5ac2] : potentiel 54/100 (taille 16, France 10, boutique 20, intérêt 6, prête 2)
+6. **【おうち焼肉を快適に】ベタつき・匂い残りゼロへ 煙と油を吸い込むポータブル吸煙機** [44ba3dba5ac2] : potentiel 54/100 (taille 16, France 10, boutique 20, intérêt 6, prête 2)
    - Lien : https://camp-fire.jp/projects/997067/view
    - Produit / marque devinés : 【おうち焼肉を快適に】ベタつき・匂い残りゼロへ 煙と油を吸い込むポータブル吸煙機 /  (JP)
    - Campagne : 10690.0 JPY collectés sur None (10.0 %), 1.0 contributeurs, fin ?
@@ -60,26 +52,26 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 10,690 円, 100,000円, 100,000 円, 1,500円 (environ 61 €)
    - Description (traduite automatiquement) : « Smokun », un aspirateur de fumée de table qui aspire et filtre sur place la « fumée, les graisses et les odeurs » des barbecues d'intérieur et des plaques chauffantes.
    - Extrait d'origine : おうち焼肉やホットプレートの "煙・油・匂い ”をその場で吸ってろ過する卓上吸煙機「スモークン」。広い吸い込み面×強力ファン×活性炭フィルターで、部屋に残りやすい油煙・ベタつき・翌日の匂いを大幅に軽減します。換気扇だけでは追いつかない住環境でも、置くだけで空気がスッと快適に。
-8. **AZURE TITAN Nonstick Pure Titanium Frying Pan is Built for Everyday Cooking** [78e56bbb4314] : potentiel 52/100 (taille 16, France 10, boutique 20, intérêt 4, prête 2)
+7. **AZURE TITAN Nonstick Pure Titanium Frying Pan is Built for Everyday Cooking** [78e56bbb4314] : potentiel 52/100 (taille 16, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/azure-titan-frying-pan-by-everstt-ti/441443/
    - Produit / marque devinés : AZURE TITAN Nonstick /  
    - Financement participatif : https://kickstarter.com/projects/eversttti/azure-titan-beautifully-blue-built-for-everyday-cooking
    - Prix repérés : $169, $179 (environ 165 €)
    - Description (traduite automatiquement) : La poêle AZURE TITAN d’Everstt Ti est composée de trois couches distinctes, offrant chaque jour une expérience culinaire saine et antiadhésive.
    - Extrait d'origine : The AZURE TITAN frying pan by Everstt Ti is built with three distinct layers, offering healtyh, nonstick meal experinece everyday.
-9. **[MorningArt] MAT-1100: 28-Year Yakiniku Expertise at Home** [e49f2f632558] : potentiel 51/100 (taille 16, France 10, boutique 4, intérêt 15, prête 6)
+8. **[MorningArt] MAT-1100: 28-Year Yakiniku Expertise at Home** [e49f2f632558] : potentiel 51/100 (taille 16, France 10, boutique 4, intérêt 15, prête 6)
    - Lien : https://www.kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table
    - Produit / marque devinés : [MorningArt] MAT-1100 / morningart 
    - Campagne : 8601830.0 JPY collectés sur 800000.0 (1075 %), 135 contributeurs, fin 2026-12-28
    - Financement participatif : https://kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table
    - Description (traduite automatiquement) : Notre premier gril domestique allie l’expertise des restaurants à la chaleur infrarouge des fibres de charbon pour des soirées yakiniku inoubliables qui méritent d’être partagées.
    - Extrait d'origine : Our first home grill combines restaurant expertise with charcoal-fiber infrared heat for unforgettable yakiniku nights worth sharing.
-10. **bolttech Teams Up with AWS, Bain to Scale AI Across Insurance Operations** [0b86cc9c9669] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
+9. **bolttech Teams Up with AWS, Bain to Scale AI Across Insurance Operations** [0b86cc9c9669] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://www.crowdfundinsider.com/2026/12/327429-bolttech-teams-up-with-aws-bain-to-scale-ai-across-insurance-operations/
    - Prix repérés : $75, $938.8, $20, $0.001 (environ 115 €)
    - Description (traduite automatiquement) : La société d'insurtech singapourienne bolttech collabore avec Amazon Web Services (AWS) et Bain & Company pour étendre l'utilisation de l'IA à l'ensemble de ses activités d'assurance.
    - Extrait d'origine : Singapore-based insurtech bolttech is working with Amazon Web Services (AWS) and Bain & Company to expand the use of AI across its insurance operations,
-11. **Acaia Introduces Onyx, A Precision Coffee Scale For Every Stage Of The Brew** [78b9fe684da0] : potentiel 50/100 (taille 10, France 10, boutique 16, intérêt 4, prête 10)
+10. **Acaia Introduces Onyx, A Precision Coffee Scale For Every Stage Of The Brew** [78b9fe684da0] : potentiel 50/100 (taille 10, France 10, boutique 16, intérêt 4, prête 10)
    - Lien : https://sprudge.com/acaia-introduces-onyx-a-precision-coffee-scale-for-every-stage-of-the-brew-1768874.html
    - Produit / marque devinés : Acaia Introduces Onyx /  
    - Site de la marque (deviné) : https://acaia.co
@@ -87,13 +79,21 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Description (traduite automatiquement) : Acaia présente Onyx, une balance de précision pour le café, adaptée à chaque étape de la préparation.
    - Déjà disponible (source : https://sprudge.com/acaia-introduces-onyx-a-precision-coffee-scale-for-every-stage-of-the-brew-1768874.html ; phrase : « TECHNICAL SPECIFICATIONS Model: APX001 Maximum capacity 3000 g Resolution: 0.01 g Display OLED Connectivity: Bluetooth Low Energy 5.2 Dimensions 160 × 160 × 32  »)
    - Extrait d'origine : From live brew-ratio calculations and on-device brew history to real-time water-retention measurement with Umbra, Onyx turns every brew into a record you can review and refine.
-12. **Rechargeable Smart Smoker Infuses Whiskey and Food With Real Wood Chip Smoke in Two Ways** [52f0e460a1f9] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
+11. **Rechargeable Smart Smoker Infuses Whiskey and Food With Real Wood Chip Smoke in Two Ways** [52f0e460a1f9] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/rechargeable-dual-mode-zh-smoker-kickstarter/439548/
    - Produit / marque devinés : Rechargeable Smart Smoker /  
    - Financement participatif : https://kickstarter.com/projects/zh-design/zh-smoker-instantly-infuse-whiskey-and-food-with-rich-smoke
    - Prix repérés : $40 (environ 37 €)
    - Description (traduite automatiquement) : Le ZH Smoker, rechargeable et portable, permet d’infuser de la fumée en un clin d’œil, avec deux façons d’ajouter une saveur fumée à vos boissons et à vos plats.
    - Extrait d'origine : The rechargeable, portable ZH Smoker offers one-touch masterclass smoke infusion, with two ways to add smoky flavor to your drinks and food.
+12. **【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ** [efed74618588] : potentiel 48/100 (taille 16, France 10, boutique 6, intérêt 9, prête 7)
+   - Lien : https://camp-fire.jp/projects/980996/view
+   - Produit / marque devinés : 【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ /  (JP)
+   - Campagne : 1019620.0 JPY collectés sur None (None %), 56.0 contributeurs, fin ?
+   - Financement participatif : https://camp-fire.jp/projects/980996/view
+   - Prix repérés : 419,720 円, 100,000円, 100,000 円, 250円 (environ 573 €)
+   - Description (traduite automatiquement) : Finition de qualité professionnelle grâce à la pierre à aiguiser coulissante fixe. Aiguisage de couteaux facile et professionnel avec réglage de l'angle de lame.
+   - Extrait d'origine : 【大好評第5弾】固定スライド砥石でプロ級の仕上がり。刃角調整可の簡単本格包丁研ぎ。EDGBLACK Fixもう包丁研ぎに迷わない！クランプ固定とスライド砥石でブレを無くしプロ級の切れ味に！角度は10～30°で無段階調整でき包丁からナイフまで対応。スライドバーを動かすだけ！刃こぼれを蘇らせます。
 13. **Mixly Holiday Cocktail Gift Sets** [af2c9cc146d1] : potentiel 48/100 (taille 10, France 10, boutique 6, intérêt 4, prête 18)
    - Lien : https://theawesomer.com/mixly-holiday-cocktail-gift-sets/822979/
    - Produit / marque devinés : Mixly Holiday Cocktail /  
@@ -173,57 +173,51 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 11,018円, ¥11,018, 000円 (environ 63 €)
    - Description (traduite automatiquement) : La grande promotion d'Amazon, « Amazon Black Friday », se déroule jusqu'au lundi 7 décembre à 23 h 59.
    - Extrait d'origine : Amazonのビッグセール「Amazonブラックフライデー」が12月7日（月）23時59分まで開催中。家電やガジェットだけでなく、日用品や食品など、あらゆるジャ
-25. **Keeper 14 oz Water Bottle** [a16c7dd05c8e] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://coolhunting.com/buy/keeper-14-oz-water-bottle/
-   - Produit / marque devinés : Keeper 14 /  
-   - Prix repérés : $50, $ 66.00, $ 1,650.00, $ 59.00 (environ 138 €)
-   - Description (traduite automatiquement) : Mais nous avons opté pour le Purist Keeper pour deux raisons.
-   - Extrait d'origine : Water bottles are as commodified as energy bars. But we’ve settled on the Purist Keeper for two reasons. First, its functional top seals tight and lets you sip any liquid, cold or hot, with a simpl…
-26. **Keep tabs on four steaks at once with Govee’s sleek wireless meat thermometer: $90 (Reg. $150)** [71a85dac54f0] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+25. **Keep tabs on four steaks at once with Govee’s sleek wireless meat thermometer: $90 (Reg. $150)** [71a85dac54f0] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://9to5toys.com/2026/12/11/goveelife-4-probe-wireless-meat-thermometer/
    - Produit / marque devinés : Keep /  
    - Prix repérés : $150, $90, $55, $9.50 (environ 120 €)
    - Description (traduite automatiquement) : Si chacun veut que son steak soit cuit d’une manière légèrement différente, vous pouvez donner à chacun sa propre cible et garder un œil sur tous les steaks pendant la cuisson.
    - Extrait d'origine : GoveeLife 4-Probe Wireless Meat Thermometer Buy for $90 (Reg. $150) What we love Four probes are what make this one...
-27. **Magnetic design, app alerts, more headline GoveeLife’s wireless meat thermometer at $54 (Reg. $100)** [acbb0e37d8a8] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+26. **Magnetic design, app alerts, more headline GoveeLife’s wireless meat thermometer at $54 (Reg. $100)** [acbb0e37d8a8] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://9to5toys.com/2026/12/09/goveelife-wireless-2-probe-meat-thermometer/
    - Produit / marque devinés : Magnetic design /  
    - Prix repérés : $100, $54, $275, $149 (environ 138 €)
    - Description (traduite automatiquement) : Les deux sondes sont sans fil, et l’écran dispose d’une base magnétique qui peut se fixer sur une surface appropriée à proximité du gril.
    - Extrait d'origine : GoveeLife Wireless 2-Probe Meat Thermometer Buy for $54 (Reg. $100) What we love To my eye, this looks a whole...
-28. **Recently-released MagSafe mount keeps your iPhone and water bottle off the gym floor, now $27** [487c325258e3] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+27. **Recently-released MagSafe mount keeps your iPhone and water bottle off the gym floor, now $27** [487c325258e3] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://9to5toys.com/2026/12/11/joyroom-dual-sided-magsafe-mount/
    - Produit / marque devinés : Recently-released MagSafe /  
    - Prix repérés : $27, $30, $45, $60 (environ 43 €)
    - Description (traduite automatiquement) : Le support MagSafe récemment lancé permet de garder votre iPhone et votre bouteille d’eau hors du sol de la salle de sport, maintenant à 27 $.
    - Extrait d'origine : JOYROOM Dual-Sided MagSafe Mount Buy for $27 (Reg. $30) What we love The water bottle hook is what makes this...
-29. **包丁を固定して、砥石を動かすのがミソ。プロ級の研ぎが手軽に再現できるらしい** [31a79450c02f] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+28. **包丁を固定して、砥石を動かすのがミソ。プロ級の研ぎが手軽に再現できるらしい** [31a79450c02f] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/machi-ya-edgblackfix-start-980996/
    - Produit / marque devinés : 包丁を固定して、砥石を動かすのがミソ。プロ級の研ぎが手軽に再現できるらしい /  
    - Prix repérés : 16,050 円 (environ 92 €)
    - Description (traduite automatiquement) : L'astuce consiste à immobiliser le couteau et à déplacer la pierre à aiguiser.
    - Extrait d'origine : 包丁研ぎで重要な角度設定は本体におまかせして、あとは砥石を動かすだけ。刃がブレにくく、素人でもプロのような仕上がりが実現。アウトドア用のナイフも対応。
-30. **Turbulence-proof airline tray table uses a gimbal to keep your coffee upright** [15de0bdb9a9d] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+29. **Turbulence-proof airline tray table uses a gimbal to keep your coffee upright** [15de0bdb9a9d] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.yankodesign.com/2026/12/07/turbulence-proof-airline-tray-table-uses-a-gimbal-to-keep-your-coffee-upright/?utm_source=rss&utm_medium=rss&utm_campaign=turbulence-proof-airline-tray-table-uses-a-gimbal-to-keep-your-coffee-upright
    - Produit / marque devinés : Turbulence-proof /  
    - Prix repérés : $50 (environ 46 €)
    - Description (traduite automatiquement) : La tablette d'avion anti-turbulence utilise un cardan pour maintenir votre café droit.
    - Extrait d'origine : Researchers at the University of Reading crunched four decades of weather data and found that severe clear-air turbulence over the North Atlantic jumped 55% between 1979 and 2020. In plain English, the sky is getting bumpier, and your tomat
-31. **Mr. Espresso Expands Ambassador Program With TCHO Chocolate’s Chief Chocolate Maker Brad Kintzer** [56f346e8aa97] : potentiel 46/100 (taille 10, France 10, boutique 4, intérêt 4, prête 18)
+30. **Mr. Espresso Expands Ambassador Program With TCHO Chocolate’s Chief Chocolate Maker Brad Kintzer** [56f346e8aa97] : potentiel 46/100 (taille 10, France 10, boutique 4, intérêt 4, prête 18)
    - Lien : https://sprudge.com/mr-espresso-expands-ambassador-program-with-tcho-chocolates-chief-chocolate-maker-brad-kintzer-1765138.html
    - Produit / marque devinés : Mr /  
    - Site de la marque (deviné) : https://mrespresso.com
    - Prix repérés : $7.75 (environ 7 €)
    - Description (traduite automatiquement) : Le partenariat entre une entreprise de café torréfié au bois et un chocolatier bean-to-bar réunit deux fournisseurs artisanaux emblématiques de la baie de San Francisco.
    - Extrait d'origine : Partnership of wood-roasted coffee company and bean-to-bar chocolate maker unites two iconic Bay Area craft purveyors.
-32. **【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場 包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～）** [f7b42758be95] : potentiel 45/100 (taille 10, France 10, boutique 6, intérêt 4, prête 15)
+31. **【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場 包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～）** [f7b42758be95] : potentiel 45/100 (taille 10, France 10, boutique 6, intérêt 4, prête 15)
    - Lien : https://prtimes.jp/main/html/rd/p/000001272.000008895.html
    - Produit / marque devinés : 【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場 包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～） /  
    - Site de la marque (deviné) : https://oisix.co.jp
    - Prix repérés : 1,835円 (environ 11 €)
    - Description (traduite automatiquement) : Communiqué de presse d'Oisix Inc. (9 décembre 2026, 11 h 00) Collaboration entre Oisix et le couple de cuisiniers populaires « Gucchi »…
    - Extrait d'origine : オイシックス株式会社のプレスリリース（2026年12月9日 11時00分）【レタス丸ごと1玉使用】Oisixと人気料理家「ぐっち夫婦」のコラボKitOisix新登場　包丁キャンセルメニュー「丸ごとレタスと豚の春雨中華煮込み」（12/10～）
-33. **Tetra Pak launches new bioreactor to reduce scale-up risks for new food producers** [bdb36557e70e] : potentiel 43/100 (taille 10, France 10, boutique 10, intérêt 11, prête 2)
+32. **Tetra Pak launches new bioreactor to reduce scale-up risks for new food producers** [bdb36557e70e] : potentiel 43/100 (taille 10, France 10, boutique 10, intérêt 11, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVlMYWZoZ3FqOFI1UFN1ajhCR3dVZVVLZU5rN1BEcUlPWEtqMFlxb3doMWRxYnRLeUdIV1ZudzQ4RksyUWY1S0tNc0lGNjhFaVNpYXNkSUNSMTZ1WnVpMU5TY0p4bUJ0THBQSmUxMW05MUU2Y1FVOXdLWlVrSERjb1NGM3lHZmVfWGFTcXV0Ujh5c0FZc2M4aGVXYk9UdEpxUHVyTTk0clZ3MVFOS2FYbGFmLTlXUWxiTUEwNks4elloTTZ20gHSAUFVX3lxTFBUbXNhN2hjdlBaajdUdjd3bWhweTVDY2lhTEFQUUpJOTVUbkFsYXFRclMxZVdHRTM5Si1kamNmM2RXUnZTSkY3NFZBcGhLeEtVZFcxbWVIOGdqc0JqQ0Q0ZVphZ0NjQ0VKT0pqXzdrZ2Jzdm5BRnQ1Mzh6SUdUaWpsNVA0MXlTQjBEWU1mNUJKVV9jUkoweUEzNEhCZVFYV2xFbkNINVU0dnFtQmdsWVZKT091VDRnZ3NqNjY1dTNJWUE2Q3N0NFVhX2lsRnpWLXN0UQ?oc=5
    - Produit / marque devinés : Tetra Pak /  
    - Description (traduite automatiquement) : Tetra Pak annonce le lancement de Tetra Pak Bioreactor EDF, une plateforme de bioréacteur à l'échelle du laboratoire conçue pour aider les entreprises de fermentation et de New Food à réduire
@@ -231,38 +225,44 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Extrait d'origine : Tetra Pak announces the launch of Tetra Pak Bioreactor EDF, a laboratory-scale bioreactor platform designed to help fermentation and New Food companies shorten 
    - Aussi dans : Food Ingredients First : https://news.google.com/rss/articles/CBMikgFBVV95cUxONWFKbWN5WlBBVnlSZkFsT0poUHJYVUgwbHQtOFlDTE9CSk1HX01fdVBjUjVZNGxpbXA0T0NKRjhPS0NHWnRSZ0Y0SVhKc0NETERuYTFXNWE2cDBhd3NvV3FxR3lxUmZBNld5UzlRV2hkZGYwaC0yaVQ3MmtuMThsYnN1cVJ5ekRYYzN0NmJNR3JrZw?oc=5
    - Aussi dans : Wisevoter : https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUozU2FWYkZJSVNHTWg0dTV2UnlvVjFwUElzcFBDa3hmV3EtcjRvVzZ5YTIza0RRTGdaRE5mYjBWMk9XTzhKeHpWSktTWXBHbkZ0V0JjYi16Q3dhcEY1ODdxNFRiM1ZyM2Z1S0pDMzZMOTJxSml0OUQ4NThNNE1YaGMxWDVqamVueGRCYTJn?oc=5
-34. **Last Year’s Viral $300 Water Bottle Just Got an Elevated New Version** [3e665399b90e] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+33. **Last Year’s Viral $300 Water Bottle Just Got an Elevated New Version** [3e665399b90e] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.gearpatrol.com/outdoors/okapa-code-z-5-limited-edition-luxury-water-bottle/
    - Produit / marque devinés : Last Year /  
    - Prix repérés : $300, $1,000, $50, $350 (environ 323 €)
    - Description (traduite automatiquement) : La bouteille d'eau à 300 $ qui a fait le buzz l'année dernière vient de se doter d'une nouvelle version améliorée.
    - Déjà disponible (source : https://www.gearpatrol.com/outdoors/okapa-code-z-5-limited-edition-luxury-water-bottle/ ; phrase : « Okapa Price and availability The Okapa Zone 5 is now available from the brand’s website. »)
    - Extrait d'origine : Okapa's mixed-material drinking vessel drops in its first-ever special edition, and with an even higher price tag.
-35. **This European Blender Is Way More Powerful Than the Fancy One I Got as a Wedding Gift** [3c741cdfa189] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+34. **This European Blender Is Way More Powerful Than the Fancy One I Got as a Wedding Gift** [3c741cdfa189] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/wilfa-powerfuel-xl-blender-review-23857205?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : This European Blender /  
    - Prix repérés : $350, $349.95 (environ 323 €)
    - Description (traduite automatiquement) : Cela m’a laissé un sentiment de frustration, et, pour être honnête, je ne l’ai pas beaucoup utilisé depuis. Alors, quand j’ai eu l’occasion d’essayer le blender Powerfuel XL de Wilfa, j’étais, je l’avoue, sceptique.
    - Extrait d'origine : I use it every week.
-36. **MAGNIFIQUE 8-in-1 Ceramic Rice Cooker** [d07b0eb778ca] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+35. **MAGNIFIQUE 8-in-1 Ceramic Rice Cooker** [d07b0eb778ca] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/magnifique-8-in-1-ceramic-rice-cooker/
    - Produit / marque devinés : MAGNIFIQUE 8-in-1 Ceramic /  
    - Prix repérés : $ 239.99 (environ 222 €)
    - Description (traduite automatiquement) : Le cuiseur à riz 8-en-1 de MAGNIFIQUE utilise une marmite en argile kaolin non revêtue, la logique floue et des modes de cuisson lente, de braisage et de cuisson à la vapeur.
    - Extrait d'origine : MAGNIFIQUE's 8-in-1 rice cooker uses an uncoated kaolin clay pot, fuzzy logic, and slow cook, braise, and steam modes.
-37. **With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York** [41f2620862bc] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
+36. **With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York** [41f2620862bc] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
    - Lien : https://dailycoffeenews.com/2026/12/07/with-fun-coffee-tins-earnest-pursuit-is-giving-it-an-honest-go-in-new-york/
    - Produit / marque devinés : With Fun Coffee Tins /  
    - Site de la marque (deviné) : https://coffeeindustryjobs.com
    - Prix repérés : $23, $25, $35.5 (environ 23 €)
    - Description (traduite automatiquement) : Une nouvelle entreprise de cafés de spécialité appelée Earnest Pursuit fait ses preuves à New York en vendant des cafés fraîchement torréfiés dans des contenants amusants et réutilisables en étain.
    - Extrait d'origine : New York City roaster Earnest Pursuit is putting specialty coffee in colorful, reusable 300-gram tins.
-38. **ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム** [9a070a110247] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+37. **ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム** [9a070a110247] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-amazon-oxo-coffeemaker-ttd/
    - Produit / marque devinés : ポンプでじゅわ〜っと抽出。電源・フィルター不要でちょっと変わったコーヒータイム /  
    - Prix repérés : 5,491 円, 6,600 円 (environ 38 €)
    - Description (traduite automatiquement) : La « cafetière à concentration rapide » d'OXO est un appareil qui permet de préparer un café infusé à froid en 5 minutes et un café chaud en 2 minutes.
    - Extrait d'origine : OXOの「クイック濃縮コーヒーメーカー」は、5分で水出し、2分でホットコーヒーが楽しめるアイテム。シンプルな操作と高いデザイン性でアウトドアでも使え、濃縮タイプだからアレンジも豊富です。
+38. **Siete regalos por menos de 50 euros con los que sorprender a ese amigo o familiar amante de la cocina** [c083aaea8406] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+   - Lien : https://www.directoalpaladar.com/seleccion/siete-regalos-50-euros-que-sorprender-a-ese-amigo-familiar-amante-cocina
+   - Produit / marque devinés : Siete /  
+   - Prix repérés : 18,99 eur, 23,99 eur, 29,99 eur, 34,99 eur (environ 35 €)
+   - Description (traduite automatiquement) : Sept cadeaux à moins de 50 euros pour surprendre cet ami ou ce membre de votre famille passionné de cuisine.
+   - Extrait d'origine : A veces para hacer el regalo perfecto solo hace falta conocer un poco a la persona, y todos tenemos en nuestra vida a alguien que ama cocinar o se considera...
 39. **バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5,000円台** [eec9bd4a6180] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/captain-stag-gas-burner-cooker-set/
    - Produit / marque devinés : バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5 /  

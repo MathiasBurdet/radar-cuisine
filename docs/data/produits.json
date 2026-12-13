@@ -1,5 +1,102 @@
 [
  {
+  "id": "c083aaea8406",
+  "titre": "Siete regalos por menos de 50 euros con los que sorprender a ese amigo o familiar amante de la cocina",
+  "resume": "A veces para hacer el regalo perfecto solo hace falta conocer un poco a la persona, y todos tenemos en nuestra vida a alguien que ama cocinar o se considera un foodie (amante de la comida). Para ellos tenemos una selección de regalos con los que es imposible fallar. Un set de cuchillos Mastechef por 34,99 euros que incluye un taco universal que protege las hojas y las mantiene afiladas. Una bandeja para comer en el sofá por 23,99 euros 18,99 euros versátil y cómoda, con soporte para móvil o tablet. Un cuecehuevos eléctrico por 29,99 euros capaz de hervir hasta seis huevos a la vez sin utilizar",
+  "lien": "https://www.directoalpaladar.com/seleccion/siete-regalos-50-euros-que-sorprender-a-ese-amigo-familiar-amante-cocina",
+  "liens": [
+   "https://directoalpaladar.com/seleccion/siete-regalos-50-euros-que-sorprender-a-ese-amigo-familiar-amante-cocina"
+  ],
+  "image": "https://i.blogs.es/4c8698/becca-tapert-kyh-o1jk7ee-unsplash/1024_2000.jpeg",
+  "source": "Directo al Paladar (Espagne)",
+  "type_source": "media cuisine",
+  "editeur": "",
+  "date_publication": "2026-12-13T12:01:23+00:00",
+  "vu_le": "2026-12-13T13:45:56+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
+  "categories": [
+   "Ustensiles"
+  ],
+  "financement": [],
+  "prix": [
+   "18,99 eur",
+   "23,99 eur",
+   "29,99 eur",
+   "34,99 eur",
+   "50 eur",
+   "50 euros",
+   "34,99 euros",
+   "23,99 euros"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 26,
+  "score": 26,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Directo al Paladar (Espagne)",
+    "editeur": "",
+    "titre": "Siete regalos por menos de 50 euros con los que sorprender a ese amigo o familiar amante de la cocina",
+    "lien": "https://www.directoalpaladar.com/seleccion/siete-regalos-50-euros-que-sorprender-a-ese-amigo-familiar-amante-cocina",
+    "date": "2026-12-13T12:01:23+00:00"
+   }
+  ],
+  "cle": [
+   "amante",
+   "amigo",
+   "cocina",
+   "con",
+   "ese",
+   "euros",
+   "familiar",
+   "los",
+   "menos",
+   "por",
+   "que",
+   "regalos",
+   "siete",
+   "sorprender"
+  ],
+  "nom_produit": "Siete",
+  "enrichi": "2026-12-13",
+  "lecture_v": 4,
+  "description": "A veces para hacer el regalo perfecto solo hace falta conocer un poco a la persona, y todos tenemos en nuestra vida a alguien que ama cocinar o se considera...",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-13": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 42,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 16,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 35 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 35,
+  "description_fr": {
+   "texte": "Sept cadeaux à moins de 50 euros pour surprendre cet ami ou ce membre de votre famille passionné de cuisine.",
+   "empreinte": "8ed0f2d012",
+   "traduit": true,
+   "langue": "es"
+  }
+ },
+ {
   "id": "78e56bbb4314",
   "titre": "AZURE TITAN Nonstick Pure Titanium Frying Pan is Built for Everyday Cooking",
   "resume": "Bad cookware is a hassle to deal with: Food sticks to the surface, and cleaning becomes a chore. Not to mention, if the material quality of the cookware is bad, it will even alter the food’s taste. The AZURE TITAN frying pan by Everstt Ti has a Grade 1 pure titanium cooking surface with a [...] This article, AZURE TITAN Nonstick Pure Titanium Frying Pan is Built for Everyday Cooking , originally appeared on Homecrux and is syndicated here with full permission.",
@@ -13,7 +110,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T07:51:36+00:00",
   "vu_le": "2026-12-13T09:57:00+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -28,8 +125,8 @@
   "exclu": false,
   "raisons_exclusion": [],
   "deja_cite": false,
-  "score_base": 44,
-  "score": 44,
+  "score_base": 62,
+  "score": 62,
   "nb_sources": 1,
   "mentions": [
    {
@@ -102,7 +199,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T07:00:00+00:00",
   "vu_le": "2026-12-13T09:57:00+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Préparation"
   ],
@@ -198,7 +295,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T23:14:00+00:00",
   "vu_le": "2026-12-13T06:21:43+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -292,7 +389,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T01:00:30+00:00",
   "vu_le": "2026-12-13T02:00:46+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Préparation",
    "Cuisson"
@@ -548,7 +645,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T14:00:15+00:00",
   "vu_le": "2026-12-12T21:27:31+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Préparation"
   ],
@@ -653,7 +750,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T09:15:00+00:00",
   "vu_le": "2026-12-12T09:43:17+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -887,7 +984,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T21:14:27+00:00",
   "vu_le": "2026-12-11T21:27:34+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1209,7 +1306,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T17:44:43+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1318,7 +1415,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T17:05:01+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Boissons"
   ],
@@ -2210,7 +2307,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Boissons"
   ],
@@ -2329,7 +2426,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -2816,7 +2913,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2892,9 +2989,8 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 980670.0,
-   "contributeurs": 54.0,
-   "pourcentage": 980.0
+   "collecte": 1019620.0,
+   "contributeurs": 56.0
   },
   "enrichi": "2026-12-10",
   "lecture_v": 4,
@@ -2921,25 +3017,25 @@
    },
    "2026-12-13": {
     "sources": 1,
-    "collecte_eur": 5622,
-    "contributeurs": 54.0
+    "collecte_eur": 5846,
+    "contributeurs": 56.0
    }
   },
   "tendance": "hausse",
-  "potentiel": 56,
+  "potentiel": 48,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 6,
-   "interet": 13,
-   "pret": 11
+   "interet": 9,
+   "pret": 7
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 573 € : hors de la cible 30 à 400 €",
-   "interet": "5 622 € collectés, objectif atteint à 980.0 %, en hausse cette semaine",
-   "pret": "cherche des revendeurs, campagne réussie : production probable"
+   "interet": "5 846 € collectés, en hausse cette semaine",
+   "pret": "cherche des revendeurs"
   },
   "prix_eur": 573,
   "description_fr": {
@@ -2963,7 +3059,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3106,7 +3202,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T22:30:04+00:00",
   "vu_le": "2026-12-10T02:03:08+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Préparation"
   ],
@@ -4055,7 +4151,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -4175,7 +4271,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -5083,7 +5179,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T00:06:59+00:00",
   "vu_le": "2026-12-09T01:40:57+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Préparation",
    "Café et thé"
@@ -6339,7 +6435,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Conservation"
   ],
@@ -6477,7 +6573,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T14:00:41+00:00",
   "vu_le": "2026-12-08T01:39:29+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -7030,7 +7126,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -10191,7 +10287,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -13442,7 +13538,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T11:58:21+00:00",
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Préparation"
   ],
@@ -16721,7 +16817,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -16885,7 +16981,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -18489,7 +18585,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-13T09:57:00+00:00",
+  "vu_dernier": "2026-12-13T13:45:56+00:00",
   "categories": [
    "Cuisson"
   ],
