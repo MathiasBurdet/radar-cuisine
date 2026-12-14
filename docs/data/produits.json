@@ -1,5 +1,87 @@
 [
  {
+  "id": "7d8c5c1d84f5",
+  "titre": "Cocktail Mixer Ingredients - Boiron Sources Half of Its Banana Puree Through Ecuador Farms (TrendHunter.com)",
+  "resume": "( TrendHunter.com ) Boiron is updating its banana puree for bartenders with a sourcing model tied to Ecuadorian farms and stricter labor and farming standards. In 2026, half of the bananas in the puree will move...",
+  "lien": "https://www.trendhunter.com/trends/cocktail-mixer-ingredients",
+  "liens": [
+   "https://trendhunter.com/trends/cocktail-mixer-ingredients"
+  ],
+  "image": "https://cdn.trendhunterstatic.com/phpthumbnails/661/661645/661645_1_468.jpeg",
+  "source": "Trend Hunter",
+  "type_source": "media tendances",
+  "editeur": "",
+  "date_publication": "2026-12-14T12:07:00+00:00",
+  "vu_le": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "categories": [
+   "Préparation",
+   "Boissons"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 44,
+  "score": 44,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Trend Hunter",
+    "editeur": "",
+    "titre": "Cocktail Mixer Ingredients - Boiron Sources Half of Its Banana Puree Through Ecuador Farms (TrendHunter.com)",
+    "lien": "https://www.trendhunter.com/trends/cocktail-mixer-ingredients",
+    "date": "2026-12-14T12:07:00+00:00"
+   }
+  ],
+  "cle": [
+   "banana",
+   "boiron",
+   "cocktail",
+   "com",
+   "ecuador",
+   "farms",
+   "half",
+   "ingredients",
+   "mixer",
+   "puree",
+   "sources",
+   "through",
+   "trendhunter"
+  ],
+  "nom_produit": "Cocktail Mixer Ingredients",
+  "enrichi": "2026-12-14",
+  "lecture_v": 4,
+  "description": "Boiron is updating its banana puree for bartenders with a sourcing model tied to Ecuadorian farms and stricter labor and farming standards.",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-14": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 36,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null
+ },
+ {
   "id": "78e4e66085b4",
   "titre": "Make Room exhibition stresses \"scale and realities of youth homelessness\" in London",
   "resume": "Local charity New Horizon Youth Centre and university Central Saint Martins have curated an exhibition of cardboard models of safe spaces, aiming to draw attention to youth homelessness in London. The post Make Room exhibition stresses \"scale and realities of youth homelessness\" in London appeared first on Dezeen .",
@@ -13,7 +95,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Préparation"
   ],
@@ -102,7 +184,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T07:15:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -194,7 +276,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -268,9 +350,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 92870.0,
-   "contributeurs": 13.0,
-   "pourcentage": 18.0
+   "collecte": 115440.0,
+   "contributeurs": 16.0,
+   "pourcentage": 23.0
   },
   "enrichi": "2026-12-14",
   "lecture_v": 4,
@@ -279,8 +361,8 @@
   "historique": {
    "2026-12-14": {
     "sources": 1,
-    "collecte_eur": 532,
-    "contributeurs": 13.0
+    "collecte_eur": 662,
+    "contributeurs": 16.0
    }
   },
   "tendance": "",
@@ -296,7 +378,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 532 € : hors de la cible 30 à 400 €",
-   "interet": "532 € collectés",
+   "interet": "662 € collectés",
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 532,
@@ -467,7 +549,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-14T06:11:53+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -594,7 +676,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T15:15:21+00:00",
   "vu_le": "2026-12-13T17:27:35+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Préparation"
   ],
@@ -790,7 +872,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T07:51:36+00:00",
   "vu_le": "2026-12-13T09:57:00+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -897,7 +979,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T07:00:00+00:00",
   "vu_le": "2026-12-13T09:57:00+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1724,7 +1806,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T21:14:27+00:00",
   "vu_le": "2026-12-11T21:27:34+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Préparation"
   ],
@@ -3139,7 +3221,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Boissons"
   ],
@@ -3263,7 +3345,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -3770,7 +3852,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -3939,7 +4021,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5090,7 +5172,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5215,7 +5297,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -7476,7 +7558,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Conservation"
   ],
@@ -8197,7 +8279,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -9796,7 +9878,7 @@
   "editeur": "",
   "date_publication": "2026-12-03T15:00:00+00:00",
   "vu_le": "2026-12-06T09:09:40+00:00",
-  "vu_dernier": "2026-12-14T10:31:33+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -9938,7 +10020,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T08:00:00+00:00",
   "vu_le": "2026-12-06T09:09:40+00:00",
-  "vu_dernier": "2026-12-14T10:31:33+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -11487,7 +11569,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -18227,7 +18309,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -18396,7 +18478,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -20050,7 +20132,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T17:51:54+00:00",
   "categories": [
    "Cuisson"
   ],

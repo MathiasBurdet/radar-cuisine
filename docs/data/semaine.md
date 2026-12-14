@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 14/12/2026)
 
-64 nouveautés repérées en 7 jours, dont 59 candidates (hors marques connues et produits déjà cités).
+63 nouveautés repérées en 7 jours, dont 58 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -167,34 +167,27 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : $ 239.99 (environ 222 €)
    - Description (traduite automatiquement) : Le cuiseur à riz 8-en-1 de MAGNIFIQUE utilise une marmite en argile kaolin non revêtue, la logique floue et des modes de cuisson lente, de braisage et de cuisson à la vapeur.
    - Extrait d'origine : MAGNIFIQUE's 8-in-1 rice cooker uses an uncoated kaolin clay pot, fuzzy logic, and slow cook, braise, and steam modes.
-25. **With Fun Coffee Tins, Earnest Pursuit is Giving it an Honest Go in New York** [41f2620862bc] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
-   - Lien : https://dailycoffeenews.com/2026/12/07/with-fun-coffee-tins-earnest-pursuit-is-giving-it-an-honest-go-in-new-york/
-   - Produit / marque devinés : With Fun Coffee Tins /  
-   - Site de la marque (deviné) : https://coffeeindustryjobs.com
-   - Prix repérés : $23, $25, $35.5 (environ 23 €)
-   - Description (traduite automatiquement) : Une nouvelle entreprise de cafés de spécialité appelée Earnest Pursuit fait ses preuves à New York en vendant des cafés fraîchement torréfiés dans des contenants amusants et réutilisables en étain.
-   - Extrait d'origine : New York City roaster Earnest Pursuit is putting specialty coffee in colorful, reusable 300-gram tins.
-26. **Siete regalos por menos de 50 euros con los que sorprender a ese amigo o familiar amante de la cocina** [c083aaea8406] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+25. **Siete regalos por menos de 50 euros con los que sorprender a ese amigo o familiar amante de la cocina** [c083aaea8406] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/seleccion/siete-regalos-50-euros-que-sorprender-a-ese-amigo-familiar-amante-cocina
    - Produit / marque devinés : Siete /  
    - Prix repérés : 18,99 eur, 23,99 eur, 29,99 eur, 34,99 eur (environ 35 €)
    - Description (traduite automatiquement) : Sept cadeaux à moins de 50 euros pour surprendre cet ami ou ce membre de votre famille passionné de cuisine.
    - Extrait d'origine : A veces para hacer el regalo perfecto solo hace falta conocer un poco a la persona, y todos tenemos en nuestra vida a alguien que ama cocinar o se considera...
-27. **バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5,000円台** [eec9bd4a6180] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+26. **バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5,000円台** [eec9bd4a6180] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/captain-stag-gas-burner-cooker-set/
    - Produit / marque devinés : バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5 /  
    - Prix repérés : 5,000円, 5,786 円, 9,720円, 5,600円 (environ 33 €)
    - Description (traduite automatiquement) : Transportez le réchaud et le cuiseur ensemble.
    - Extrait d'origine : キャプテンスタッグの小型ガスバーナーコンロ・クッカーセットが42％オフの5,600円に。ガスカートリッジも収まるコンパクトさや、寒い日の外遊び・防災用品の見直しにオススメ。
-28. **支援総額4000万円超万能フライパン『まるっとパン』スチーマー・ざる付きで再販！** [4c6107eb0b2a] : potentiel 40/100 (taille 16, France 10, boutique 6, intérêt 6, prête 2)
+27. **支援総額4000万円超万能フライパン『まるっとパン』スチーマー・ざる付きで再販！** [4c6107eb0b2a] : potentiel 40/100 (taille 16, France 10, boutique 6, intérêt 6, prête 2)
    - Lien : https://camp-fire.jp/projects/999014/view
    - Produit / marque devinés : 支援総額4000万円超万能フライパン『まるっとパン』スチーマー・ざる付きで再販！ /  (JP)
-   - Campagne : 92870.0 JPY collectés sur None (18.0 %), 13.0 contributeurs, fin ?
+   - Campagne : 115440.0 JPY collectés sur None (23.0 %), 16.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/999014/view
    - Prix repérés : 92,870 円, 500,000円, 500,000 円, 228円 (environ 532 €)
    - Description (traduite automatiquement) : Montant des dons : 34 millions de yens en 2023. Le projet « Marutto Pan » s'est achevé sur un grand succès.
    - Extrait d'origine : 2023年に支援金額3400万円。2024年9月に600万円。大好評で終了した『まるっとパン』のプロジェクト。 その際に限定でセットしていたスチーマーも非常に評判が高く、再販・スチーマーのみ販売のご要望もたくさんいただいており、再プロジェクトを開催することとなりました！新商品のザルも追加されています
-29. **【燕三条製】“切る”も“魅せる”もこれ一枚。薄くて軽い、長く使える純チタンまな板** [23673a345bf2] : potentiel 40/100 (taille 16, France 10, boutique 6, intérêt 6, prête 2)
+28. **【燕三条製】“切る”も“魅せる”もこれ一枚。薄くて軽い、長く使える純チタンまな板** [23673a345bf2] : potentiel 40/100 (taille 16, France 10, boutique 6, intérêt 6, prête 2)
    - Lien : https://camp-fire.jp/projects/974971/view
    - Produit / marque devinés : 【燕三条製】“切る”も“魅せる”もこれ一枚。薄くて軽い、長く使える純チタンまな板 /  (JP)
    - Campagne : 9660.0 JPY collectés sur None (9.0 %), 1.0 contributeurs, fin ?
@@ -202,7 +195,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 0 円, 100,000円, 100,000 円, 250円 (environ 573 €)
    - Description (traduite automatiquement) : « NOMA Ti », une planche à découper en titane pur fabriquée à Tsubame, d'une épaisseur d'environ 0,6 mm et d'un poids d'environ 146 g, réalisée en titane d'une pureté de 99,5 %.
    - Extrait d'origine : 純度99.5％のチタンを使用し、薄さ約0.6mm・重さ約146gに仕上げた、燕製の純チタンカッティングボード「NOMA Ti」。片隅の曲げ加工で持ち上げやすく、切った食材をそのまま食卓へ出せる、落ち着いたマット仕上げです。毎日の「出す・切る・洗う・しまう」を軽やかにします。
-30. **基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！** [add9ec5827bb] : potentiel 39/100 (taille 10, France 10, boutique 6, intérêt 11, prête 2)
+29. **基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！** [add9ec5827bb] : potentiel 39/100 (taille 10, France 10, boutique 6, intérêt 11, prête 2)
    - Lien : https://www.atpress.ne.jp/news/656167
    - Produit / marque devinés : 基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！ /  
    - Prix repérés : 2,640円, 2,200円, 1,980円 (environ 13 €)
@@ -211,32 +204,36 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Aussi dans : ニコニコニュース : https://news.google.com/rss/articles/CBMic0FVX3lxTE9XazloU0liN3B1LWJHQV94NkVrUlZrQkx2QnVuc25Mc1JxY3dmM1NxOWFRTHBoZjdQVy1xQ1RHN0pIdk9rV2dYN19fSlplZzN4LXozUGszMDhkSkZXWmJwamQ1Zm91YVk4LTFzeXVzS3p4dmM?oc=5
    - Aussi dans : Infoseek : https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wN09xa09QblBSUjM2bEZwTGF5OUZxTlJXdXQ4bGxubE5TeFVyel95WkN6Z2RfeXU2RF9oYjVHT25JbUZjYlVGdW81N25TbDBvZWVsaE1HSnBOQXBKb1R6aw?oc=5
    - Aussi dans : ニコニコニュース : https://news.google.com/rss/articles/CBMiVEFVX3lxTE85aThfLWZ0ZEt4Rldtcnh0dUVNVk5WZm5yaDBZdVhMNXViR0hydWdoZFg1U0lEX2kwdUVqX0d2OXEzWVJPUTNHSERCMEdMcDdrRjdjcA?oc=5
-31. **써모스, 프라이팬 신제품 출시…키친웨어 라인업 확대** [7064adc7e048] : potentiel 39/100 (taille 10, France 10, boutique 10, intérêt 7, prête 2)
+30. **써모스, 프라이팬 신제품 출시…키친웨어 라인업 확대** [7064adc7e048] : potentiel 39/100 (taille 10, France 10, boutique 10, intérêt 7, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJV25nQ3ZuZzRyT2RXQXNybTN4MEhPcHg1a0dFWEhzZmNQbTZXdFJ3azFsSEdHRjBGM19QSGdSMDBsWUZkbmx3dGhqR2NqM01ia1NjbVIxLVh3YlRvdW0yalZfbWI?oc=5
    - Produit / marque devinés : 써모스 /  
    - Prix repérés : 9,027,270원 (environ None €)
    - Description (traduite automatiquement) : Lancement de nouveaux produits : poêles et casseroles Thermos… Élargissement de la gamme d'ustensiles de cuisine.
    - Extrait d'origine : 매일일보 = 강소슬 기자 | 글로벌 보온병 브랜드 써모스가 프라이팬 신제품을 출시하며 주방용품 시장 경쟁력 강화에 나선다.써모스는 ‘플라즈마Z 논스틱 프라이팬’과
    - Aussi dans : 아시아투데이 : https://news.google.com/rss/articles/CBMibkFVX3lxTFBhbHlIOE9tVDZVdFVlelRXVElFR3hZeFB5QV9faWhKWV9MWkJzNXZjV0hZSk1FbE9IaEhpSjhvYnpHelVRdXB4T3lGaTljcU9wTDNZUFBpWnFwM3o1cHhKcjRNTUtNUXBrcHlDMEt3?oc=5
-32. **AOTI ​AI 電動真空海王杯 💦 毫秒級動態辨識・影片怎麼動・它就怎麼動** [6becc7e8650c] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+31. **AOTI ​AI 電動真空海王杯 💦 毫秒級動態辨識・影片怎麼動・它就怎麼動** [6becc7e8650c] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.flyingv.cc/projects/37554
    - Produit / marque devinés : AOTI /  (TW)
    - Financement participatif : https://flyingv.cc/projects/37554
    - Prix repérés : $6,880, $2,000, $13,760, $5,780 (environ 1848 €)
    - Description (traduite automatiquement) : AOTI AI Coupe Neptune à vide électrique Reconnaissance dynamique de niveau milliseconde ; comment la vidéo bouge ; c'est ainsi qu'elle bouge.
    - Extrait d'origine : 別再當螢幕前的觀眾！AOTI 海王杯以 AI 毫秒偵測，片中女神怎麼動、它就怎麼動，一鍵連線App，自由調配百種玩法，等你來解鎖！
-33. **一杯で子どもたちに文房具を。幻のカンボジアコーヒーを焼く焙煎機を新しくしたい！** [53466694c99b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+32. **一杯で子どもたちに文房具を。幻のカンボジアコーヒーを焼く焙煎機を新しくしたい！** [53466694c99b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pOUZZb2N2aGhuVU1wSHV5VlZYelJOVlpDVU56SDczaTE5d3FGSEpCbjRtUk50R0R6UmdCZjFEWElqeENkZjdLSlE5T3pNNGNWX0Q4?oc=5
    - Produit / marque devinés : 一杯で子どもたちに文房具を。幻のカンボジアコーヒーを焼く焙煎機を新しくしたい！ /  
    - Prix repérés : 1,242,500 円, 1,500,000円, 1,500,000 円, 3,000 円 (environ 17 €)
    - Description (traduite automatiquement) : Offrez des fournitures scolaires aux enfants avec une tasse.
    - Extrait d'origine : 内戦で一度途絶えかけた、幻のカンボジアコーヒー。その農園から豆を買い、日本で焙煎してお届けしています。売上の5%は、現地の子どもたちの文房具に。今の焙煎機は一度に250gしか焼けません。1kg焼ける焙煎機を迎えて、この輪を一緒に広げる仲間「crew」を募集します。
-34. **Unofficial -=S=- Port Brings Full Touch Support to Blender onto iPad** [f42ed381cdff] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+33. **Unofficial -=S=- Port Brings Full Touch Support to Blender onto iPad** [f42ed381cdff] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.geeky-gadgets.com/blender-for-ipados-beta-release/
    - Produit / marque devinés : Unofficial /  
    - Description (traduite automatiquement) : Blender 5.3 est désormais disponible sur les iPad compatibles via -=S=-, un portage gratuit, non officiel et open source de la suite de création 3D pour ordinateur de bureau.
    - Déjà disponible (source : https://www.geeky-gadgets.com/blender-for-ipados-beta-release/ ; phrase : « Blender 5.3 is now available on compatible iPads through -=S=-, a free, unofficial and open source port of the desktop 3D creation suite. »)
    - Extrait d'origine : Install the Blender for iPadOS early beta through Apple TestFlight today. The new touch interface brings collapsible toolboxes and Joy-Con controller support.
+34. **Cocktail Mixer Ingredients - Boiron Sources Half of Its Banana Puree Through Ecuador Farms (TrendHunter.com)** [7d8c5c1d84f5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+   - Lien : https://www.trendhunter.com/trends/cocktail-mixer-ingredients
+   - Produit / marque devinés : Cocktail Mixer Ingredients /  
+   - Extrait d'origine : Boiron is updating its banana puree for bartenders with a sourcing model tied to Ecuadorian farms and stricter labor and farming standards.
 35. **『たまごっち』30周年でカリタとコラボ！限定コーヒーミル、波佐見焼ドリッパー＆マグカップが登場** [2a20ac12cfa7] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiUEFVX3lxTFByYi1tcS1Ocm9jUHcwSHp4Vm8xbGtjNFBQanZmc1h3ZFJLZjgxbXlkWTNZeDhIbUN1SlF4SmY4c0V1NTJRc2tZemVCZkNNUFQ5?oc=5
    - Produit / marque devinés : 『たまごっち』30周年でカリタとコラボ！限定コーヒーミル、波佐見焼ドリッパー＆マグカップが登場 /  
@@ -353,22 +350,17 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : $ 55, $ 24, $ 22, $ 230 (environ 51 €)
    - Description (traduite automatiquement) : Aux Émirats arabes unis, le musée conçu par Frank Gehry soulève des questions sur la manière dont l'architecture peut répondre à des œuvres d'art de plus en plus ambitieuses.
    - Extrait d'origine : in the uae, the frank gehry-designed museum raises questions about how architecture can respond to increasingly ambitious works of art.
-56. **Stop-Motion LEGO Pizza Factory** [cd1b2a54dac0] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
-   - Lien : https://theawesomer.com/stop-motion-lego-pizza-factory/823088/
-   - Produit / marque devinés : Stop-Motion LEGO Pizza Factory /  
-   - Description (traduite automatiquement) : L'animateur tomosteen a créé ce charmant court métrage en stop-motion plein d'humour qui met en scène une usine de pizzas LEGO dirigée par de minuscules canards.
-   - Extrait d'origine : Animator tomosteen created this charming and playful stop-motion short film that shows off a LEGO pizza factory run by tiny ducks. The factory has
-57. **PAR Technology Launches PAR Handheld, Built for the Speed and Scale of Quick Service and Fast Casual** [9db344e58039] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+56. **PAR Technology Launches PAR Handheld, Built for the Speed and Scale of Quick Service and Fast Casual** [9db344e58039] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261208589060/en/PAR-Technology-Launches-PAR-Handheld-Built-for-the-Speed-and-Scale-of-Quick-Service-and-Fast-Casual/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : PAR Technology Launches /  
    - Description (traduite automatiquement) : PAR Technology Corporation (NYSE : PAR) a annoncé aujourd’hui le lancement de PAR® Handheld, un nouveau dispositif de point de vente portable conçu pour la rapidité et l’envergure de la restauration rapide et…
    - Extrait d'origine : NEW HARTFORD, N.Y.--(BUSINESS WIRE)--PAR Technology Corporation (NYSE: PAR) today announced the launch of PAR® Handheld, a new handheld point-of-sale device built for the speed and scale of quick service and fast casual multi-unit restauran
-58. **Impulse Coffees announces new brand identity as IMPLSE** [343ada312f7b] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+57. **Impulse Coffees announces new brand identity as IMPLSE** [343ada312f7b] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMinAFBVV95cUxQMUZfbDFNQ0FYNVhWUF9qdllQMTZDUGhONm9pRnJRT1BQNGRSQmRYQ0VlQmY4V1NmOVhleERhWUNsOEV4OUY2RmE1QmJZTmNSZGVpZzJ0ZVdaRjJEZTllTWg4bkluYjhyMFpIQWpoT2pvVVFsODc3ZVlDUmpTRWc2U09mMGxHVWZGTVZRdDhpbkZvWC0wRlpOOVRrUWjSAZwBQVVfeXFMUDFGX2wxTUNBWDVYVlBfanZZUDE2Q1BoTjZvaUZyUU9QUDRkUkJkWENFZUJmOFdTZjlYZXhEYVlDbDhFeDlGNkZhNUJiWU5jUmRlaWcydGVXWkYyRGU5ZU1oOG5JbmI4cjBaSEFqaE9qb1VRbDg3N2VZQ1JqU0VnNlNPZjBsR1VmRk1WUXQ4aW5Gb1gtMEZaTjlUa1Fo?oc=5
    - Produit / marque devinés : Impulse Coffees /  
    - Description (traduite automatiquement) : Dans le cadre de son changement de marque, Impulse Coffees a supprimé le mot « Coffees » et le « U » de son nom, car elle s'étend désormais au-delà du café, et lance Stacked Protein sous sa nouvelle identité IMPLSE.
    - Extrait d'origine : As part of the rebrand, Impulse Coffees dropped ‘Coffees’ and the ‘U’ from its name as it expands beyond coffee, launching Stacked Protein under its new IMPLSE identity.
-59. **Alta Resource Technologies Demonstrates Protein-Based Rare Earth Separation at Scale, Raises Additional Investment to Transform Mineral Refining** [f979b56609fe] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+58. **Alta Resource Technologies Demonstrates Protein-Based Rare Earth Separation at Scale, Raises Additional Investment to Transform Mineral Refining** [f979b56609fe] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261211088402/en/Alta-Resource-Technologies-Demonstrates-Protein-Based-Rare-Earth-Separation-at-Scale-Raises-Additional-Investment-to-Transform-Mineral-Refining/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : Alta Resource Technologies /  
    - Description (traduite automatiquement) : BOULDER, Colorado--(BUSINESS WIRE)--Alta Resource Technologies (« Alta »), pionnier dans l'utilisation de la biochimie avancée pour transformer la séparation des minéraux, a annoncé aujourd'hui que son installation de démonstration Alta Plant 1 (AP 1)…
