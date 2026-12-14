@@ -2,7 +2,7 @@
 
 Ce fichier est la mémoire du projet. Il dit ce que fait le radar, où se règle chaque chose, ce qui a changé et comment reprendre le travail sans l'historique d'une conversation.
 
-**Dernière mise à jour : 8 décembre 2026.** Règle : chaque fois que le radar, ses réglages ou la tâche du lundi changent, on met à jour ce fichier dans la même modification.
+**Dernière mise à jour : 14 décembre 2026.** Règle : chaque fois que le radar, ses réglages ou la tâche du lundi changent, on met à jour ce fichier dans la même modification.
 
 ## Reprendre le travail avec un nouveau Claude
 
@@ -52,7 +52,8 @@ Le lundi n'a le droit que d'**ajouter** (5 réglages au plus). Un contrôle auto
 | Tâche planifiée du lundi | claude.ai, projet « Création d'entreprise » | copie dans ce fichier |
 | Rapports du lundi | Claude Docs sur claude.ai (liens plus bas) | liens seulement |
 | Bureau des agents (bloc « Radar cuisine ») | page claude.ai : https://claude.ai/artifact/9L4tEw3LwVhTMYmxZYdZ1Y | non |
-| Liste détaillée des produits déjà cités (`deja-vus.md`), historique des versions de la tâche, audits | fichiers du projet claude.ai (`veille-cuisine/`, `radar-cuisine-audit/`) | non (seulement les noms, dans `config/deja-vus.txt`) |
+| Liste détaillée des produits déjà cités (`deja-vus.md`) et liste des rapports (`editions.md`) | `veille-cuisine/` de ce dépôt (copie du 14 déc.). Jusqu'à la bascule de la tâche du lundi, celle-ci écrit encore dans les fichiers du projet claude.ai : c'est eux qui font foi | oui |
+| Historique des versions de la tâche, audits | fichiers du projet claude.ai (`radar-cuisine-audit/`), recopiés dans l'espace Jarvis le 11 déc. | non |
 | Ton suivi de prospection (statuts, notes) | ton navigateur, et ta feuille Google Sheets si tu l'as installée | non (volontairement : il est privé) |
 
 ## Comptes et accès
@@ -78,6 +79,8 @@ Aucun mot de passe, code ni clé n'est écrit ici, et il ne faut jamais en mettr
 | 2 déc. 2026 | Audit des failles (24 constats). PR 12 corrige les points critiques et importants : collecte jamais perdue, alerte si échec, garde-fou automatique sur GitHub, liens Google Actualités lus, doublons regroupés, contacts des marques, bouton « Écrire à la marque ». |
 | 7 déc. 2026 | 2e rapport : https://claude.ai/artifact/9A9PeWDFhnVq8mYW3KQM8M. Premiers ajouts automatiques (une recherche GREEN FUNDING, le mot シェイカー, les grands groupes Nitori et Lidl). |
 | 8 déc. 2026 | Tâche du lundi : nouvelle étape 4, qui met à jour le bloc « Radar cuisine » du bureau. Création de ce carnet de suivi. |
+| 14 déc. 2026 | 3e rapport : https://claude.ai/artifact/7f7s1sV6zbco7LeWVRYjhG. Ajouts automatiques : grands groupes Tetra Pak, Iwatani, KitchenAid (coréen), exclusion « (reg. $ », marque connue Govee. |
+| 14 déc. 2026 | Migration vers Jarvis : `deja-vus.md` et `editions.md` recopiés depuis les fichiers du projet claude.ai dans `veille-cuisine/`. La tâche du lundi les lira ici après la bascule (prévue avant le 21 déc.). |
 
 Les ajouts automatiques du lundi sont détaillés semaine par semaine dans `docs/data/journal-ameliorations.md`.
 
@@ -89,7 +92,7 @@ Les ajouts automatiques du lundi sont détaillés semaine par semaine dans `docs
 - **Ce que le radar ne lit pas** (règles des sites) : Kickstarter, Indiegogo, BackerKit, Wadiz, Zeczec, Amazon… C'est pour ça que la recherche du lundi est indispensable.
 - **Notes automatiques** : les articles Google Actualités sans prix ni site ont souvent la même note. La note aide à trier, elle ne remplace pas le jugement.
 - **Traductions** gratuites et limitées par jour : certaines descriptions peuvent manquer.
-- **Ce qui n'est pas dans ce dépôt** (voir « Où vit chaque chose ») : la liste détaillée des produits déjà cités et les rapports restent sur claude.ai. Si tu perds le projet, la liste des noms dans `config/deja-vus.txt` suffit pour ne pas reproposer un produit.
+- **Ce qui n'est pas dans ce dépôt** (voir « Où vit chaque chose ») : les rapports restent sur claude.ai. La liste détaillée des produits déjà cités est copiée dans `veille-cuisine/` depuis le 14 déc. ; d'ici la bascule, la tâche du lundi complète encore la version claude.ai, à recopier ici si un lundi passe avant la bascule.
 - **La tâche du lundi** vit sur claude.ai : si tu la changes là-bas, pense à recopier le nouveau texte ci-dessous (ou demande à Claude de le faire).
 
 ## Texte actuel de la tâche planifiée du lundi
