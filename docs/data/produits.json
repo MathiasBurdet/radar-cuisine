@@ -1,5 +1,90 @@
 [
  {
+  "id": "5ede1818e862",
+  "titre": "Whiskey-Based Holiday Cocktails - Crown Royal Celebrates Canadian Heritage This Holiday (TrendHunter.com)",
+  "resume": "( TrendHunter.com ) Crown Royal is celebrating its 85-year legacy by spotlighting the Canadian craftsmanship and the traditions that have shaped its brand identity. Mashed, distilled and aged in Gimli, Manitoba, and...",
+  "lien": "https://www.trendhunter.com/trends/crown-deluxe-ginger",
+  "liens": [
+   "https://trendhunter.com/trends/crown-deluxe-ginger"
+  ],
+  "image": "https://cdn.trendhunterstatic.com/phpthumbnails/661/661989/661989_1_468.jpeg",
+  "source": "Trend Hunter",
+  "type_source": "media tendances",
+  "editeur": "",
+  "date_publication": "2026-12-14T13:17:00+00:00",
+  "vu_le": "2026-12-14T21:25:26+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
+  "categories": [
+   "Boissons"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 24,
+  "score": 24,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Trend Hunter",
+    "editeur": "",
+    "titre": "Whiskey-Based Holiday Cocktails - Crown Royal Celebrates Canadian Heritage This Holiday (TrendHunter.com)",
+    "lien": "https://www.trendhunter.com/trends/crown-deluxe-ginger",
+    "date": "2026-12-14T13:17:00+00:00"
+   }
+  ],
+  "cle": [
+   "based",
+   "canadian",
+   "celebrates",
+   "cocktails",
+   "com",
+   "crown",
+   "heritage",
+   "holiday",
+   "royal",
+   "trendhunter",
+   "whiskey"
+  ],
+  "nom_produit": "Whiskey-Based Holiday Cocktails",
+  "enrichi": "2026-12-14",
+  "lecture_v": 4,
+  "description": "Crown Royal is celebrating its 85-year legacy by spotlighting the Canadian craftsmanship and the traditions that have shaped its brand identity.",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-14": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 36,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Cocktails des fêtes à base de whisky : Crown Royal célèbre le patrimoine canadien pendant les fêtes (TrendHunter.com).",
+   "empreinte": "f5c9c75bf0",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "7d8c5c1d84f5",
   "titre": "Cocktail Mixer Ingredients - Boiron Sources Half of Its Banana Puree Through Ecuador Farms (TrendHunter.com)",
   "resume": "( TrendHunter.com ) Boiron is updating its banana puree for bartenders with a sourcing model tied to Ecuadorian farms and stricter labor and farming standards. In 2026, half of the bananas in the puree will move...",
@@ -13,7 +98,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T12:07:00+00:00",
   "vu_le": "2026-12-14T17:51:54+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Préparation",
    "Boissons"
@@ -79,7 +164,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Ingrédients pour cocktails – Boiron s’approvisionne en purée de banane auprès de fermes équatoriennes pour la moitié de sa production (TrendHunter.com).",
+   "empreinte": "9efbd08ad1",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "78e4e66085b4",
@@ -95,7 +186,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Préparation"
   ],
@@ -276,7 +367,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -549,7 +640,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-14T06:11:53+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -676,7 +767,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T15:15:21+00:00",
   "vu_le": "2026-12-13T17:27:35+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Préparation"
   ],
@@ -872,7 +963,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T07:51:36+00:00",
   "vu_le": "2026-12-13T09:57:00+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -979,7 +1070,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T07:00:00+00:00",
   "vu_le": "2026-12-13T09:57:00+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1179,7 +1270,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T01:00:30+00:00",
   "vu_le": "2026-12-13T02:00:46+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Préparation",
    "Cuisson"
@@ -1450,7 +1541,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T14:00:15+00:00",
   "vu_le": "2026-12-12T21:27:31+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Préparation"
   ],
@@ -3221,7 +3312,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Boissons"
   ],
@@ -3345,7 +3436,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -3852,7 +3943,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -4021,7 +4112,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5172,7 +5263,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5297,7 +5388,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -7558,7 +7649,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Conservation"
   ],
@@ -8279,7 +8370,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -11569,7 +11660,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -14930,7 +15021,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T11:58:21+00:00",
   "vu_le": "2026-12-02T14:35:31+00:00",
-  "vu_dernier": "2026-12-14T14:12:59+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Préparation"
   ],
@@ -18309,7 +18400,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -18478,7 +18569,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -20132,7 +20223,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-14T17:51:54+00:00",
+  "vu_dernier": "2026-12-14T21:25:26+00:00",
   "categories": [
    "Cuisson"
   ],
