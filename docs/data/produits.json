@@ -1,5 +1,145 @@
 [
  {
+  "id": "5c3abcab87c6",
+  "titre": "目の前でほぐす鯛の土鍋ご飯に、旬の大根、九条ネギ、白子。冬の味わいは「和牛すき焼 そしじ」で。12月16日（水）より冬メニュー販売開始",
+  "resume": "[株式会社FTG Company] 「和牛すき焼 そしじ」（https://soshiji-sukiyaki.com/）など国内外で130店舗の飲食事業を展開する株式会社FTG Company（本社：東京都目黒区、代表取締役社長：森川誠）は、2026年12月16日（水）から2027年2月28...",
+  "lien": "https://prtimes.jp/main/html/rd/p/000000269.000019564.html",
+  "liens": [
+   "https://prtimes.jp/main/html/rd/p/000000269.000019564.html"
+  ],
+  "image": "https://prcdn.freetls.fastly.net/release_image/19564/269/19564-269-7380326cc52466a5de25409609f1b1e2-3900x2600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+  "source": "PR TIMES (Japon, communiqués)",
+  "type_source": "communiqués",
+  "editeur": "",
+  "date_publication": "2026-12-14T06:45:36+00:00",
+  "vu_le": "2026-12-14T10:31:33+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [
+   "2,980円",
+   "3,278円",
+   "1,650円",
+   "1,815円",
+   "980円",
+   "1,078円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 24,
+  "score": 24,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "PR TIMES (Japon, communiqués)",
+    "editeur": "",
+    "titre": "目の前でほぐす鯛の土鍋ご飯に、旬の大根、九条ネギ、白子。冬の味わいは「和牛すき焼 そしじ」で。12月16日（水）より冬メニュー販売開始",
+    "lien": "https://prtimes.jp/main/html/rd/p/000000269.000019564.html",
+    "date": "2026-12-14T06:45:36+00:00"
+   }
+  ],
+  "cle": [
+   "12",
+   "16",
+   "2月",
+   "6日",
+   "、九",
+   "、旬",
+   "、白",
+   "。1",
+   "。冬",
+   "「和",
+   "」で",
+   "いは",
+   "き焼",
+   "ぐす",
+   "ご飯",
+   "しじ",
+   "じ」",
+   "すき",
+   "す鯛",
+   "そし",
+   "で。",
+   "でほ",
+   "に、",
+   "の前",
+   "の味",
+   "の土",
+   "の大",
+   "は「",
+   "ほぐ",
+   "より",
+   "り冬",
+   "わい",
+   "ギ、",
+   "ニュ",
+   "ネギ",
+   "メニ",
+   "ュー",
+   "ー販",
+   "九条",
+   "冬の",
+   "冬メ",
+   "前で",
+   "味わ",
+   "和牛",
+   "土鍋",
+   "売開",
+   "大根",
+   "子。",
+   "日（",
+   "旬の",
+   "月1",
+   "条ネ",
+   "根、",
+   "水）",
+   "焼そ",
+   "牛す",
+   "白子",
+   "目の",
+   "販売",
+   "鍋ご",
+   "開始",
+   "飯に",
+   "鯛の",
+   "（水",
+   "）よ"
+  ],
+  "nom_produit": "目の前でほぐす鯛の土鍋ご飯に、旬の大根、九条ネギ、白子。冬の味わいは「和牛すき焼 そしじ」で。12月16日（水）より冬メニュー販売開始",
+  "enrichi": "2026-12-14",
+  "lecture_v": 4,
+  "description": "株式会社FTG Companyのプレスリリース（2026年12月14日 14時43分）目の前でほぐす鯛の土鍋ご飯に、旬の大根、九条ネギ、白子。冬の味わいは「和牛すき焼 そしじ」で。12月16日（水）より冬メニュー販売開始",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-14": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 32,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 6,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 10 € : hors de la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 10
+ },
+ {
   "id": "23673a345bf2",
   "titre": "【燕三条製】“切る”も“魅せる”もこれ一枚。薄くて軽い、長く使える純チタンまな板",
   "resume": "",
@@ -13,7 +153,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-14T06:11:53+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -134,7 +274,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T15:15:21+00:00",
   "vu_le": "2026-12-13T17:27:35+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Préparation"
   ],
@@ -330,7 +470,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T07:51:36+00:00",
   "vu_le": "2026-12-13T09:57:00+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -344,7 +484,7 @@
   "grand_groupe": "",
   "exclu": false,
   "raisons_exclusion": [],
-  "deja_cite": false,
+  "deja_cite": true,
   "score_base": 62,
   "score": 62,
   "nb_sources": 1,
@@ -387,27 +527,40 @@
    }
   },
   "tendance": "",
-  "potentiel": 52,
+  "potentiel": 67,
   "sous_notes": {
    "taille": 16,
-   "france": 10,
+   "france": 20,
    "boutique": 20,
    "interet": 4,
-   "pret": 2
+   "pret": 7
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
-   "france": "non vérifié",
-   "boutique": "prix d'environ 165 € : dans la cible 30 à 400 €",
+   "france": "absente de France (vérifié lundi)",
+   "boutique": "prix d'environ 156 € : dans la cible 30 à 400 €",
    "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "pret": "site de la marque trouvé"
   },
-  "prix_eur": 165,
+  "prix_eur": 156,
   "description_fr": {
    "texte": "La poêle AZURE TITAN d’Everstt Ti est composée de trois couches distinctes, offrant chaque jour une expérience culinaire saine et antiadhésive.",
    "empreinte": "0f7c9b7842",
    "traduit": true,
    "langue": "en"
+  },
+  "verif": {
+   "nom": "AZURE TITAN (poêle surface titane)",
+   "marque": "Everstt Ti",
+   "france": "absente",
+   "preuve_france": "https://www.amazon.fr/s?k=Everstt",
+   "site": "https://kickstarter.com/projects/eversttti/azure-titan-beautifully-blue-built-for-everyday-cooking",
+   "prix_eur": 156,
+   "contraintes": "Contact alimentaire titane et inox à documenter ; pas d'électricité.",
+   "argumentaire": "Poêle trois couches à surface en titane pur, sans revêtement chimique, au look bleu distinctif. Plus de 180 contributeurs Kickstarter en quelques jours.",
+   "description_fr": "Poêle de 28 cm en trois couches (titane pur, cœur aluminium, extérieur inox bleu) sans revêtement chimique, compatible induction et four.",
+   "note_ia": 5,
+   "date": "2026-12-14"
   }
  },
  {
@@ -424,7 +577,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T07:00:00+00:00",
   "vu_le": "2026-12-13T09:57:00+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1143,12 +1296,14 @@
   "prix": [
    "£31"
   ],
-  "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "grand_groupe": "tetra pak",
+  "exclu": true,
+  "raisons_exclusion": [
+   "note trop basse (9 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 34,
-  "score": 46,
+  "score_base": 9,
+  "score": 21,
   "nb_sources": 3,
   "mentions": [
    {
@@ -1212,17 +1367,17 @@
    }
   },
   "tendance": "hausse",
-  "potentiel": 57,
+  "potentiel": 39,
   "sous_notes": {
-   "taille": 10,
-   "france": 10,
+   "taille": 0,
+   "france": 2,
    "boutique": 16,
    "interet": 11,
    "pret": 10
   },
   "raisons": {
-   "taille": "taille inconnue",
-   "france": "non vérifié",
+   "taille": "marque connue ou grand groupe (tetra pak)",
+   "france": "marque probablement déjà distribuée en France",
    "boutique": "prix d'environ 37 € : dans la cible 30 à 400 €",
    "interet": "vu dans 3 sources, en hausse cette semaine",
    "pret": "site de la marque trouvé, page contact ou réseau social de la marque trouvé"
@@ -1249,7 +1404,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T21:14:27+00:00",
   "vu_le": "2026-12-11T21:27:34+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1599,12 +1754,14 @@
    "$130",
    "$160"
   ],
-  "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "grand_groupe": "Govee",
+  "exclu": true,
+  "raisons_exclusion": [
+   "note trop basse (3 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 28,
-  "score": 28,
+  "score_base": 3,
+  "score": 3,
   "nb_sources": 1,
   "mentions": [
    {
@@ -1663,17 +1820,17 @@
    }
   },
   "tendance": "",
-  "potentiel": 46,
+  "potentiel": 28,
   "sous_notes": {
-   "taille": 10,
-   "france": 10,
+   "taille": 0,
+   "france": 2,
    "boutique": 20,
    "interet": 4,
    "pret": 2
   },
   "raisons": {
-   "taille": "taille inconnue",
-   "france": "non vérifié",
+   "taille": "marque connue ou grand groupe (Govee)",
+   "france": "marque probablement déjà distribuée en France",
    "boutique": "prix d'environ 120 € : dans la cible 30 à 400 €",
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
@@ -1700,7 +1857,7 @@
   "editeur": "",
   "date_publication": "2026-12-11T17:05:01+00:00",
   "vu_le": "2026-12-11T17:50:48+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Boissons"
   ],
@@ -2013,20 +2170,20 @@
    }
   },
   "tendance": "",
-  "potentiel": 46,
+  "potentiel": 61,
   "sous_notes": {
    "taille": 10,
-   "france": 10,
+   "france": 20,
    "boutique": 20,
    "interet": 4,
-   "pret": 2
+   "pret": 7
   },
   "raisons": {
    "taille": "taille inconnue",
-   "france": "non vérifié",
+   "france": "absente de France (vérifié lundi)",
    "boutique": "prix d'environ 102 € : dans la cible 30 à 400 €",
    "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "pret": "site de la marque trouvé"
   },
   "prix_eur": 102,
   "description_fr": {
@@ -2034,7 +2191,22 @@
    "empreinte": "d625f93651",
    "traduit": true,
    "langue": "ja"
-  }
+  },
+  "verif": {
+   "nom": "Katohan (bol donabe riz et plat)",
+   "marque": "Anraku-gama",
+   "pays": "Japon",
+   "france": "absente",
+   "preuve_france": "https://www.amazon.fr/s?k=donabe+micro-ondes",
+   "site": "https://www.lifehacker.jp/article/machi-ya-katohan-review-996804/",
+   "prix_eur": 102,
+   "contraintes": "Céramique au contact des aliments (plomb et cadmium, directive 84/500/CEE) à documenter ; fragile au transport.",
+   "argumentaire": "Bol en porcelaine d'Arita qui cuit une portion de riz et son accompagnement au micro-ondes en même temps. Un objet artisanal japonais rare en France, idéal pour les boutiques art de la table.",
+   "description_fr": "Bol en terre à feu d'Arita qui cuit une portion de riz au micro-ondes en 12 minutes, avec une assiette intermédiaire pour cuire l'accompagnement en même temps.",
+   "note_ia": 6,
+   "date": "2026-12-14"
+  },
+  "alerte": "2026-12-14T10:31:33+00:00"
  },
  {
   "id": "bdb36557e70e",
@@ -2058,12 +2230,14 @@
   ],
   "financement": [],
   "prix": [],
-  "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "grand_groupe": "tetra pak",
+  "exclu": true,
+  "raisons_exclusion": [
+   "note trop basse (11 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 36,
-  "score": 48,
+  "score_base": 11,
+  "score": 23,
   "nb_sources": 3,
   "mentions": [
    {
@@ -2134,17 +2308,17 @@
    }
   },
   "tendance": "hausse",
-  "potentiel": 43,
+  "potentiel": 25,
   "sous_notes": {
-   "taille": 10,
-   "france": 10,
+   "taille": 0,
+   "france": 2,
    "boutique": 10,
    "interet": 11,
    "pret": 2
   },
   "raisons": {
-   "taille": "taille inconnue",
-   "france": "non vérifié",
+   "taille": "marque connue ou grand groupe (tetra pak)",
+   "france": "marque probablement déjà distribuée en France",
    "boutique": "prix inconnu",
    "interet": "vu dans 3 sources, en hausse cette semaine",
    "pret": "aucune information pour l'instant"
@@ -2325,7 +2499,7 @@
   "grand_groupe": "",
   "exclu": false,
   "raisons_exclusion": [],
-  "deja_cite": false,
+  "deja_cite": true,
   "score_base": 55,
   "score": 55,
   "nb_sources": 1,
@@ -2385,27 +2559,40 @@
    }
   },
   "tendance": "",
-  "potentiel": 55,
+  "potentiel": 70,
   "sous_notes": {
    "taille": 16,
-   "france": 10,
+   "france": 20,
    "boutique": 4,
    "interet": 19,
-   "pret": 6
+   "pret": 11
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
-   "france": "non vérifié",
+   "france": "absente de France (vérifié lundi)",
    "boutique": "produit alimentaire, livre ou lieu : pas un objet à distribuer",
    "interet": "50 023 € collectés, objectif atteint à 1091 %",
-   "pret": "campagne réussie : production probable"
+   "pret": "site de la marque trouvé, campagne réussie : production probable"
   },
-  "prix_eur": null,
+  "prix_eur": 352,
   "description_fr": {
    "texte": "Notre premier gril domestique allie l’expertise des restaurants à la chaleur infrarouge des fibres de charbon pour des soirées yakiniku inoubliables qui méritent d’être partagées.",
    "empreinte": "29558a95a0",
    "traduit": true,
    "langue": "en"
+  },
+  "verif": {
+   "nom": "MAT-1100 (gril yakiniku de table)",
+   "marque": "MorningArt",
+   "france": "absente",
+   "preuve_france": "https://www.amazon.fr/s?k=MorningArt+grill",
+   "site": "https://www.kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table",
+   "prix_eur": 352,
+   "contraintes": "Appareil électrique conçu pour le Japon (100 V) : version 230 V, marquage CE, prise européenne et éco-contribution DEEE à obtenir.",
+   "argumentaire": "Gril de table à faible fumée conçu par une maison du yakiniku active depuis 28 ans, déjà soutenu à plus de 1 000 % sur Kickstarter. Une alternative originale à la raclette et à la plancha pour les repas entre amis, absente des enseignes françaises.",
+   "description_fr": "Gril de table pour particuliers qui chauffe par infrarouge à fibre de charbon, pour griller la viande à la japonaise avec peu de fumée.",
+   "note_ia": 7,
+   "date": "2026-12-14"
   }
  },
  {
@@ -2632,7 +2819,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Boissons"
   ],
@@ -2756,7 +2943,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -3263,7 +3450,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -3339,8 +3526,8 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 1041110.0,
-   "contributeurs": 57.0
+   "collecte": 1084090.0,
+   "contributeurs": 59.0
   },
   "enrichi": "2026-12-10",
   "lecture_v": 4,
@@ -3372,33 +3559,51 @@
    },
    "2026-12-14": {
     "sources": 1,
-    "collecte_eur": 5969,
-    "contributeurs": 57.0
+    "collecte_eur": 6215,
+    "contributeurs": 59.0
    }
   },
   "tendance": "hausse",
-  "potentiel": 48,
+  "potentiel": 83,
   "sous_notes": {
    "taille": 16,
-   "france": 10,
-   "boutique": 6,
+   "france": 20,
+   "boutique": 20,
    "interet": 9,
-   "pret": 7
+   "pret": 18
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
-   "france": "non vérifié",
-   "boutique": "prix d'environ 573 € : hors de la cible 30 à 400 €",
-   "interet": "5 969 € collectés, en hausse cette semaine",
-   "pret": "cherche des revendeurs"
+   "france": "absente de France (vérifié lundi)",
+   "boutique": "prix d'environ 92 € : dans la cible 30 à 400 €",
+   "interet": "6 215 € collectés, en hausse cette semaine",
+   "pret": "site de la marque trouvé, contact public trouvé, cherche des revendeurs"
   },
-  "prix_eur": 573,
+  "prix_eur": 92,
   "description_fr": {
    "texte": "Finition de qualité professionnelle grâce à la pierre à aiguiser coulissante fixe. Aiguisage de couteaux facile et professionnel avec réglage de l'angle de lame.",
    "empreinte": "4185949c61",
    "traduit": true,
    "langue": "ja"
-  }
+  },
+  "verif": {
+   "nom": "EDGBLACK Fix (aiguiseur à pierre coulissante)",
+   "marque": "EDGBLACK",
+   "pays": "Chine",
+   "france": "absente",
+   "preuve_france": "https://www.amazon.fr/s?k=EDGBLACK",
+   "site": "https://camp-fire.jp/projects/980996/view",
+   "contact": "info@sakai-ps.com",
+   "prix_eur": 92,
+   "contraintes": "Sans électricité ; pierres abrasives à documenter ; vendu au Japon par un intermédiaire, remonter au fabricant chinois.",
+   "argumentaire": "Aiguiseur qui fixe le couteau et guide la pierre à l'angle choisi : un affûtage régulier sans savoir-faire, facile à démontrer en magasin. Cinquième campagne réussie de la gamme au Japon, à moins de 100 €.",
+   "description_fr": "Aiguiseur qui serre le couteau dans une pince pendant qu'on fait glisser la pierre sur un rail, avec un angle réglable de 10 à 30°.",
+   "sortie": "février 2027",
+   "sortie_source": "https://camp-fire.jp/projects/980996/view",
+   "note_ia": 6,
+   "date": "2026-12-14"
+  },
+  "alerte": "2026-12-14T10:31:33+00:00"
  },
  {
   "id": "44ba3dba5ac2",
@@ -3414,7 +3619,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3681,12 +3886,14 @@
    "5,000円",
    "1,000円"
   ],
-  "grand_groupe": "",
-  "exclu": false,
-  "raisons_exclusion": [],
+  "grand_groupe": "イワタニ",
+  "exclu": true,
+  "raisons_exclusion": [
+   "note trop basse (0 sur 100, minimum 20)"
+  ],
   "deja_cite": false,
-  "score_base": 25,
-  "score": 37,
+  "score_base": 0,
+  "score": 12,
   "nb_sources": 3,
   "mentions": [
    {
@@ -3806,17 +4013,17 @@
    }
   },
   "tendance": "hausse",
-  "potentiel": 58,
+  "potentiel": 34,
   "sous_notes": {
-   "taille": 16,
-   "france": 10,
+   "taille": 0,
+   "france": 2,
    "boutique": 6,
    "interet": 20,
    "pret": 6
   },
   "raisons": {
-   "taille": "campagne de financement participatif : marque jeune",
-   "france": "non vérifié",
+   "taille": "marque connue ou grand groupe (イワタニ)",
+   "france": "marque probablement déjà distribuée en France",
    "boutique": "prix d'environ 29 € : hors de la cible 30 à 400 €",
    "interet": "286 664 € collectés, vu dans 3 sources, en hausse cette semaine",
    "pret": "financement participatif réussi au Japon ou en Corée"
@@ -4336,7 +4543,7 @@
   "grand_groupe": "",
   "exclu": false,
   "raisons_exclusion": [],
-  "deja_cite": false,
+  "deja_cite": true,
   "score_base": 65,
   "score": 65,
   "nb_sources": 1,
@@ -4402,20 +4609,20 @@
    }
   },
   "tendance": "hausse",
-  "potentiel": 55,
+  "potentiel": 70,
   "sous_notes": {
    "taille": 16,
-   "france": 10,
+   "france": 20,
    "boutique": 10,
    "interet": 13,
-   "pret": 6
+   "pret": 11
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
-   "france": "non vérifié",
+   "france": "absente de France (vérifié lundi)",
    "boutique": "prix inconnu",
    "interet": "2 832 € collectés, objectif atteint à 494 %, en hausse cette semaine",
-   "pret": "campagne réussie : production probable"
+   "pret": "site de la marque trouvé, campagne réussie : production probable"
   },
   "prix_eur": null,
   "description_fr": {
@@ -4423,6 +4630,18 @@
    "empreinte": "1e040f8bb8",
    "traduit": true,
    "langue": "en"
+  },
+  "verif": {
+   "nom": "AMESUJI (trio de couteaux japonais)",
+   "marque": "AMESUJI",
+   "france": "absente",
+   "preuve_france": "https://www.amazon.fr/s?k=AMESUJI",
+   "site": "https://www.kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set",
+   "contraintes": "Vente de couteaux (interdite aux mineurs) ; acier non précisé.",
+   "argumentaire": "Trio gyuto, tranchelard et petit couteau à lames motif pluie et manches en ébène. Un ensemble cadeau haut de gamme pour coutelleries.",
+   "description_fr": "Trois couteaux de style japonais (chef, tranchelard, office) à lames motif « pluie », tranchant à 15° et manches en ébène, vendus seuls ou ensemble.",
+   "note_ia": 5,
+   "date": "2026-12-14"
   }
  },
  {
@@ -4551,7 +4770,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -4676,7 +4895,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -5754,12 +5973,12 @@
   ],
   "financement": [],
   "prix": [],
-  "grand_groupe": "",
+  "grand_groupe": "키친에이드",
   "exclu": false,
   "raisons_exclusion": [],
   "deja_cite": false,
-  "score_base": 46,
-  "score": 46,
+  "score_base": 21,
+  "score": 21,
   "nb_sources": 1,
   "mentions": [
    {
@@ -5846,17 +6065,17 @@
    }
   },
   "tendance": "",
-  "potentiel": 36,
+  "potentiel": 18,
   "sous_notes": {
-   "taille": 10,
-   "france": 10,
+   "taille": 0,
+   "france": 2,
    "boutique": 10,
    "interet": 4,
    "pret": 2
   },
   "raisons": {
-   "taille": "taille inconnue",
-   "france": "non vérifié",
+   "taille": "marque connue ou grand groupe (키친에이드)",
+   "france": "marque probablement déjà distribuée en France",
    "boutique": "prix inconnu",
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
@@ -5894,7 +6113,7 @@
   "grand_groupe": "",
   "exclu": false,
   "raisons_exclusion": [],
-  "deja_cite": false,
+  "deja_cite": true,
   "score_base": 45,
   "score": 45,
   "nb_sources": 1,
@@ -5963,20 +6182,20 @@
    }
   },
   "tendance": "hausse",
-  "potentiel": 55,
+  "potentiel": 70,
   "sous_notes": {
    "taille": 16,
-   "france": 10,
+   "france": 20,
    "boutique": 10,
    "interet": 13,
-   "pret": 6
+   "pret": 11
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
-   "france": "non vérifié",
+   "france": "absente de France (vérifié lundi)",
    "boutique": "prix inconnu",
    "interet": "9 143 € collectés, objectif atteint à 989 %, en hausse cette semaine",
-   "pret": "campagne réussie : production probable"
+   "pret": "site de la marque trouvé, campagne réussie : production probable"
   },
   "prix_eur": null,
   "description_fr": {
@@ -5984,6 +6203,18 @@
    "empreinte": "b4d46f510e",
    "traduit": true,
    "langue": "en"
+  },
+  "verif": {
+   "nom": "Relehano S1 (lunch box chauffante programmable)",
+   "marque": "Relehano",
+   "france": "absente",
+   "preuve_france": "https://www.darty.com/nav/q/cuisine-lunch-box-chauffante.html",
+   "site": "https://www.kickstarter.com/projects/1986249875/relehano-s1-the-smart-lunch-box-that-heats-on-your-schedule",
+   "contraintes": "Batterie lithium (transport, DEEE, piles), marquage CE, contact alimentaire.",
+   "argumentaire": "Lunch box qui réchauffe le repas à l'heure choisie, sans fil grâce à sa batterie. Les modèles vendus en France doivent tous être branchés.",
+   "description_fr": "Boîte repas de 1,5 L qui réchauffe le plat à l'heure programmée grâce à une batterie de 24 000 mAh, avec écran tactile et couverts intégrés.",
+   "note_ia": 5,
+   "date": "2026-12-14"
   }
  },
  {
@@ -6925,7 +7156,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Conservation"
   ],
@@ -7646,7 +7877,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -8365,20 +8596,20 @@
    }
   },
   "tendance": "",
-  "potentiel": 48,
+  "potentiel": 63,
   "sous_notes": {
    "taille": 16,
-   "france": 10,
+   "france": 20,
    "boutique": 16,
    "interet": 4,
-   "pret": 2
+   "pret": 7
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
-   "france": "non vérifié",
+   "france": "absente de France (vérifié lundi)",
    "boutique": "prix d'environ 37 € : dans la cible 30 à 400 €",
    "interet": "pas encore de signal mesuré",
-   "pret": "aucune information pour l'instant"
+   "pret": "site de la marque trouvé"
   },
   "prix_eur": 37,
   "description_fr": {
@@ -8386,7 +8617,21 @@
    "empreinte": "6d1880bb91",
    "traduit": true,
    "langue": "en"
-  }
+  },
+  "verif": {
+   "nom": "ZH Smoker (fumoir à cocktails rechargeable)",
+   "marque": "ZH Design",
+   "france": "absente",
+   "preuve_france": "https://www.amazon.fr/s?k=fumoir+cocktail+rechargeable",
+   "site": "https://kickstarter.com/projects/zh-design/zh-smoker-instantly-infuse-whiskey-and-food-with-rich-smoke",
+   "prix_eur": 37,
+   "contraintes": "Batterie, marquage CE, DEEE ; catégorie déjà très concurrencée en France.",
+   "argumentaire": "Fumoir rechargeable qui se pose sur un verre ou se branche sur un tuyau pour fumer cocktails et plats. 238 contributeurs Kickstarter, à moins de 40 €.",
+   "description_fr": "Petit fumoir à copeaux de bois sur batterie qui se pose sur un verre ou se raccorde à un tuyau pour fumer bouteilles, shakers et plats.",
+   "note_ia": 4,
+   "date": "2026-12-14"
+  },
+  "alerte": "2026-12-14T10:31:33+00:00"
  },
  {
   "id": "44a92a48b02f",
@@ -9231,7 +9476,7 @@
   "editeur": "",
   "date_publication": "2026-12-03T15:00:00+00:00",
   "vu_le": "2026-12-06T09:09:40+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -9373,7 +9618,7 @@
   "editeur": "",
   "date_publication": "2026-12-01T08:00:00+00:00",
   "vu_le": "2026-12-06T09:09:40+00:00",
-  "vu_dernier": "2026-12-13T02:00:46+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -10922,7 +11167,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -17662,7 +17907,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -17831,7 +18076,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -19485,7 +19730,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": "2026-11-27 04:14:19",
   "vu_le": "2026-12-01T13:40:27+00:00",
-  "vu_dernier": "2026-12-14T06:11:53+00:00",
+  "vu_dernier": "2026-12-14T10:31:33+00:00",
   "categories": [
    "Cuisson"
   ],
