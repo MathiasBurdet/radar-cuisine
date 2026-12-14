@@ -1,6 +1,6 @@
-# Radar cuisine : base de la semaine (au 13/12/2026)
+# Radar cuisine : base de la semaine (au 14/12/2026)
 
-70 nouveautés repérées en 7 jours, dont 70 candidates (hors marques connues et produits déjà cités).
+69 nouveautés repérées en 7 jours, dont 69 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -9,7 +9,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 1. **COCOMO: A Home Robot That Grows With Your Family** [40eddbb5aaf7] : potentiel 62/100 (taille 16, France 10, boutique 10, intérêt 20, prête 6)
    - Lien : https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you
    - Produit / marque devinés : COCOMO / LUDENS AI 
-   - Campagne : 232915.0 USD collectés sur 20000.0 (1165 %), 283 contributeurs, fin 2027-01-17
+   - Campagne : 250185.0 USD collectés sur 20000.0 (1251 %), 303 contributeurs, fin 2027-01-17
    - Financement participatif : https://kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you
    - Description (traduite automatiquement) : Découvrez COCOMO, un robot domestique qui vous répond, joue avec vous et évolue avec votre famille.
    - Extrait d'origine : Meet COCOMO, a home robot that responds to you, plays with you, and grows with your family.
@@ -37,14 +37,21 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Financement participatif : https://kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
    - Description (traduite automatiquement) : Ensemble de couteaux de cuisine de style japonais : couteau de chef gyuto, tranchelard, couteau d’office. Lames à stries de pluie, tranchant à 15°, manches en ébène.
    - Extrait d'origine : Japanese-style kitchen knife set: gyuto chef knife, slicer, petty. Rain-streak blades, 15° edge, ebony handles. Get one or all three.
-5. **Relehano S1: The Smart Lunch Box That Heats on Your Schedule** [49df2ec2c6b8] : potentiel 55/100 (taille 16, France 10, boutique 10, intérêt 13, prête 6)
+5. **[MorningArt] MAT-1100: 28-Year Yakiniku Expertise at Home** [e49f2f632558] : potentiel 55/100 (taille 16, France 10, boutique 4, intérêt 19, prête 6)
+   - Lien : https://www.kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table
+   - Produit / marque devinés : [MorningArt] MAT-1100 / morningart 
+   - Campagne : 8724930.0 JPY collectés sur 800000.0 (1091 %), 137 contributeurs, fin 2026-12-28
+   - Financement participatif : https://kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table
+   - Description (traduite automatiquement) : Notre premier gril domestique allie l’expertise des restaurants à la chaleur infrarouge des fibres de charbon pour des soirées yakiniku inoubliables qui méritent d’être partagées.
+   - Extrait d'origine : Our first home grill combines restaurant expertise with charcoal-fiber infrared heat for unforgettable yakiniku nights worth sharing.
+6. **Relehano S1: The Smart Lunch Box That Heats on Your Schedule** [49df2ec2c6b8] : potentiel 55/100 (taille 16, France 10, boutique 10, intérêt 13, prête 6)
    - Lien : https://www.kickstarter.com/projects/1986249875/relehano-s1-the-smart-lunch-box-that-heats-on-your-schedule
    - Produit / marque devinés : Relehano S1 / Relehano 
-   - Campagne : 8973.0 USD collectés sur 1000.0 (897 %), 79 contributeurs, fin 2027-01-06
+   - Campagne : 9893.0 USD collectés sur 1000.0 (989 %), 88 contributeurs, fin 2027-01-06
    - Financement participatif : https://kickstarter.com/projects/1986249875/relehano-s1-the-smart-lunch-box-that-heats-on-your-schedule
    - Description (traduite automatiquement) : Chauffage programmé sans fil | Capacité de 1,5 L | Contrôle de la température de 170 à 220 °F (77 à 104 °C) | Écran tactile de 2,4 po | Batterie externe de 24 000 mAh | Rangement intégré pour les couverts.
    - Extrait d'origine : Cordless Scheduled Heating | 1.5L Capacity | 170–220°F Temp Control | 2.4″ Touchscreen| 24,000mAh Power Bank | Built-In Cutlery Storage
-6. **【おうち焼肉を快適に】ベタつき・匂い残りゼロへ 煙と油を吸い込むポータブル吸煙機** [44ba3dba5ac2] : potentiel 54/100 (taille 16, France 10, boutique 20, intérêt 6, prête 2)
+7. **【おうち焼肉を快適に】ベタつき・匂い残りゼロへ 煙と油を吸い込むポータブル吸煙機** [44ba3dba5ac2] : potentiel 54/100 (taille 16, France 10, boutique 20, intérêt 6, prête 2)
    - Lien : https://camp-fire.jp/projects/997067/view
    - Produit / marque devinés : 【おうち焼肉を快適に】ベタつき・匂い残りゼロへ 煙と油を吸い込むポータブル吸煙機 /  (JP)
    - Campagne : 10690.0 JPY collectés sur None (10.0 %), 1.0 contributeurs, fin ?
@@ -52,20 +59,13 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 10,690 円, 100,000円, 100,000 円, 1,500円 (environ 61 €)
    - Description (traduite automatiquement) : « Smokun », un aspirateur de fumée de table qui aspire et filtre sur place la « fumée, les graisses et les odeurs » des barbecues d'intérieur et des plaques chauffantes.
    - Extrait d'origine : おうち焼肉やホットプレートの "煙・油・匂い ”をその場で吸ってろ過する卓上吸煙機「スモークン」。広い吸い込み面×強力ファン×活性炭フィルターで、部屋に残りやすい油煙・ベタつき・翌日の匂いを大幅に軽減します。換気扇だけでは追いつかない住環境でも、置くだけで空気がスッと快適に。
-7. **AZURE TITAN Nonstick Pure Titanium Frying Pan is Built for Everyday Cooking** [78e56bbb4314] : potentiel 52/100 (taille 16, France 10, boutique 20, intérêt 4, prête 2)
+8. **AZURE TITAN Nonstick Pure Titanium Frying Pan is Built for Everyday Cooking** [78e56bbb4314] : potentiel 52/100 (taille 16, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/azure-titan-frying-pan-by-everstt-ti/441443/
    - Produit / marque devinés : AZURE TITAN Nonstick /  
    - Financement participatif : https://kickstarter.com/projects/eversttti/azure-titan-beautifully-blue-built-for-everyday-cooking
    - Prix repérés : $169, $179 (environ 165 €)
    - Description (traduite automatiquement) : La poêle AZURE TITAN d’Everstt Ti est composée de trois couches distinctes, offrant chaque jour une expérience culinaire saine et antiadhésive.
    - Extrait d'origine : The AZURE TITAN frying pan by Everstt Ti is built with three distinct layers, offering healtyh, nonstick meal experinece everyday.
-8. **[MorningArt] MAT-1100: 28-Year Yakiniku Expertise at Home** [e49f2f632558] : potentiel 51/100 (taille 16, France 10, boutique 4, intérêt 15, prête 6)
-   - Lien : https://www.kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table
-   - Produit / marque devinés : [MorningArt] MAT-1100 / morningart 
-   - Campagne : 8601830.0 JPY collectés sur 800000.0 (1075 %), 135 contributeurs, fin 2026-12-28
-   - Financement participatif : https://kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table
-   - Description (traduite automatiquement) : Notre premier gril domestique allie l’expertise des restaurants à la chaleur infrarouge des fibres de charbon pour des soirées yakiniku inoubliables qui méritent d’être partagées.
-   - Extrait d'origine : Our first home grill combines restaurant expertise with charcoal-fiber infrared heat for unforgettable yakiniku nights worth sharing.
 9. **bolttech Teams Up with AWS, Bain to Scale AI Across Insurance Operations** [0b86cc9c9669] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://www.crowdfundinsider.com/2026/12/327429-bolttech-teams-up-with-aws-bain-to-scale-ai-across-insurance-operations/
    - Prix repérés : $75, $938.8, $20, $0.001 (environ 115 €)
@@ -309,95 +309,93 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Extrait d'origine : 
 
 バンダイの携帯型育成玩具『たまごっち』が、2026年11月23日に誕生30周年を迎えました。これを記念して、セブン‐イレブンと老舗コーヒー器具ブランド「カリタ」がコラボ。コーヒーミル、陶磁器製ドリッパー、マグカップという、飾ってよし、使ってよしの限定アイテムが、セブンネットショッピングで予約受付...
-46. **코리나, 국산 304 스테인리스 도마 출시…주방 위생·공간 활용성 높여** [ae05aa122674] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nX0lSOS1keXd5THRtVGpEazRuWDZQcWJ0VGlXeVZyanBRT3NPd1VJaUw1SkQ1akI4Vl82MWdXSkd1ZkxQQ2lLTVBMbEM4Zw?oc=5
-   - Produit / marque devinés : 코리나 /  
-   - Prix repérés : 000원, 950원 (environ None €)
-   - Description (traduite automatiquement) : Corina (représentée par Nam Mi-ran), un fabricant spécialisé dans les éviers en acier inoxydable, a amélioré l'hygiène de la cuisine et l'optimisation de l'espace.
-   - Extrait d'origine : 스테인리스 싱크볼 전문 제조기업 코리나(대표 남미란)가 주방 위생 관리와 공간 활용성을 높인 
-47. **Dehesa El Molinillo lanza un nuevo estuche de aceites de oliva virgen extra-Premium -** [9f548cfd4f55] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+46. **Dehesa El Molinillo lanza un nuevo estuche de aceites de oliva virgen extra-Premium -** [9f548cfd4f55] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMirgFBVV95cUxQaUZYWGU4ZlRVdmgxYlJUSVl5NkxhUzAzM1h0aF9GTVNFbWk2Sjc3a0JiQVFtX1VnNU5DTUtmUFZwbDJtN0t0SDBueEd1N0RNcUxJR3daLUpqYklrTi1TNnRYbVZDTDZEczRIdUpzRWFqS2Z2clpmSE8wbVJQMGZWWG52Njk1d1I0cjJIZ2d0YUU3bVNraXBSWnlodEt6Sy02aW5YZG5mVlpJTDRTSGc?oc=5
    - Produit / marque devinés : Dehesa El Molinillo /  
    - Description (traduite automatiquement) : Dehesa El Molinillo lance un nouvel assortiment d’huiles d’olive vierges extra Premium.
    - Extrait d'origine : Dehesa El Molinillo lanza un nuevo estuche de aceites de oliva virgen extra-Premium - Financial Food
-48. **Dopo Specchi e Bomboniera, il Rex. L’espresso Segafredo fa suo il terzo locale storico nel cuore di Trieste, “città del caffè”** [57ec1748a18a] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+47. **Dopo Specchi e Bomboniera, il Rex. L’espresso Segafredo fa suo il terzo locale storico nel cuore di Trieste, “città del caffè”** [57ec1748a18a] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.comunicaffe.it/dopo-gli-specchi-e-la-bomboniera-il-rex-lespresso-segafredo-conquista-il-terzo-locale-storico-nel-cuore-di-trieste-citta-del-caffe/
    - Produit / marque devinés : Dopo Specchi e Bomboniera /  
    - Prix repérés : 430.500 euro (environ None €)
    - Description (traduite automatiquement) : Avec l’installation de la machine dans le local situé à l’entrée de la Galerie Protti, la marque du Massimo Zanetti Beverage Group ajoute une nouvelle adresse à sa présence dans le centre de Trieste…
    - Extrait d'origine : TRIESTE – Da fine novembre, al Caffè Rex di piazza della Borsa, l’espresso parla Segafredo. Con l’installazione della macchina nel locale all’ingresso di Galleria Protti, il marchio del Massimo Zanetti Beverage Group aggiunge un nuovo indir
-49. **嘉儀拓展居家美學版圖！引進近 300 年歷史德國精品餐瓷 Villeroy & Boch，聖誕系列限量預購享 85 折起** [7b088ef69254] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+48. **嘉儀拓展居家美學版圖！引進近 300 年歷史德國精品餐瓷 Villeroy & Boch，聖誕系列限量預購享 85 折起** [7b088ef69254] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.techbang.com/posts/135550-kayee-villeroy-boch-christmas-collection-sale
    - Description (traduite automatiquement) : 嘉儀正式引進德國精品餐瓷 Villeroy & Boch，主打 La Boule 餐球、Boston 水晶杯及匠心岩系列，聖誕限定商品預購享 85 折起，台北、台中實體專櫃同步亮相。
 嘉儀正式引進德國精品餐瓷 Villeroy & Boch，主打 La Boule 餐球、Boston 水晶杯及匠心岩系列，聖誕限定商品預購享 85 折起，台北、台中實體專櫃同步亮相。
    - Extrait d'origine : 嘉儀正式引進德國精品餐瓷 Villeroy &amp; Boch，主打 La Boule 餐球、Boston 水晶杯及匠心岩系列，聖誕限定商品預購享 85 折起，台北、台中實體專櫃同步亮相。
-50. **Adding This Sweetener to Your Coffee Will Be All the Rage in 2027** [40834bfed3ea] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+49. **Adding This Sweetener to Your Coffee Will Be All the Rage in 2027** [40834bfed3ea] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/torani-sweet-miso-review-23856837?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : Adding This Sweetener /  
    - Description (traduite automatiquement) : Ajouter cet édulcorant à votre café fera fureur en 2027.
    - Extrait d'origine : Is this the flavor of 2027?
-51. **Air fryer de vidro e adega 3 em 1: nova marca de eletros Linq chega ao Brasil** [069c40555b34] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+50. **Air fryer de vidro e adega 3 em 1: nova marca de eletros Linq chega ao Brasil** [069c40555b34] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFdtaU5JMFQ5V28tSWtoVTlyNlJRc1BuU013ZjE4MGVRY2V0SXBTMjdhLWhNbjFUdFotaE9wOWVWZlBKMUhLVTZnMmxSMXpSQ3MyUWJtVTVmMUlRRTdZZU5HWVF4V285cE9saUViMXphaEVyNmtJRGpyZXFQQzVvNDAtVDM2aERMZGU0OWFSaVoyem5pQjlBemNnZ01Renk4RXJ1NGZCV0pEU1RRVlE?oc=5
    - Produit / marque devinés : Air /  
    - Description (traduite automatiquement) : Friteuse à air en verre et cave à vin 3-en-1 : la nouvelle marque d’électroménager Linq arrive au Brésil.
    - Extrait d'origine : A Linq &eacute; uma nova marca de eletrodom&eacute;sticos e eletroport&aacute;teis no Brasil e fez sua estreia com um portf&oacute;lio recheado de produtos com propostas diferentes. A marc
-52. **APS Launches Managed Payroll and HR Services to Help Growing Businesses Scale** [8a0e5a8fb185] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+51. **APS Launches Managed Payroll and HR Services to Help Growing Businesses Scale** [8a0e5a8fb185] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prweb.com/releases/aps-launches-managed-payroll-and-hr-services-to-help-growing-businesses-scale-302957778.html
    - Produit / marque devinés : APS Launches Managed /  
    - Description (traduite automatiquement) : Associez une expertise dédiée en matière de paie et de RH à votre personnel existant pour une exécution fluide et fiable.
    - Extrait d'origine : Pair dedicated payroll and HR expertise with your existing staff for seamless, reliable execution. SHREVEPORT, La., Dec. 9, 2026 /PRNewswire-PRWeb/ -- APS, a leading provider of human capital management solutions and services, today announc
-53. **富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業 「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速** [b305c8020152] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+52. **富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業 「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速** [b305c8020152] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000000252.000061382.html
    - Produit / marque devinés : 富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業 「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速 /  
    - Description (traduite automatiquement) : Communiqué de presse de Fuji Soft Inc. (8 décembre 2026, 14 h 28) Fuji Soft, Schmalz, fabricant spécialisé d'équipements sous vide…
    - Extrait d'origine : 富士ソフト株式会社のプレスリリース（2026年12月8日 14時28分）富士ソフト、真空機器の専門メーカー「シュマルツ」とフィジカルAI分野で協業　「認識・判断するAI」と「つかむ技術」を組み合わせ、製造・物流現場の自動化を加速
-54. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+53. **Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample** [adf299d50196] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/park-systems-launches-vectorscan-extending-conventional-afm-to-vertical-sidewall-metrology-for-wafer-scale-sample-302959077.html
    - Produit / marque devinés : Park Systems Launches VectorScan /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Park Systems Corp., l'un des principaux fabricants de microscopes à force atomique (MFA) et d'instruments de métrologie avancée à l'échelle nanométrique, a annoncé aujourd'hui le lancement de son nouveau produit.
    - Extrait d'origine : /PRNewswire/ -- Park Systems Corp., a leading manufacturer of atomic force microscopes (AFM) and advanced nanoscale metrology instruments, today announced the...
-55. **Game Play Academy launches nonprofit foundation to scale access to youth soccer** [697a12dc6e94] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+54. **Game Play Academy launches nonprofit foundation to scale access to youth soccer** [697a12dc6e94] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/game-play-academy-launches-nonprofit-foundation-to-scale-access-to-youth-soccer-302959603.html
    - Produit / marque devinés : Game Play Academy /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Les familles de La Nouvelle-Orléans sont confrontées à d'importants obstacles économiques pour accéder aux sports organisés, un défi que la Game Play Academy s'efforce de relever grâce à l'arbitre.
    - Extrait d'origine : /PRNewswire/ -- New Orleans families face significant economic barriers to organized sports, a challenge Game Play Academy is addressing through the official...
-56. **Ring Container Technologies Named 2026 Supplier Partner of the Year for Packaging by Association for Dressings & Sauces** [07bb0191d1e5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+55. **Ring Container Technologies Named 2026 Supplier Partner of the Year for Packaging by Association for Dressings & Sauces** [07bb0191d1e5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261210830001/en/Ring-Container-Technologies-Named-2026-Supplier-Partner-of-the-Year-for-Packaging-by-Association-for-Dressings-Sauces/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : Ring Container Technologies /  
    - Description (traduite automatiquement) : MEMPHIS, Tennessee--(BUSINESS WIRE)--Ring Container Technologies a été désignée Partenaire fournisseur de l'année 2026 dans la catégorie Emballage par l'Association for Dressings & Sauces (ADS).
    - Extrait d'origine : MEMPHIS, Tenn.--(BUSINESS WIRE)--Ring Container Technologies has been named the 2026 Supplier Partner of the Year in the Packaging category by the Association for Dressings & Sauces (ADS). The award was announced October 4 during the ADS 20
-57. **Basta un sensore di vibrazioni per rendere smart alcuni elettrodomestici** [d661966a208e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+56. **Basta un sensore di vibrazioni per rendere smart alcuni elettrodomestici** [d661966a208e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.hdblog.it/domotica/articoli/n679508/sensore-vibrazioni-zigbee-elettrodomestici-smart/
    - Produit / marque devinés : Basta /  
    - Description (traduite automatiquement) : Un seul capteur de vibrations suffit pour rendre certains appareils électroménagers intelligents.
    - Extrait d'origine : Un sensore di vibrazioni Zigbee economico permette di avere notifiche di fine ciclo e routine automatiche su lavatrice, lavastoviglie e macinino del caffè senza cambiare elettrodomestici.
-58. **Holiday Morning Bread Loaves - Aldi Adds L'oven Fresh Gingerbread Breakfast Bread to Roster (TrendHunter.com)** [49e628c2eda8] : potentiel 35/100 (taille 10, France 10, boutique 4, intérêt 4, prête 7)
+57. **Holiday Morning Bread Loaves - Aldi Adds L'oven Fresh Gingerbread Breakfast Bread to Roster (TrendHunter.com)** [49e628c2eda8] : potentiel 35/100 (taille 10, France 10, boutique 4, intérêt 4, prête 7)
    - Lien : https://www.trendhunter.com/trends/holiday-morning-bread-loaves
    - Produit / marque devinés : Holiday Morning Bread Loaves /  
    - Prix repérés : $3.99, $12.99, £9.43 (environ 11 €)
    - Description (traduite automatiquement) : Pains du matin des fêtes - Aldi ajoute le pain de petit-déjeuner au pain d'épices L'oven Fresh à sa gamme (TrendHunter.com).
    - Extrait d'origine : Aldi is stocking L'oven Fresh Gingerbread Breakfast Bread at its stores, giving gingerbread lovers a $3.99 way to bring a usually short-season flavor into…
-59. **A Cult-Favorite Kitchen Brand Steps Into the Outdoors with Its First-Ever Grill** [86f561d801cb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+58. **A Cult-Favorite Kitchen Brand Steps Into the Outdoors with Its First-Ever Grill** [86f561d801cb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gearpatrol.com/food/our-place-electric-grill/
    - Prix repérés : $1,000, $449, $999 (environ 923 €)
    - Description (traduite automatiquement) : Les ustensiles de cuisine et les appareils électroménagers viraux de Our Place se dotent d'un nouvel élément pratique qui fait entrer la marque dans le jardin.
    - Déjà disponible (source : https://www.gearpatrol.com/food/our-place-electric-grill/ ; phrase : « Our Place Pricing and availability The Our Place Electric Grill is now available starting at $449. »)
    - Extrait d'origine : Our Place's viral kitchenware and appliances get a convenient new sibling that brings the brand into the backyard.
-60. **水から3分で本格エスプレッソも！ ソロキャンプの朝が劇的に変わる最新コーヒーギア5選** [46c57c2f781b] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+59. **水から3分で本格エスプレッソも！ ソロキャンプの朝が劇的に変わる最新コーヒーギア5選** [46c57c2f781b] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://getnavi.jp/variety/1124297/
    - Produit / marque devinés : 水から3分で本格エスプレッソも！ ソロキャンプの朝が劇的に変わる最新コーヒーギア5選 /  
    - Prix repérés : 980円, ¥23,980, 490円, 000円 (environ 6 €)
    - Description (traduite automatiquement) : Les 5 nouveaux accessoires café qui vont transformer radicalement vos matins en camping solo est initialement paru sur GetNavi web ゲットナビ.
    - Extrait d'origine : これまでのキャンプではドリップ式が定番だったコーヒーも、最新の専用機があれば話は別だ。プロ級の抽出や電動ミルによる贅沢を、ソロだからこそ誰にも気兼ねせず、時間と
+60. **Anker’s Omni E28 robot with detachable deep cleaner + accessories hits new $570 low in Christmas sale, more from $450** [7a6c42108baa] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://9to5toys.com/2026/12/11/anker-omni-e28-robot-with-detachable-deep-cleaner-christmas-sale/
+   - Produit / marque devinés : Anker /  
+   - Prix repérés : $1,000, $1,100, $1,170, $450 (environ 924 €)
+   - Description (traduite automatiquement) : Parallèlement aux promotions de Noël sur les produits de sécurité Anker eufy, la marque propose également des promotions sur les produits de nettoyage pour les fêtes, avec des réductions pouvant atteindre 1 100 $.
+   - Extrait d'origine : Alongside the Anker eufy Christmas Security Sale, the brand also has a Holiday Cleaning Sale with up to $1,100 discounts...
 
 ## Produits plus anciens en hausse cette semaine
 
 - 【Makuake応援購入総額1億900万円突破】フッ素樹脂コーティング不使用の純チタン4層フライパン「チタパン」が暮らし系YouTuberの食卓に。 [fc7c65215142] : potentiel 86/100, https://news.google.com/rss/articles/CBMiakFVX3lxTFBCdXI3cjZCZ2YzaTRSdWd2bVdseXMyUmRSdGVQM3duRENrbFpBSFFSNmQzSFo0WlFsUnhMbnlHUkZ5RGJ2bFdIM295M2RpbU83MzBIYnZIUFpzM2xuemM0Zk1DT2Q1OWtSV3c?oc=5
-- SilkyWave — Hands-Free Barista Microfoamer [462e200226ae] : potentiel 83/100, https://www.kickstarter.com/projects/2115481410/abslow-milkyway-absolutely-hands-free-barista-microfoam
 - Cazuela by Chris Finnigan [cfd5851ec27f] : potentiel 52/100, https://www.kickstarter.com/projects/hefchrisfinnigan/cazuela-by-chris-finnigan
 - 切れ味で味が変わる、新・文化包丁『kireaji』伝説の鋼材【T3】限定再販 [0c86bd0454aa] : potentiel 51/100, https://camp-fire.jp/projects/999009/view
 - Bincoo PO01 Automatic Pourover Coffee Machine [e2bbe1dc8b73] : potentiel 47/100, https://www.kickstarter.com/projects/bincoo/bincoo-po01-automatic-pourover-coffee-machine
-- 테팔, 신규 코팅 기술 적용한 7세대 프라이팬 출시 [288fda0d3be0] : potentiel 43/100, https://news.google.com/rss/articles/CBMifEFVX3lxTE1jZ3laRmRlajlEam5kem1HdG1oLWtSNFUwYlNfZW1zLWNTQ1A0U2pfZnNySGxJbHNpbFRnRGJ6MEZlVEtrcXluZFNyVzBsemVDekl3RF83b3o1aENRb1l2VFFKVFlFQTZqOWIzQnB4TjN2bUs1eEJLVTh2TDI?oc=5
 - Airseekers New Aranix Robot Lawn Mower Steers All Four Wheels and Moves Sideways [f68498eb315b] : potentiel 41/100, https://www.homecrux.com/airseekers-new-aranix-robot-lawn-mower-on-kickstarter/438587/
 - Cabega: Grill covers that aren't ugly and don't suck. [967947ddd94f] : potentiel 36/100, https://www.kickstarter.com/projects/cabegacovers/cabega-grill-covers-that-arent-ugly-and-dont-suck
 
