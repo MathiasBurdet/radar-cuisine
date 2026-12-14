@@ -8,3 +8,8 @@ Il ne supprime jamais rien. Chaque ajout est noté ici avec sa raison. Pour annu
 - 2026-12-07 : config/mots-cles.json : grands_groupes « nitori » : la candidate « ニトリ × Toffy » (53/100) est une collection exclusive d'un grand distributeur japonais.
 - 2026-12-07 : config/mots-cles.json : grands_groupes « ニトリ » : même raison, graphie japonaise de Nitori.
 - 2026-12-07 : config/mots-cles.json : grands_groupes « lidl » : la candidate « cafetera espresso Lidl 49,99 € » (46/100) est un produit de grande distribution.
+- 2026-12-14 : config/mots-cles.json : grands_groupes « tetra pak » : deux articles sur le bioréacteur industriel de Tetra Pak sont arrivés en candidates (57 et 43/100).
+- 2026-12-14 : config/mots-cles.json : grands_groupes « イワタニ » : le torréfacteur MY ROAST d'Iwatani, grand groupe japonais, était notée 58/100.
+- 2026-12-14 : config/mots-cles.json : grands_groupes « 키친에이드 » : un moulin-machine KitchenAid passait le filtre sous sa graphie coréenne (36/100).
+- 2026-12-14 : config/mots-cles.json : a_exclure « (reg. $ » : deux promotions 9to5toys sur les thermomètres Govee (« $90 (Reg. $150) ») étaient notées 46/100.
+- 2026-12-14 : config/marques-connues.txt : « Govee » : marque déjà vendue en France, deux articles promotionnels cette semaine.

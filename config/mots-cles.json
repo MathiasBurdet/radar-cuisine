@@ -909,7 +909,8 @@
     "ファミマ",
     "コンビニ",
     "ブラックフライデー",
-    "市場は"
+    "市場は",
+    "(reg. $"
   ],
   "grands_groupes": [
     "dreame",
@@ -998,7 +999,10 @@
     "bi̇m",
     "nitori",
     "ニトリ",
-    "lidl"
+    "lidl",
+    "tetra pak",
+    "イワタニ",
+    "키친에이드"
   ],
   "objets": [
     "machine",
