@@ -106,7 +106,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T03:00:00+00:00",
   "vu_le": "2026-12-15T05:59:14+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -776,7 +776,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Préparation"
   ],
@@ -967,7 +967,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1041,9 +1041,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 211740.0,
-   "contributeurs": 22.0,
-   "pourcentage": 42.0
+   "collecte": 247940.0,
+   "contributeurs": 24.0,
+   "pourcentage": 49.0
   },
   "enrichi": "2026-12-14",
   "lecture_v": 4,
@@ -1057,8 +1057,8 @@
    },
    "2026-12-15": {
     "sources": 1,
-    "collecte_eur": 1216,
-    "contributeurs": 22.0
+    "collecte_eur": 1424,
+    "contributeurs": 24.0
    }
   },
   "tendance": "hausse",
@@ -1074,7 +1074,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 534 € : hors de la cible 30 à 400 €",
-   "interet": "1 216 € collectés, en hausse cette semaine",
+   "interet": "1 424 € collectés, en hausse cette semaine",
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 534,
@@ -1250,7 +1250,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-14T06:11:53+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1382,7 +1382,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T15:15:21+00:00",
   "vu_le": "2026-12-13T17:27:35+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1910,7 +1910,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T01:00:30+00:00",
   "vu_le": "2026-12-13T02:00:46+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Préparation",
    "Cuisson"
@@ -2196,7 +2196,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T14:00:15+00:00",
   "vu_le": "2026-12-12T21:27:31+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Préparation"
   ],
@@ -4042,7 +4042,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Boissons"
   ],
@@ -4171,7 +4171,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -4872,7 +4872,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6068,7 +6068,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6198,7 +6198,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -8544,7 +8544,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Conservation"
   ],
@@ -9295,7 +9295,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -12700,7 +12700,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -19650,7 +19650,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -19824,7 +19824,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-15T10:14:25+00:00",
   "categories": [
    "Cuisson"
   ],
