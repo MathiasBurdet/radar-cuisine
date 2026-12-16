@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 16/12/2026)
 
-65 nouveautés repérées en 7 jours, dont 61 candidates (hors marques connues et produits déjà cités).
+67 nouveautés repérées en 7 jours, dont 63 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -167,7 +167,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 25. **支援総額4000万円超万能フライパン『まるっとパン』スチーマー・ざる付きで再販！** [4c6107eb0b2a] : potentiel 43/100 (taille 16, France 10, boutique 6, intérêt 9, prête 2)
    - Lien : https://camp-fire.jp/projects/999014/view
    - Produit / marque devinés : 支援総額4000万円超万能フライパン『まるっとパン』スチーマー・ざる付きで再販！ /  (JP)
-   - Campagne : 329790.0 JPY collectés sur None (65.0 %), 30.0 contributeurs, fin ?
+   - Campagne : 333640.0 JPY collectés sur None (66.0 %), 31.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/999014/view
    - Prix repérés : 92,870 円, 500,000円, 500,000 円, 228円 (environ 534 €)
    - Description (traduite automatiquement) : Montant des dons : 34 millions de yens en 2023. Le projet « Marutto Pan » s'est achevé sur un grand succès.
@@ -190,31 +190,37 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Produit / marque devinés : Household Laundry Robots /  
    - Description (traduite automatiquement) : Robots de lessive domestiques - Pairly lance sur Kickstarter son trieur de chaussettes intelligent qui associe les chaussettes grâce à l’IA (TrendHunter.com).
    - Extrait d'origine : Pairly's Smart Sock Sorter is a home robot that matches loose socks by reading their colors and patterns, turning a repetitive laundry step into an automated…
-29. **Siete regalos por menos de 50 euros con los que sorprender a ese amigo o familiar amante de la cocina** [c083aaea8406] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+29. **El pollo asado más fácil y rápido del mundo se prepara en cinco minutos con dos ingredientes y el horno frío** [82bbd8490996] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+   - Lien : https://www.directoalpaladar.com/curso-de-cocina/pollo-asado-facil-rapido-mundo-se-prepara-cinco-minutos-dos-ingredientes-horno-frio-1
+   - Produit / marque devinés : El /  
+   - Prix repérés : 37 euros, 10 euros, 70 euros (environ 37 €)
+   - Description (traduite automatiquement) : Nous associons le concept de poulet rôti aux jours fériés, aux fêtes, aux dimanches en famille et aux occasions spéciales.
+   - Extrait d'origine : Tenemos ligado el concepto de pollo asado a días de fiesta, celebraciones, domingos en familia y ocasiones especiales. En sí mismo es un plato que se presenta...
+30. **Siete regalos por menos de 50 euros con los que sorprender a ese amigo o familiar amante de la cocina** [c083aaea8406] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/seleccion/siete-regalos-50-euros-que-sorprender-a-ese-amigo-familiar-amante-cocina
    - Produit / marque devinés : Siete /  
    - Prix repérés : 18,99 eur, 23,99 eur, 29,99 eur, 34,99 eur (environ 35 €)
    - Description (traduite automatiquement) : Sept cadeaux à moins de 50 euros pour surprendre cet ami ou ce membre de votre famille passionné de cuisine.
    - Extrait d'origine : A veces para hacer el regalo perfecto solo hace falta conocer un poco a la persona, y todos tenemos en nuestra vida a alguien que ama cocinar o se considera...
-30. **Coffee Fanatic通信 Vol.158 再開します！今後は毎月1日・15日にお届けします** [e98b1592b618] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
+31. **Coffee Fanatic通信 Vol.158 再開します！今後は毎月1日・15日にお届けします** [e98b1592b618] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIQ2tReE9IUV8xS2xXUlhSVVBnRTVaQzBwbjRoU3VQZ2dPWEFWUk9jUzBVQVNhMEtwYnFIdkNvMVdEYjRoNkNhTkZFZUdxMnFiUEdvQTdtSy1xcEQ2QVlLN3hzNng?oc=5
    - Produit / marque devinés : Coffee Fanatic通信 Vol.158 再開します！今後は毎月1日・15日にお届けします /  
    - Description (traduite automatiquement) : ※ Cette activité est réservée aux membres.
    - Extrait d'origine : ※このアクティビティはメンバー限定です
-31. **From Soups to Marinated Meats – Why VEVOR Chamber Vacuum Sealer is Worth Considering** [9e08dfda9cac] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+32. **From Soups to Marinated Meats – Why VEVOR Chamber Vacuum Sealer is Worth Considering** [9e08dfda9cac] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.homecrux.com/vevor-chamber-vacuum-sealer/442869/
    - Produit / marque devinés : From Soups /  
    - Prix repérés : $283.90 (environ 265 €)
    - Description (traduite automatiquement) : Les machines sous vide conventionnelles fonctionnent bien pour les ingrédients secs, mais si vous ajoutez des liquides au mélange… Cet article, Des soupes aux viandes marinées : pourquoi la machine sous vide à cloche VEVOR…
    - Sortie : 1er septembre 2026 (source : https://www.homecrux.com/vevor-chamber-vacuum-sealer/442869/ ; phrase : « Related Posts VEVOR’s Continuous Water Distiller Produces Its First Drop in Three Minutes By Gaurav Sood December 3, 2026 XBREW Debuts Cartridge-Free EverNitro  »)
    - Extrait d'origine : How VEVOR chamber vacuum sealer handles liquids, marinades, batch cooking, and freezer storage, and what to consider before buying one.
-32. **バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5,000円台** [eec9bd4a6180] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+33. **バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5,000円台** [eec9bd4a6180] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/captain-stag-gas-burner-cooker-set/
    - Produit / marque devinés : バーナーもクッカーもまとめて持ち運び。キャプテンスタッグの鍋セットが5 /  
    - Prix repérés : 5,000円, 5,786 円, 9,720円, 5,600円 (environ 33 €)
    - Description (traduite automatiquement) : Transportez le réchaud et le cuiseur ensemble.
    - Extrait d'origine : キャプテンスタッグの小型ガスバーナーコンロ・クッカーセットが42％オフの5,600円に。ガスカートリッジも収まるコンパクトさや、寒い日の外遊び・防災用品の見直しにオススメ。
-33. **【燕三条製】“切る”も“魅せる”もこれ一枚。薄くて軽い、長く使える純チタンまな板** [23673a345bf2] : potentiel 40/100 (taille 16, France 10, boutique 6, intérêt 6, prête 2)
+34. **【燕三条製】“切る”も“魅せる”もこれ一枚。薄くて軽い、長く使える純チタンまな板** [23673a345bf2] : potentiel 40/100 (taille 16, France 10, boutique 6, intérêt 6, prête 2)
    - Lien : https://camp-fire.jp/projects/974971/view
    - Produit / marque devinés : 【燕三条製】“切る”も“魅せる”もこれ一枚。薄くて軽い、長く使える純チタンまな板 /  (JP)
    - Campagne : 9660.0 JPY collectés sur None (9.0 %), 1.0 contributeurs, fin ?
@@ -222,14 +228,14 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 0 円, 100,000円, 100,000 円, 250円 (environ 575 €)
    - Description (traduite automatiquement) : « NOMA Ti », une planche à découper en titane pur fabriquée à Tsubame, d'une épaisseur d'environ 0,6 mm et d'un poids d'environ 146 g, réalisée en titane d'une pureté de 99,5 %.
    - Extrait d'origine : 純度99.5％のチタンを使用し、薄さ約0.6mm・重さ約146gに仕上げた、燕製の純チタンカッティングボード「NOMA Ti」。片隅の曲げ加工で持ち上げやすく、切った食材をそのまま食卓へ出せる、落ち着いたマット仕上げです。毎日の「出す・切る・洗う・しまう」を軽やかにします。
-34. **NBA Star Luka Dončić Gave The Gift Of Espresso This Holiday Season** [58bc0bc31a0d] : potentiel 40/100 (taille 10, France 10, boutique 6, intérêt 4, prête 10)
+35. **NBA Star Luka Dončić Gave The Gift Of Espresso This Holiday Season** [58bc0bc31a0d] : potentiel 40/100 (taille 10, France 10, boutique 6, intérêt 4, prête 10)
    - Lien : https://sprudge.com/nba-star-luka-doncic-gave-the-gift-of-espresso-this-holiday-season-1787604.html
    - Produit / marque devinés : NBA Star Luka /  
    - Site de la marque (deviné) : https://twogunsespresso.com
    - Prix repérés : $2,300, $70 (environ 2143 €)
    - Description (traduite automatiquement) : La star de la NBA Luka Dončić a offert du café expresso en cadeau pendant les fêtes de fin d’année.
    - Extrait d'origine : Dončić gifted over 140 Breville Oracle Jet espresso machines to teammates and staff.
-35. **써모스, 프라이팬 신제품 출시…키친웨어 라인업 확대** [7064adc7e048] : potentiel 39/100 (taille 10, France 10, boutique 10, intérêt 7, prête 2)
+36. **써모스, 프라이팬 신제품 출시…키친웨어 라인업 확대** [7064adc7e048] : potentiel 39/100 (taille 10, France 10, boutique 10, intérêt 7, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJV25nQ3ZuZzRyT2RXQXNybTN4MEhPcHg1a0dFWEhzZmNQbTZXdFJ3azFsSEdHRjBGM19QSGdSMDBsWUZkbmx3dGhqR2NqM01ia1NjbVIxLVh3YlRvdW0yalZfbWI?oc=5
    - Produit / marque devinés : 써모스 /  
    - Prix repérés : 9,027,270원 (environ None €)
@@ -237,144 +243,139 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Extrait d'origine : 매일일보 = 강소슬 기자 | 글로벌 보온병 브랜드 써모스가 프라이팬 신제품을 출시하며 주방용품 시장 경쟁력 강화에 나선다.써모스는 ‘플라즈마Z 논스틱 프라이팬’과
    - Aussi dans : 아시아투데이 : https://news.google.com/rss/articles/CBMibkFVX3lxTFBhbHlIOE9tVDZVdFVlelRXVElFR3hZeFB5QV9faWhKWV9MWkJzNXZjV0hZSk1FbE9IaEhpSjhvYnpHelVRdXB4T3lGaTljcU9wTDNZUFBpWnFwM3o1cHhKcjRNTUtNUXBrcHlDMEt3?oc=5
    - Aussi dans : 아시아투데이 : https://news.google.com/rss/articles/CBMibEFVX3lxTE5IWDdvVWFLQ00yclN6czR4ZUV6RHg0aWFEZ09FLVBhMkF2WVZTWDlRNTdmS3JTNGU2XzRYenJ2VjU5NTB0REVBN3o1ZEVXaEVvN092bTVGa3FNeXNMN3JlQTIwVmFlLXBleDN1dQ?oc=5
-36. **一杯で子どもたちに文房具を。幻のカンボジアコーヒーを焼く焙煎機を新しくしたい！** [53466694c99b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+37. **一杯で子どもたちに文房具を。幻のカンボジアコーヒーを焼く焙煎機を新しくしたい！** [53466694c99b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pOUZZb2N2aGhuVU1wSHV5VlZYelJOVlpDVU56SDczaTE5d3FGSEpCbjRtUk50R0R6UmdCZjFEWElqeENkZjdLSlE5T3pNNGNWX0Q4?oc=5
    - Produit / marque devinés : 一杯で子どもたちに文房具を。幻のカンボジアコーヒーを焼く焙煎機を新しくしたい！ /  
    - Prix repérés : 1,242,500 円, 1,500,000円, 1,500,000 円, 3,000 円 (environ 17 €)
    - Description (traduite automatiquement) : Offrez des fournitures scolaires aux enfants avec une tasse.
    - Extrait d'origine : 内戦で一度途絶えかけた、幻のカンボジアコーヒー。その農園から豆を買い、日本で焙煎してお届けしています。売上の5%は、現地の子どもたちの文房具に。今の焙煎機は一度に250gしか焼けません。1kg焼ける焙煎機を迎えて、この輪を一緒に広げる仲間「crew」を募集します。
-37. **【新発売】シリーズ累計販売数 9万個突破！人気の「せいろ付きホーロー鍋」から日常使いに“ちょうどいい”16cmのミニサイズが新登場** [91d4296ff69c] : potentiel 37/100 (taille 10, France 10, boutique 6, intérêt 4, prête 7)
+38. **【新発売】シリーズ累計販売数 9万個突破！人気の「せいろ付きホーロー鍋」から日常使いに“ちょうどいい”16cmのミニサイズが新登場** [91d4296ff69c] : potentiel 37/100 (taille 10, France 10, boutique 6, intérêt 4, prête 7)
    - Lien : https://www.atpress.ne.jp/news/657357
    - Produit / marque devinés : 【新発売】シリーズ累計販売数 9万個突破！人気の「せいろ付きホーロー鍋」から日常使いに“ちょうどいい”16cmのミニサイズが新登場 /  
    - Prix repérés : 4,950円, 1,100円 (environ 28 €)
    - Description (traduite automatiquement) : Y-Yacht Co., Ltd. (siège social : Nagoya, préfecture d'Aichi ; présidente-directrice générale : Sawako Terada), qui propose des ustensiles de cuisine et des articles ménagers de haute qualité...
    - Extrait d'origine : 上質なキッチンウェアや暮らしの道具をお届けする株式会社ワイ・ヨット(本社：愛知県名古屋市、代表取締役社長：寺田 佐和子)は、手軽に蒸し料理が楽しめるキッチンウェアとして好評を博している「せいろ付きホー...
-38. **Unofficial -=S=- Port Brings Full Touch Support to Blender onto iPad** [f42ed381cdff] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+39. **Unofficial -=S=- Port Brings Full Touch Support to Blender onto iPad** [f42ed381cdff] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.geeky-gadgets.com/blender-for-ipados-beta-release/
    - Produit / marque devinés : Unofficial /  
    - Description (traduite automatiquement) : Blender 5.3 est désormais disponible sur les iPad compatibles via -=S=-, un portage gratuit, non officiel et open source de la suite de création 3D pour ordinateur de bureau.
    - Déjà disponible (source : https://www.geeky-gadgets.com/blender-for-ipados-beta-release/ ; phrase : « Blender 5.3 is now available on compatible iPads through -=S=-, a free, unofficial and open source port of the desktop 3D creation suite. »)
    - Extrait d'origine : Install the Blender for iPadOS early beta through Apple TestFlight today. The new touch interface brings collapsible toolboxes and Joy-Con controller support.
-39. **Culinarium, el imperio de los utensilios de cocina nacido de un legado centenario** [6579a173a38e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+40. **Culinarium, el imperio de los utensilios de cocina nacido de un legado centenario** [6579a173a38e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ3BLNVlSeE9Wa3J6WldoaENKOU1mWXVINGRkSGlMZ2xKaGs5RnJCdGk4SFE2ZXM3Tnd2XzhtbG94SS1JSjduUDJmSDlZRWpIeVZhZzMxRldGWTY0QlBSRXMzY1dkUmZUem9yV2JfOGhsWUtQdVRhU1BWVXhQX0F4UmVlMUZERkIwTnpfbENBZHR5Y01JdzNERXo3dEh0bGs?oc=5
    - Produit / marque devinés : Culinarium /  
    - Description (traduite automatiquement) : Culinarium, l’empire des ustensiles de cuisine issu d’un héritage centenaire.
    - Extrait d'origine : La propietaria Montse Robinat celebra los treinta años de la marca con 36 tiendas, una facturación de 16 millones de euros en 2025 y la mirada puesta en la expansión al resto de España
-40. **Cocktail Mixer Ingredients - Boiron Sources Half of Its Banana Puree Through Ecuador Farms (TrendHunter.com)** [7d8c5c1d84f5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+41. **Cocktail Mixer Ingredients - Boiron Sources Half of Its Banana Puree Through Ecuador Farms (TrendHunter.com)** [7d8c5c1d84f5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/cocktail-mixer-ingredients
    - Produit / marque devinés : Cocktail Mixer Ingredients /  
    - Description (traduite automatiquement) : Ingrédients pour cocktails – Boiron s’approvisionne en purée de banane auprès de fermes équatoriennes pour la moitié de sa production (TrendHunter.com).
    - Extrait d'origine : Boiron is updating its banana puree for bartenders with a sourcing model tied to Ecuadorian farms and stricter labor and farming standards.
-41. **『たまごっち』30周年でカリタとコラボ！限定コーヒーミル、波佐見焼ドリッパー＆マグカップが登場** [2a20ac12cfa7] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+42. **『たまごっち』30周年でカリタとコラボ！限定コーヒーミル、波佐見焼ドリッパー＆マグカップが登場** [2a20ac12cfa7] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiUEFVX3lxTFByYi1tcS1Ocm9jUHcwSHp4Vm8xbGtjNFBQanZmc1h3ZFJLZjgxbXlkWTNZeDhIbUN1SlF4SmY4c0V1NTJRc2tZemVCZkNNUFQ5?oc=5
    - Produit / marque devinés : 『たまごっち』30周年でカリタとコラボ！限定コーヒーミル、波佐見焼ドリッパー＆マグカップが登場 /  
    - Description (traduite automatiquement) : Le 23 novembre 2026, le « Tamagotchi », le jouet d'élevage portable de Bandai, a fêté son 30e anniversaire.
    - Extrait d'origine : 
 
 バンダイの携帯型育成玩具『たまごっち』が、2026年11月23日に誕生30周年を迎えました。これを記念して、セブン‐イレブンと老舗コーヒー器具ブランド「カリタ」がコラボ。コーヒーミル、陶磁器製ドリッパー、マグカップという、飾ってよし、使ってよしの限定アイテムが、セブンネットショッピングで予約受付...
-42. **Microsoft Expert Explains How New Execution Containers Sandbox Your Local AI Agents** [38398c91f70e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+43. **Microsoft Expert Explains How New Execution Containers Sandbox Your Local AI Agents** [38398c91f70e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.geeky-gadgets.com/microsoft-execution-containers-general-availability/
    - Produit / marque devinés : Microsoft Expert Explains /  
    - Description (traduite automatiquement) : Les conteneurs d’exécution Microsoft sécurisent les agents d’IA locaux en appliquant des chemins d’accès aux fichiers en lecture, en écriture et en refus. Définissez des limites réseau sous Windows 11 et Linux.
    - Sortie : 7 octobre 2026 (source : https://www.geeky-gadgets.com/microsoft-execution-containers-general-availability/ ; phrase : « Microsoft Execution Containers: Boundaries for Local Agents TL;DR Key Takeaways : Microsoft Execution Containers (MXC), an open source technology for running wo »)
    - Extrait d'origine : Microsoft Execution Containers secure local AI agents by enforcing read, write and deny file paths. Set network limits across Windows 11 and Linux.
-43. **Dehesa El Molinillo lanza un nuevo estuche de aceites de oliva virgen extra-Premium -** [9f548cfd4f55] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+44. **Dehesa El Molinillo lanza un nuevo estuche de aceites de oliva virgen extra-Premium -** [9f548cfd4f55] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMirgFBVV95cUxQaUZYWGU4ZlRVdmgxYlJUSVl5NkxhUzAzM1h0aF9GTVNFbWk2Sjc3a0JiQVFtX1VnNU5DTUtmUFZwbDJtN0t0SDBueEd1N0RNcUxJR3daLUpqYklrTi1TNnRYbVZDTDZEczRIdUpzRWFqS2Z2clpmSE8wbVJQMGZWWG52Njk1d1I0cjJIZ2d0YUU3bVNraXBSWnlodEt6Sy02aW5YZG5mVlpJTDRTSGc?oc=5
    - Produit / marque devinés : Dehesa El Molinillo /  
    - Description (traduite automatiquement) : Dehesa El Molinillo lance un nouvel assortiment d’huiles d’olive vierges extra Premium.
    - Extrait d'origine : Dehesa El Molinillo lanza un nuevo estuche de aceites de oliva virgen extra-Premium - Financial Food
-44. **嘉儀拓展居家美學版圖！引進近 300 年歷史德國精品餐瓷 Villeroy & Boch，聖誕系列限量預購享 85 折起** [7b088ef69254] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+45. **嘉儀拓展居家美學版圖！引進近 300 年歷史德國精品餐瓷 Villeroy & Boch，聖誕系列限量預購享 85 折起** [7b088ef69254] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.techbang.com/posts/135550-kayee-villeroy-boch-christmas-collection-sale
    - Description (traduite automatiquement) : 嘉儀正式引進德國精品餐瓷 Villeroy & Boch，主打 La Boule 餐球、Boston 水晶杯及匠心岩系列，聖誕限定商品預購享 85 折起，台北、台中實體專櫃同步亮相。
 嘉儀正式引進德國精品餐瓷 Villeroy & Boch，主打 La Boule 餐球、Boston 水晶杯及匠心岩系列，聖誕限定商品預購享 85 折起，台北、台中實體專櫃同步亮相。
    - Extrait d'origine : 嘉儀正式引進德國精品餐瓷 Villeroy &amp; Boch，主打 La Boule 餐球、Boston 水晶杯及匠心岩系列，聖誕限定商品預購享 85 折起，台北、台中實體專櫃同步亮相。
-45. **Adding This Sweetener to Your Coffee Will Be All the Rage in 2027** [40834bfed3ea] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+46. **Adding This Sweetener to Your Coffee Will Be All the Rage in 2027** [40834bfed3ea] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/torani-sweet-miso-review-23856837?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : Adding This Sweetener /  
    - Description (traduite automatiquement) : Ajouter cet édulcorant à votre café fera fureur en 2027.
    - Extrait d'origine : Is this the flavor of 2027?
-46. **Air fryer de vidro e adega 3 em 1: nova marca de eletros Linq chega ao Brasil** [069c40555b34] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+47. **Air fryer de vidro e adega 3 em 1: nova marca de eletros Linq chega ao Brasil** [069c40555b34] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFdtaU5JMFQ5V28tSWtoVTlyNlJRc1BuU013ZjE4MGVRY2V0SXBTMjdhLWhNbjFUdFotaE9wOWVWZlBKMUhLVTZnMmxSMXpSQ3MyUWJtVTVmMUlRRTdZZU5HWVF4V285cE9saUViMXphaEVyNmtJRGpyZXFQQzVvNDAtVDM2aERMZGU0OWFSaVoyem5pQjlBemNnZ01Renk4RXJ1NGZCV0pEU1RRVlE?oc=5
    - Produit / marque devinés : Air /  
    - Description (traduite automatiquement) : Friteuse à air en verre et cave à vin 3-en-1 : la nouvelle marque d’électroménager Linq arrive au Brésil.
    - Extrait d'origine : A Linq &eacute; uma nova marca de eletrodom&eacute;sticos e eletroport&aacute;teis no Brasil e fez sua estreia com um portf&oacute;lio recheado de produtos com propostas diferentes. A marc
-47. **Modern Mining Launches Permitting for First Commercial-Scale E-Waste Plant, Designed to Process 8,000 Tonnes of Circuit Boards a Year** [a7016865c9cc] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+48. **Modern Mining Launches Permitting for First Commercial-Scale E-Waste Plant, Designed to Process 8,000 Tonnes of Circuit Boards a Year** [a7016865c9cc] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261216521938/en/Modern-Mining-Launches-Permitting-for-First-Commercial-Scale-E-Waste-Plant-Designed-to-Process-8000-Tonnes-of-Circuit-Boards-a-Year/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : Modern Mining Launches /  
    - Description (traduite automatiquement) : Modern Mining lance la procédure d'obtention des autorisations pour sa première usine de traitement des déchets électroniques à l'échelle commerciale, conçue pour traiter 8 000 tonnes de circuits imprimés par an.
    - Extrait d'origine : GREENVILLE, N.C.--(BUSINESS WIRE)--Modern Mining Technology Corp. (NYSE American: MDRN) (“Modern Mining” or the “Company”), which recovers gold, silver, copper and other valuable metals from electronic waste using a proprietary aqueous-base
-48. **Pizza-Style Ramen Cups - Nissin Turns Domino's Deluxe into a Chili Tomato Ramen (TrendHunter.com)** [f082a477f9f8] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+49. **Pizza-Style Ramen Cups - Nissin Turns Domino's Deluxe into a Chili Tomato Ramen (TrendHunter.com)** [f082a477f9f8] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/pizza-style-ramen-cups
    - Produit / marque devinés : Pizza-Style Ramen Cups /  
    - Description (traduite automatiquement) : Ramen en tasse façon pizza – Nissin transforme la Domino’s Deluxe en ramen à la tomate et au piment (TrendHunter.com).
    - Extrait d'origine : Domino's Japan and Nissin are turning Domino's Deluxe into Cup Noodle Domino's Pizza Chili Tomato, a limited-edition ramen cup that gives buyers in Japan…
-49. **Whiskey-Based Holiday Cocktails - Crown Royal Celebrates Canadian Heritage This Holiday (TrendHunter.com)** [5ede1818e862] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+50. **Whiskey-Based Holiday Cocktails - Crown Royal Celebrates Canadian Heritage This Holiday (TrendHunter.com)** [5ede1818e862] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/crown-deluxe-ginger
    - Produit / marque devinés : Whiskey-Based Holiday Cocktails /  
    - Description (traduite automatiquement) : Cocktails des fêtes à base de whisky : Crown Royal célèbre le patrimoine canadien pendant les fêtes (TrendHunter.com).
    - Extrait d'origine : Crown Royal is celebrating its 85-year legacy by spotlighting the Canadian craftsmanship and the traditions that have shaped its brand identity.
-50. **APS Launches Managed Payroll and HR Services to Help Growing Businesses Scale** [8a0e5a8fb185] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+51. **APS Launches Managed Payroll and HR Services to Help Growing Businesses Scale** [8a0e5a8fb185] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prweb.com/releases/aps-launches-managed-payroll-and-hr-services-to-help-growing-businesses-scale-302957778.html
    - Produit / marque devinés : APS Launches Managed /  
    - Description (traduite automatiquement) : Associez une expertise dédiée en matière de paie et de RH à votre personnel existant pour une exécution fluide et fiable.
    - Extrait d'origine : Pair dedicated payroll and HR expertise with your existing staff for seamless, reliable execution. SHREVEPORT, La., Dec. 9, 2026 /PRNewswire-PRWeb/ -- APS, a leading provider of human capital management solutions and services, today announc
-51. **Ring Container Technologies Named 2026 Supplier Partner of the Year for Packaging by Association for Dressings & Sauces** [07bb0191d1e5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+52. **Ring Container Technologies Named 2026 Supplier Partner of the Year for Packaging by Association for Dressings & Sauces** [07bb0191d1e5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261210830001/en/Ring-Container-Technologies-Named-2026-Supplier-Partner-of-the-Year-for-Packaging-by-Association-for-Dressings-Sauces/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : Ring Container Technologies /  
    - Description (traduite automatiquement) : MEMPHIS, Tennessee--(BUSINESS WIRE)--Ring Container Technologies a été désignée Partenaire fournisseur de l'année 2026 dans la catégorie Emballage par l'Association for Dressings & Sauces (ADS).
    - Extrait d'origine : MEMPHIS, Tenn.--(BUSINESS WIRE)--Ring Container Technologies has been named the 2026 Supplier Partner of the Year in the Packaging category by the Association for Dressings & Sauces (ADS). The award was announced October 4 during the ADS 20
-52. **Detroit-Style Pizza Crusts - Rich's Adds 9x9 Crust and RTO Dough to Cut Prep Time (TrendHunter.com)** [68be3f4bb156] : potentiel 35/100 (taille 10, France 10, boutique 4, intérêt 4, prête 7)
+53. **Detroit-Style Pizza Crusts - Rich's Adds 9x9 Crust and RTO Dough to Cut Prep Time (TrendHunter.com)** [68be3f4bb156] : potentiel 35/100 (taille 10, France 10, boutique 4, intérêt 4, prête 7)
    - Lien : https://www.trendhunter.com/trends/detroit-style-pizza-crusts
    - Produit / marque devinés : Detroit-Style Pizza Crusts /  
    - Description (traduite automatiquement) : Pâtes à pizza de style Détroit : Rich's ajoute une pâte 9 x 9 et une pâte prête à cuire pour réduire le temps de préparation (TrendHunter.com).
    - Extrait d'origine : Rich's is expanding its pizza range for limited-service restaurant operators with a 9 x 9 Detroit Style Parbaked Crust and Refrigerator to Oven Sheeted Pizza…
-53. **Holiday Morning Bread Loaves - Aldi Adds L'oven Fresh Gingerbread Breakfast Bread to Roster (TrendHunter.com)** [49e628c2eda8] : potentiel 35/100 (taille 10, France 10, boutique 4, intérêt 4, prête 7)
+54. **Holiday Morning Bread Loaves - Aldi Adds L'oven Fresh Gingerbread Breakfast Bread to Roster (TrendHunter.com)** [49e628c2eda8] : potentiel 35/100 (taille 10, France 10, boutique 4, intérêt 4, prête 7)
    - Lien : https://www.trendhunter.com/trends/holiday-morning-bread-loaves
    - Produit / marque devinés : Holiday Morning Bread Loaves /  
    - Prix repérés : $3.99, $12.99, £9.43 (environ 11 €)
    - Description (traduite automatiquement) : Pains du matin des fêtes - Aldi ajoute le pain de petit-déjeuner au pain d'épices L'oven Fresh à sa gamme (TrendHunter.com).
    - Extrait d'origine : Aldi is stocking L'oven Fresh Gingerbread Breakfast Bread at its stores, giving gingerbread lovers a $3.99 way to bring a usually short-season flavor into…
-54. **A Cult-Favorite Kitchen Brand Steps Into the Outdoors with Its First-Ever Grill** [86f561d801cb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+55. **A Cult-Favorite Kitchen Brand Steps Into the Outdoors with Its First-Ever Grill** [86f561d801cb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gearpatrol.com/food/our-place-electric-grill/
    - Prix repérés : $1,000, $449, $999 (environ 931 €)
    - Description (traduite automatiquement) : Les ustensiles de cuisine et les appareils électroménagers viraux de Our Place se dotent d'un nouvel élément pratique qui fait entrer la marque dans le jardin.
    - Déjà disponible (source : https://www.gearpatrol.com/food/our-place-electric-grill/ ; phrase : « Our Place Pricing and availability The Our Place Electric Grill is now available starting at $449. »)
    - Extrait d'origine : Our Place's viral kitchenware and appliances get a convenient new sibling that brings the brand into the backyard.
-55. **本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売** [79b0e068ccce] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+56. **本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売** [79b0e068ccce] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
    - Produit / marque devinés : 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 /  
    - Prix repérés : 14,900円, 1,700円, 2,000円, 1,000円 (environ 17 €)
    - Description (traduite automatiquement) : Nitori Holdings Co., Ltd. Nitori (siège social : Kita-ku, Sapporo, président-directeur général : Akio Nitori, ci-après dénommé « Nitori ») a annoncé qu'en 2026…
    - Extrait d'origine : 株式会社ニトリホールディングス株式会社ニトリ（本社：札幌市北区 代表取締役社長：似鳥 昭雄 以下：ニトリ）は、2026年12月中旬より一部ニトリ店舗及びニトリネットにて「全自動コーヒーメーカー(TK2R01)」の販売を開始しました。【商品ページ】https://www.nitori-net.jp/ec/product/2113400054035s/ 「自宅で挽きたてのコーヒーを飲みたいけれど、本格的なマシンは大きくて置き場所がない…」 「自分用に1杯だけ淹れたい時、サーバーな
-56. **Anker’s Omni E28 robot with detachable deep cleaner + accessories hits new $570 low in Christmas sale, more from $450** [7a6c42108baa] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+57. **ATEC2026 Robots Hiked a Hong Kong Mountain on Their Own: What It Means for the Home Robot You’ll Eventually Buy** [27a8663ae291] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.geeky-gadgets.com/atec2026-robots-hiked-a-hong-kong-mountain-on-their-own-what-it-means-for-the-home-robot-youll-eventually-buy/
+   - Produit / marque devinés : ATEC2026 Robots Hiked /  
+   - Prix repérés : $1.2, US$150,000, US$ 6,700, US$5 (environ 5 €)
+   - Description (traduite automatiquement) : L'ATEC2026, qui s'est déroulée les 12 et 13 décembre sur une boucle naturelle d'un kilomètre située à côté du sentier MacLehose de Hong Kong, a mesuré la longueur de ce pas.
+   - Extrait d'origine : A robot that can walk a wet mountain trail for an hour on its own is a step toward the machine that lifts you out of bed. ATEC2026, run on Dec. 12 and 13
+58. **Anker’s Omni E28 robot with detachable deep cleaner + accessories hits new $570 low in Christmas sale, more from $450** [7a6c42108baa] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://9to5toys.com/2026/12/11/anker-omni-e28-robot-with-detachable-deep-cleaner-christmas-sale/
    - Produit / marque devinés : Anker /  
    - Prix repérés : $1,000, $1,100, $1,170, $450 (environ 932 €)
    - Description (traduite automatiquement) : Parallèlement aux promotions de Noël sur les produits de sécurité Anker eufy, la marque propose également des promotions sur les produits de nettoyage pour les fêtes, avec des réductions pouvant atteindre 1 100 $.
    - Extrait d'origine : Alongside the Anker eufy Christmas Security Sale, the brand also has a Holiday Cleaning Sale with up to $1,100 discounts...
-57. **目の前でほぐす鯛の土鍋ご飯に、旬の大根、九条ネギ、白子。冬の味わいは「和牛すき焼 そしじ」で。12月16日（水）より冬メニュー販売開始** [5c3abcab87c6] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+59. **目の前でほぐす鯛の土鍋ご飯に、旬の大根、九条ネギ、白子。冬の味わいは「和牛すき焼 そしじ」で。12月16日（水）より冬メニュー販売開始** [5c3abcab87c6] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000000269.000019564.html
    - Produit / marque devinés : 目の前でほぐす鯛の土鍋ご飯に、旬の大根、九条ネギ、白子。冬の味わいは「和牛すき焼 そしじ」で。12月16日（水）より冬メニュー販売開始 /  
    - Prix repérés : 2,980円, 3,278円, 1,650円, 1,815円 (environ 10 €)
    - Description (traduite automatiquement) : Communiqué de presse de FTG Company (14 décembre 2026, 14 h 43) : riz au daurade préparé dans une marmite en terre cuite sous vos yeux, accompagné de radis de saison, d'oignons verts de Kujō et de laitances. Découvrez les saveurs de l'hiver au « Wagyu Sukiyaki Soshiji ».
    - Extrait d'origine : 株式会社FTG Companyのプレスリリース（2026年12月14日 14時43分）目の前でほぐす鯛の土鍋ご飯に、旬の大根、九条ネギ、白子。冬の味わいは「和牛すき焼 そしじ」で。12月16日（水）より冬メニュー販売開始
-58. **FEPPO Stand Mixer** [1429d6d0a273] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+60. **FEPPO Stand Mixer** [1429d6d0a273] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/feppo-proofing-stand-mixer/
    - Produit / marque devinés : FEPPO Stand Mixer /  
    - Prix repérés : $ 169.99, $ 99.99 (environ 158 €)
    - Description (traduite automatiquement) : Le robot pâtissier FEPPO pétrit la pâte et la laisse lever dans le même bol de 5,6 pintes, avec 8 vitesses et un écran tactile qui gère les durées prédéfinies pour vous.
    - Extrait d'origine : The FEPPO Stand Mixer kneads dough and lets it rise in the same 5.6 QT bowl, with 8 speeds and a touchscreen that runs preset times for you.
-59. **A Retro Toaster Oven Bakes Pizza Without a Power Outlet** [53430ae75e17] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
-   - Lien : https://www.yankodesign.com/2026/12/09/a-retro-toaster-oven-bakes-pizza-without-a-power-outlet/?utm_source=rss&utm_medium=rss&utm_campaign=a-retro-toaster-oven-bakes-pizza-without-a-power-outlet
-   - Prix repérés : ¥33,000 (environ 190 €)
-   - Description (traduite automatiquement) : La boîte vert pâle posée sur la table de pique-nique semble tout droit sortie d'un plan de travail de cuisine.
-   - Sortie : 24 novembre 2026 (source : https://www.yankodesign.com/2026/12/09/a-retro-toaster-oven-bakes-pizza-without-a-power-outlet/?utm_source=rss&utm_medium=rss&utm_campaign=a-retro-toaster-oven-bakes-pizza-without-a-power-outlet ; phrase : « Aladdin released it in Japan on November 24, 2026, and its Japanese shop listed both colors at ¥33,000 as of December 9. »)
-   - Extrait d'origine : The pale green box on the picnic table looks like it came straight off a kitchen counter. It has a little glass window, a shiny door handle, and a round temperature dial that wouldn’t look out of place on a vintage range. Walk around the ba
-60. **how the guggenheim abu dhabi rises to meet the scale of contemporary art** [9f9b723db2c9] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
-   - Lien : https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/
-   - Prix repérés : $ 55, $ 24, $ 22, $ 230 (environ 51 €)
-   - Description (traduite automatiquement) : Aux Émirats arabes unis, le musée conçu par Frank Gehry soulève des questions sur la manière dont l'architecture peut répondre à des œuvres d'art de plus en plus ambitieuses.
-   - Extrait d'origine : in the uae, the frank gehry-designed museum raises questions about how architecture can respond to increasingly ambitious works of art.
 
 ## Produits plus anciens en hausse cette semaine
 
