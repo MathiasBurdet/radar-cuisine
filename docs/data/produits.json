@@ -1,5 +1,85 @@
 [
  {
+  "id": "2a6c686ddeaa",
+  "titre": "Ken Onion’s Kickstarter-Breaking Minimalist EDC Knife Gets a Titanium and Damascus Reissue",
+  "resume": "The refined folder that raised almost $200,000 through crowdfunding receives its finest upgrade package yet.",
+  "lien": "https://www.gearpatrol.com/outdoors/oknife-xen-titanium-damascus/",
+  "liens": [
+   "https://gearpatrol.com/outdoors/oknife-xen-titanium-damascus"
+  ],
+  "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Oknife-Xen-EDC-Folding-Pocket-Knife-Titanium-16x9-Lead-1.webp",
+  "source": "Gearpatrol",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-17T18:45:09+00:00",
+  "vu_le": "2026-12-17T20:54:59+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
+  "categories": [
+   "Ustensiles"
+  ],
+  "financement": [],
+  "prix": [
+   "$200,000"
+  ],
+  "grand_groupe": "",
+  "exclu": true,
+  "raisons_exclusion": [
+   "mot exclu « edc »",
+   "couteau hors cuisine"
+  ],
+  "deja_cite": false,
+  "score_base": 24,
+  "score": 24,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Gearpatrol",
+    "editeur": "",
+    "titre": "Ken Onion’s Kickstarter-Breaking Minimalist EDC Knife Gets a Titanium and Damascus Reissue",
+    "lien": "https://www.gearpatrol.com/outdoors/oknife-xen-titanium-damascus/",
+    "date": "2026-12-17T18:45:09+00:00"
+   }
+  ],
+  "cle": [
+   "breaking",
+   "damascus",
+   "edc",
+   "gets",
+   "ken",
+   "kickstarter",
+   "knife",
+   "minimalist",
+   "onion",
+   "reissue",
+   "titanium"
+  ],
+  "nom_produit": "Ken Onion",
+  "historique": {
+   "2026-12-17": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 42,
+  "sous_notes": {
+   "taille": 16,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "campagne de financement participatif : marque jeune",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null
+ },
+ {
   "id": "0ba3dfaa3414",
   "titre": "Caffitaly entra nella rete di Selecta Italia, accordo strategico per crescere nel mercato del caffè in ufficio",
   "resume": "MILANO – Caffitaly e Selecta Italia avviano una partnership strategica per sviluppare la propria presenza nel mercato italiano dell’Office Coffee Service (OCS). L’accordo prevede l’introduzione nella rete Selecta del Caffitaly System Professional, il sistema che integra macchine professionali e capsule dedicate. L’offerta comprende soluzioni differenziate per rispondere alle diverse esigenze degli ambienti di lavoro, dalle […] L'articolo Caffitaly entra nella rete di Selecta Italia, accordo strategico per crescere nel mercato del caffè in ufficio sembra essere il primo su Comunicaffè .",
@@ -13,7 +93,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T11:12:50+00:00",
   "vu_le": "2026-12-17T16:57:40+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -104,7 +184,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T11:00:00+00:00",
   "vu_le": "2026-12-17T13:17:26+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Préparation",
    "Boissons"
@@ -418,7 +498,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T05:02:04+00:00",
   "vu_le": "2026-12-17T09:04:35+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -956,7 +1036,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-17T04:59:53+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -1089,7 +1169,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T22:01:57+00:00",
   "vu_le": "2026-12-17T01:20:08+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1575,7 +1655,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T14:45:00+00:00",
   "vu_le": "2026-12-16T16:57:36+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1667,7 +1747,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T14:07:07+00:00",
   "vu_le": "2026-12-16T16:57:36+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1954,7 +2034,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T12:00:00+00:00",
   "vu_le": "2026-12-16T13:16:21+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2767,7 +2847,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -4151,7 +4231,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Préparation"
   ],
@@ -7705,7 +7785,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Boissons"
   ],
@@ -7844,7 +7924,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -8595,7 +8675,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -10029,7 +10109,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -12545,7 +12625,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Conservation"
   ],
@@ -13356,7 +13436,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -16991,7 +17071,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -24361,7 +24441,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -24545,7 +24625,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-17T16:57:40+00:00",
+  "vu_dernier": "2026-12-17T20:54:59+00:00",
   "categories": [
    "Cuisson"
   ],
