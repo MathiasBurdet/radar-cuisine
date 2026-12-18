@@ -1,5 +1,133 @@
 [
  {
+  "id": "2597bb92bad4",
+  "titre": "【こんなの欲しかった】本格エスプレッソを抽出できるポータブルコーヒーギア",
+  "resume": "",
+  "lien": "https://camp-fire.jp/projects/1001828/view",
+  "liens": [
+   "https://camp-fire.jp/projects/1001828/view"
+  ],
+  "image": "https://static.camp-fire.jp/uploads/project_version/image/1697372/a04c5f3e-103a-46c9-827a-c3271de7e410.jpeg?auto=format&fit=max&ref=search_project_card&w=600",
+  "source": "CAMPFIRE (Japon)",
+  "type_source": "financement participatif",
+  "editeur": "CAMPFIRE",
+  "date_publication": null,
+  "vu_le": "2026-12-18T05:00:06+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [
+   "https://camp-fire.jp/projects/1001828/view"
+  ],
+  "prix": [
+   "42,840 円",
+   "100,000円",
+   "100,000 円",
+   "250円",
+   "228円",
+   "42,840円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 57,
+  "score": 57,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "CAMPFIRE (Japon)",
+    "editeur": "CAMPFIRE",
+    "titre": "【こんなの欲しかった】本格エスプレッソを抽出できるポータブルコーヒーギア",
+    "lien": "https://camp-fire.jp/projects/1001828/view",
+    "date": null
+   }
+  ],
+  "cle": [
+   "【こ",
+   "】本",
+   "かっ",
+   "きる",
+   "こん",
+   "しか",
+   "た】",
+   "った",
+   "でき",
+   "なの",
+   "の欲",
+   "るポ",
+   "を抽",
+   "んな",
+   "エス",
+   "ギア",
+   "コー",
+   "スプ",
+   "ソを",
+   "タブ",
+   "ッソ",
+   "ヒー",
+   "ブル",
+   "プレ",
+   "ポー",
+   "ルコ",
+   "レッ",
+   "ーギ",
+   "ータ",
+   "ーヒ",
+   "出で",
+   "抽出",
+   "本格",
+   "格エ",
+   "欲し"
+  ],
+  "nom_produit": "【こんなの欲しかった】本格エスプレッソを抽出できるポータブルコーヒーギア",
+  "pays": "JP",
+  "fonds": {
+   "devise": "JPY",
+   "collecte": 42840.0,
+   "contributeurs": 1.0,
+   "pourcentage": 42.0
+  },
+  "enrichi": "2026-12-18",
+  "lecture_v": 4,
+  "description": "本格エスプレッソをもっと自由に。HiBREW H4C MAXは、58mmポルタフィルター、最大20Bar、11段階の温度設定など本格的な抽出機能をコンパクトなボディに凝縮。コードレスで自宅はもちろん、キャンプや旅行、出張先でも、場所に縛られずこだわりの一杯を楽しめる新しいコーヒー体験をお届けします。",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "sortie_page": null,
+  "historique": {
+   "2026-12-18": {
+    "sources": 1,
+    "collecte_eur": 248,
+    "contributeurs": 1.0
+   }
+  },
+  "tendance": "",
+  "potentiel": 45,
+  "sous_notes": {
+   "taille": 16,
+   "france": 10,
+   "boutique": 6,
+   "interet": 6,
+   "pret": 7
+  },
+  "raisons": {
+   "taille": "campagne de financement participatif : marque jeune",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 579 € : hors de la cible 30 à 400 €",
+   "interet": "248 € collectés",
+   "pret": "cherche des revendeurs"
+  },
+  "prix_eur": 579,
+  "description_fr": {
+   "texte": "Un véritable expresso, en toute liberté. Le HiBREW H4C MAX concentre des fonctions d'extraction professionnelles, telles qu'un porte-filtre de 58 mm, une pression maximale de 20 bars et 11 niveaux de réglage de la température, dans un boîtier compact.",
+   "empreinte": "d343834783",
+   "traduit": true,
+   "langue": "ja"
+  }
+ },
+ {
   "id": "d9350c6df332",
   "titre": "AMZCHEF Burr Coffee Grinder",
   "resume": "The AMZCHEF Burr Coffee Grinder uses 40mm stainless steel conical burrs and 48 settings to grind beans for anything from espresso to French press and cold brew. 48 grind settings: Hopper markings show 0 to 8 for espresso, 12 to.. The post AMZCHEF Burr Coffee Grinder appeared first on Gadget Flow .",
@@ -13,7 +141,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T14:00:55+00:00",
   "vu_le": "2026-12-18T01:18:32+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -95,7 +223,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T17:00:43+00:00",
   "vu_le": "2026-12-18T01:18:32+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Préparation"
   ],
@@ -263,7 +391,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -348,7 +476,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T11:12:50+00:00",
   "vu_le": "2026-12-17T16:57:40+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -444,7 +572,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T11:00:00+00:00",
   "vu_le": "2026-12-17T13:17:26+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Préparation",
    "Boissons"
@@ -543,7 +671,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T12:00:00+00:00",
   "vu_le": "2026-12-17T13:17:26+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Boissons"
   ],
@@ -773,7 +901,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T05:02:04+00:00",
   "vu_le": "2026-12-17T09:04:35+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1125,7 +1253,7 @@
   "editeur": "EU-Startups",
   "date_publication": "2026-12-16T10:31:35+00:00",
   "vu_le": "2026-12-17T04:59:53+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Préparation",
    "Conservation"
@@ -1218,7 +1346,7 @@
   "editeur": "CAMPFIRE (キャンプファイヤー)",
   "date_publication": "2026-12-16T03:40:41+00:00",
   "vu_le": "2026-12-17T04:59:53+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1336,7 +1464,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-17T04:59:53+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -1474,7 +1602,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T22:01:57+00:00",
   "vu_le": "2026-12-17T01:20:08+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1985,7 +2113,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T14:45:00+00:00",
   "vu_le": "2026-12-16T16:57:36+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2082,7 +2210,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T14:07:07+00:00",
   "vu_le": "2026-12-16T16:57:36+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Préparation"
   ],
@@ -2384,7 +2512,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T12:00:00+00:00",
   "vu_le": "2026-12-16T13:16:21+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2806,7 +2934,7 @@
   "editeur": "The New Barcelona Post",
   "date_publication": "2026-12-15T04:30:00+00:00",
   "vu_le": "2026-12-16T04:58:00+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2891,7 +3019,8 @@
   "resume": "本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 ラブすぽ",
   "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5",
   "liens": [
-   "https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5"
+   "https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14WGtrekt3SG5tR29vVWdpQWhreDBrWTlyc1hpWnczNmptUXNnN0s1Y1ZHRkd3WFd6X25YREl0aE5KTDRpZEMyUFRWTnhrWVQxXzFlU2Q5N0syQkp6bzJGbEtMVlBrRGtD?oc=5"
   ],
   "image": "https://love-spo.com/wp-content/uploads/2026/12/73913-1833-3e67d9f9778bd9d0d7d3e198aa65429d-3900x2262-2-scaled.jpg",
   "source": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
@@ -2899,7 +3028,7 @@
   "editeur": "ラブすぽ",
   "date_publication": "2026-12-16T03:06:24+00:00",
   "vu_le": "2026-12-16T04:58:00+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2917,8 +3046,8 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 44,
-  "score": 44,
-  "nb_sources": 1,
+  "score": 50,
+  "nb_sources": 2,
   "mentions": [
    {
     "source": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
@@ -2926,6 +3055,13 @@
     "titre": "本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売",
     "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5",
     "date": "2026-12-16T03:06:24+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
+    "editeur": "ニコニコニュース",
+    "titre": "本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売",
+    "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14WGtrekt3SG5tR29vVWdpQWhreDBrWTlyc1hpWnczNmptUXNnN0s1Y1ZHRkd3WFd6X25YREl0aE5KTDRpZEMyUFRWTnhrWVQxXzFlU2Q5N0syQkp6bzJGbEtMVlBrRGtD?oc=5",
+    "date": "2026-12-15T13:51:25+00:00"
    }
   ],
   "cle": [
@@ -2998,25 +3134,25 @@
     "contributeurs": null
    },
    "2026-12-18": {
-    "sources": 1,
+    "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
    }
   },
-  "tendance": "",
-  "potentiel": 32,
+  "tendance": "hausse",
+  "potentiel": 35,
   "sous_notes": {
    "taille": 10,
    "france": 10,
    "boutique": 6,
-   "interet": 4,
+   "interet": 7,
    "pret": 2
   },
   "raisons": {
    "taille": "taille inconnue",
    "france": "non vérifié",
    "boutique": "prix d'environ 17 € : hors de la cible 30 à 400 €",
-   "interet": "pas encore de signal mesuré",
+   "interet": "vu dans 2 sources, en hausse cette semaine",
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 17,
@@ -3237,7 +3373,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -4681,7 +4817,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Préparation"
   ],
@@ -5965,7 +6101,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T01:00:30+00:00",
   "vu_le": "2026-12-13T02:00:46+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Préparation",
    "Cuisson"
@@ -6071,7 +6207,7 @@
   "editeur": "- Financial Food",
   "date_publication": "2026-12-11T15:11:06+00:00",
   "vu_le": "2026-12-13T02:00:46+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -6296,7 +6432,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T14:00:15+00:00",
   "vu_le": "2026-12-12T21:27:31+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Préparation"
   ],
@@ -6576,7 +6712,7 @@
   "editeur": "Food and Drink Technology",
   "date_publication": "2026-12-11T11:16:58+00:00",
   "vu_le": "2026-12-12T01:58:25+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Préparation",
    "Conservation"
@@ -8375,7 +8511,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Boissons"
   ],
@@ -8519,7 +8655,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -9295,7 +9431,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -10779,7 +10915,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -13380,7 +13516,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Conservation"
   ],
@@ -13810,7 +13946,7 @@
   "editeur": "Social Samosa",
   "date_publication": "2026-12-07T13:15:24+00:00",
   "vu_le": "2026-12-08T01:39:29+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -14221,7 +14357,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -15451,7 +15587,7 @@
   "editeur": "전자신문",
   "date_publication": "2026-12-06T13:01:38+00:00",
   "vu_le": "2026-12-07T01:40:10+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -17271,7 +17407,7 @@
   "editeur": "PR TIMES",
   "date_publication": "2026-12-04T00:00:01+00:00",
   "vu_le": "2026-12-05T01:47:40+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -17971,7 +18107,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -24144,7 +24280,8 @@
   "resume": "Makuakeで目標2,522％達成！話題の「Toffy オートスープブレンダー〈ガラスタイプ〉」 新色グレージュが12月より一般発売開始！ PR TIMES",
   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNl9LUks0cTM4czhmTHpPTXlGeGVPN3liNlUyaU5HV1UwOWtQbGtGendSQzdsVWZGaGwxQ0JfMG1ERV9NS21IWkd2OUJYNDUyMk9PNTlOOHZnd084Zk15U3UzNDJjVm9jZXc?oc=5",
   "liens": [
-   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNl9LUks0cTM4czhmTHpPTXlGeGVPN3liNlUyaU5HV1UwOWtQbGtGendSQzdsVWZGaGwxQ0JfMG1ERV9NS21IWkd2OUJYNDUyMk9PNTlOOHZnd084Zk15U3UzNDJjVm9jZXc?oc=5"
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNl9LUks0cTM4czhmTHpPTXlGeGVPN3liNlUyaU5HV1UwOWtQbGtGendSQzdsVWZGaGwxQ0JfMG1ERV9NS21IWkd2OUJYNDUyMk9PNTlOOHZnd084Zk15U3UzNDJjVm9jZXc?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80MkFJRURUODVQVEppUGtuelRPMDVVbHEyMHAtVmN6V3BsQjNhMzhOVktvaGM0Y3R3c3lpN2dDLUQ2THJHRHR0ZmRpNDV0a2hDUjB0M2k1bnhveGM?oc=5"
   ],
   "image": "https://prcdn.freetls.fastly.net/release_image/1231/240/1231-240-891bb2836038249d7eb75cfe45f170cc-1500x1000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
@@ -24152,7 +24289,7 @@
   "editeur": "PR TIMES",
   "date_publication": "2026-11-18T08:00:00+00:00",
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-01T22:07:18+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Préparation"
   ],
@@ -24165,8 +24302,8 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 50,
-  "score": 50,
-  "nb_sources": 1,
+  "score": 56,
+  "nb_sources": 2,
   "mentions": [
    {
     "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
@@ -24174,6 +24311,13 @@
     "titre": "Makuakeで目標2,522％達成！話題の「Toffy オートスープブレンダー〈ガラスタイプ〉」 新色グレージュが12月より一般発売開始！",
     "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNl9LUks0cTM4czhmTHpPTXlGeGVPN3liNlUyaU5HV1UwOWtQbGtGendSQzdsVWZGaGwxQ0JfMG1ERV9NS21IWkd2OUJYNDUyMk9PNTlOOHZnd084Zk15U3UzNDJjVm9jZXc?oc=5",
     "date": "2026-11-18T08:00:00+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
+    "editeur": "朝日新聞",
+    "titre": "Makuakeで目標2,522％達成！話題の「Toffy オートスープブレンダー〈ガラスタイプ〉」 新色グレージュが12月より一般発売開始！",
+    "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80MkFJRURUODVQVEppUGtuelRPMDVVbHEyMHAtVmN6V3BsQjNhMzhOVktvaGM0Y3R3c3lpN2dDLUQ2THJHRHR0ZmRpNDV0a2hDUjB0M2k1bnhveGM?oc=5",
+    "date": "2026-12-16T12:13:12+00:00"
    }
   ],
   "cle": [
@@ -24332,25 +24476,25 @@
     "contributeurs": null
    },
    "2026-12-18": {
-    "sources": 1,
+    "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
    }
   },
-  "tendance": "",
-  "potentiel": 47,
+  "tendance": "hausse",
+  "potentiel": 50,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
-   "interet": 4,
+   "interet": 7,
    "pret": 7
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "pas encore de signal mesuré",
+   "interet": "vu dans 2 sources, en hausse cette semaine",
    "pret": "cherche des revendeurs"
   },
   "prix_eur": null,
@@ -25551,7 +25695,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -25740,7 +25884,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-18T01:18:32+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -32260,7 +32404,7 @@
   "editeur": "PR TIMES",
   "date_publication": "2026-11-26T08:00:01+00:00",
   "vu_le": "2026-12-01T12:40:41+00:00",
-  "vu_dernier": "2026-12-17T04:59:53+00:00",
+  "vu_dernier": "2026-12-18T05:00:06+00:00",
   "categories": [
    "Cuisson"
   ],
