@@ -1,17 +1,18 @@
 # Radar cuisine : base de la semaine (au 18/12/2026)
 
-64 nouveautés repérées en 7 jours, dont 62 candidates (hors marques connues et produits déjà cités).
+65 nouveautés repérées en 7 jours, dont 63 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
 ## Candidates
 
-1. **ごはんを炊くついでにおかずも完成。ひとり分の自炊がぐっと気軽になる土鍋どんぶり** [854d8177401f] : potentiel 61/100 (taille 10, France 20, boutique 20, intérêt 4, prête 7)
-   - Lien : https://www.lifehacker.jp/article/machi-ya-katohan-review-996804/
-   - Produit / marque devinés : ごはんを炊くついでにおかずも完成。ひとり分の自炊がぐっと気軽になる土鍋どんぶり /  
-   - Prix repérés : 17,820 円, 2,000円 (environ 102 €)
-   - Description (traduite automatiquement) : Pendant que le riz cuit, les plats d'accompagnement sont prêts.
-   - Extrait d'origine : 有田焼の窯元安楽窯が手がける1合炊きの土鍋どんぶり「かとはん」。電子レンジで12分加熱し10分蒸らすだけで粒立ちのよい土鍋ごはんが炊け中皿でおかずも同時に調理できます。直火にも対応です。
+1. **応援購入総額5,000万円突破、コーヒー保存容器プロジェクト史上No.1を獲得。「OoBLE coffee canister」がMakuakeでの先行販売を終了／真空保存専門ブランド「OoBLE」** [1ec6ec98f81c] : potentiel 63/100 (taille 16, France 10, boutique 6, intérêt 20, prête 11)
+   - Lien : https://prtimes.jp/main/html/rd/p/000000022.000082268.html
+   - Produit / marque devinés : 応援購入総額5 /  
+   - Financement participatif : https://makuake.com/project/ooble07
+   - Prix repérés : 52,649,639円, 300,000円 (environ 1738 €)
+   - Description (traduite automatiquement) : Communiqué de presse de la société Akane (18 décembre 2026, 14 h 00) : Le montant total des achats de soutien dépasse les 50 millions de yens, le projet de boîte de conservation du café devient le numéro 1 de l'histoire.
+   - Extrait d'origine : 株式会社あかねののプレスリリース（2026年12月18日 14時00分）応援購入総額5,000万円突破、コーヒー保存容器プロジェクト史上No.1を獲得。「OoBLE coffee canister」がMakuakeでの先行販売を終了／真空保存専門ブランド「OoBLE」
 2. **Aldi lanzará este sábado 19 de diciembre la cafetera de cápsulas más compacta y perfecta para regalar por menos de 60 euros** [eb11f609e0f5] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
    - Lien : https://www.directoalpaladar.com/seleccion/aldi-lanzara-este-sabado-19-diciembre-cafetera-capsulas-compacta-perfecta-para-regalar-60-euros
    - Produit / marque devinés : Aldi /  
@@ -354,23 +355,24 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 2,980円, 3,278円, 1,650円, 1,815円 (environ 11 €)
    - Description (traduite automatiquement) : Communiqué de presse de FTG Company (14 décembre 2026, 14 h 43) : riz au daurade préparé dans une marmite en terre cuite sous vos yeux, accompagné de radis de saison, d'oignons verts de Kujō et de laitances. Découvrez les saveurs de l'hiver au « Wagyu Sukiyaki Soshiji ».
    - Extrait d'origine : 株式会社FTG Companyのプレスリリース（2026年12月14日 14時43分）目の前でほぐす鯛の土鍋ご飯に、旬の大根、九条ネギ、白子。冬の味わいは「和牛すき焼 そしじ」で。12月16日（水）より冬メニュー販売開始
-58. **AMZCHEF Burr Coffee Grinder** [d9350c6df332] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+58. **Escudella i carn d’olla: cómo el plato estrella de la Navidad catalana se ha reinventado a través de los años** [a97ddbcadecb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.directoalpaladar.com/cultura-gastronomica/escudella-i-carn-d-olla-como-plato-estrella-navidad-catalana-se-ha-reinventado-a-traves-anos
+   - Produit / marque devinés : Escudella i carn d’olla /  
+   - Prix repérés : 13 euros, 9 euros, 10 euros, 5 euros (environ 10 €)
+   - Description (traduite automatiquement) : L’escudella i carn d’olla est, sans aucun doute, le plat vedette de Noël en Catalogne et le plat phare de la cuisine catalane, et c’est ce statut qui l’a propulsé au premier plan.
+   - Extrait d'origine : La escudella i carn d’olla es, sin lugar a dudas, el plato estrella de la Navidad catalana y plato magno de la cocina catalana, y ha sido este liderazgo el...
+59. **AMZCHEF Burr Coffee Grinder** [d9350c6df332] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/amzchef-cg209-burr-coffee-grinder/
    - Produit / marque devinés : AMZCHEF Burr Coffee Grinder /  
    - Prix repérés : $ 99.99, $ 79.98 (environ 93 €)
    - Description (traduite automatiquement) : Le moulin à café à meules AMZCHEF propose 48 réglages, de l’espresso au café infusé à froid, un écran tactile avec modes tasse et minuterie, ainsi qu’un réservoir de 313 ml teinté anti-UV.
    - Extrait d'origine : The AMZCHEF burr coffee grinder offers 48 settings from espresso to cold brew, a touchscreen with cup and timer modes, and a 10.6 oz UV-tinted hopper.
-59. **FEPPO Stand Mixer** [1429d6d0a273] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+60. **FEPPO Stand Mixer** [1429d6d0a273] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/feppo-proofing-stand-mixer/
    - Produit / marque devinés : FEPPO Stand Mixer /  
    - Prix repérés : $ 169.99, $ 99.99 (environ 159 €)
    - Description (traduite automatiquement) : Le robot pâtissier FEPPO pétrit la pâte et la laisse lever dans le même bol de 5,6 pintes, avec 8 vitesses et un écran tactile qui gère les durées prédéfinies pour vous.
    - Extrait d'origine : The FEPPO Stand Mixer kneads dough and lets it rise in the same 5.6 QT bowl, with 8 speeds and a touchscreen that runs preset times for you.
-60. **how the guggenheim abu dhabi rises to meet the scale of contemporary art** [9f9b723db2c9] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
-   - Lien : https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/
-   - Prix repérés : $ 55, $ 24, $ 22, $ 230 (environ 51 €)
-   - Description (traduite automatiquement) : Aux Émirats arabes unis, le musée conçu par Frank Gehry soulève des questions sur la manière dont l'architecture peut répondre à des œuvres d'art de plus en plus ambitieuses.
-   - Extrait d'origine : in the uae, the frank gehry-designed museum raises questions about how architecture can respond to increasingly ambitious works of art.
 
 ## Produits plus anciens en hausse cette semaine
 
