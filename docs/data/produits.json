@@ -1,5 +1,167 @@
 [
  {
+  "id": "c88da31831ca",
+  "titre": "Dezeen Showroom's 10 most popular products of 2026",
+  "resume": "We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers. The selection includes seating, lighting and kitchens, ranging from a pizza oven and a two-tone basin to a zip-up sofa bed and a freestanding wooden larder. […] The post Dezeen Showroom's 10 most popular products of 2026 appeared first on Dezeen .",
+  "lien": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/",
+  "liens": [
+   "https://dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026"
+  ],
+  "image": "https://static-2026.dezeen.com/uploads/2026/05/very-simple-kitchen-smart-shelf-showroom_dezeen_2364_col_0-411x411.jpg",
+  "source": "Dezeen",
+  "type_source": "media design",
+  "editeur": "",
+  "date_publication": "2026-12-18T14:00:00+00:00",
+  "vu_le": "2026-12-18T16:52:38+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 34,
+  "score": 34,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Dezeen",
+    "editeur": "",
+    "titre": "Dezeen Showroom's 10 most popular products of 2026",
+    "lien": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/",
+    "date": "2026-12-18T14:00:00+00:00"
+   }
+  ],
+  "cle": [
+   "2026",
+   "dezeen",
+   "most",
+   "popular",
+   "products",
+   "showroom's"
+  ],
+  "nom_produit": "Dezeen Showroom",
+  "enrichi": "2026-12-18",
+  "lecture_v": 4,
+  "description": "We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers.",
+  "site_marque": "https://dezeenjobs.com",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-18": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 41,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 7
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "site de la marque trouvé"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "L’article « Les 10 produits les plus populaires de Dezeen Showroom en 2026 » est initialement paru sur Dezeen.",
+   "empreinte": "4aa8ccf5be",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
+  "id": "3a99f3478411",
+  "titre": "Tialevin Titanium Kitchen Tools",
+  "resume": "Stop cooking with cheap kitchen tools. TiiRhino’s cooking utensils have heads made from 99.9% titanium. That makes them lightweight, resistant to rust, and food-safe. They clean up easily and have stainless steel handles. Available tools include spatulas, a ladle, serving spoons, and more. They also make titanium cutting boards and baking trays.",
+  "lien": "https://theawesomer.com/tialevin-titanium-cooking-utensils/824164/",
+  "liens": [
+   "https://theawesomer.com/tialevin-titanium-cooking-utensils/824164"
+  ],
+  "image": "https://theawesomer.com/photos/2026/12/titanium_kitchen_tools_t.jpg",
+  "source": "The Awesomer",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-18T13:00:08+00:00",
+  "vu_le": "2026-12-18T16:52:38+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
+  "categories": [
+   "Ustensiles",
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [
+   "$59.00"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 44,
+  "score": 44,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "The Awesomer",
+    "editeur": "",
+    "titre": "Tialevin Titanium Kitchen Tools",
+    "lien": "https://theawesomer.com/tialevin-titanium-cooking-utensils/824164/",
+    "date": "2026-12-18T13:00:08+00:00"
+   }
+  ],
+  "cle": [
+   "kitchen",
+   "tialevin",
+   "titanium",
+   "tools"
+  ],
+  "nom_produit": "Tialevin Titanium Kitchen Tools",
+  "enrichi": "2026-12-18",
+  "lecture_v": 4,
+  "description": "Stop cooking with cheap kitchen tools. TiiRhino's cooking utensils have heads made from 99.9% titanium. That makes them lightweight, resistant to rust,",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-18": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 46,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 55 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 55,
+  "description_fr": {
+   "texte": "Arrêtez de cuisiner avec des ustensiles de cuisine bon marché.",
+   "empreinte": "22037f94dd",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "d7392b046013",
   "titre": "PUP Architects creates self-designed studio in wood-clad shipping container",
   "resume": "London studio PUP Architects has transformed a 12-metre-long shipping container into its own office space in Hackney, finishing it with a palette of reclaimed materials. The post PUP Architects creates self-designed studio in wood-clad shipping container appeared first on Dezeen .",
@@ -13,7 +175,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Conservation"
   ],
@@ -76,7 +238,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "site de la marque trouvé"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "PUP Architects a transformé un conteneur maritime de 12 mètres de long en son propre espace de bureaux à Hackney.",
+   "empreinte": "8f53baa174",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "592467b10048",
@@ -92,7 +260,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T09:29:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Préparation"
   ],
@@ -163,7 +331,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": null
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "KYOTO, Japon--(BUSINESS WIRE)--Nidec Corporation (TOKYO : 6594 ; OTC US : NJDCY) (« nous ») annonce par la présente que certains composants en résine (engrenages en polycarbonate) utilisés dans les pompes d'alimentation en eau des machines à glaçons des réfrigérateurs, qui…",
+   "empreinte": "ddd04eca2e",
+   "traduit": true,
+   "langue": "en"
+  }
  },
  {
   "id": "1ec6ec98f81c",
@@ -349,7 +523,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T05:01:01+00:00",
   "vu_le": "2026-12-18T09:03:29+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -438,7 +612,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-18T05:00:06+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -566,7 +740,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T14:00:55+00:00",
   "vu_le": "2026-12-18T01:18:32+00:00",
-  "vu_dernier": "2026-12-18T09:03:29+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -648,7 +822,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T17:00:43+00:00",
   "vu_le": "2026-12-18T01:18:32+00:00",
-  "vu_dernier": "2026-12-18T09:03:29+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Préparation"
   ],
@@ -816,7 +990,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -901,7 +1075,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T11:12:50+00:00",
   "vu_le": "2026-12-17T16:57:40+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1096,7 +1270,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T12:00:00+00:00",
   "vu_le": "2026-12-17T13:17:26+00:00",
-  "vu_dernier": "2026-12-18T09:03:29+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Boissons"
   ],
@@ -1889,7 +2063,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-17T04:59:53+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -2937,7 +3111,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T12:00:00+00:00",
   "vu_le": "2026-12-16T13:16:21+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3798,7 +3972,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -5242,7 +5416,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Préparation"
   ],
@@ -6526,7 +6700,7 @@
   "editeur": "",
   "date_publication": "2026-12-13T01:00:30+00:00",
   "vu_le": "2026-12-13T02:00:46+00:00",
-  "vu_dernier": "2026-12-18T09:03:29+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Préparation",
    "Cuisson"
@@ -6857,7 +7031,7 @@
   "editeur": "",
   "date_publication": "2026-12-12T14:00:15+00:00",
   "vu_le": "2026-12-12T21:27:31+00:00",
-  "vu_dernier": "2026-12-18T09:03:29+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Préparation"
   ],
@@ -8936,7 +9110,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Boissons"
   ],
@@ -9080,7 +9254,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -9856,7 +10030,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -11340,7 +11514,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -13941,7 +14115,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Conservation"
   ],
@@ -14782,7 +14956,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -18532,7 +18706,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -26120,7 +26294,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -26309,7 +26483,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-18T13:12:42+00:00",
+  "vu_dernier": "2026-12-18T16:52:38+00:00",
   "categories": [
    "Cuisson"
   ],
