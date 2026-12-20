@@ -1,5 +1,97 @@
 [
  {
+  "id": "4fdcc026c41c",
+  "titre": "Home-Style Barista Creamers - Coffee Mate Adds Four Caramel Macchiato Formats for Custom Drinks (TrendHunter.com)",
+  "resume": "( TrendHunter.com ) Coffee Mate is expanding its creamer portfolio with a Caramel Macchiato range that gives home coffee drinkers four ways to build a cafe-style flavor in their own cups. The line spans liquid,...",
+  "lien": "https://www.trendhunter.com/trends/home-style-barista-creamers",
+  "liens": [
+   "https://trendhunter.com/trends/home-style-barista-creamers"
+  ],
+  "image": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662682/662682_1_468.jpeg",
+  "source": "Trend Hunter",
+  "type_source": "media tendances",
+  "editeur": "",
+  "date_publication": "2026-12-20T14:40:00+00:00",
+  "vu_le": "2026-12-20T21:06:52+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 36,
+  "score": 36,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Trend Hunter",
+    "editeur": "",
+    "titre": "Home-Style Barista Creamers - Coffee Mate Adds Four Caramel Macchiato Formats for Custom Drinks (TrendHunter.com)",
+    "lien": "https://www.trendhunter.com/trends/home-style-barista-creamers",
+    "date": "2026-12-20T14:40:00+00:00"
+   }
+  ],
+  "cle": [
+   "adds",
+   "barista",
+   "caramel",
+   "coffee",
+   "com",
+   "creamers",
+   "custom",
+   "drinks",
+   "formats",
+   "four",
+   "home",
+   "macchiato",
+   "mate",
+   "style",
+   "trendhunter"
+  ],
+  "nom_produit": "Home-Style Barista Creamers",
+  "enrichi": "2026-12-20",
+  "lecture_v": 4,
+  "description": "Coffee Mate is expanding its creamer portfolio with a Caramel Macchiato range that gives home coffee drinkers four ways to build a cafe-style flavor in their…",
+  "signaux_prets": [
+   "revendeurs"
+  ],
+  "sortie_page": null,
+  "historique": {
+   "2026-12-20": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 41,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 7
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "cherche des revendeurs"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Crèmes à café Barista façon maison - Coffee Mate ajoute quatre formats Caramel Macchiato pour des boissons personnalisées (TrendHunter.com).",
+   "empreinte": "2ee25c733f",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "f0b6ea15ac7e",
   "titre": "「出しっぱなし」がむしろカッコいい。山崎実業のシリコン鍋つかみ",
   "resume": "マグネットでペタッと収納できる、山崎実業のシリコーン製鍋つかみ。熱した鍋も持ちやすく、食卓まわりをすっきり保てます。",
@@ -13,7 +105,7 @@
   "editeur": "",
   "date_publication": "2026-12-20T10:00:00+00:00",
   "vu_le": "2026-12-20T13:07:13+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -209,7 +301,7 @@
   "editeur": "",
   "date_publication": "2026-12-20T07:30:00+00:00",
   "vu_le": "2026-12-20T08:55:52+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -518,7 +610,7 @@
   "editeur": "",
   "date_publication": "2026-12-19T17:30:18+00:00",
   "vu_le": "2026-12-20T01:15:26+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1258,7 +1350,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1349,7 +1441,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T13:00:08+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Ustensiles",
    "Cuisson"
@@ -1440,7 +1532,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Conservation"
   ],
@@ -1949,7 +2041,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-18T05:00:06+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2087,7 +2179,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T14:00:55+00:00",
   "vu_le": "2026-12-18T01:18:32+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -2179,7 +2271,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T17:00:43+00:00",
   "vu_le": "2026-12-18T01:18:32+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Préparation"
   ],
@@ -2367,7 +2459,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -4688,7 +4780,7 @@
   "editeur": "",
   "date_publication": "2026-12-16T12:00:00+00:00",
   "vu_le": "2026-12-16T13:16:21+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5637,7 +5729,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -7201,7 +7293,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Préparation"
   ],
@@ -11337,7 +11429,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -12163,7 +12255,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -13747,7 +13839,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -16526,7 +16618,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Conservation"
   ],
@@ -17427,7 +17519,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -21407,7 +21499,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -29415,7 +29507,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -29614,7 +29706,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-20T17:15:17+00:00",
+  "vu_dernier": "2026-12-20T21:06:52+00:00",
   "categories": [
    "Cuisson"
   ],
