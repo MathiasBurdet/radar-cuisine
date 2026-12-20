@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 20/12/2026)
 
-68 nouveautés repérées en 7 jours, dont 66 candidates (hors marques connues et produits déjà cités).
+68 nouveautés repérées en 7 jours, dont 67 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -287,92 +287,91 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : €1 (environ None €)
    - Description (traduite automatiquement) : Soutenue par Too Good To Go, Nocla lève le premier million d'euros d'un nouveau cycle de financement pour développer des ingrédients alimentaires issus de la fermentation.
    - Extrait d'origine : Backed by Too Good To Go, Nocla raises first €1 million of new round to scale fermentation-based food ingredients EU-Startups
-45. **Unofficial -=S=- Port Brings Full Touch Support to Blender onto iPad** [f42ed381cdff] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.geeky-gadgets.com/blender-for-ipados-beta-release/
-   - Produit / marque devinés : Unofficial /  
-   - Description (traduite automatiquement) : Blender 5.3 est désormais disponible sur les iPad compatibles via -=S=-, un portage gratuit, non officiel et open source de la suite de création 3D pour ordinateur de bureau.
-   - Déjà disponible (source : https://www.geeky-gadgets.com/blender-for-ipados-beta-release/ ; phrase : « Blender 5.3 is now available on compatible iPads through -=S=-, a free, unofficial and open source port of the desktop 3D creation suite. »)
-   - Extrait d'origine : Install the Blender for iPadOS early beta through Apple TestFlight today. The new touch interface brings collapsible toolboxes and Joy-Con controller support.
-46. **Culinarium, el imperio de los utensilios de cocina nacido de un legado centenario** [6579a173a38e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+45. **Culinarium, el imperio de los utensilios de cocina nacido de un legado centenario** [6579a173a38e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ3BLNVlSeE9Wa3J6WldoaENKOU1mWXVINGRkSGlMZ2xKaGs5RnJCdGk4SFE2ZXM3Tnd2XzhtbG94SS1JSjduUDJmSDlZRWpIeVZhZzMxRldGWTY0QlBSRXMzY1dkUmZUem9yV2JfOGhsWUtQdVRhU1BWVXhQX0F4UmVlMUZERkIwTnpfbENBZHR5Y01JdzNERXo3dEh0bGs?oc=5
    - Produit / marque devinés : Culinarium /  
    - Description (traduite automatiquement) : Culinarium, l’empire des ustensiles de cuisine issu d’un héritage centenaire.
    - Extrait d'origine : La propietaria Montse Robinat celebra los treinta años de la marca con 36 tiendas, una facturación de 16 millones de euros en 2025 y la mirada puesta en la expansión al resto de España
-47. **Healthy vegan plant based nut spreads made by stone grinder** [79a384941ac6] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+46. **Healthy vegan plant based nut spreads made by stone grinder** [79a384941ac6] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/vegannutspread/healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder
    - Produit / marque devinés : Healthy / Blanka Ambrus 
    - Campagne : 0.0 USD collectés sur 15000.0 (0 %), 0 contributeurs, fin 2027-01-16
    - Financement participatif : https://kickstarter.com/projects/vegannutspread/healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder
    - Description (traduite automatiquement) : J'utilise un broyeur en pierre de granit. Obtenir un produit final soyeux, lisse et homogène.
    - Extrait d'origine : Why is it different like any other nut butter? I use a granite stone grinder. Provide a silky-smooth and consistent final product.
-48. **Cocktail Mixer Ingredients - Boiron Sources Half of Its Banana Puree Through Ecuador Farms (TrendHunter.com)** [7d8c5c1d84f5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+47. **Cocktail Mixer Ingredients - Boiron Sources Half of Its Banana Puree Through Ecuador Farms (TrendHunter.com)** [7d8c5c1d84f5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/cocktail-mixer-ingredients
    - Produit / marque devinés : Cocktail Mixer Ingredients /  
    - Description (traduite automatiquement) : Ingrédients pour cocktails – Boiron s’approvisionne en purée de banane auprès de fermes équatoriennes pour la moitié de sa production (TrendHunter.com).
    - Extrait d'origine : Boiron is updating its banana puree for bartenders with a sourcing model tied to Ecuadorian farms and stricter labor and farming standards.
-49. **TTK Prestige Introduces Crysta Chef 5.5L Air Fryer, Bringing Smarter and More Convenient Cooking to Modern Kitchens** [6d78dd64d9a4] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+48. **TTK Prestige Introduces Crysta Chef 5.5L Air Fryer, Bringing Smarter and More Convenient Cooking to Modern Kitchens** [6d78dd64d9a4] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN2lQU1ZFTjUtZG9RRF9INVZ2T2lEV0stajA1eHhBMkl2NGhaYno0REVSdkpFN3o2NW9mVTFvN3pMbzU4aERnTjQtNWVUeVFkc2dlSFJsLU92eFVTTm1VZFBVSGFWVVNWMXV6RFQybFNLSW9xdkxpbEk0ejZTZ245UTJvaU53TkRhMS1PUk9WYUduVjh2VldPM1RJTkVTLWNKN1ZSSzBKWXpLTFJVX0JHcWJSWDJsc2c4RVpyU2l5STBhMXlOdzJ2MWVOOUdtRlFwbGRaaG96SzRKZXJGMGZLZnY5MnNKeVQt?oc=5
    - Produit / marque devinés : TTK Prestige Introduces /  
    - Description (traduite automatiquement) : TTK Prestige lance la friteuse à air chaud Crysta Chef 5,5 L avec commandes numériques, 11 préréglages et une cuisson plus saine et pratique.
    - Extrait d'origine : TTK Prestige launches Crysta Chef 5.5L Air Fryer with digital controls, 11 presets and convenient healthier cooking.
-50. **Microsoft Expert Explains How New Execution Containers Sandbox Your Local AI Agents** [38398c91f70e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+49. **Microsoft Expert Explains How New Execution Containers Sandbox Your Local AI Agents** [38398c91f70e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.geeky-gadgets.com/microsoft-execution-containers-general-availability/
    - Produit / marque devinés : Microsoft Expert Explains /  
    - Description (traduite automatiquement) : Les conteneurs d’exécution Microsoft sécurisent les agents d’IA locaux en appliquant des chemins d’accès aux fichiers en lecture, en écriture et en refus. Définissez des limites réseau sous Windows 11 et Linux.
    - Sortie : 7 octobre 2026 (source : https://www.geeky-gadgets.com/microsoft-execution-containers-general-availability/ ; phrase : « Microsoft Execution Containers: Boundaries for Local Agents TL;DR Key Takeaways : Microsoft Execution Containers (MXC), an open source technology for running wo »)
    - Extrait d'origine : Microsoft Execution Containers secure local AI agents by enforcing read, write and deny file paths. Set network limits across Windows 11 and Linux.
-51. **Nidec Announces Non-Compliance with Material Standards under the Food Sanitation Act for Certain Components of Water Supply Pumps for Refrigerator Ice Makers Manufactured by Our Subsidiary** [592467b10048] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+50. **Nidec Announces Non-Compliance with Material Standards under the Food Sanitation Act for Certain Components of Water Supply Pumps for Refrigerator Ice Makers Manufactured by Our Subsidiary** [592467b10048] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261218192258/en/Nidec-Announces-Non-Compliance-with-Material-Standards-under-the-Food-Sanitation-Act-for-Certain-Components-of-Water-Supply-Pumps-for-Refrigerator-Ice-Makers-Manufactured-by-Our-Subsidiary/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : Nidec Announces Non-Compliance /  
    - Description (traduite automatiquement) : KYOTO, Japon--(BUSINESS WIRE)--Nidec Corporation (TOKYO : 6594 ; OTC US : NJDCY) (« nous ») annonce par la présente que certains composants en résine (engrenages en polycarbonate) utilisés dans les pompes d'alimentation en eau des machines à glaçons des réfrigérateurs, qui…
    - Extrait d'origine : KYOTO, Japan--(BUSINESS WIRE)--Nidec Corporation (TOKYO: 6594; OTC US: NJDCY) (“we”) hereby announces that certain resin components (polycarbonate [PC] gears) used in water supply pumps for refrigerator ice makers, which were delivered by o
-52. **冬に鍋・焼肉をする人の約6割が翌日も残る“ごちそう臭※”が気になった経験あり。約7割が「ニオイは広がる前に、発生源の近くで対策したい」** [eb788c6bb8f2] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+51. **冬に鍋・焼肉をする人の約6割が翌日も残る“ごちそう臭※”が気になった経験あり。約7割が「ニオイは広がる前に、発生源の近くで対策したい」** [eb788c6bb8f2] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000001275.000024101.html
    - Produit / marque devinés : 冬に鍋・焼肉をする人の約6割が翌日も残る“ごちそう臭※”が気になった経験あり。約7割が「ニオイは広がる前に、発生源の近くで対策したい」 /  
    - Description (traduite automatiquement) : Communiqué de presse du Centre de conception de la communication de Panasonic Corporation (17 décembre 2026, 11 h 00) En hiver, les plats en marmite…
    - Extrait d'origine : パナソニック株式会社 コミュニケーションデザインセンターのプレスリリース（2026年12月17日 11時00分）冬に鍋・焼肉をする人の約6割が翌日も残る“ごちそう臭※”が気になった経験あり。約7割が「ニオイは広がる前に、発生源の近くで対策したい」
-53. **Making a Badminton Practice Robot** [6aa1a80663bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+52. **Making a Badminton Practice Robot** [6aa1a80663bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/making-a-badminton-practice-robot/824048/
    - Produit / marque devinés : Making /  
    - Description (traduite automatiquement) : Nous avons vu de nombreuses machines d'entraînement au tennis, car il est relativement facile de lancer une balle dans les airs.
    - Extrait d'origine : We’ve seen plenty of tennis practice machines because it’s relatively easy to fling a ball through the air. Autonomously tossing badminton shuttlecocks is
-54. **Robot Gunslinger Duels - Post Malone Brings His Sci-Fi Western Card Battler Sundown to Steam (TrendHunter.com)** [f92edd0c9a08] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+53. **Robot Gunslinger Duels - Post Malone Brings His Sci-Fi Western Card Battler Sundown to Steam (TrendHunter.com)** [f92edd0c9a08] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/robot-gunslinger-duels
    - Produit / marque devinés : Robot Gunslinger Duels /  
    - Description (traduite automatiquement) : Post Malone lance son propre jeu de cartes sur Steam avec Sundown, un western de science-fiction qui permet à deux joueurs de s’affronter dans des duels de tireurs robotiques où la position sur le plateau est déterminante.
    - Extrait d'origine : Post Malone is bringing his own card battler to Steam with Sundown, a sci-fi western that lets two players fight robot gunslinger duels where board position…
-55. **Modern Mining Launches Permitting for First Commercial-Scale E-Waste Plant, Designed to Process 8,000 Tonnes of Circuit Boards a Year** [a7016865c9cc] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+54. **Modern Mining Launches Permitting for First Commercial-Scale E-Waste Plant, Designed to Process 8,000 Tonnes of Circuit Boards a Year** [a7016865c9cc] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261216521938/en/Modern-Mining-Launches-Permitting-for-First-Commercial-Scale-E-Waste-Plant-Designed-to-Process-8000-Tonnes-of-Circuit-Boards-a-Year/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : Modern Mining Launches /  
    - Description (traduite automatiquement) : Modern Mining lance la procédure d'obtention des autorisations pour sa première usine de traitement des déchets électroniques à l'échelle commerciale, conçue pour traiter 8 000 tonnes de circuits imprimés par an.
    - Extrait d'origine : GREENVILLE, N.C.--(BUSINESS WIRE)--Modern Mining Technology Corp. (NYSE American: MDRN) (“Modern Mining” or the “Company”), which recovers gold, silver, copper and other valuable metals from electronic waste using a proprietary aqueous-base
-56. **Pizza-Style Ramen Cups - Nissin Turns Domino's Deluxe into a Chili Tomato Ramen (TrendHunter.com)** [f082a477f9f8] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+55. **Pizza-Style Ramen Cups - Nissin Turns Domino's Deluxe into a Chili Tomato Ramen (TrendHunter.com)** [f082a477f9f8] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/pizza-style-ramen-cups
    - Produit / marque devinés : Pizza-Style Ramen Cups /  
    - Description (traduite automatiquement) : Ramen en tasse façon pizza – Nissin transforme la Domino’s Deluxe en ramen à la tomate et au piment (TrendHunter.com).
    - Extrait d'origine : Domino's Japan and Nissin are turning Domino's Deluxe into Cup Noodle Domino's Pizza Chili Tomato, a limited-edition ramen cup that gives buyers in Japan…
-57. **Whiskey-Based Holiday Cocktails - Crown Royal Celebrates Canadian Heritage This Holiday (TrendHunter.com)** [5ede1818e862] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+56. **Whiskey-Based Holiday Cocktails - Crown Royal Celebrates Canadian Heritage This Holiday (TrendHunter.com)** [5ede1818e862] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/crown-deluxe-ginger
    - Produit / marque devinés : Whiskey-Based Holiday Cocktails /  
    - Description (traduite automatiquement) : Cocktails des fêtes à base de whisky : Crown Royal célèbre le patrimoine canadien pendant les fêtes (TrendHunter.com).
    - Extrait d'origine : Crown Royal is celebrating its 85-year legacy by spotlighting the Canadian craftsmanship and the traditions that have shaped its brand identity.
-58. **Detroit-Style Pizza Crusts - Rich's Adds 9x9 Crust and RTO Dough to Cut Prep Time (TrendHunter.com)** [68be3f4bb156] : potentiel 35/100 (taille 10, France 10, boutique 4, intérêt 4, prête 7)
+57. **Detroit-Style Pizza Crusts - Rich's Adds 9x9 Crust and RTO Dough to Cut Prep Time (TrendHunter.com)** [68be3f4bb156] : potentiel 35/100 (taille 10, France 10, boutique 4, intérêt 4, prête 7)
    - Lien : https://www.trendhunter.com/trends/detroit-style-pizza-crusts
    - Produit / marque devinés : Detroit-Style Pizza Crusts /  
    - Description (traduite automatiquement) : Pâtes à pizza de style Détroit : Rich's ajoute une pâte 9 x 9 et une pâte prête à cuire pour réduire le temps de préparation (TrendHunter.com).
    - Extrait d'origine : Rich's is expanding its pizza range for limited-service restaurant operators with a 9 x 9 Detroit Style Parbaked Crust and Refrigerator to Oven Sheeted Pizza…
-59. **Pour-Over Chicken Burgers - KFC Launches a Christmas Burger With Pour-Over Gravy (TrendHunter.com)** [8e091c770257] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+58. **Pour-Over Chicken Burgers - KFC Launches a Christmas Burger With Pour-Over Gravy (TrendHunter.com)** [8e091c770257] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/pour-over-chicken-burgers
    - Produit / marque devinés : Pour-Over Chicken Burgers /  
    - Prix repérés : $20 (environ 19 €)
    - Description (traduite automatiquement) : Pour-Over Chicken Burgers - KFC Launches a Christmas Burger With Pour-Over Gravy (TrendHunter.com).
    - Extrait d'origine : KFC is making gravy the centrepiece of its latest festive menu addition with the Gravymas Burger, a seasonal sandwich served with a regular portion of gravy…
-60. **ATEC2026 Robots Hiked a Hong Kong Mountain on Their Own: What It Means for the Home Robot You’ll Eventually Buy** [27a8663ae291] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+59. **ATEC2026 Robots Hiked a Hong Kong Mountain on Their Own: What It Means for the Home Robot You’ll Eventually Buy** [27a8663ae291] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.geeky-gadgets.com/atec2026-robots-hiked-a-hong-kong-mountain-on-their-own-what-it-means-for-the-home-robot-youll-eventually-buy/
    - Produit / marque devinés : ATEC2026 Robots Hiked /  
    - Prix repérés : $1.2, US$150,000, US$ 6,700, US$5 (environ 5 €)
    - Description (traduite automatiquement) : L'ATEC2026, qui s'est déroulée les 12 et 13 décembre sur une boucle naturelle d'un kilomètre située à côté du sentier MacLehose de Hong Kong, a mesuré la longueur de ce pas.
    - Extrait d'origine : A robot that can walk a wet mountain trail for an hour on its own is a step toward the machine that lifts you out of bed. ATEC2026, run on Dec. 12 and 13
+60. **El secreto para lograr un arroz blanco suelto y esponjoso no está en la cantidad de agua, sino en la forma de tu olla** [a4115ff1aed6] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.directoalpaladar.com/ingredientes-y-alimentos/secreto-para-lograr-arroz-blanco-suelto-esponjoso-no-esta-cantidad-agua-sino-forma-tu-olla
+   - Produit / marque devinés : El /  
+   - Prix repérés : 28 euros (environ 28 €)
+   - Extrait d'origine : Con lo básico que es el arroz blanco, es fascinante la variedad de formas que tenemos para cocerlo, según la costumbre de cada casa. También hay muchas...
 
 ## Produits plus anciens en hausse cette semaine
 
@@ -385,4 +384,3 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 ## Écartées automatiquement (marque connue ou déjà cité)
 
 - 循環加熱＆二重蓋でふっくら炊き上げる土鍋炊飯器がAmazonで10％オフ！ (marque connue : amazon) : https://getnavi.jp/appliances/1125974/
-- AZURE TITAN Nonstick Pure Titanium Frying Pan is Built for Everyday Cooking (déjà cité) : https://www.homecrux.com/azure-titan-frying-pan-by-everstt-ti/441443/
