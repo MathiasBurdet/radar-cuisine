@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 21/12/2026)
 
-69 nouveautés repérées en 7 jours, dont 67 candidates (hors marques connues et produits déjà cités).
+68 nouveautés repérées en 7 jours, dont 66 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
