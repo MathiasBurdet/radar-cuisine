@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21T13:22:58+00:00",
+ "date": "2026-12-21T17:00:32+00:00",
  "nouveautes": 0,
  "total": 243,
  "sources": [
@@ -11,7 +11,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Yanko Design (page 2)",
@@ -21,7 +21,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Yanko Design (page 3)",
@@ -31,37 +31,37 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Gadget Flow",
    "url": "https://thegadgetflow.com/feed/",
    "ok": true,
-   "articles": 12,
-   "retenus": 1,
+   "articles": 0,
+   "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Gadget Flow (page 2)",
    "url": "https://thegadgetflow.com/feed/?paged=2",
    "ok": true,
-   "articles": 12,
-   "retenus": 1,
+   "articles": 0,
+   "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Gadget Flow (page 3)",
    "url": "https://thegadgetflow.com/feed/?paged=3",
    "ok": true,
-   "articles": 12,
+   "articles": 0,
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "The Kitchn",
@@ -71,7 +71,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "The Verge",
@@ -81,7 +81,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Product Hunt",
@@ -91,7 +91,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "New Atlas",
@@ -101,7 +101,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Designboom",
@@ -111,7 +111,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Designboom (page 2)",
@@ -121,7 +121,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Designboom (page 3)",
@@ -131,7 +131,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Dezeen",
@@ -141,7 +141,7 @@
    "retenus": 2,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Dezeen (page 2)",
@@ -151,7 +151,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Dezeen (page 3)",
@@ -161,7 +161,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Gearpatrol",
@@ -171,7 +171,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Gearpatrol (page 2)",
@@ -181,7 +181,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Gearpatrol (page 3)",
@@ -191,7 +191,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Daily Coffee News",
@@ -201,7 +201,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Daily Coffee News (page 2)",
@@ -211,7 +211,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Daily Coffee News (page 3)",
@@ -221,7 +221,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Sprudge",
@@ -231,7 +231,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Sprudge (page 2)",
@@ -241,7 +241,7 @@
    "retenus": 2,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Sprudge (page 3)",
@@ -251,7 +251,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "PR Newswire - Consommation",
@@ -261,7 +261,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "PR Newswire - Alimentation",
@@ -271,17 +271,17 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Business Wire - Grand public",
    "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRXg==",
    "ok": true,
-   "articles": 154,
+   "articles": 343,
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "The Spoon (food tech)",
@@ -291,7 +291,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "The Spoon (food tech) (page 2)",
@@ -301,7 +301,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "The Spoon (food tech) (page 3)",
@@ -311,7 +311,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Engadget",
@@ -321,7 +321,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Wired Gear",
@@ -331,7 +331,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Design Milk",
@@ -341,7 +341,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Design Milk (page 2)",
@@ -351,7 +351,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Design Milk (page 3)",
@@ -361,7 +361,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Digital Trends",
@@ -371,7 +371,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "PR TIMES (Japon, communiqués)",
@@ -381,7 +381,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "CoffeeGeek + Home-Barista (Kickstarter)",
@@ -391,7 +391,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "HomeCrux",
@@ -401,7 +401,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "HomeCrux (page 2)",
@@ -411,7 +411,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Geeky Gadgets",
@@ -421,7 +421,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "9to5Toys",
@@ -431,7 +431,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "IT之家 / IThome (Chine)",
@@ -441,7 +441,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "36Kr (Chine)",
@@ -451,7 +451,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "少数派 / sspai (Chine)",
@@ -461,7 +461,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "PR Newswire Asia (Chine, Asie)",
@@ -471,7 +471,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "T客邦 / Techbang (Taïwan)",
@@ -481,15 +481,17 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "전자신문 / etnews (Corée)",
    "url": "https://www.etnews.com/rss/Section901.xml",
-   "ok": false,
-   "erreur": "URLError: <urlopen error timed out>",
-   "echecs": 1,
-   "dernier_ok": "2026-12-21T09:19:44+00:00"
+   "ok": true,
+   "articles": 30,
+   "retenus": 0,
+   "nouvelles": 0,
+   "echecs": 0,
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "뉴스와이어 / Newswire (Corée, communiqués)",
@@ -499,7 +501,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "@Press (Japon, communiqués)",
@@ -509,7 +511,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "GetNavi web (Japon)",
@@ -519,7 +521,7 @@
    "retenus": 3,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Gizmodo Japan",
@@ -529,7 +531,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Lifehacker Japan",
@@ -539,7 +541,7 @@
    "retenus": 1,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "HDblog (Italie)",
@@ -549,7 +551,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Dissapore (Italie)",
@@ -559,7 +561,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Comunicaffè (Italie)",
@@ -569,7 +571,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Xataka Home (Espagne)",
@@ -579,17 +581,17 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Directo al Paladar (Espagne)",
    "url": "https://www.directoalpaladar.com/feedburner.xml",
    "ok": true,
    "articles": 20,
-   "retenus": 3,
+   "retenus": 2,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Les Numériques (France)",
@@ -599,7 +601,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Journal du Geek (France)",
@@ -609,7 +611,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Presseportal (Allemagne, communiqués)",
@@ -619,7 +621,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Coffeeness (Allemagne)",
@@ -629,7 +631,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Bright (Pays-Bas)",
@@ -639,7 +641,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Scandinavia Standard (Scandinavie)",
@@ -649,15 +651,17 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Barista Magazine",
    "url": "https://www.baristamagazine.com/feed/",
-   "ok": false,
-   "erreur": "URLError: <urlopen error timed out>",
-   "echecs": 3,
-   "dernier_ok": "2026-12-21T01:45:55+00:00"
+   "ok": true,
+   "articles": 10,
+   "retenus": 0,
+   "nouvelles": 0,
+   "echecs": 0,
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Global Coffee Report",
@@ -667,17 +671,17 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "The Awesomer",
    "url": "https://www.theawesomer.com/feed/",
    "ok": true,
-   "articles": 20,
-   "retenus": 2,
+   "articles": 0,
+   "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Trend Hunter",
@@ -687,7 +691,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Cool Hunting",
@@ -697,16 +701,14 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "GearMoose",
    "url": "https://www.gearmoose.com/feed/",
-   "ok": true,
-   "articles": 25,
-   "retenus": 0,
-   "nouvelles": 0,
-   "echecs": 0,
+   "ok": false,
+   "erreur": "HTTPError: HTTP Error 403: Forbidden",
+   "echecs": 1,
    "dernier_ok": "2026-12-21T13:22:58+00:00"
   },
   {
@@ -717,7 +719,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "PRWeb (communiqués de petites entreprises)",
@@ -727,7 +729,7 @@
    "retenus": 0,
    "nouvelles": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Google Actualités (en) « kickstarter (kitchen OR cookware OR knife OR pizza) »",
@@ -1318,7 +1320,7 @@
    "articles": 0,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Ulule « cuisine »",
@@ -1327,7 +1329,7 @@
    "articles": 40,
    "retenus": 4,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Ulule « café »",
@@ -1336,7 +1338,7 @@
    "articles": 40,
    "retenus": 6,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Ulule « ustensile »",
@@ -1345,7 +1347,7 @@
    "articles": 40,
    "retenus": 4,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Ulule « kitchen »",
@@ -1354,7 +1356,7 @@
    "articles": 40,
    "retenus": 3,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Ulule « coffee »",
@@ -1363,7 +1365,7 @@
    "articles": 40,
    "retenus": 8,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Ulule « cucina »",
@@ -1372,7 +1374,7 @@
    "articles": 40,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Ulule « cocina »",
@@ -1381,7 +1383,7 @@
    "articles": 40,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Ulule « küche »",
@@ -1390,7 +1392,7 @@
    "articles": 18,
    "retenus": 0,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "CAMPFIRE « product », nouveaux projets (page 1)",
@@ -1399,7 +1401,7 @@
    "articles": 20,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "CAMPFIRE « product », nouveaux projets (page 2)",
@@ -1408,7 +1410,7 @@
    "articles": 20,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "CAMPFIRE « technology », nouveaux projets (page 1)",
@@ -1417,7 +1419,7 @@
    "articles": 20,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "CAMPFIRE « technology », nouveaux projets (page 2)",
@@ -1426,7 +1428,7 @@
    "articles": 20,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "flyingV (Taïwan), nouveaux projets (page 1)",
@@ -1435,7 +1437,7 @@
    "articles": 12,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "flyingV (Taïwan), nouveaux projets (page 2)",
@@ -1444,7 +1446,7 @@
    "articles": 11,
    "retenus": null,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   },
   {
    "nom": "Traduction des descriptions (MyMemory)",
@@ -1453,7 +1455,7 @@
    "articles": 0,
    "retenus": 210,
    "echecs": 0,
-   "dernier_ok": "2026-12-21T13:22:58+00:00"
+   "dernier_ok": "2026-12-21T17:00:32+00:00"
   }
  ]
 }
