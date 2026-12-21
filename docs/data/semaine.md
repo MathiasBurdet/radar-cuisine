@@ -193,31 +193,37 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Description (traduite automatiquement) : /PRNewswire/ -- Prokan Grills a annoncé aujourd'hui le lancement du barbecue argentin Prokan Infinity DuoFire avec four à charbon de bois et fumoir, en instance de brevet, le tout dernier ajout à sa gamme.
    - Déjà disponible (source : https://www.prnewswire.com/news-releases/prokan-grills-launches-infinity-duofire-combining-argentine-grilling-smoking-and-charcoal-oven-cooking-in-one-system-302969712.html ; phrase : « Availability The Infinity DuoFire is available now in freestanding and built-in configurations through ProkanGrills.com, Wayfair, The Home Depot, and Lowe's. »)
    - Extrait d'origine : /PRNewswire/ -- Prokan Grills today announced the patent-pending Prokan Infinity DuoFire Argentine Grill with Charcoal Oven and Smoker — the newest addition to...
-31. **Dezeen Showroom's 10 most popular products of 2026** [c88da31831ca] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+31. **Celsius Ovens by Asko among 12 new products on Dezeen Showroom** [5a832f27683e] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+   - Lien : https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/
+   - Produit / marque devinés : Celsius Ovens /  
+   - Site de la marque (deviné) : https://dezeenjobs.com
+   - Description (traduite automatiquement) : Fours Celsius d’Asko Parmi les derniers produits de la marque suédoise d’appareils électroménagers Asko figurent les fours Celsius, qui visent à offrir aux cuisiniers amateurs un contrôle inégalé des niveaux de température, de vapeur et d’humidité.
+   - Extrait d'origine : A high-tech, sleek oven designed to bring professional-grade cooking to the home is among products published on Dezeen Showroom this week.
+32. **Dezeen Showroom's 10 most popular products of 2026** [c88da31831ca] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/
    - Produit / marque devinés : Dezeen Showroom /  
    - Site de la marque (deviné) : https://dezeenjobs.com
    - Description (traduite automatiquement) : L’article « Les 10 produits les plus populaires de Dezeen Showroom en 2026 » est initialement paru sur Dezeen.
    - Extrait d'origine : We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers.
-32. **PUP Architects creates self-designed studio in wood-clad shipping container** [d7392b046013] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+33. **PUP Architects creates self-designed studio in wood-clad shipping container** [d7392b046013] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.dezeen.com/2026/12/18/pup-architects-hq-london/
    - Produit / marque devinés : PUP Architects /  
    - Site de la marque (deviné) : https://puparchitects.com
    - Description (traduite automatiquement) : PUP Architects a transformé un conteneur maritime de 12 mètres de long en son propre espace de bureaux à Hackney.
    - Extrait d'origine : PUP Architects has transformed a 12-metre-long shipping container into its own office space in Hackney.
-33. **Caffitaly entra nella rete di Selecta Italia, accordo strategico per crescere nel mercato del caffè in ufficio** [0ba3dfaa3414] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+34. **Caffitaly entra nella rete di Selecta Italia, accordo strategico per crescere nel mercato del caffè in ufficio** [0ba3dfaa3414] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.comunicaffe.it/caffitaly-entra-nella-rete-di-selecta-italia-accordo-strategico-per-crescere-nel-mercato-del-caffe-in-ufficio/
    - Produit / marque devinés : Caffitaly /  
    - Description (traduite automatiquement) : MILAN – Caffitaly et Selecta Italia nouent un partenariat stratégique pour développer leur présence sur le marché italien de l’Office Coffee Service (OCS).
    - Extrait d'origine : MILANO – Caffitaly e Selecta Italia avviano una partnership strategica per sviluppare la propria presenza nel mercato italiano dell’Office Coffee Service (OCS). L’accordo prevede l’introduzione nella rete Selecta del Caffitaly System Profes
-34. **NBA Star Luka Dončić Gave The Gift Of Espresso This Holiday Season** [58bc0bc31a0d] : potentiel 40/100 (taille 10, France 10, boutique 6, intérêt 4, prête 10)
+35. **NBA Star Luka Dončić Gave The Gift Of Espresso This Holiday Season** [58bc0bc31a0d] : potentiel 40/100 (taille 10, France 10, boutique 6, intérêt 4, prête 10)
    - Lien : https://sprudge.com/nba-star-luka-doncic-gave-the-gift-of-espresso-this-holiday-season-1787604.html
    - Produit / marque devinés : NBA Star Luka /  
    - Site de la marque (deviné) : https://twogunsespresso.com
    - Prix repérés : $2,300, $70 (environ 2149 €)
    - Description (traduite automatiquement) : La star de la NBA Luka Dončić a offert du café expresso en cadeau pendant les fêtes de fin d’année.
    - Extrait d'origine : Dončić gifted over 140 Breville Oracle Jet espresso machines to teammates and staff.
-35. **本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売** [79b0e068ccce] : potentiel 39/100 (taille 10, France 10, boutique 6, intérêt 11, prête 2)
+36. **本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売** [79b0e068ccce] : potentiel 39/100 (taille 10, France 10, boutique 6, intérêt 11, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
    - Produit / marque devinés : 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 /  
    - Prix repérés : 14,900円, 1,700円, 2,000円, 1,000円 (environ 17 €)
@@ -225,72 +231,67 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Extrait d'origine : 株式会社ニトリホールディングス株式会社ニトリ（本社：札幌市北区 代表取締役社長：似鳥 昭雄 以下：ニトリ）は、2026年12月中旬より一部ニトリ店舗及びニトリネットにて「全自動コーヒーメーカー(TK2R01)」の販売を開始しました。【商品ページ】https://www.nitori-net.jp/ec/product/2113400054035s/ 「自宅で挽きたてのコーヒーを飲みたいけれど、本格的なマシンは大きくて置き場所がない…」 「自分用に1杯だけ淹れたい時、サーバーな
    - Aussi dans : ニコニコニュース : https://news.google.com/rss/articles/CBMiaEFVX3lxTE14WGtrekt3SG5tR29vVWdpQWhreDBrWTlyc1hpWnczNmptUXNnN0s1Y1ZHRkd3WFd6X25YREl0aE5KTDRpZEMyUFRWTnhrWVQxXzFlU2Q5N0syQkp6bzJGbEtMVlBrRGtD?oc=5
    - Aussi dans : ASCII.jp : https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HMm16MFJZeHRGeVRjbVNuSndyUzg5Y3pTNEpVWTRHdkw2WmFvQWFUaTlSTVQ1UzBLTEg3VmhCT1prNm42d05UT2J6bEVadTlaaU84dw?oc=5
-36. **プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。** [b7f54668b692] : potentiel 39/100 (taille 10, France 10, boutique 10, intérêt 7, prête 2)
+37. **プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。** [b7f54668b692] : potentiel 39/100 (taille 10, France 10, boutique 10, intérêt 7, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISzdaemIxS0F4TGtpR3gya3hURXVBV2Q4RUxyRlJ1RkxDM0ZIN0VjVVl5alQ0SWE1djNkMkNpeGpNenVqZmFBUTFjWkZLWGZ4M1pCNw?oc=5
    - Produit / marque devinés : プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。 /  
    - Description (traduite automatiquement) : Le « Mirusco », le moulin à café professionnel de Fuji Coffee Machinery, apprécié également des amateurs, fait son retour dans la liste des cadeaux de remerciement pour les dons aux collectivités locales de la ville d'Izumiotsu, dans la préfecture d'Osaka, et un événement est également organisé.
    - Extrait d'origine : プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。 ニコニコニュース
    - Aussi dans : PR TIMES : https://news.google.com/rss/articles/CBMia0FVX3lxTFA4Q1h3RHhqMDA1YVV3dHQ2eXh6VERoS1E0ckZhTm00eEhRU0hnZ19YM3lvd3R3U2dZRS1WSWlpLWI4OWxqWUZBR21SX3huTFBBdHRXY3Q3a29ONk9nLXA5OC1aVWVLalBkRnJV?oc=5
-37. **草津で実現する、縁が繋がるセレクトコーヒー&スイーツの場** [976f8748ded9] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+38. **草津で実現する、縁が繋がるセレクトコーヒー&スイーツの場** [976f8748ded9] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4bm92d1ZIekRzNC1ZeERhSVFpX1VWalVTZjU3YzNCdXRUc0FCTENGUDBjSjI4eW5oUWZfYmI1NTZuQ1VoNHcyLVU3ejExVTBMUC1R?oc=5
    - Produit / marque devinés : 草津で実現する、縁が繋がるセレクトコーヒー&スイーツの場 /  
    - Prix repérés : 230,500 円, 500,000円, 500,000 円, 228円 (environ 1333 €)
    - Description (traduite automatiquement) : Un lieu de cafés et de pâtisseries sélectionnés, où les liens se créent, à Kusatsu.
    - Extrait d'origine : 各地のロースターから集めた浅煎りコーヒー豆と自家製スイーツで、縁を大切にできるカフェを草津に。良い繋がりが広がる場所を作りたいです。
-38. **ロンボク島のコーヒーを日本へ！若者の夢と女性農家の自立を支えたい** [5883beb785a2] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+39. **ロンボク島のコーヒーを日本へ！若者の夢と女性農家の自立を支えたい** [5883beb785a2] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJdVdZZkk3eXp2UWo2Y1o5VHRMMy0tZldBaTJ4dHg0emlwa1pKdno0RF9VQ1ZFWnNTUW5fT0xhMVpnSTc1dkQxdEVlWEc3clZXMDJv?oc=5
    - Produit / marque devinés : ロンボク島のコーヒーを日本へ！若者の夢と女性農家の自立を支えたい /  
    - Prix repérés : 395,000 円, 1,000,000円, 1,000,000 円, 228円 (environ 29 €)
    - Description (traduite automatiquement) : ALS Co., Ltd. promeut l'emploi et l'autonomie financière des agricultrices par le biais du commerce équitable, et soutient l'apprentissage du japonais et l'insertion professionnelle des jeunes en utilisant les revenus de la vente de café...
    - Extrait d'origine : インドネシア・ロンボク島で育てられたコーヒーを日本へ届けたい！株式会社ALSは、フェアトレードを通じた女性農家の雇用促進と経済的自立、コーヒーの売上を活用した若者の日本語学習・就職支援に取り組みます。一杯のコーヒーから、人を育て、地域を豊かにする持続可能な循環を目指します。
-39. **【新発売】シリーズ累計販売数 9万個突破！人気の「せいろ付きホーロー鍋」から日常使いに“ちょうどいい”16cmのミニサイズが新登場** [91d4296ff69c] : potentiel 37/100 (taille 10, France 10, boutique 6, intérêt 4, prête 7)
+40. **【新発売】シリーズ累計販売数 9万個突破！人気の「せいろ付きホーロー鍋」から日常使いに“ちょうどいい”16cmのミニサイズが新登場** [91d4296ff69c] : potentiel 37/100 (taille 10, France 10, boutique 6, intérêt 4, prête 7)
    - Lien : https://www.atpress.ne.jp/news/657357
    - Produit / marque devinés : 【新発売】シリーズ累計販売数 9万個突破！人気の「せいろ付きホーロー鍋」から日常使いに“ちょうどいい”16cmのミニサイズが新登場 /  
    - Prix repérés : 4,950円, 1,100円 (environ 29 €)
    - Description (traduite automatiquement) : Y-Yacht Co., Ltd. (siège social : Nagoya, préfecture d'Aichi ; présidente-directrice générale : Sawako Terada), qui propose des ustensiles de cuisine et des articles ménagers de haute qualité...
    - Extrait d'origine : 上質なキッチンウェアや暮らしの道具をお届けする株式会社ワイ・ヨット(本社：愛知県名古屋市、代表取締役社長：寺田 佐和子)は、手軽に蒸し料理が楽しめるキッチンウェアとして好評を博している「せいろ付きホー...
-40. **綿半から倒れても湯がこぼれにくい構造の「シンプルな電気ケトル」を発売！** [241af4c12cdf] : potentiel 37/100 (taille 10, France 10, boutique 6, intérêt 4, prête 7)
+41. **綿半から倒れても湯がこぼれにくい構造の「シンプルな電気ケトル」を発売！** [241af4c12cdf] : potentiel 37/100 (taille 10, France 10, boutique 6, intérêt 4, prête 7)
    - Lien : https://prtimes.jp/main/html/rd/p/000000519.000047889.html
    - Produit / marque devinés : 綿半から倒れても湯がこぼれにくい構造の「シンプルな電気ケトル」を発売！ /  
    - Prix repérés : 3,278円 (environ 19 €)
    - Description (traduite automatiquement) : La société par actions Wataban Home Aid (siège social : Nagano, préfecture de Nagano ; président-directeur général : Yukiharu Nagaoka) va lancer une « bouilloire électrique simple » en tant que produit original Wataban.
    - Extrait d'origine : 綿半ホールディングス株式会社のプレスリリース（2026年12月21日 16時00分）綿半から倒れても湯がこぼれにくい構造の「シンプルな電気ケトル」を発売！
-41. **OHLA: The Mixer That Talks Back** [585bb40bc7f8] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+42. **OHLA: The Mixer That Talks Back** [585bb40bc7f8] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/ohla/ohla-the-mixer-that-talks-back
    - Produit / marque devinés : OHLA / Mia Fanelli 
    - Campagne : 1560.0 USD collectés sur 38000.0 (4 %), 4 contributeurs, fin 2027-01-15
    - Financement participatif : https://kickstarter.com/projects/ohla/ohla-the-mixer-that-talks-back
    - Description (traduite automatiquement) : L'OHLA permet aux surfaces de commande de communiquer avec l'utilisateur par le biais de la lumière et du toucher (haptique) au point de commande.
    - Extrait d'origine : OHLA gives control surfaces the ability to communicate back to the user via light & touch (haptics) at the point of control.
-42. **Prokan Grills Launches Co-Branded Outdoor Kitchen Collaboration with World-Renowned Pizza Maestro Vito Iacopelli** [64d44d7de8e5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+43. **Prokan Grills Launches Co-Branded Outdoor Kitchen Collaboration with World-Renowned Pizza Maestro Vito Iacopelli** [64d44d7de8e5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/prokan-grills-launches-co-branded-outdoor-kitchen-collaboration-with-world-renowned-pizza-maestro-vito-iacopelli-302969703.html
    - Produit / marque devinés : Prokan Grills Launches /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Prokan Grills, une marque haut de gamme de barbecues et de cuisines d'extérieur, a annoncé aujourd'hui le lancement de la série Prokan x Vito Iacopelli Signature, une
    - Déjà disponible (source : https://www.prnewswire.com/news-releases/prokan-grills-launches-co-branded-outdoor-kitchen-collaboration-with-world-renowned-pizza-maestro-vito-iacopelli-302969703.html ; phrase : « The Prokan x Vito Iacopelli Signature Series 96″ TimberArt 5B Outdoor Kitchen with Fridge and Kano Outdoor Oven is now available on Prokan's official website an »)
    - Extrait d'origine : /PRNewswire/ -- Prokan Grills, a premium outdoor grill and outdoor kitchen brand, today announced the launch of the Prokan x Vito Iacopelli Signature Series, a...
-43. **Backed by Too Good To Go, Nocla raises first €1 million of new round to scale fermentation-based food ingredients** [3b2433758ab4] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+44. **Backed by Too Good To Go, Nocla raises first €1 million of new round to scale fermentation-based food ingredients** [3b2433758ab4] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWmJyTklvcDh1ZXZaYzdSU0RZcHRlWEh2bDNUVWplbmwydy16LUxnVzlISTFDV19tQU5lVWZLamNYVG9OcDVIVEJOckM1M09WdjlNS3JxREtQbDJycXRuTkRqZVUza0FkTk5nYTVKdkY3UUdFTm1uenVBNlFnd2p5SDJXYjBnN3NUUnE5Ni1UZGJNWlpWX3JUb2dSRC1JTk1faVR5bXlHNFROb2dWNGI1ZVNicVltWFk4UzBESVdXMThKUkpDOFg1UXFNY1BTUjlOM3AwVHhfQU5Wck9qcUpKdmtyWQ?oc=5
    - Produit / marque devinés : Backed /  
    - Prix repérés : €1 (environ None €)
    - Description (traduite automatiquement) : Soutenue par Too Good To Go, Nocla lève le premier million d'euros d'un nouveau cycle de financement pour développer des ingrédients alimentaires issus de la fermentation.
    - Extrait d'origine : Backed by Too Good To Go, Nocla raises first €1 million of new round to scale fermentation-based food ingredients EU-Startups
-44. **Culinarium, el imperio de los utensilios de cocina nacido de un legado centenario** [6579a173a38e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+45. **Culinarium, el imperio de los utensilios de cocina nacido de un legado centenario** [6579a173a38e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ3BLNVlSeE9Wa3J6WldoaENKOU1mWXVINGRkSGlMZ2xKaGs5RnJCdGk4SFE2ZXM3Tnd2XzhtbG94SS1JSjduUDJmSDlZRWpIeVZhZzMxRldGWTY0QlBSRXMzY1dkUmZUem9yV2JfOGhsWUtQdVRhU1BWVXhQX0F4UmVlMUZERkIwTnpfbENBZHR5Y01JdzNERXo3dEh0bGs?oc=5
    - Produit / marque devinés : Culinarium /  
    - Description (traduite automatiquement) : Culinarium, l’empire des ustensiles de cuisine issu d’un héritage centenaire.
    - Extrait d'origine : La propietaria Montse Robinat celebra los treinta años de la marca con 36 tiendas, una facturación de 16 millones de euros en 2025 y la mirada puesta en la expansión al resto de España
-45. **Healthy vegan plant based nut spreads made by stone grinder** [79a384941ac6] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+46. **Healthy vegan plant based nut spreads made by stone grinder** [79a384941ac6] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/vegannutspread/healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder
    - Produit / marque devinés : Healthy / Blanka Ambrus 
    - Campagne : 0.0 USD collectés sur 15000.0 (0 %), 0 contributeurs, fin 2027-01-16
    - Financement participatif : https://kickstarter.com/projects/vegannutspread/healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder
    - Description (traduite automatiquement) : J'utilise un broyeur en pierre de granit. Obtenir un produit final soyeux, lisse et homogène.
    - Extrait d'origine : Why is it different like any other nut butter? I use a granite stone grinder. Provide a silky-smooth and consistent final product.
-46. **Cocktail Mixer Ingredients - Boiron Sources Half of Its Banana Puree Through Ecuador Farms (TrendHunter.com)** [7d8c5c1d84f5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.trendhunter.com/trends/cocktail-mixer-ingredients
-   - Produit / marque devinés : Cocktail Mixer Ingredients /  
-   - Description (traduite automatiquement) : Ingrédients pour cocktails – Boiron s’approvisionne en purée de banane auprès de fermes équatoriennes pour la moitié de sa production (TrendHunter.com).
-   - Extrait d'origine : Boiron is updating its banana puree for bartenders with a sourcing model tied to Ecuadorian farms and stricter labor and farming standards.
 47. **케이엘인터내셔널, 커피 그라인더 ‘EXIT-9 Mach 1.8’로 국내 시장 공략** [8aaa7ab456d3] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.newswire.co.kr/newsRead.php?no=1049980&sourceType=rss
    - Produit / marque devinés : 케이엘인터내셔널 /  
