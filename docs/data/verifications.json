@@ -283,5 +283,77 @@
     "description_fr": "Couteau à fileter de 16,5 cm en inox à revêtement titane, manche en ébène naturel et étui en cuir, pour le poisson en cuisine comme en extérieur.",
     "note_ia": 4,
     "date": "2026-12-14"
+  },
+  "1ec6ec98f81c": {
+    "nom": "OoBLE coffee canister",
+    "marque": "OoBLE (Akaneno Inc.)",
+    "pays": "Japon",
+    "france": "absente",
+    "site": "https://ooble.shop",
+    "contact": "info@akaneno.jp",
+    "prix_eur": 95,
+    "contraintes": "Appareil à batterie : marquage CE, éco-contribution DEEE et piles, contact alimentaire de l'inox et des joints à documenter.",
+    "argumentaire": "Boîte à café qui fait le vide d'un bouton et le refait seule, record de Makuake avec 2 975 soutiens. Un produit facile à démontrer pour les torréfacteurs et boutiques de café.",
+    "description_fr": "Boîte à grains de café en inox double paroi qui fait le vide sans fil et le refait seule grâce à un capteur, avec un dessiccant dans le couvercle.",
+    "sortie": "Déjà disponible",
+    "sortie_source": "https://ooble.shop",
+    "note_ia": 8,
+    "date": "2026-12-21"
+  },
+  "487d99fc00c0": {
+    "nom": "JUNE (dripper isotherme double paroi)",
+    "marque": "SHELBRU",
+    "pays": "États-Unis",
+    "france": "absente",
+    "site": "https://www.shelbru.com/",
+    "prix_eur": 86,
+    "contraintes": "Sans électricité ; contact alimentaire de l'inox, du revêtement céramique et du silicone à documenter.",
+    "argumentaire": "Dripper à double paroi sous vide qui garde l'eau chaude pendant toute l'extraction, salué par Sprudge et Daily Coffee News. Il donne aux boutiques de café un argument concret face aux drippers classiques.",
+    "description_fr": "Dripper de café filtre à double paroi sous vide, comme une bouteille isotherme, avec 12 nervures internes et un intérieur céramique.",
+    "sortie": "Déjà disponible",
+    "sortie_source": "https://dailycoffeenews.com/2026/08/05/june-arrived-this-summer-as-a-dual-wall-insulated-pourover-brewer/",
+    "note_ia": 6,
+    "date": "2026-12-21"
+  },
+  "4c6107eb0b2a": {
+    "nom": "Marutto Pan (poêle + vapeur + passoire)",
+    "marque": "COCOCORO",
+    "pays": "Japon",
+    "site": "https://camp-fire.jp/projects/999014/view",
+    "prix_eur": 71,
+    "contraintes": "Revêtement fluoré : contact alimentaire et sujet PFAS à surveiller ; induction à vérifier sur plaques européennes.",
+    "argumentaire": "Poêle profonde japonaise vendue avec panier vapeur et passoire assortis, déjà plusieurs campagnes réussies au Japon. Une solution tout-en-un pour les petites cuisines.",
+    "description_fr": "Poêle profonde de 24 cm en aluminium coulé, vendue avec un panier vapeur à sec et une passoire assortie, en version gaz ou induction.",
+    "sortie": "janvier 2027",
+    "sortie_source": "https://camp-fire.jp/projects/999014/view",
+    "note_ia": 5,
+    "date": "2026-12-21"
+  },
+  "6005d9cee6dc": {
+    "nom": "NOMA Ti (planche à découper en titane)",
+    "pays": "Japon",
+    "site": "https://www.makuake.com/project/nomati/",
+    "prix_eur": 69,
+    "contraintes": "Contact alimentaire du titane à documenter ; déconseillée avec les couteaux céramique.",
+    "argumentaire": "Planche en titane pur de 0,6 mm fabriquée à Tsubame, qui sert aussi de plat de service. Un objet artisanal japonais léger et facile à exposer.",
+    "description_fr": "Planche à découper en titane pur de 0,6 mm et 146 g, fabriquée à Tsubame au Japon, qui sert aussi de plat de service.",
+    "note_ia": 4,
+    "date": "2026-12-21"
+  },
+  "877b54d6659d": {
+    "nom": "MornBrew",
+    "marque": "MornBrew",
+    "site": "https://www.kickstarter.com/projects/727747423/mornbrew-brew-hot-espresso-anywhere-instantly",
+    "description_fr": "Machine à expresso portable de 725 g avec batterie de 7 500 mAh et chauffe intégrée, qui part d'eau froide.",
+    "note_ia": 2,
+    "date": "2026-12-21"
+  },
+  "5613cef6547c": {
+    "nom": "Beast Mighty 850 Plus",
+    "marque": "Beast Health",
+    "france": "présente",
+    "preuve_france": "https://www.lesnumeriques.com/blender/beast-health-beast-mighty-850-plus-p79189/test.html",
+    "note_ia": 1,
+    "date": "2026-12-21"
   }
 }

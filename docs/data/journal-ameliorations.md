@@ -13,3 +13,8 @@ Il ne supprime jamais rien. Chaque ajout est noté ici avec sa raison. Pour annu
 - 2026-12-14 : config/mots-cles.json : grands_groupes « 키친에이드 » : un moulin-machine KitchenAid passait le filtre sous sa graphie coréenne (36/100).
 - 2026-12-14 : config/mots-cles.json : a_exclure « (reg. $ » : deux promotions 9to5toys sur les thermomètres Govee (« $90 (Reg. $150) ») étaient notées 46/100.
 - 2026-12-14 : config/marques-connues.txt : « Govee » : marque déjà vendue en France, deux articles promotionnels cette semaine.
+- 2026-12-21 : config/mots-cles.json : grands_groupes « aldi » : la promotion Dolce Gusto d'Aldi était la 3e candidate de la semaine (57/100).
+- 2026-12-21 : config/mots-cles.json : grands_groupes « mediamarkt » : un article sur une machine superautomatique vendue par MediaMarkt était noté 42/100.
+- 2026-12-21 : config/mots-cles.json : grands_groupes « coffee mate » : marque Nestlé, l'article TrendHunter sur ses crèmes caramel était noté 41/100.
+- 2026-12-21 : config/mots-cles.json : grands_groupes « ttk prestige » : grand groupe indien, sa friteuse Crysta Chef était notée 39/100.
+- 2026-12-21 : config/mots-cles.json : grands_groupes « nidec » : grand groupe japonais, un avis de non-conformité sur des pompes de machines à glaçons était noté 36/100.
