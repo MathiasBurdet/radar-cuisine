@@ -1,5 +1,96 @@
 [
  {
+  "id": "f89d0369b3ce",
+  "titre": "L’alta moda veste le macchine da caffè Victoria Arduino, in Indonesia tre pezzi unici firmati Rinaldy Yunardi",
+  "resume": "MILANO – Victoria Arduino continua il proprio percorso di esplorazione tra design, haute couture ed esclusive tecniche di decorazione attraverso L’Atelier, il progetto che trasforma la macchina per caffè espresso in una piattaforma creativa aperta a designer, artisti e protagonisti della scena internazionale del lusso. Dopo aver ridefinito il concetto di personalizzazione nel settore delle […] L'articolo L’alta moda veste le macchine da caffè Victoria Arduino, in Indonesia tre pezzi unici firmati Rinaldy Yunardi sembra essere il primo su Comunicaffè .",
+  "lien": "https://www.comunicaffe.it/lalta-moda-veste-le-macchine-da-caffe-victoria-arduino-in-indonesia-tre-pezzi-unici-firmati-rinaldy-yunardi/",
+  "liens": [
+   "https://comunicaffe.it/lalta-moda-veste-le-macchine-da-caffe-victoria-arduino-in-indonesia-tre-pezzi-unici-firmati-rinaldy-yunardi"
+  ],
+  "image": "",
+  "source": "Comunicaffè (Italie)",
+  "type_source": "media café",
+  "editeur": "",
+  "date_publication": "2026-12-22T11:08:54+00:00",
+  "vu_le": "2026-12-22T17:04:15+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 22,
+  "score": 22,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Comunicaffè (Italie)",
+    "editeur": "",
+    "titre": "L’alta moda veste le macchine da caffè Victoria Arduino, in Indonesia tre pezzi unici firmati Rinaldy Yunardi",
+    "lien": "https://www.comunicaffe.it/lalta-moda-veste-le-macchine-da-caffe-victoria-arduino-in-indonesia-tre-pezzi-unici-firmati-rinaldy-yunardi/",
+    "date": "2026-12-22T11:08:54+00:00"
+   }
+  ],
+  "cle": [
+   "alta",
+   "arduino",
+   "caffè",
+   "firmati",
+   "indonesia",
+   "macchine",
+   "moda",
+   "pezzi",
+   "rinaldy",
+   "tre",
+   "unici",
+   "veste",
+   "victoria",
+   "yunardi"
+  ],
+  "nom_produit": "",
+  "enrichi": "2026-12-22",
+  "lecture_v": 4,
+  "site_marque": "https://victoriaarduino.com",
+  "contacts": {
+   "instagram": "https://instagram.com/victoriaarduinoofficial"
+  },
+  "sortie_page": null,
+  "historique": {
+   "2026-12-22": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 44,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 10
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "site de la marque trouvé, page contact ou réseau social de la marque trouvé"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "MILAN – Victoria Arduino poursuit son parcours d’exploration entre design, haute couture et techniques de décoration exclusives à travers L’Atelier, le projet qui transforme la machine à…",
+   "empreinte": "d0542ccd51",
+   "traduit": true,
+   "langue": "it"
+  }
+ },
+ {
   "id": "4ed99949cf4c",
   "titre": "Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios",
   "resume": "A dos días de Nochebuena, seguramente tengamos buena parte de la compra hecha, el menú decidido y la vajilla de las grandes ocasiones localizada. Sin embargo, hay una estancia de la casa que durante los próximos días va a trabajar por encima de sus posibilidades y a la que, paradójicamente, no siempre prestamos suficiente atención antes de que comiencen las celebraciones: la cocina. Entre las bandejas que entran y salen del horno, los familiares que se acercan a picar algo y las fuentes que esperan su turno para llegar al comedor, es fácil que la cocina acabe convertida en un pequeño campo de ",
@@ -13,7 +104,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T10:01:17+00:00",
   "vu_le": "2026-12-22T13:20:00+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -80,7 +171,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": 8
+  "prix_eur": 8,
+  "description_fr": {
+   "texte": "Cependant, il y a une pièce de la maison qui, dans les prochains jours, va fonctionner au-delà de ses capacités et qui, paradoxalement, n’est pas toujours…",
+   "empreinte": "a8ce15f567",
+   "traduit": true,
+   "langue": "es"
+  }
  },
  {
   "id": "bfdf5b9d9aca",
@@ -96,7 +193,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T06:00:00+00:00",
   "vu_le": "2026-12-22T09:03:48+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -204,7 +301,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-22T05:06:12+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Conservation"
   ],
@@ -472,7 +569,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T23:30:00+00:00",
   "vu_le": "2026-12-22T01:24:29+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -580,7 +677,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -785,7 +882,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T08:30:00+00:00",
   "vu_le": "2026-12-21T09:19:44+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -911,7 +1008,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T08:15:00+00:00",
   "vu_le": "2026-12-21T09:19:44+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2240,7 +2337,7 @@
   "editeur": "",
   "date_publication": "2026-12-19T17:30:18+00:00",
   "vu_le": "2026-12-20T01:15:26+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3078,7 +3175,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3280,7 +3377,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Conservation"
   ],
@@ -4011,7 +4108,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T14:00:55+00:00",
   "vu_le": "2026-12-18T01:18:32+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -4321,7 +4418,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -7911,7 +8008,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -13887,7 +13984,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Boissons"
   ],
@@ -14051,7 +14148,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -14927,7 +15024,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -16446,7 +16543,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -16611,7 +16708,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -19560,7 +19657,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Conservation"
   ],
@@ -20521,7 +20618,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -24731,7 +24828,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -33159,7 +33256,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -33368,7 +33465,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-22T13:20:00+00:00",
+  "vu_dernier": "2026-12-22T17:04:15+00:00",
   "categories": [
    "Cuisson"
   ],
