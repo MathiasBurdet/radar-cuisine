@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 22/12/2026)
 
-63 nouveautés repérées en 7 jours, dont 61 candidates (hors marques connues et produits déjà cités).
+64 nouveautés repérées en 7 jours, dont 62 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -365,18 +365,17 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : $16.99 (environ 16 €)
    - Description (traduite automatiquement) : Ajoutez une touche d’originalité et faites sensation avec vos boissons grâce à ces moules à glaçons en silicone en forme de grenade de MoldFun.
    - Extrait d'origine : Ordinary ice cubes are boring. Liven things up and make a splash in your drinks with these grenade-shaped silicone ice molds from MoldFun. Beyond looking
-59. **Escudella i carn d’olla: cómo el plato estrella de la Navidad catalana se ha reinventado a través de los años** [a97ddbcadecb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+59. **Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios** [4ed99949cf4c] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.directoalpaladar.com/limpieza-y-orden/antes-nochebuena-prepara-tu-cocina-estos-pequenos-cambios-que-te-ahorraran-tiempo-agobios
+   - Produit / marque devinés : Antes de Nochebuena /  
+   - Prix repérés : 8 euros, 5 euros (environ 8 €)
+   - Extrait d'origine : A dos días de Nochebuena, seguramente tengamos buena parte de la compra hecha, el menú decidido y la vajilla de las grandes ocasiones localizada. Sin embargo,...
+60. **Escudella i carn d’olla: cómo el plato estrella de la Navidad catalana se ha reinventado a través de los años** [a97ddbcadecb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/cultura-gastronomica/escudella-i-carn-d-olla-como-plato-estrella-navidad-catalana-se-ha-reinventado-a-traves-anos
    - Produit / marque devinés : Escudella i carn d’olla /  
    - Prix repérés : 13 euros, 9 euros, 10 euros, 5 euros (environ 10 €)
    - Description (traduite automatiquement) : L’escudella i carn d’olla est, sans aucun doute, le plat vedette de Noël en Catalogne et le plat phare de la cuisine catalane, et c’est ce statut qui l’a propulsé au premier plan.
    - Extrait d'origine : La escudella i carn d’olla es, sin lugar a dudas, el plato estrella de la Navidad catalana y plato magno de la cocina catalana, y ha sido este liderazgo el...
-60. **AMZCHEF Burr Coffee Grinder** [d9350c6df332] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
-   - Lien : https://thegadgetflow.com/product/amzchef-cg209-burr-coffee-grinder/
-   - Produit / marque devinés : AMZCHEF Burr Coffee Grinder /  
-   - Prix repérés : $ 99.99, $ 79.98 (environ 93 €)
-   - Description (traduite automatiquement) : Le moulin à café à meules AMZCHEF propose 48 réglages, de l’espresso au café infusé à froid, un écran tactile avec modes tasse et minuterie, ainsi qu’un réservoir de 313 ml teinté anti-UV.
-   - Extrait d'origine : The AMZCHEF burr coffee grinder offers 48 settings from espresso to cold brew, a touchscreen with cup and timer modes, and a 10.6 oz UV-tinted hopper.
 
 ## Produits plus anciens en hausse cette semaine
 
