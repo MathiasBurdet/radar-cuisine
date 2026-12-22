@@ -1,5 +1,113 @@
 [
  {
+  "id": "bfdf5b9d9aca",
+  "titre": "パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る",
+  "resume": "とあるYouTubeクリエイターが給湯器用のヒーター4本を搭載した消費電力1万2000Wのトースターを自作、わずか20秒でパン焼きに成功しました。",
+  "lien": "https://www.gizmodo.jp/article/2612-12000w-toaster-mod/",
+  "liens": [
+   "https://gizmodo.jp/article/2612-12000w-toaster-mod"
+  ],
+  "image": "https://media.loom-app.com/loom/2026/12/16/2d56c3ea-f50c-4814-9992-24ae7c92cfb9/original.jpg?w=1200",
+  "source": "Gizmodo Japan",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-22T06:00:00+00:00",
+  "vu_le": "2026-12-22T09:03:48+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [
+   "110円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 24,
+  "score": 24,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Gizmodo Japan",
+    "editeur": "",
+    "titre": "パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る",
+    "lien": "https://www.gizmodo.jp/article/2612-12000w-toaster-mod/",
+    "date": "2026-12-22T06:00:00+00:00"
+   }
+  ],
+  "cle": [
+   "00",
+   "0w",
+   "0秒",
+   "1万",
+   "20",
+   "wに",
+   "、現",
+   "。ト",
+   "くの",
+   "した",
+   "た猛",
+   "に2",
+   "に魔",
+   "のに",
+   "を1",
+   "を焼",
+   "スタ",
+   "ター",
+   "トー",
+   "パン",
+   "ンを",
+   "ーを",
+   "ース",
+   "万2",
+   "改造",
+   "焼く",
+   "猛者",
+   "現る",
+   "秒。",
+   "者、",
+   "造し",
+   "魔改"
+  ],
+  "nom_produit": "パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る",
+  "enrichi": "2026-12-22",
+  "lecture_v": 4,
+  "description": "とあるYouTubeクリエイターが給湯器用のヒーター4本を搭載した消費電力1万2000Wのトースターを自作、わずか20秒でパン焼きに成功しました。",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-22": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 36,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Un créateur YouTube a fabriqué un grille-pain de 12 000 W équipé de 4 résistances de chauffe-eau et a réussi à griller du pain en seulement 20 secondes.",
+   "empreinte": "5c85d5553f",
+   "traduit": true,
+   "langue": "ja"
+  }
+ },
+ {
   "id": "61d6c2b45fcd",
   "titre": "【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター",
   "resume": "",
@@ -13,7 +121,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-22T05:06:12+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Conservation"
   ],
@@ -86,9 +194,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 41540.0,
-   "contributeurs": 4.0,
-   "pourcentage": 41.0
+   "collecte": 48720.0,
+   "contributeurs": 5.0,
+   "pourcentage": 48.0
   },
   "enrichi": "2026-12-22",
   "lecture_v": 4,
@@ -100,8 +208,8 @@
   "historique": {
    "2026-12-22": {
     "sources": 1,
-    "collecte_eur": 240,
-    "contributeurs": 4.0
+    "collecte_eur": 282,
+    "contributeurs": 5.0
    }
   },
   "tendance": "",
@@ -117,7 +225,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 578 € : hors de la cible 30 à 400 €",
-   "interet": "240 € collectés",
+   "interet": "282 € collectés",
    "pret": "cherche des revendeurs"
   },
   "prix_eur": 578,
@@ -281,7 +389,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T23:30:00+00:00",
   "vu_le": "2026-12-22T01:24:29+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -389,7 +497,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -594,7 +702,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T08:30:00+00:00",
   "vu_le": "2026-12-21T09:19:44+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -720,7 +828,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T08:15:00+00:00",
   "vu_le": "2026-12-21T09:19:44+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -835,7 +943,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T05:00:00+00:00",
   "vu_le": "2026-12-21T05:16:10+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2049,7 +2157,7 @@
   "editeur": "",
   "date_publication": "2026-12-19T17:30:18+00:00",
   "vu_le": "2026-12-20T01:15:26+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2887,7 +2995,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3089,7 +3197,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Conservation"
   ],
@@ -3820,7 +3928,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T14:00:55+00:00",
   "vu_le": "2026-12-18T01:18:32+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -4130,7 +4238,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -7720,7 +7828,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -9417,7 +9525,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Préparation"
   ],
@@ -13696,7 +13804,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Boissons"
   ],
@@ -13860,7 +13968,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -14736,7 +14844,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -16255,7 +16363,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -16420,7 +16528,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -19369,7 +19477,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Conservation"
   ],
@@ -20330,7 +20438,7 @@
   "editeur": "",
   "date_publication": "2026-12-07T13:33:50+00:00",
   "vu_le": "2026-12-07T17:21:05+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Café et thé",
    "Conservation"
@@ -24540,7 +24648,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -32968,7 +33076,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -33177,7 +33285,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-22T05:06:12+00:00",
+  "vu_dernier": "2026-12-22T09:03:48+00:00",
   "categories": [
    "Cuisson"
   ],
