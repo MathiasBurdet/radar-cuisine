@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 23/12/2026)
 
-59 nouveautés repérées en 7 jours, dont 58 candidates (hors marques connues et produits déjà cités).
+56 nouveautés repérées en 7 jours, dont 55 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -199,164 +199,147 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 37 euros, 10 euros (environ 37 €)
    - Description (traduite automatiquement) : Comment nettoyer la vitre du four à l’intérieur sans la démonter et sans la rayer avant Noël.
    - Extrait d'origine : Pocas cosas son tan frustrantes como mirar un horno reluciente por fuera y descubrir que el doble cristal de la puerta está opaco y lleno de grasa. Esa capa...
-31. **Prokan Grills Launches Infinity DuoFire, Combining Argentine Grilling, Smoking and Charcoal-Oven Cooking in One System** [7fdcc75dcc3d] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
-   - Lien : https://www.prnewswire.com/news-releases/prokan-grills-launches-infinity-duofire-combining-argentine-grilling-smoking-and-charcoal-oven-cooking-in-one-system-302969712.html
-   - Produit / marque devinés : Prokan Grills Launches /  
-   - Description (traduite automatiquement) : /PRNewswire/ -- Prokan Grills a annoncé aujourd'hui le lancement du barbecue argentin Prokan Infinity DuoFire avec four à charbon de bois et fumoir, en instance de brevet, le tout dernier ajout à sa gamme.
-   - Déjà disponible (source : https://www.prnewswire.com/news-releases/prokan-grills-launches-infinity-duofire-combining-argentine-grilling-smoking-and-charcoal-oven-cooking-in-one-system-302969712.html ; phrase : « Availability The Infinity DuoFire is available now in freestanding and built-in configurations through ProkanGrills.com, Wayfair, The Home Depot, and Lowe's. »)
-   - Extrait d'origine : /PRNewswire/ -- Prokan Grills today announced the patent-pending Prokan Infinity DuoFire Argentine Grill with Charcoal Oven and Smoker — the newest addition to...
-32. **Celsius Ovens by Asko among 12 new products on Dezeen Showroom** [5a832f27683e] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+31. **Celsius Ovens by Asko among 12 new products on Dezeen Showroom** [5a832f27683e] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/
    - Produit / marque devinés : Celsius Ovens /  
    - Site de la marque (deviné) : https://dezeenjobs.com
    - Description (traduite automatiquement) : Fours Celsius d’Asko Parmi les derniers produits de la marque suédoise d’appareils électroménagers Asko figurent les fours Celsius, qui visent à offrir aux cuisiniers amateurs un contrôle inégalé des niveaux de température, de vapeur et d’humidité.
    - Extrait d'origine : A high-tech, sleek oven designed to bring professional-grade cooking to the home is among products published on Dezeen Showroom this week.
-33. **Dezeen Showroom's 10 most popular products of 2026** [c88da31831ca] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+32. **Dezeen Showroom's 10 most popular products of 2026** [c88da31831ca] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/
    - Produit / marque devinés : Dezeen Showroom /  
    - Site de la marque (deviné) : https://dezeenjobs.com
    - Description (traduite automatiquement) : L’article « Les 10 produits les plus populaires de Dezeen Showroom en 2026 » est initialement paru sur Dezeen.
    - Extrait d'origine : We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers.
-34. **PUP Architects creates self-designed studio in wood-clad shipping container** [d7392b046013] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+33. **PUP Architects creates self-designed studio in wood-clad shipping container** [d7392b046013] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.dezeen.com/2026/12/18/pup-architects-hq-london/
    - Produit / marque devinés : PUP Architects /  
    - Site de la marque (deviné) : https://puparchitects.com
    - Description (traduite automatiquement) : PUP Architects a transformé un conteneur maritime de 12 mètres de long en son propre espace de bureaux à Hackney.
    - Extrait d'origine : PUP Architects has transformed a 12-metre-long shipping container into its own office space in Hackney.
-35. **Caffitaly entra nella rete di Selecta Italia, accordo strategico per crescere nel mercato del caffè in ufficio** [0ba3dfaa3414] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+34. **Caffitaly entra nella rete di Selecta Italia, accordo strategico per crescere nel mercato del caffè in ufficio** [0ba3dfaa3414] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.comunicaffe.it/caffitaly-entra-nella-rete-di-selecta-italia-accordo-strategico-per-crescere-nel-mercato-del-caffe-in-ufficio/
    - Produit / marque devinés : Caffitaly /  
    - Description (traduite automatiquement) : MILAN – Caffitaly et Selecta Italia nouent un partenariat stratégique pour développer leur présence sur le marché italien de l’Office Coffee Service (OCS).
    - Extrait d'origine : MILANO – Caffitaly e Selecta Italia avviano una partnership strategica per sviluppare la propria presenza nel mercato italiano dell’Office Coffee Service (OCS). L’accordo prevede l’introduzione nella rete Selecta del Caffitaly System Profes
-36. **草津で実現する、縁が繋がるセレクトコーヒー&スイーツの場** [976f8748ded9] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+35. **草津で実現する、縁が繋がるセレクトコーヒー&スイーツの場** [976f8748ded9] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4bm92d1ZIekRzNC1ZeERhSVFpX1VWalVTZjU3YzNCdXRUc0FCTENGUDBjSjI4eW5oUWZfYmI1NTZuQ1VoNHcyLVU3ejExVTBMUC1R?oc=5
    - Produit / marque devinés : 草津で実現する、縁が繋がるセレクトコーヒー&スイーツの場 /  
    - Prix repérés : 230,500 円, 500,000円, 500,000 円, 228円 (environ 1334 €)
    - Description (traduite automatiquement) : Un lieu de cafés et de pâtisseries sélectionnés, où les liens se créent, à Kusatsu.
    - Extrait d'origine : 各地のロースターから集めた浅煎りコーヒー豆と自家製スイーツで、縁を大切にできるカフェを草津に。良い繋がりが広がる場所を作りたいです。
-37. **ロンボク島のコーヒーを日本へ！若者の夢と女性農家の自立を支えたい** [5883beb785a2] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+36. **ロンボク島のコーヒーを日本へ！若者の夢と女性農家の自立を支えたい** [5883beb785a2] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJdVdZZkk3eXp2UWo2Y1o5VHRMMy0tZldBaTJ4dHg0emlwa1pKdno0RF9VQ1ZFWnNTUW5fT0xhMVpnSTc1dkQxdEVlWEc3clZXMDJv?oc=5
    - Produit / marque devinés : ロンボク島のコーヒーを日本へ！若者の夢と女性農家の自立を支えたい /  
    - Prix repérés : 395,000 円, 1,000,000円, 1,000,000 円, 228円 (environ 29 €)
    - Description (traduite automatiquement) : ALS Co., Ltd. promeut l'emploi et l'autonomie financière des agricultrices par le biais du commerce équitable, et soutient l'apprentissage du japonais et l'insertion professionnelle des jeunes en utilisant les revenus de la vente de café...
    - Extrait d'origine : インドネシア・ロンボク島で育てられたコーヒーを日本へ届けたい！株式会社ALSは、フェアトレードを通じた女性農家の雇用促進と経済的自立、コーヒーの売上を活用した若者の日本語学習・就職支援に取り組みます。一杯のコーヒーから、人を育て、地域を豊かにする持続可能な循環を目指します。
-38. **綿半から倒れても湯がこぼれにくい構造の「シンプルな電気ケトル」を発売！** [241af4c12cdf] : potentiel 37/100 (taille 10, France 10, boutique 6, intérêt 4, prête 7)
+37. **綿半から倒れても湯がこぼれにくい構造の「シンプルな電気ケトル」を発売！** [241af4c12cdf] : potentiel 37/100 (taille 10, France 10, boutique 6, intérêt 4, prête 7)
    - Lien : https://prtimes.jp/main/html/rd/p/000000519.000047889.html
    - Produit / marque devinés : 綿半から倒れても湯がこぼれにくい構造の「シンプルな電気ケトル」を発売！ /  
    - Prix repérés : 3,278円 (environ 19 €)
    - Description (traduite automatiquement) : La société par actions Wataban Home Aid (siège social : Nagano, préfecture de Nagano ; président-directeur général : Yukiharu Nagaoka) va lancer une « bouilloire électrique simple » en tant que produit original Wataban.
    - Extrait d'origine : 綿半ホールディングス株式会社のプレスリリース（2026年12月21日 16時00分）綿半から倒れても湯がこぼれにくい構造の「シンプルな電気ケトル」を発売！
-39. **Prokan Grills Launches Co-Branded Outdoor Kitchen Collaboration with World-Renowned Pizza Maestro Vito Iacopelli** [64d44d7de8e5] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.prnewswire.com/news-releases/prokan-grills-launches-co-branded-outdoor-kitchen-collaboration-with-world-renowned-pizza-maestro-vito-iacopelli-302969703.html
-   - Produit / marque devinés : Prokan Grills Launches /  
-   - Description (traduite automatiquement) : /PRNewswire/ -- Prokan Grills, une marque haut de gamme de barbecues et de cuisines d'extérieur, a annoncé aujourd'hui le lancement de la série Prokan x Vito Iacopelli Signature, une
-   - Déjà disponible (source : https://www.prnewswire.com/news-releases/prokan-grills-launches-co-branded-outdoor-kitchen-collaboration-with-world-renowned-pizza-maestro-vito-iacopelli-302969703.html ; phrase : « The Prokan x Vito Iacopelli Signature Series 96″ TimberArt 5B Outdoor Kitchen with Fridge and Kano Outdoor Oven is now available on Prokan's official website an »)
-   - Extrait d'origine : /PRNewswire/ -- Prokan Grills, a premium outdoor grill and outdoor kitchen brand, today announced the launch of the Prokan x Vito Iacopelli Signature Series, a...
-40. **Backed by Too Good To Go, Nocla raises first €1 million of new round to scale fermentation-based food ingredients** [3b2433758ab4] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+38. **Backed by Too Good To Go, Nocla raises first €1 million of new round to scale fermentation-based food ingredients** [3b2433758ab4] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWmJyTklvcDh1ZXZaYzdSU0RZcHRlWEh2bDNUVWplbmwydy16LUxnVzlISTFDV19tQU5lVWZLamNYVG9OcDVIVEJOckM1M09WdjlNS3JxREtQbDJycXRuTkRqZVUza0FkTk5nYTVKdkY3UUdFTm1uenVBNlFnd2p5SDJXYjBnN3NUUnE5Ni1UZGJNWlpWX3JUb2dSRC1JTk1faVR5bXlHNFROb2dWNGI1ZVNicVltWFk4UzBESVdXMThKUkpDOFg1UXFNY1BTUjlOM3AwVHhfQU5Wck9qcUpKdmtyWQ?oc=5
    - Produit / marque devinés : Backed /  
    - Prix repérés : €1 (environ None €)
    - Description (traduite automatiquement) : Soutenue par Too Good To Go, Nocla lève le premier million d'euros d'un nouveau cycle de financement pour développer des ingrédients alimentaires issus de la fermentation.
    - Extrait d'origine : Backed by Too Good To Go, Nocla raises first €1 million of new round to scale fermentation-based food ingredients EU-Startups
-41. **Healthy vegan plant based nut spreads made by stone grinder** [79a384941ac6] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+39. **Healthy vegan plant based nut spreads made by stone grinder** [79a384941ac6] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/vegannutspread/healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder
    - Produit / marque devinés : Healthy / Blanka Ambrus 
    - Campagne : 0.0 USD collectés sur 15000.0 (0 %), 0 contributeurs, fin 2027-01-16
    - Financement participatif : https://kickstarter.com/projects/vegannutspread/healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder
    - Description (traduite automatiquement) : J'utilise un broyeur en pierre de granit. Obtenir un produit final soyeux, lisse et homogène.
    - Extrait d'origine : Why is it different like any other nut butter? I use a granite stone grinder. Provide a silky-smooth and consistent final product.
-42. **케이엘인터내셔널, 커피 그라인더 ‘EXIT-9 Mach 1.8’로 국내 시장 공략** [8aaa7ab456d3] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+40. **케이엘인터내셔널, 커피 그라인더 ‘EXIT-9 Mach 1.8’로 국내 시장 공략** [8aaa7ab456d3] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.newswire.co.kr/newsRead.php?no=1049980&sourceType=rss
    - Produit / marque devinés : 케이엘인터내셔널 /  
    - Prix repérés : 000원 (environ None €)
    - Description (traduite automatiquement) : KL International (représentée par Gu Joon-sang), une entreprise spécialisée dans l'importation et la distribution d'équipements de café professionnels, a développé conjointement avec des fabricants étrangers...
    - Extrait d'origine : 상업용 커피 장비 수입 및 유통 전문 기업 케이엘인터내셔널(대표 구준상)이 해외 제조사와 공동 개발해 국내에 독점 출시한 초고속 상업용 커피 그라인더 ‘EXIT-9 Mach 1.8’(이하 마하 1.8)을 앞세워 시장 공략에 속도를 낸다. 2026년 4월 정식 출시된 마
-43. **塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売** [f45ec4d6feb7] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+41. **塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売** [f45ec4d6feb7] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMie0FVX3lxTFBjcEM2S2tSNm1KLUdtb0JqbnMzTnptRHZJcENCbTZ6b2stV29zNjhCcURpUzZjZXlNREM1ekF6dmhXRTItQllTOHFJcThtQWlqRGFLVFlnTE8tOUxCWTY3Z2ZMTzk0Mzh1SGZ5ajlzNGREY3FxZ0tSTzlEYw?oc=5
    - Produit / marque devinés : 塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売 /  
    - Extrait d'origine : 塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売 ニコニコニュース
    - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fTllMVzBZdkEzZ1hMNW0zM2U5LUpGdlRnbUktb1czOUI5UDBES0ZwVndBcTlzM3UyZzhqTWVRM0RNdDdnVmt3?oc=5
-44. **Test Beast Mighty 850 Plus : le blender portable haut de gamme qui fait le choix du minimalisme** [5613cef6547c] : potentiel 36/100 (taille 10, France 0, boutique 20, intérêt 4, prête 2)
+42. **Test Beast Mighty 850 Plus : le blender portable haut de gamme qui fait le choix du minimalisme** [5613cef6547c] : potentiel 36/100 (taille 10, France 0, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lesnumeriques.com/blender/beast-health-beast-mighty-850-plus-p79189/test.html
    - Produit / marque devinés : Test Beast Mighty /  
    - Prix repérés : 150 €, 50 €, 169,00 €, 346,84 € (environ 169 €)
    - Description (traduite automatiquement) : Test Beast Mighty 850 Plus : le blender portable haut de gamme qui fait le choix du minimalisme.
    - Extrait d'origine : La marque Beast Health enrichit le rayon des blenders personnels avec le Mighty 850 Plus, qui se classe sur le segment des appareils haut de gamme. Il propose de mixer sa boisson directement dans un récipient qu’il est ensuite possible d’em
-45. **冬に鍋・焼肉をする人の約6割が翌日も残る“ごちそう臭※”が気になった経験あり。約7割が「ニオイは広がる前に、発生源の近くで対策したい」** [eb788c6bb8f2] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+43. **冬に鍋・焼肉をする人の約6割が翌日も残る“ごちそう臭※”が気になった経験あり。約7割が「ニオイは広がる前に、発生源の近くで対策したい」** [eb788c6bb8f2] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000001275.000024101.html
    - Produit / marque devinés : 冬に鍋・焼肉をする人の約6割が翌日も残る“ごちそう臭※”が気になった経験あり。約7割が「ニオイは広がる前に、発生源の近くで対策したい」 /  
    - Description (traduite automatiquement) : Communiqué de presse du Centre de conception de la communication de Panasonic Corporation (17 décembre 2026, 11 h 00) En hiver, les plats en marmite…
    - Extrait d'origine : パナソニック株式会社 コミュニケーションデザインセンターのプレスリリース（2026年12月17日 11時00分）冬に鍋・焼肉をする人の約6割が翌日も残る“ごちそう臭※”が気になった経験あり。約7割が「ニオイは広がる前に、発生源の近くで対策したい」
-46. **InventHelp Inventor Develops Modified Food & Beverage Container (OCM-1777)** [094d9d3680bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+44. **InventHelp Inventor Develops Modified Food & Beverage Container (OCM-1777)** [094d9d3680bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-modified-food--beverage-container-ocm-1777-302972459.html
    - Produit / marque devinés : InventHelp Inventor Develops /  
    - Description (traduite automatiquement) : Un inventeur d'InventHelp met au point un récipient modifié pour aliments et boissons (OCM-1777).
    - Extrait d'origine : PITTSBURGH, Dec. 22, 2026 /PRNewswire/ -- "I wanted to create an all-in-one food and beverage container that enables you to enjoy a drink and food item with one hand," said an inventor from Laguna Hills, California. As a result, they develo
-47. **パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る** [bfdf5b9d9aca] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+45. **パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る** [bfdf5b9d9aca] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-12000w-toaster-mod/
    - Produit / marque devinés : パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る /  
    - Prix repérés : 110円 (environ None €)
    - Description (traduite automatiquement) : Un créateur YouTube a fabriqué un grille-pain de 12 000 W équipé de 4 résistances de chauffe-eau et a réussi à griller du pain en seulement 20 secondes.
    - Extrait d'origine : とあるYouTubeクリエイターが給湯器用のヒーター4本を搭載した消費電力1万2000Wのトースターを自作、わずか20秒でパン焼きに成功しました。
-48. **Making a Badminton Practice Robot** [6aa1a80663bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+46. **Making a Badminton Practice Robot** [6aa1a80663bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/making-a-badminton-practice-robot/824048/
    - Produit / marque devinés : Making /  
    - Description (traduite automatiquement) : Nous avons vu de nombreuses machines d'entraînement au tennis, car il est relativement facile de lancer une balle dans les airs.
    - Extrait d'origine : We’ve seen plenty of tennis practice machines because it’s relatively easy to fling a ball through the air. Autonomously tossing badminton shuttlecocks is
-49. **Robot Gunslinger Duels - Post Malone Brings His Sci-Fi Western Card Battler Sundown to Steam (TrendHunter.com)** [f92edd0c9a08] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.trendhunter.com/trends/robot-gunslinger-duels
-   - Produit / marque devinés : Robot Gunslinger Duels /  
-   - Description (traduite automatiquement) : Post Malone lance son propre jeu de cartes sur Steam avec Sundown, un western de science-fiction qui permet à deux joueurs de s’affronter dans des duels de tireurs robotiques où la position sur le plateau est déterminante.
-   - Extrait d'origine : Post Malone is bringing his own card battler to Steam with Sundown, a sci-fi western that lets two players fight robot gunslinger duels where board position…
-50. **Pour-Over Chicken Burgers - KFC Launches a Christmas Burger With Pour-Over Gravy (TrendHunter.com)** [8e091c770257] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+47. **Pour-Over Chicken Burgers - KFC Launches a Christmas Burger With Pour-Over Gravy (TrendHunter.com)** [8e091c770257] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/pour-over-chicken-burgers
    - Produit / marque devinés : Pour-Over Chicken Burgers /  
    - Prix repérés : $20 (environ 19 €)
    - Description (traduite automatiquement) : Pour-Over Chicken Burgers - KFC Launches a Christmas Burger With Pour-Over Gravy (TrendHunter.com).
    - Extrait d'origine : KFC is making gravy the centrepiece of its latest festive menu addition with the Gravymas Burger, a seasonal sandwich served with a regular portion of gravy…
-51. **夏だけじゃない！実は“冬”こそ鰻が最も脂ののる本来の旬！秘伝ダレ×土鍋ご飯の限定「鰻ひつまぶし」＆特製「鰻たま重」が期間限定で登場** [c61129c00838] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+48. **夏だけじゃない！実は“冬”こそ鰻が最も脂ののる本来の旬！秘伝ダレ×土鍋ご飯の限定「鰻ひつまぶし」＆特製「鰻たま重」が期間限定で登場** [c61129c00838] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000000279.000105663.html
    - Produit / marque devinés : 夏だけじゃない！実は“冬”こそ鰻が最も脂ののる本来の旬！秘伝ダレ×土鍋ご飯の限定「鰻ひつまぶし」＆特製「鰻たま重」が期間限定で登場 /  
    - Prix repérés : 3,500円, 3,800円 (environ 22 €)
    - Description (traduite automatiquement) : Hotel Kanazawa Co., Ltd. (siège social : 1-1 Horikawashinmachi, Kanazawa, préfecture d'Ishikawa ; directeur général : Kazuo Kojima ; ci-après…), qui propose une cuisine mettant l'accent sur les ingrédients de chaque saison,
    - Extrait d'origine : 株式会社ホテル金沢のプレスリリース（2026年12月22日 08時49分）夏だけじゃない！実は“冬”こそ鰻が最も脂ののる本来の旬！秘伝ダレ×土鍋ご飯の限定「鰻ひつまぶし」＆特製「鰻たま重」が期間限定で登場
-52. **El secreto para lograr un arroz blanco suelto y esponjoso no está en la cantidad de agua, sino en la forma de tu olla** [a4115ff1aed6] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+49. **El secreto para lograr un arroz blanco suelto y esponjoso no está en la cantidad de agua, sino en la forma de tu olla** [a4115ff1aed6] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/ingredientes-y-alimentos/secreto-para-lograr-arroz-blanco-suelto-esponjoso-no-esta-cantidad-agua-sino-forma-tu-olla
    - Produit / marque devinés : El /  
    - Prix repérés : 28 euros (environ 28 €)
    - Description (traduite automatiquement) : Bien que le riz blanc soit un aliment de base, il est fascinant de constater la variété des façons de le cuisiner, selon les habitudes de chaque foyer.
    - Extrait d'origine : Con lo básico que es el arroz blanco, es fascinante la variedad de formas que tenemos para cocerlo, según la costumbre de cada casa. También hay muchas...
-53. **新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！** [86003cbabdae] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+50. **新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！** [86003cbabdae] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000000032.000178899.html
    - Produit / marque devinés : 新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！ /  
    - Prix repérés : 980円, 1,078円, 1,080円, 1,188円 (environ 6 €)
    - Description (traduite automatiquement) : La société Fujitatsu Co., Ltd. (siège social : Yokohama, préfecture de Kanagawa ; président-directeur général : Tomimichi Kawakami), qui développe la chaîne de restaurants « Shichirin Yakiniku An-An » dans tout le pays, lance une nouvelle activité de restauration...
    - Extrait d'origine : 株式会社富士達のプレスリリース（2026年12月23日 17時14分）新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！
-54. **「出しっぱなし」がむしろカッコいい。山崎実業のシリコン鍋つかみ** [f0b6ea15ac7e] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+51. **「出しっぱなし」がむしろカッコいい。山崎実業のシリコン鍋つかみ** [f0b6ea15ac7e] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-yamajitsu-silicone-pot-holder/
    - Produit / marque devinés : 「出しっぱなし」がむしろカッコいい。山崎実業のシリコン鍋つかみ /  
    - Prix repérés : 2,530 円, 2,530円 (environ 15 €)
    - Description (traduite automatiquement) : Le fait de « laisser traîner » est plutôt cool.
    - Extrait d'origine : マグネットでペタッと収納できる、山崎実業のシリコーン製鍋つかみ。熱した鍋も持ちやすく、食卓まわりをすっきり保てます。
-55. **Grenade Silicone Ice Molds** [3e074786c33b] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+52. **Grenade Silicone Ice Molds** [3e074786c33b] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/grenade-silicone-ice-molds/449433/
    - Produit / marque devinés : Grenade Silicone Ice Molds /  
    - Prix repérés : $16.99 (environ 16 €)
    - Description (traduite automatiquement) : Ajoutez une touche d’originalité et faites sensation avec vos boissons grâce à ces moules à glaçons en silicone en forme de grenade de MoldFun.
    - Extrait d'origine : Ordinary ice cubes are boring. Liven things up and make a splash in your drinks with these grenade-shaped silicone ice molds from MoldFun. Beyond looking
-56. **Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios** [4ed99949cf4c] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+53. **Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios** [4ed99949cf4c] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/limpieza-y-orden/antes-nochebuena-prepara-tu-cocina-estos-pequenos-cambios-que-te-ahorraran-tiempo-agobios
    - Produit / marque devinés : Antes de Nochebuena /  
    - Prix repérés : 8 euros, 5 euros (environ 8 €)
    - Description (traduite automatiquement) : Cependant, il y a une pièce de la maison qui, dans les prochains jours, va fonctionner au-delà de ses capacités et qui, paradoxalement, n’est pas toujours…
    - Extrait d'origine : A dos días de Nochebuena, seguramente tengamos buena parte de la compra hecha, el menú decidido y la vajilla de las grandes ocasiones localizada. Sin embargo,...
-57. **Escudella i carn d’olla: cómo el plato estrella de la Navidad catalana se ha reinventado a través de los años** [a97ddbcadecb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+54. **Escudella i carn d’olla: cómo el plato estrella de la Navidad catalana se ha reinventado a través de los años** [a97ddbcadecb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/cultura-gastronomica/escudella-i-carn-d-olla-como-plato-estrella-navidad-catalana-se-ha-reinventado-a-traves-anos
    - Produit / marque devinés : Escudella i carn d’olla /  
    - Prix repérés : 13 euros, 9 euros, 10 euros, 5 euros (environ 10 €)
    - Description (traduite automatiquement) : L’escudella i carn d’olla est, sans aucun doute, le plat vedette de Noël en Catalogne et le plat phare de la cuisine catalane, et c’est ce statut qui l’a propulsé au premier plan.
    - Extrait d'origine : La escudella i carn d’olla es, sin lugar a dudas, el plato estrella de la Navidad catalana y plato magno de la cocina catalana, y ha sido este liderazgo el...
-58. **AMZCHEF Burr Coffee Grinder** [d9350c6df332] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+55. **AMZCHEF Burr Coffee Grinder** [d9350c6df332] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/amzchef-cg209-burr-coffee-grinder/
    - Produit / marque devinés : AMZCHEF Burr Coffee Grinder /  
    - Prix repérés : $ 99.99, $ 79.98 (environ 94 €)
@@ -369,6 +352,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 - AMESUJI Knife: Japanese-Style Chef Knife Trio, Ebony Handles [f93edb039ecb] : potentiel 70/100, https://www.kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
 - COCOMO: A Home Robot That Grows With Your Family [40eddbb5aaf7] : potentiel 62/100, https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you
 - Makuakeで目標2,522％達成！話題の「Toffy オートスープブレンダー〈ガラスタイプ〉」 新色グレージュが12月より一般発売開始！ [24d7c130ce49] : potentiel 50/100, https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNl9LUks0cTM4czhmTHpPTXlGeGVPN3liNlUyaU5HV1UwOWtQbGtGendSQzdsVWZGaGwxQ0JfMG1ERV9NS21IWkd2OUJYNDUyMk9PNTlOOHZnd084Zk15U3UzNDJjVm9jZXc?oc=5
+- ASMOKE Elite: AI-Powered Pellet Grill with Unlimited Flavor [8ed0b3d9b8d2] : potentiel 49/100, https://www.kickstarter.com/projects/asmoke/asmoke-elite-ai-powered-pellet-grill-with-unlimited-flavor-0
 - Bincoo PO01 Automatic Pourover Coffee Machine [e2bbe1dc8b73] : potentiel 47/100, https://www.kickstarter.com/projects/bincoo/bincoo-po01-automatic-pourover-coffee-machine
 - 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 [79b0e068ccce] : potentiel 43/100, https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
 - 基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！ [add9ec5827bb] : potentiel 43/100, https://www.atpress.ne.jp/news/656167
