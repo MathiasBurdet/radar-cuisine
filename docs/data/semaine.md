@@ -1,4 +1,4 @@
-# Radar cuisine : base de la semaine (au 22/12/2026)
+# Radar cuisine : base de la semaine (au 23/12/2026)
 
 66 nouveautés repérées en 7 jours, dont 64 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
@@ -15,124 +15,125 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Description (traduite automatiquement) : À chaque préparation, une tasse digne d'un professionnel.
    - Extrait d'origine : 淹れるたびに、プロのような一杯を。真空断熱構造で理想の湯温をキープし、12本のリブが抽出の流れを整えることで、誰でも安定したおいしさを実現。さらに、コーヒーの香りを逃がしにくいサーバー構造で、豆本来の豊かなアロマを楽しめます。
    - Aussi dans : CAMPFIRE (キャンプファイヤー) : https://news.google.com/rss/articles/CBMia0FVX3lxTE92WWNjRDRkOGUzWDM3TUt3LTBmcTN5bEVXVjZlQ3dUcnU5cHhodlZjNWF1LTFSeTBqUjhOd00wLUxoNWdFczZKNXVNak9YdUN5czhuQUZGNFFvNnBjMDhUZkdiRGQ3SVluN3RZ?oc=5
-2. **OHLA: The Mixer That Talks Back** [585bb40bc7f8] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 14, prête 2)
+2. **MornBrew: Brew Hot Espresso Anywhere, Instantly** [877b54d6659d] : potentiel 57/100 (taille 16, France 10, boutique 10, intérêt 10, prête 11)
+   - Lien : https://www.kickstarter.com/projects/727747423/mornbrew-brew-hot-espresso-anywhere-instantly
+   - Produit / marque devinés : MornBrew / MornBrew 
+   - Campagne : 2571.0 USD collectés sur 1000.0 (257 %), 32 contributeurs, fin 2027-01-04
+   - Financement participatif : https://kickstarter.com/projects/727747423/mornbrew-brew-hot-espresso-anywhere-instantly
+   - Description (traduite automatiquement) : Une machine à expresso de 725 g avec une batterie de 7 500 mAh et un élément chauffant intégré : eau froide en entrée, extraction à 90 °C et 20 bars, pas de bouilloire.
+   - Extrait d'origine : A 725 g espresso maker with a 7500 mAh battery and a built-in heater: cold water in, 90 C extraction at 20 bar, no kettle.
+3. **OHLA: The Mixer That Talks Back** [585bb40bc7f8] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 14, prête 2)
    - Lien : https://www.kickstarter.com/projects/ohla/ohla-the-mixer-that-talks-back
    - Produit / marque devinés : OHLA / Mia Fanelli 
-   - Campagne : 11715.0 USD collectés sur 38000.0 (31 %), 7 contributeurs, fin 2027-01-15
+   - Campagne : 12672.0 USD collectés sur 38000.0 (33 %), 7 contributeurs, fin 2027-01-15
    - Financement participatif : https://kickstarter.com/projects/ohla/ohla-the-mixer-that-talks-back
    - Description (traduite automatiquement) : L'OHLA permet aux surfaces de commande de communiquer avec l'utilisateur par le biais de la lumière et du toucher (haptique) au point de commande.
    - Extrait d'origine : OHLA gives control surfaces the ability to communicate back to the user via light & touch (haptics) at the point of control.
-3. **「Smart Render」先行版を提供開始 「Everyone, a creator」を掲げ、国内GPUでBlenderを分散レンダリング** [4b16e66e2237] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
+4. **服はお直し、包丁は研ぎ直し。パリ発のデザインを受け継ぐ牛刀「Nu-E Signature」、刀身を一新し1月4日一般発売へ** [8767de8ee5b7] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
+   - Lien : https://prtimes.jp/main/html/rd/p/000000001.000197070.html
+   - Produit / marque devinés : 服はお直し、包丁は研ぎ直し。パリ発のデザインを受け継ぐ牛刀「Nu-E Signature」、刀身を一新し1月4日一般発売へ /  
+   - Prix repérés : 29,800円 (environ 172 €)
+   - Description (traduite automatiquement) : Communiqué de presse d'Uplift Administrator Co., Ltd. (22 décembre 2026, 10 h 20) Les vêtements se réparent, les couteaux s'affûtent.
+   - Extrait d'origine : 株式会社アップリフトアドミニスターのプレスリリース（2026年12月22日 10時20分）服はお直し、包丁は研ぎ直し。パリ発のデザインを受け継ぐ牛刀「Nu-E Signature」、刀身を一新し1月4日一般発売へ
+5. **「Smart Render」先行版を提供開始 「Everyone, a creator」を掲げ、国内GPUでBlenderを分散レンダリング** [4b16e66e2237] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://prtimes.jp/main/html/rd/p/000000041.000155995.html
    - Produit / marque devinés : 「Smart Render」先行版を提供開始 「Everyone /  
    - Site de la marque (deviné) : https://portal.smartrender.jasmy.global
    - Prix repérés : 10円, 1,000円, 5,000円, 10,000円 (environ 58 €)
    - Description (traduite automatiquement) : Communiqué de presse de JasmyLab Inc. (17 décembre 2026, 17 h 00) : Lancement de la version préliminaire de « Smart Render ». Sous le slogan « Everyone, a creator », le rendu distribué de Blender est effectué avec des GPU japonais.
    - Extrait d'origine : ジャスミーラボ株式会社のプレスリリース（2026年12月17日 17時00分）「Smart Render」先行版を提供開始　「Everyone, a creator」を掲げ、国内GPUでBlenderを分散レンダリング
-4. **After Reinventing the Kitchen Knife, Scott Heimendinger Wants to Help You Sharpen Yours** [eb004b4766d8] : potentiel 50/100 (taille 14, France 10, boutique 20, intérêt 4, prête 2)
+6. **After Reinventing the Kitchen Knife, Scott Heimendinger Wants to Help You Sharpen Yours** [eb004b4766d8] : potentiel 50/100 (taille 14, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/
    - Produit / marque devinés : After Reinventing /  
    - Prix repérés : $50 (environ 47 €)
+   - Description (traduite automatiquement) : Après avoir réinventé le couteau de cuisine, Scott Heimendinger veut vous aider à aiguiser le vôtre.
    - Sortie : 1er décembre 2026 (source : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/ ; phrase : « December 1, 2026 AI Is The Technology Finally Ready to Deliver on the Promise of the Smart Kitchen? »)
    - Extrait d'origine : Last year, longtime kitchen tech inventor Scott Heimendinger unveiled his attempt to reinvent one of the oldest kitchen tools by making it vibrate 40,000 times per second. Now, the founder […]
-5. **MornBrew: Brew Hot Espresso Anywhere, Instantly** [877b54d6659d] : potentiel 49/100 (taille 16, France 10, boutique 10, intérêt 6, prête 7)
-   - Lien : https://www.kickstarter.com/projects/727747423/mornbrew-brew-hot-espresso-anywhere-instantly
-   - Produit / marque devinés : MornBrew / MornBrew 
-   - Campagne : 715.0 USD collectés sur 1000.0 (72 %), 12 contributeurs, fin 2027-01-04
-   - Financement participatif : https://kickstarter.com/projects/727747423/mornbrew-brew-hot-espresso-anywhere-instantly
-   - Description (traduite automatiquement) : Une machine à expresso de 725 g avec une batterie de 7 500 mAh et un élément chauffant intégré : eau froide en entrée, extraction à 90 °C et 20 bars, pas de bouilloire.
-   - Extrait d'origine : A 725 g espresso maker with a 7500 mAh battery and a built-in heater: cold water in, 90 C extraction at 20 bar, no kettle.
-6. **こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！** [0833cbe1d6b9] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
+7. **こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！** [0833cbe1d6b9] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0s3bUJMLXJOWFFyRlhsN2tsQ2ZMcGNUUDd6X3JhczVDRnNId3ctOUVhUWkxOUdsQV9ud3pjTktTNHZUN09DNkJGRlh6ckYtNktrQ1k3emJrNmRVY3NObThBM1Z3OC0tcDUzdjA1aEFCbHdobWFNLUhGWVBmcHNQdUN3NkFXd3M?oc=5
    - Produit / marque devinés : こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！ /  
    - Prix repérés : 167,000 円, 1,000,000円, 1,000,000 円, 228円 (environ 35 €)
    - Extrait d'origine : こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！
    - Aussi dans : CAMPFIRE (キャンプファイヤー) : https://news.google.com/rss/articles/CBMicEFVX3lxTE5KWTdtWHAyMmxSQ2VpY0ZXWjdGbkxYV2tQOWVleTZhRXY0R2dtMFMyVENKb1dPaDBOWHpJUG1JX2lNNjg1OEdDUHBWVnhoUHFKSENTeUJMakRaU0ktcDB0d2ppaFBIVFJRN3VxQ0lZelg?oc=5
-7. **88種のオートメニューを備えたシロカの大容量電気圧力鍋が15％オフ！** [48aad5f1e4bd] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+8. **88種のオートメニューを備えたシロカの大容量電気圧力鍋が15％オフ！** [48aad5f1e4bd] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://getnavi.jp/appliances/1126217/
    - Produit / marque devinés : 88種のオートメニューを備えたシロカの大容量電気圧力鍋が15％オフ！ /  
    - Prix repérés : 29,580円, ¥29,580 (environ 171 €)
    - Description (traduite automatiquement) : est paru pour la première fois sur le site GetNavi web ゲットナビ.
    - Extrait d'origine : Amazonでは毎日タイムセールを開催中。家電やガジェットだけでなく、日用品や食品など、あらゆるジャンルの製品がセール価格で販売されています。
-8. **Deep Cuts Coffee: The Sequel** [6653d9e4f13c] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
+9. **Deep Cuts Coffee: The Sequel** [6653d9e4f13c] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
    - Lien : https://www.kickstarter.com/projects/deepcutscoffee/deep-cuts-coffee-the-sequel
    - Produit / marque devinés : Deep Cuts Coffee / Adam Johnson 
    - Campagne : 0.0 USD collectés sur 0.0 (None %), 0 contributeurs, fin ?
    - Financement participatif : https://kickstarter.com/projects/deepcutscoffee/deep-cuts-coffee-the-sequel
    - Description (traduite automatiquement) : L'esprit de votre vidéoclub de quartier. Le confort de votre café préféré.
    - Extrait d'origine : The spirit of your neighborhood video store. The comfort of your favorite coffee shop. None of the late fees.
-9. **コーヒーの味のブレ、腕のせいだけじゃない。抽出中の温度を守る真空二重ドリッパー** [b788aa7c7662] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+10. **コーヒーの味のブレ、腕のせいだけじゃない。抽出中の温度を守る真空二重ドリッパー** [b788aa7c7662] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/machi-ya-dripperset-start-997866/
    - Produit / marque devinés : コーヒーの味のブレ、腕のせいだけじゃない。抽出中の温度を守る真空二重ドリッパー /  
    - Prix repérés : 13,800 円 (environ 80 €)
    - Description (traduite automatiquement) : La variation du goût du café n'est pas seulement due à la compétence du barista.
    - Extrait d'origine : 温度計や注ぎ方の練習より先に、器を見直すという手も。真空層がドリッパー内の熱を逃がさず、12本のリブがペーパーの素通りを防いで、抽出ムラも防げる仕組み。
-10. **Tialevin Titanium Kitchen Tools** [3a99f3478411] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+11. **Tialevin Titanium Kitchen Tools** [3a99f3478411] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/tialevin-titanium-cooking-utensils/824164/
    - Produit / marque devinés : Tialevin Titanium Kitchen Tools /  
    - Prix repérés : $59.00 (environ 55 €)
    - Description (traduite automatiquement) : Arrêtez de cuisiner avec des ustensiles de cuisine bon marché.
    - Extrait d'origine : Stop cooking with cheap kitchen tools. TiiRhino's cooking utensils have heads made from 99.9% titanium. That makes them lightweight, resistant to rust,
-11. **豆からタンブラー抽出まで全自動。サンコーのコーヒーメーカーが1万円切り** [1ac8009734e7] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+12. **豆からタンブラー抽出まで全自動。サンコーのコーヒーメーカーが1万円切り** [1ac8009734e7] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-thanko-mybarista-coffeemaker-amazon/
    - Produit / marque devinés : 豆からタンブラー抽出まで全自動。サンコーのコーヒーメーカーが1万円切り /  
    - Prix repérés : 9,760 円 (environ 56 €)
    - Description (traduite automatiquement) : Entièrement automatique, des grains à l'extraction dans le mug.
    - Extrait d'origine : サンコー「マイバリスタ TKCM25SSL」がAmazonで34％オフの過去最安。細挽き・粗挽きを選べて、600mlの保温タンブラーは蓋を閉めてそのまま持ち出せます。
-12. **クリスマスから年末年始の団らんまで食卓を華やかに彩る“魅せるホットプレート”が37％オフ！** [3438f7d8ceb1] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+13. **クリスマスから年末年始の団らんまで食卓を華やかに彩る“魅せるホットプレート”が37％オフ！** [3438f7d8ceb1] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://getnavi.jp/appliances/1126211/
    - Produit / marque devinés : クリスマスから年末年始の団らんまで食卓を華やかに彩る“魅せるホットプレート”が37％オフ！ /  
    - Prix repérés : 15,140円, ¥15,200 (environ 88 €)
    - Description (traduite automatiquement) : est paru pour la première fois sur le site web GetNavi.
    - Extrait d'origine : Amazonでは毎日タイムセールを開催中。家電やガジェットだけでなく、日用品や食品など、あらゆるジャンルの製品がセール価格で販売されています。
-13. **FullBeauty Brands Addresses Destination XL Board’s Balance Sheet Concerns: Lenders Agree to Reduce Term Loan to Approximately $55 Million and Improve Debt Terms, Further Strengthening the Combination for DXL Shareholders** [88f147bc2174] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+14. **FullBeauty Brands Addresses Destination XL Board’s Balance Sheet Concerns: Lenders Agree to Reduce Term Loan to Approximately $55 Million and Improve Debt Terms, Further Strengthening the Combination for DXL Shareholders** [88f147bc2174] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261215611426/en/FullBeauty-Brands-Addresses-Destination-XL-Board%E2%80%99s-Balance-Sheet-Concerns-Lenders-Agree-to-Reduce-Term-Loan-to-Approximately-55-Million-and-Improve-Debt-Terms-Further-Strengthening-the-Combination-for-DXL-Shareholders/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : FullBeauty Brands Addresses /  
    - Prix repérés : $55 (environ 51 €)
    - Description (traduite automatiquement) : (« FullBeauty »), pionnier des tailles inclusives pour les femmes et les hommes et fier d’être inclusif depuis 1901, a annoncé aujourd’hui que ses prêteurs ont accepté de réviser les conditions de son prêt à terme…
    - Extrait d'origine : NEW YORK--(BUSINESS WIRE)--FBB Holdings I, Inc. (“FullBeauty”), a first mover in inclusive sizing for both women and men and proudly inclusive since 1901, today announced that its lenders have agreed to revised term loan terms to directly a
-14. **朝から炊きたてごはんに蒸し料理まで。これ、レンチン1回でできました** [3acdaf532319] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+15. **朝から炊きたてごはんに蒸し料理まで。これ、レンチン1回でできました** [3acdaf532319] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/machi-ya-katohan-review2-996804/
    - Produit / marque devinés : 朝から炊きたてごはんに蒸し料理まで。これ、レンチン1回でできました /  
    - Prix repérés : 18,260 円 (environ 106 €)
    - Description (traduite automatiquement) : Du riz fraîchement cuit le matin aux plats cuits à la vapeur.
    - Extrait d'origine : 朝から火を使わず、ほったらかしで炊き立て土鍋ごはんと蒸しおかずが同時に完成したら最高じゃないですか？ズボラ自炊の常識が変わった電子レンジ対応の1合土鍋、気になるお味はいかに。
-15. **ヒルトン名古屋 中国料理「王朝」で冬限定の土鍋料理フェアを開催** [34f68bdab343] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+16. **ヒルトン名古屋 中国料理「王朝」で冬限定の土鍋料理フェアを開催** [34f68bdab343] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000000164.000034342.html
    - Produit / marque devinés : ヒルトン名古屋 中国料理「王朝」で冬限定の土鍋料理フェアを開催 /  
    - Prix repérés : 12,000円, 6,000円, 16,500円, 8,250円 (environ 69 €)
    - Description (traduite automatiquement) : Communiqué de presse de Hilton Nagoya Co., Ltd. (17 décembre 2026, 12 h 00) Le restaurant chinois « Dynasty » de l'hôtel Hilton Nagoya organise un festival de plats cuisinés en marmite en terre, une spécialité hivernale.
    - Extrait d'origine : 名古屋ヒルトン株式会社のプレスリリース（2026年12月17日 12時00分）ヒルトン名古屋　中国料理「王朝」で冬限定の土鍋料理フェアを開催
-16. **Agave Spirit Innovations - Migo Mapache Blends Mezcal and Coffee in Espadín Coffee Amaro (TrendHunter.com)** [e8b6a779107b] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+17. **Agave Spirit Innovations - Migo Mapache Blends Mezcal and Coffee in Espadín Coffee Amaro (TrendHunter.com)** [e8b6a779107b] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/agave-spirit-innovations
    - Produit / marque devinés : Agave Spirit Innovations /  
    - Prix repérés : $43 (environ 40 €)
    - Description (traduite automatiquement) : Innovations dans le domaine des spiritueux à base d'agave - Migo Mapache associe le mezcal et le café dans l'Espadín Coffee Amaro (TrendHunter.com).
    - Extrait d'origine : Migo Mapache is bringing mezcal and Cafe de Olla together in one bottle with its Espadín Coffee Amaro, giving mezcal, amaro, and coffee fans a single pour…
-17. **Adiós a hervir: la alternativa para hacer huevos cocidos sin agua** [2d76458904d8] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+18. **Adiós a hervir: la alternativa para hacer huevos cocidos sin agua** [2d76458904d8] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/curso-de-cocina/adios-a-hervir-alternativa-para-hacer-huevos-cocidos-agua
    - Produit / marque devinés : Adiós a hervir /  
    - Prix repérés : 70 euros, 28 euros (environ 70 €)
    - Description (traduite automatiquement) : Adiós a hervir: la alternativa para hacer huevos cocidos sin agua.
    - Extrait d'origine : Lo más habitual, y lógico, cuando queremos hacer huevos cocidos es poner agua a calentar en un cazo, introducir los huevos y dejarlos hervir durante unos...
-18. **No tires los envases de yogur de Mercadona: el truco para reutilizarlos y mantener ordenada una cocina pequeña** [d1c58dc4750b] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+19. **No tires los envases de yogur de Mercadona: el truco para reutilizarlos y mantener ordenada una cocina pequeña** [d1c58dc4750b] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/decoracion-de-cocinas/no-tires-envases-yogur-mercadona-truco-para-reutilizarlos-mantener-ordenada-cocina-pequena
    - Produit / marque devinés : No /  
    - Prix repérés : 60 euros, 50 euros (environ 60 €)
    - Description (traduite automatiquement) : Ne jetez pas les pots de yaourt de Mercadona : l’astuce pour les réutiliser et garder une petite cuisine bien rangée.
    - Extrait d'origine : En la búsqueda de soluciones prácticas y económicas para organizar espacios pequeños, los envases de yogur son un recurso increíblemente útil, por ejemplo,...
-19. **El truco de Martín Berasategui (9 estrellas Michelin) para bordar la merluza al horno esta Navidad con un falso pil pil** [b1751a4d48c2] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.directoalpaladar.com/curso-de-cocina/truco-martin-berasategui-9-estrellas-michelin-para-bordar-merluza-al-horno-esta-navidad-falso-pil-pil
-   - Produit / marque devinés : El /  
-   - Prix repérés : 60 euros, 50 euros, 46 euros (environ 50 €)
-   - Description (traduite automatiquement) : Il s'agit essentiellement d'une réaction chimique entre la graisse de l'huile d'olive et le collagène libéré par le poisson cuit – c'est pourquoi on le prépare souvent avec des joues de merlu…
-   - Extrait d'origine : Hacer un bacalao al pil pil, o con otro pescado, es una preparación relativamente compleja que, aunque no necesita demasiados ingredientes, sí exige que sean...
 20. **【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター** [61d6c2b45fcd] : potentiel 45/100 (taille 16, France 10, boutique 6, intérêt 6, prête 7)
    - Lien : https://camp-fire.jp/projects/997865/view
    - Produit / marque devinés : 【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター /  (JP)
    - Campagne : 48720.0 JPY collectés sur None (48.0 %), 5.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/997865/view
-   - Prix repérés : 41,540 円, 100,000円, 100,000 円, 250円 (environ 578 €)
+   - Prix repérés : 41,540 円, 100,000円, 100,000 円, 250円 (environ 579 €)
    - Description (traduite automatiquement) : Il suffit d'appuyer sur le bouton pour obtenir un vide puissant allant jusqu'à -20 kPa en seulement 15 secondes. Régulation automatique de la pression pour préserver l'arôme et la fraîcheur des grains de café.
    - Extrait d'origine : ボタンを押すだけ15秒で最大-20kPaの強力真空を実現。自動で圧力を調整し、コーヒー豆の香りと鮮度をキープ。透明度・耐熱性に優れたホウケイ酸ガラス製キャニスターです。
 21. **【こんなの欲しかった】本格エスプレッソを抽出できるポータブルコーヒーギア** [2597bb92bad4] : potentiel 45/100 (taille 16, France 10, boutique 6, intérêt 6, prête 7)
@@ -140,20 +141,28 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Produit / marque devinés : 【こんなの欲しかった】本格エスプレッソを抽出できるポータブルコーヒーギア /  (JP)
    - Campagne : 42840.0 JPY collectés sur None (42.0 %), 1.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/1001828/view
-   - Prix repérés : 42,840 円, 100,000円, 100,000 円, 250円 (environ 578 €)
+   - Prix repérés : 42,840 円, 100,000円, 100,000 円, 250円 (environ 579 €)
    - Description (traduite automatiquement) : Un véritable expresso, en toute liberté. Le HiBREW H4C MAX concentre des fonctions d'extraction professionnelles, telles qu'un porte-filtre de 58 mm, une pression maximale de 20 bars et 11 niveaux de réglage de la température, dans un boîtier compact.
    - Extrait d'origine : 本格エスプレッソをもっと自由に。HiBREW H4C MAXは、58mmポルタフィルター、最大20Bar、11段階の温度設定など本格的な抽出機能をコンパクトなボディに凝縮。コードレスで自宅はもちろん、キャンプや旅行、出張先でも、場所に縛られずこだわりの一杯を楽しめる新しいコーヒー体験をお届けします。
-22. **Festive Christmas Mason Jar Decoration Ideas for a Picture-Perfect Layout** [f176f14e0a9c] : potentiel 44/100 (taille 10, France 10, boutique 10, intérêt 4, prête 10)
+22. **Togu Whetstone & Santoku Knife Sharpening Starter Set** [77b923a33f72] : potentiel 44/100 (taille 16, France 10, boutique 10, intérêt 6, prête 2)
+   - Lien : https://www.kickstarter.com/projects/10good/togu-starter-set-sharpen-your-santoku-with-confidence
+   - Produit / marque devinés : Togu Whetstone / 10Good 
+   - Campagne : 65870.0 JPY collectés sur 300000.0 (22 %), 5 contributeurs, fin 2027-02-05
+   - Financement participatif : https://kickstarter.com/projects/10good/togu-starter-set-sharpen-your-santoku-with-confidence
+   - Description (traduite automatiquement) : Tout ce dont vous avez besoin pour affûter chez vous : un santoku fabriqué à Seki, au Japon, trois pierres à aiguiser et des guides pour l’angle et le mouvement corrects.
+   - Extrait d'origine : Everything you need to sharpen at home: a santoku made in Seki, Japan, three whetstones, and guides for the right angle and stroke
+23. **Festive Christmas Mason Jar Decoration Ideas for a Picture-Perfect Layout** [f176f14e0a9c] : potentiel 44/100 (taille 10, France 10, boutique 10, intérêt 4, prête 10)
    - Lien : https://www.homecrux.com/best-christmas-mason-jar-decoration-ideas/188083/
    - Produit / marque devinés : Festive Christmas Mason /  
    - Site de la marque (deviné) : https://masonjarcraftslove.com
+   - Description (traduite automatiquement) : Les bocaux en verre sont des éléments de décoration polyvalents et amusants à utiliser. Cet article, « Idées de décoration de Noël avec des bocaux en verre pour une mise en scène parfaite », est initialement paru sur Homecrux et…
    - Extrait d'origine : You can consider creating a few Christmas mason jar decoration ideas to give a holiday boost to your decorations this season.
-23. **L’alta moda veste le macchine da caffè Victoria Arduino, in Indonesia tre pezzi unici firmati Rinaldy Yunardi** [f89d0369b3ce] : potentiel 44/100 (taille 10, France 10, boutique 10, intérêt 4, prête 10)
+24. **L’alta moda veste le macchine da caffè Victoria Arduino, in Indonesia tre pezzi unici firmati Rinaldy Yunardi** [f89d0369b3ce] : potentiel 44/100 (taille 10, France 10, boutique 10, intérêt 4, prête 10)
    - Lien : https://www.comunicaffe.it/lalta-moda-veste-le-macchine-da-caffe-victoria-arduino-in-indonesia-tre-pezzi-unici-firmati-rinaldy-yunardi/
    - Site de la marque (deviné) : https://victoriaarduino.com
    - Description (traduite automatiquement) : MILAN – Victoria Arduino poursuit son parcours d’exploration entre design, haute couture et techniques de décoration exclusives à travers L’Atelier, le projet qui transforme la machine à…
    - Extrait d'origine : MILANO – Victoria Arduino continua il proprio percorso di esplorazione tra design, haute couture ed esclusive tecniche di decorazione attraverso L’Atelier, il progetto che trasforma la macchina per caffè espresso in una piattaforma creativa
-24. **本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売** [79b0e068ccce] : potentiel 43/100 (taille 10, France 10, boutique 6, intérêt 15, prête 2)
+25. **本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売** [79b0e068ccce] : potentiel 43/100 (taille 10, France 10, boutique 6, intérêt 15, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
    - Produit / marque devinés : 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 /  
    - Prix repérés : 14,900円, 1,700円, 2,000円, 1,000円 (environ 17 €)
@@ -162,89 +171,82 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Aussi dans : ニコニコニュース : https://news.google.com/rss/articles/CBMiaEFVX3lxTE14WGtrekt3SG5tR29vVWdpQWhreDBrWTlyc1hpWnczNmptUXNnN0s1Y1ZHRkd3WFd6X25YREl0aE5KTDRpZEMyUFRWTnhrWVQxXzFlU2Q5N0syQkp6bzJGbEtMVlBrRGtD?oc=5
    - Aussi dans : ASCII.jp : https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HMm16MFJZeHRGeVRjbVNuSndyUzg5Y3pTNEpVWTRHdkw2WmFvQWFUaTlSTVQ1UzBLTEg3VmhCT1prNm42d05UT2J6bEVadTlaaU84dw?oc=5
    - Aussi dans : PR TIMES : https://news.google.com/rss/articles/CBMia0FVX3lxTE5xeWlQVVVBYzkzWEhSd2FCcWpUZ3hOa3FlNDNydkwtRzZmUEdEOHFmTUNFeGdzYUowdTdoTVB1cXlGWDZSeUE4SVA4NG5uY2pVbklOZUI4UjQtSUszaktEUGlnbVE5TDRVQVhN?oc=5
-25. **プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。** [b7f54668b692] : potentiel 43/100 (taille 10, France 10, boutique 10, intérêt 11, prête 2)
+26. **プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。** [b7f54668b692] : potentiel 43/100 (taille 10, France 10, boutique 10, intérêt 11, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISzdaemIxS0F4TGtpR3gya3hURXVBV2Q4RUxyRlJ1RkxDM0ZIN0VjVVl5alQ0SWE1djNkMkNpeGpNenVqZmFBUTFjWkZLWGZ4M1pCNw?oc=5
    - Produit / marque devinés : プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。 /  
    - Description (traduite automatiquement) : Le « Mirusco », le moulin à café professionnel de Fuji Coffee Machinery, apprécié également des amateurs, fait son retour dans la liste des cadeaux de remerciement pour les dons aux collectivités locales de la ville d'Izumiotsu, dans la préfecture d'Osaka, et un événement est également organisé.
    - Extrait d'origine : プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。 ニコニコニュース
    - Aussi dans : PR TIMES : https://news.google.com/rss/articles/CBMia0FVX3lxTFA4Q1h3RHhqMDA1YVV3dHQ2eXh6VERoS1E0ckZhTm00eEhRU0hnZ19YM3lvd3R3U2dZRS1WSWlpLWI4OWxqWUZBR21SX3huTFBBdHRXY3Q3a29ONk9nLXA5OC1aVWVLalBkRnJV?oc=5
    - Aussi dans : 産経ニュース : https://news.google.com/rss/articles/CBMie0FVX3lxTE1WR1FKcWdBc0pjOFE2RGpUZ3J3SDJPa1JobnVIOHF3NHpCQkdsNnpuUFpZRFpLSGlraGhmbGwwWS1HU3dkX1RUbTM3RWhmdHllQXVmZjVyVUR6SzJTNWlzVUo4SlR4ektJT19nZ0ZGTERGUk5YRkM1dWlGQQ?oc=5
-26. **「赤い実が1杯のコーヒーになるまで」を描いた絵本をアップグレードして届けたい！** [9723e2c91349] : potentiel 43/100 (taille 16, France 10, boutique 6, intérêt 4, prête 7)
+27. **「赤い実が1杯のコーヒーになるまで」を描いた絵本をアップグレードして届けたい！** [9723e2c91349] : potentiel 43/100 (taille 16, France 10, boutique 6, intérêt 4, prête 7)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwM2pfOTFvbi0ydkk0R1V2LVFrQ1pIYnZOaDJmQlBfX0RFSEI2Q1BXMHdicGhDcHA1M3M4Zjk0UU1lUDNsY1ozRFdpWktCcEZLS05V?oc=5
    - Produit / marque devinés : 「赤い実が1杯のコーヒーになるまで」を描いた絵本をアップグレードして届けたい！ /  
-   - Prix repérés : 523,184 円, 500,000円, 500,000 円, 0円 (environ 3023 €)
+   - Prix repérés : 523,184 円, 500,000円, 500,000 円, 0円 (environ 3027 €)
    - Description (traduite automatiquement) : L'album illustré original « Jusqu'à ce que le café soit prêt » dépeint de manière charmante le parcours « de la cerise de café à une tasse de café », un sujet étonnamment peu connu.
    - Extrait d'origine : 【長く愛される絵本に】意外と知られていない、"コーヒーチェリーから一杯のコーヒーになるまで"を可愛らしく描いたオリジナル絵本『コーヒーができるまで』。2025年に自費出版した絵本です。今回、絵本の構成見直し＆ハードカバー版で、今よりももっと良い形で、私たちの想いを全国の方々に届けたいです！
-27. **espresso Lite 15 Portable Monitor** [0b0225b12972] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+28. **espresso Lite 15 Portable Monitor** [0b0225b12972] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/espresso-lite-15-portable-monitor/
    - Prix repérés : $ 249.00, $249 (environ 233 €)
    - Description (traduite automatiquement) : L’Espresso Lite 15 est un moniteur portable 15,6 pouces 1080p qui fonctionne avec un seul câble USB-C, pèse 1,55 lb et repose sur un support pliable magnétique.
    - Extrait d'origine : The espresso Lite 15 is a 15.6-inch 1080p portable monitor that runs off one USB-C cable, weighs 1.55 lb, and sits on a magnetic folding stand.
-28. **El pollo asado más fácil y rápido del mundo se prepara en cinco minutos con dos ingredientes y el horno frío** [82bbd8490996] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+29. **El pollo asado más fácil y rápido del mundo se prepara en cinco minutos con dos ingredientes y el horno frío** [82bbd8490996] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/curso-de-cocina/pollo-asado-facil-rapido-mundo-se-prepara-cinco-minutos-dos-ingredientes-horno-frio-1
    - Produit / marque devinés : El /  
    - Prix repérés : 37 euros, 10 euros, 70 euros (environ 37 €)
    - Description (traduite automatiquement) : Nous associons le concept de poulet rôti aux jours fériés, aux fêtes, aux dimanches en famille et aux occasions spéciales.
    - Extrait d'origine : Tenemos ligado el concepto de pollo asado a días de fiesta, celebraciones, domingos en familia y ocasiones especiales. En sí mismo es un plato que se presenta...
-29. **Para muchos cocineros la forma en que se cocina el pescado en Galicia es puro terrorismo, pero hay algo que lo hace única** [4c2161ec4246] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+30. **Para muchos cocineros la forma en que se cocina el pescado en Galicia es puro terrorismo, pero hay algo que lo hace única** [4c2161ec4246] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/cultura-gastronomica/para-muchos-cocineros-forma-que-se-cocina-pescado-galicia-puro-terrorismo-hay-algo-que-hace-unica-1
    - Produit / marque devinés : Para /  
    - Prix repérés : 37 euros (environ 37 €)
    - Description (traduite automatiquement) : Pour de nombreux cuisiniers, la façon dont le poisson est cuisiné en Galice est du pur terrorisme, mais il y a quelque chose qui la rend unique.
    - Extrait d'origine : Aunque la despensa gallega es famosa por sus pescados y mariscos, hay una elaboración súper tradicional que en el resto de España nos resulta casi...
-30. **Bitcoin Devs Scale Back Waystone Quantum Upgrade After Pushback** [a692af2d45d2] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
+31. **Bitcoin Devs Scale Back Waystone Quantum Upgrade After Pushback** [a692af2d45d2] : potentiel 42/100 (taille 10, France 10, boutique 6, intérêt 4, prête 12)
    - Lien : https://www.crowdfundinsider.com/2026/12/330668-bitcoin-devs-scale-back-waystone-quantum-upgrade-after-pushback/
    - Produit / marque devinés : Bitcoin Devs Scale /  
    - Site de la marque (deviné) : https://en.bitcoin.it
    - Prix repérés : $22.7, $12.2, $5.1, $354 (environ 11 €)
    - Description (traduite automatiquement) : Les ingénieurs de protocole ont publié un plan remanié pour la mise à niveau de l’infrastructure de signature numérique de Bitcoin, réduisant les contingences forcées en faveur de.
    - Extrait d'origine : Protocol engineers have released a reworked blueprint for upgrading Bitcoin’s digital signature infrastructure, scaling back forced contingencies in favor of
-31. **Cómo limpiar el cristal del horno por dentro sin desmontarlo y sin rayarlo antes de Navidad** [5b3a382db9d7] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
+32. **Cómo limpiar el cristal del horno por dentro sin desmontarlo y sin rayarlo antes de Navidad** [5b3a382db9d7] : potentiel 42/100 (taille 10, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/limpieza-y-orden/como-limpiar-cristal-horno-dentro-desmontarlo-rayarlo-antes-navidad
    - Produit / marque devinés : Cómo /  
    - Prix repérés : 37 euros, 10 euros (environ 37 €)
    - Description (traduite automatiquement) : Comment nettoyer la vitre du four à l’intérieur sans la démonter et sans la rayer avant Noël.
    - Extrait d'origine : Pocas cosas son tan frustrantes como mirar un horno reluciente por fuera y descubrir que el doble cristal de la puerta está opaco y lleno de grasa. Esa capa...
-32. **Prokan Grills Launches Infinity DuoFire, Combining Argentine Grilling, Smoking and Charcoal-Oven Cooking in One System** [7fdcc75dcc3d] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+33. **Prokan Grills Launches Infinity DuoFire, Combining Argentine Grilling, Smoking and Charcoal-Oven Cooking in One System** [7fdcc75dcc3d] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.prnewswire.com/news-releases/prokan-grills-launches-infinity-duofire-combining-argentine-grilling-smoking-and-charcoal-oven-cooking-in-one-system-302969712.html
    - Produit / marque devinés : Prokan Grills Launches /  
    - Description (traduite automatiquement) : /PRNewswire/ -- Prokan Grills a annoncé aujourd'hui le lancement du barbecue argentin Prokan Infinity DuoFire avec four à charbon de bois et fumoir, en instance de brevet, le tout dernier ajout à sa gamme.
    - Déjà disponible (source : https://www.prnewswire.com/news-releases/prokan-grills-launches-infinity-duofire-combining-argentine-grilling-smoking-and-charcoal-oven-cooking-in-one-system-302969712.html ; phrase : « Availability The Infinity DuoFire is available now in freestanding and built-in configurations through ProkanGrills.com, Wayfair, The Home Depot, and Lowe's. »)
    - Extrait d'origine : /PRNewswire/ -- Prokan Grills today announced the patent-pending Prokan Infinity DuoFire Argentine Grill with Charcoal Oven and Smoker — the newest addition to...
-33. **Celsius Ovens by Asko among 12 new products on Dezeen Showroom** [5a832f27683e] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+34. **Celsius Ovens by Asko among 12 new products on Dezeen Showroom** [5a832f27683e] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/
    - Produit / marque devinés : Celsius Ovens /  
    - Site de la marque (deviné) : https://dezeenjobs.com
    - Description (traduite automatiquement) : Fours Celsius d’Asko Parmi les derniers produits de la marque suédoise d’appareils électroménagers Asko figurent les fours Celsius, qui visent à offrir aux cuisiniers amateurs un contrôle inégalé des niveaux de température, de vapeur et d’humidité.
    - Extrait d'origine : A high-tech, sleek oven designed to bring professional-grade cooking to the home is among products published on Dezeen Showroom this week.
-34. **Dezeen Showroom's 10 most popular products of 2026** [c88da31831ca] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+35. **Dezeen Showroom's 10 most popular products of 2026** [c88da31831ca] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/
    - Produit / marque devinés : Dezeen Showroom /  
    - Site de la marque (deviné) : https://dezeenjobs.com
    - Description (traduite automatiquement) : L’article « Les 10 produits les plus populaires de Dezeen Showroom en 2026 » est initialement paru sur Dezeen.
    - Extrait d'origine : We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers.
-35. **PUP Architects creates self-designed studio in wood-clad shipping container** [d7392b046013] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+36. **PUP Architects creates self-designed studio in wood-clad shipping container** [d7392b046013] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.dezeen.com/2026/12/18/pup-architects-hq-london/
    - Produit / marque devinés : PUP Architects /  
    - Site de la marque (deviné) : https://puparchitects.com
    - Description (traduite automatiquement) : PUP Architects a transformé un conteneur maritime de 12 mètres de long en son propre espace de bureaux à Hackney.
    - Extrait d'origine : PUP Architects has transformed a 12-metre-long shipping container into its own office space in Hackney.
-36. **Caffitaly entra nella rete di Selecta Italia, accordo strategico per crescere nel mercato del caffè in ufficio** [0ba3dfaa3414] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
+37. **Caffitaly entra nella rete di Selecta Italia, accordo strategico per crescere nel mercato del caffè in ufficio** [0ba3dfaa3414] : potentiel 41/100 (taille 10, France 10, boutique 10, intérêt 4, prête 7)
    - Lien : https://www.comunicaffe.it/caffitaly-entra-nella-rete-di-selecta-italia-accordo-strategico-per-crescere-nel-mercato-del-caffe-in-ufficio/
    - Produit / marque devinés : Caffitaly /  
    - Description (traduite automatiquement) : MILAN – Caffitaly et Selecta Italia nouent un partenariat stratégique pour développer leur présence sur le marché italien de l’Office Coffee Service (OCS).
    - Extrait d'origine : MILANO – Caffitaly e Selecta Italia avviano una partnership strategica per sviluppare la propria presenza nel mercato italiano dell’Office Coffee Service (OCS). L’accordo prevede l’introduzione nella rete Selecta del Caffitaly System Profes
-37. **NBA Star Luka Dončić Gave The Gift Of Espresso This Holiday Season** [58bc0bc31a0d] : potentiel 40/100 (taille 10, France 10, boutique 6, intérêt 4, prête 10)
-   - Lien : https://sprudge.com/nba-star-luka-doncic-gave-the-gift-of-espresso-this-holiday-season-1787604.html
-   - Produit / marque devinés : NBA Star Luka /  
-   - Site de la marque (deviné) : https://twogunsespresso.com
-   - Prix repérés : $2,300, $70 (environ 2148 €)
-   - Description (traduite automatiquement) : La star de la NBA Luka Dončić a offert du café expresso en cadeau pendant les fêtes de fin d’année.
-   - Extrait d'origine : Dončić gifted over 140 Breville Oracle Jet espresso machines to teammates and staff.
 38. **草津で実現する、縁が繋がるセレクトコーヒー&スイーツの場** [976f8748ded9] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4bm92d1ZIekRzNC1ZeERhSVFpX1VWalVTZjU3YzNCdXRUc0FCTENGUDBjSjI4eW5oUWZfYmI1NTZuQ1VoNHcyLVU3ejExVTBMUC1R?oc=5
    - Produit / marque devinés : 草津で実現する、縁が繋がるセレクトコーヒー&スイーツの場 /  
-   - Prix repérés : 230,500 円, 500,000円, 500,000 円, 228円 (environ 1332 €)
+   - Prix repérés : 230,500 円, 500,000円, 500,000 円, 228円 (environ 1334 €)
    - Description (traduite automatiquement) : Un lieu de cafés et de pâtisseries sélectionnés, où les liens se créent, à Kusatsu.
    - Extrait d'origine : 各地のロースターから集めた浅煎りコーヒー豆と自家製スイーツで、縁を大切にできるカフェを草津に。良い繋がりが広がる場所を作りたいです。
 39. **ロンボク島のコーヒーを日本へ！若者の夢と女性農家の自立を支えたい** [5883beb785a2] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
@@ -309,6 +311,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 49. **InventHelp Inventor Develops Modified Food & Beverage Container (OCM-1777)** [094d9d3680bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-modified-food--beverage-container-ocm-1777-302972459.html
    - Produit / marque devinés : InventHelp Inventor Develops /  
+   - Description (traduite automatiquement) : Un inventeur d'InventHelp met au point un récipient modifié pour aliments et boissons (OCM-1777).
    - Extrait d'origine : PITTSBURGH, Dec. 22, 2026 /PRNewswire/ -- "I wanted to create an all-in-one food and beverage container that enables you to enjoy a drink and food item with one hand," said an inventor from Laguna Hills, California. As a result, they develo
 50. **パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る** [bfdf5b9d9aca] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-12000w-toaster-mod/
@@ -377,7 +380,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 
 - Relehano S1: The Smart Lunch Box That Heats on Your Schedule [49df2ec2c6b8] : potentiel 75/100, https://www.kickstarter.com/projects/1986249875/relehano-s1-the-smart-lunch-box-that-heats-on-your-schedule
 - AMESUJI Knife: Japanese-Style Chef Knife Trio, Ebony Handles [f93edb039ecb] : potentiel 70/100, https://www.kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
-- 支援総額4000万円超万能フライパン『まるっとパン』スチーマー・ざる付きで再販！ [4c6107eb0b2a] : potentiel 62/100, https://camp-fire.jp/projects/999014/view
+- COCOMO: A Home Robot That Grows With Your Family [40eddbb5aaf7] : potentiel 62/100, https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you
 - Makuakeで目標2,522％達成！話題の「Toffy オートスープブレンダー〈ガラスタイプ〉」 新色グレージュが12月より一般発売開始！ [24d7c130ce49] : potentiel 50/100, https://news.google.com/rss/articles/CBMiakFVX3lxTE9LNl9LUks0cTM4czhmTHpPTXlGeGVPN3liNlUyaU5HV1UwOWtQbGtGendSQzdsVWZGaGwxQ0JfMG1ERV9NS21IWkd2OUJYNDUyMk9PNTlOOHZnd084Zk15U3UzNDJjVm9jZXc?oc=5
 - Bincoo PO01 Automatic Pourover Coffee Machine [e2bbe1dc8b73] : potentiel 47/100, https://www.kickstarter.com/projects/bincoo/bincoo-po01-automatic-pourover-coffee-machine
 - 基本に向き合い、「キチンと」をかたちに。ののじ「THE TOOL」シリーズから、キッチンツール5製品を新発売！ [add9ec5827bb] : potentiel 43/100, https://www.atpress.ne.jp/news/656167
