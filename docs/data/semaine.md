@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 23/12/2026)
 
-62 nouveautés repérées en 7 jours, dont 60 candidates (hors marques connues et produits déjà cités).
+63 nouveautés repérées en 7 jours, dont 61 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -337,40 +337,42 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 28 euros (environ 28 €)
    - Description (traduite automatiquement) : Bien que le riz blanc soit un aliment de base, il est fascinant de constater la variété des façons de le cuisiner, selon les habitudes de chaque foyer.
    - Extrait d'origine : Con lo básico que es el arroz blanco, es fascinante la variedad de formas que tenemos para cocerlo, según la costumbre de cada casa. También hay muchas...
-55. **「出しっぱなし」がむしろカッコいい。山崎実業のシリコン鍋つかみ** [f0b6ea15ac7e] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+55. **新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！** [86003cbabdae] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://prtimes.jp/main/html/rd/p/000000032.000178899.html
+   - Produit / marque devinés : 新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！ /  
+   - Prix repérés : 980円, 1,078円, 1,080円, 1,188円 (environ 6 €)
+   - Description (traduite automatiquement) : La société Fujitatsu Co., Ltd. (siège social : Yokohama, préfecture de Kanagawa ; président-directeur général : Tomimichi Kawakami), qui développe la chaîne de restaurants « Shichirin Yakiniku An-An » dans tout le pays, lance une nouvelle activité de restauration...
+   - Extrait d'origine : 株式会社富士達のプレスリリース（2026年12月23日 17時14分）新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！
+56. **「出しっぱなし」がむしろカッコいい。山崎実業のシリコン鍋つかみ** [f0b6ea15ac7e] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-yamajitsu-silicone-pot-holder/
    - Produit / marque devinés : 「出しっぱなし」がむしろカッコいい。山崎実業のシリコン鍋つかみ /  
    - Prix repérés : 2,530 円, 2,530円 (environ 15 €)
    - Description (traduite automatiquement) : Le fait de « laisser traîner » est plutôt cool.
    - Extrait d'origine : マグネットでペタッと収納できる、山崎実業のシリコーン製鍋つかみ。熱した鍋も持ちやすく、食卓まわりをすっきり保てます。
-56. **Grenade Silicone Ice Molds** [3e074786c33b] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+57. **Grenade Silicone Ice Molds** [3e074786c33b] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/grenade-silicone-ice-molds/449433/
    - Produit / marque devinés : Grenade Silicone Ice Molds /  
    - Prix repérés : $16.99 (environ 16 €)
    - Description (traduite automatiquement) : Ajoutez une touche d’originalité et faites sensation avec vos boissons grâce à ces moules à glaçons en silicone en forme de grenade de MoldFun.
    - Extrait d'origine : Ordinary ice cubes are boring. Liven things up and make a splash in your drinks with these grenade-shaped silicone ice molds from MoldFun. Beyond looking
-57. **Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios** [4ed99949cf4c] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+58. **Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios** [4ed99949cf4c] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/limpieza-y-orden/antes-nochebuena-prepara-tu-cocina-estos-pequenos-cambios-que-te-ahorraran-tiempo-agobios
    - Produit / marque devinés : Antes de Nochebuena /  
    - Prix repérés : 8 euros, 5 euros (environ 8 €)
    - Description (traduite automatiquement) : Cependant, il y a une pièce de la maison qui, dans les prochains jours, va fonctionner au-delà de ses capacités et qui, paradoxalement, n’est pas toujours…
    - Extrait d'origine : A dos días de Nochebuena, seguramente tengamos buena parte de la compra hecha, el menú decidido y la vajilla de las grandes ocasiones localizada. Sin embargo,...
-58. **Escudella i carn d’olla: cómo el plato estrella de la Navidad catalana se ha reinventado a través de los años** [a97ddbcadecb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+59. **Escudella i carn d’olla: cómo el plato estrella de la Navidad catalana se ha reinventado a través de los años** [a97ddbcadecb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/cultura-gastronomica/escudella-i-carn-d-olla-como-plato-estrella-navidad-catalana-se-ha-reinventado-a-traves-anos
    - Produit / marque devinés : Escudella i carn d’olla /  
    - Prix repérés : 13 euros, 9 euros, 10 euros, 5 euros (environ 10 €)
    - Description (traduite automatiquement) : L’escudella i carn d’olla est, sans aucun doute, le plat vedette de Noël en Catalogne et le plat phare de la cuisine catalane, et c’est ce statut qui l’a propulsé au premier plan.
    - Extrait d'origine : La escudella i carn d’olla es, sin lugar a dudas, el plato estrella de la Navidad catalana y plato magno de la cocina catalana, y ha sido este liderazgo el...
-59. **AMZCHEF Burr Coffee Grinder** [d9350c6df332] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
+60. **AMZCHEF Burr Coffee Grinder** [d9350c6df332] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/amzchef-cg209-burr-coffee-grinder/
    - Produit / marque devinés : AMZCHEF Burr Coffee Grinder /  
    - Prix repérés : $ 99.99, $ 79.98 (environ 94 €)
    - Description (traduite automatiquement) : Le moulin à café à meules AMZCHEF propose 48 réglages, de l’espresso au café infusé à froid, un écran tactile avec modes tasse et minuterie, ainsi qu’un réservoir de 313 ml teinté anti-UV.
    - Extrait d'origine : The AMZCHEF burr coffee grinder offers 48 settings from espresso to cold brew, a touchscreen with cup and timer modes, and a 10.6 oz UV-tinted hopper.
-60. **I’m a Former Pastry Chef Who’s Baked Hundreds of Cookies — These Are the 7 Tools Every Baker Needs** [f64e66dbfa3d] : potentiel 30/100 (taille 10, France 10, boutique 4, intérêt 4, prête 2)
-   - Lien : https://www.thekitchn.com/cookie-tools-roundup-23860811?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
-   - Prix repérés : $65, $60, $23, $500 (environ 61 €)
-   - Extrait d'origine : Plus, six more chef-worthy cookie baking tools.
 
 ## Produits plus anciens en hausse cette semaine
 
