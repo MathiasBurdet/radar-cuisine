@@ -1,5 +1,96 @@
 [
  {
+  "id": "6183a888fca7",
+  "titre": "Ruko R1 Mini Robot Dog",
+  "resume": "The Ruko R1 Mini Robot Dog is a small, programmable robot pet for kids ages 3 and up. It performs tricks and tells stories on command. Three ways to control: Kids use the remote, the included gesture watch, or a.. The post Ruko R1 Mini Robot Dog appeared first on Gadget Flow .",
+  "lien": "https://thegadgetflow.com/product/ruko-r1-mini-robot-dog/",
+  "liens": [
+   "https://thegadgetflow.com/product/ruko-r1-mini-robot-dog"
+  ],
+  "image": "https://thegadgetflow.com/wp-content/uploads/2026/11/ruko-r1-mini-robot-dog-01.jpg",
+  "source": "Gadget Flow",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-24T14:00:15+00:00",
+  "vu_le": "2026-12-24T20:55:52+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
+  "categories": [
+   "Préparation"
+  ],
+  "financement": [],
+  "prix": [
+   "$ 59.99",
+   "$ 49.99"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 30,
+  "score": 30,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Gadget Flow",
+    "editeur": "",
+    "titre": "Ruko R1 Mini Robot Dog",
+    "lien": "https://thegadgetflow.com/product/ruko-r1-mini-robot-dog/",
+    "date": "2026-12-24T14:00:15+00:00"
+   }
+  ],
+  "cle": [
+   "dog",
+   "mini",
+   "robot",
+   "ruko"
+  ],
+  "nom_produit": "Ruko R1 Mini",
+  "enrichi": "2026-12-24",
+  "lecture_v": 4,
+  "description": "A 6-inch robot dog for kids 3+ that follows a remote, a gesture watch, or touch, and runs programmed tricks and stories for up to 50 minutes of play.",
+  "site_marque": "https://ruko.net",
+  "contacts": {
+   "email": [
+    "support@ruko.net",
+    "anne.guo@ruko.net",
+    "summer@ruko.net"
+   ],
+   "page_contact": "https://www.ruko.net/pages/contact-us",
+   "instagram": "https://www.instagram.com/rukotoyofficial/"
+  },
+  "sortie_page": null,
+  "historique": {
+   "2026-12-24": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 57,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 13
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 56 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "site de la marque trouvé, e-mail de la marque trouvé automatiquement"
+  },
+  "prix_eur": 56,
+  "description_fr": {
+   "texte": "Le Mini Chien Robot Ruko R1 est un petit animal de compagnie robotisé programmable destiné aux enfants âgés de 3 ans et plus. Il effectue des tours et raconte des histoires sur commande.",
+   "empreinte": "95f7c9b211",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "034c34095578",
   "titre": "Zara Home vuelve a los orígenes con esta olla de acero, como la que usan las abuelas para los mejores guisos",
   "resume": "Todo vuelve, incluso en cocina, y Zara Home lo demuestra con esta olla de acero esmaltado . La típica que usaban las abuelas -especialmente en el pueblo- para preparar sus mejores guisos o platos de cuchara tradicionales. Por 112,00 euros tenemos este de unos 16 litros de capacidad. La típica olla para preparar los mejores guisos de pueblo No es una olla cualquiera, sino que está fabricada por Riess, una marca austriaca que data de 1550 y se especializa en menaje de cocina. Como esta olla hecha de acero y revestida con un resistente esmalte que evita que los alimentos se peguen. Dicho esmalte ",
@@ -13,7 +104,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T13:00:31+00:00",
   "vu_le": "2026-12-24T13:18:47+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1226,7 +1317,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T19:46:19+00:00",
   "vu_le": "2026-12-22T20:58:25+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1432,7 +1523,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T11:08:54+00:00",
   "vu_le": "2026-12-22T17:04:15+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1750,7 +1841,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-22T05:06:12+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Conservation"
   ],
@@ -2156,7 +2247,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3966,7 +4057,7 @@
   "editeur": "",
   "date_publication": "2026-12-19T17:30:18+00:00",
   "vu_le": "2026-12-20T01:15:26+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -4874,7 +4965,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5096,7 +5187,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Conservation"
   ],
@@ -6217,7 +6308,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -10087,7 +10178,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -10818,7 +10909,8 @@
   "resume": "ZHONGSHAN, China, Dec. 14, 2026 /PRNewswire/ -- Transtek, a leading provider of Remote Patient Monitoring (RPM) devices and solutions, announced the launch of TeleRPM Scale Gen 3, a next-generation 4G body fat scale featuring personalized on-device interactions. The new device expands...",
   "lien": "https://www.prnewswire.com/news-releases/transtek-launches-telerpm-scale-gen-3-to-support-patient-engagement-in-remote-weight-monitoring-302967241.html",
   "liens": [
-   "https://prnewswire.com/news-releases/transtek-launches-telerpm-scale-gen-3-to-support-patient-engagement-in-remote-weight-monitoring-302967241.html"
+   "https://prnewswire.com/news-releases/transtek-launches-telerpm-scale-gen-3-to-support-patient-engagement-in-remote-weight-monitoring-302967241.html",
+   "https://thegadgetflow.com/product/transtek-telerpm-body-fat-scale-gen-3"
   ],
   "image": "https://mmx.prnewswire.com/media/MS2053860/20261214210441EST_image_1.jpg?id=OA3131061&p=original",
   "source": "PR Newswire - Consommation",
@@ -10826,7 +10918,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T03:41:00+00:00",
   "vu_le": "2026-12-15T05:59:14+00:00",
-  "vu_dernier": "2026-12-15T05:59:14+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Préparation"
   ],
@@ -10837,8 +10929,8 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 30,
-  "score": 30,
-  "nb_sources": 1,
+  "score": 36,
+  "nb_sources": 2,
   "mentions": [
    {
     "source": "PR Newswire - Consommation",
@@ -10846,6 +10938,13 @@
     "titre": "Transtek Launches TeleRPM Scale Gen 3 to Support Patient Engagement in Remote Weight Monitoring",
     "lien": "https://www.prnewswire.com/news-releases/transtek-launches-telerpm-scale-gen-3-to-support-patient-engagement-in-remote-weight-monitoring-302967241.html",
     "date": "2026-12-15T03:41:00+00:00"
+   },
+   {
+    "source": "Gadget Flow",
+    "editeur": "",
+    "titre": "Transtek TeleRPM Body Fat Scale Gen 3",
+    "lien": "https://thegadgetflow.com/product/transtek-telerpm-body-fat-scale-gen-3/",
+    "date": "2026-12-24T17:30:30+00:00"
    }
   ],
   "cle": [
@@ -10921,25 +11020,25 @@
     "contributeurs": null
    },
    "2026-12-24": {
-    "sources": 1,
+    "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
    }
   },
-  "tendance": "",
-  "potentiel": 47,
+  "tendance": "hausse",
+  "potentiel": 50,
   "sous_notes": {
    "taille": 10,
    "france": 10,
    "boutique": 10,
-   "interet": 4,
+   "interet": 7,
    "pret": 13
   },
   "raisons": {
    "taille": "taille inconnue",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "pas encore de signal mesuré",
+   "interet": "vu dans 2 sources, en hausse cette semaine",
    "pret": "site de la marque trouvé, e-mail de la marque trouvé automatiquement"
   },
   "prix_eur": null,
@@ -11904,7 +12003,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Préparation"
   ],
@@ -16154,7 +16253,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": null,
   "vu_le": "2026-12-11T02:00:34+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -16474,7 +16573,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Boissons"
   ],
@@ -16648,7 +16747,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -17574,7 +17673,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -19183,7 +19282,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -19358,7 +19457,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -22478,7 +22577,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Conservation"
   ],
@@ -27939,7 +28038,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -30969,7 +31068,7 @@
   "editeur": "",
   "date_publication": "2026-12-02T21:30:00+00:00",
   "vu_le": "2026-12-02T22:11:39+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Cuisson",
    "Ustensiles"
@@ -36795,7 +36894,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-24T17:01:21+00:00",
+  "vu_dernier": "2026-12-24T20:55:52+00:00",
   "categories": [
    "Café et thé"
   ],
