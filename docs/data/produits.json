@@ -5,7 +5,9 @@
   "resume": "[株式会社Gloture] 株式会社GLOTURE（本社：東京都港区）は、日本国内におけるPRを担当するセラミックフライパン「Jovie（ジョヴィ）」が、2026年12月25日より応援購入サービス「Makuake」にて先行販売を開始することをお知らせいた...",
   "lien": "https://prtimes.jp/main/html/rd/p/000002414.000032456.html",
   "liens": [
-   "https://prtimes.jp/main/html/rd/p/000002414.000032456.html"
+   "https://prtimes.jp/main/html/rd/p/000002414.000032456.html",
+   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZeFNpNG1NLUVDb2pvaVVDMUxUUjkyRXplZW5DZDB4eGJ6NG1oMzEyWC14ZUpXOUc0TVhpbVpKV0N3bmxVbjdmUUIzV2hTcDBpV2pfSw?oc=5",
+   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53YzVzT0ZiZ25pRjZDUXp3bi1keTE2M2p6Smk3YzZ0MkxKZnlwV0dBM0ppRGF2VUJGYl95bG9IQWpHaHRGUVR3?oc=5"
   ],
   "image": "https://prcdn.freetls.fastly.net/release_image/32456/2414/32456-2414-abe7e75362e8d30f499bfeb32c071f65-1380x775.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "source": "PR TIMES (Japon, communiqués)",
@@ -13,7 +15,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T04:40:36+00:00",
   "vu_le": "2026-12-25T05:11:30+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -30,8 +32,8 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 48,
-  "score": 48,
-  "nb_sources": 1,
+  "score": 60,
+  "nb_sources": 3,
   "mentions": [
    {
     "source": "PR TIMES (Japon, communiqués)",
@@ -39,6 +41,20 @@
     "titre": "【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。",
     "lien": "https://prtimes.jp/main/html/rd/p/000002414.000032456.html",
     "date": "2026-12-25T04:40:36+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
+    "editeur": "ASCII.jp",
+    "titre": "【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。",
+    "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZeFNpNG1NLUVDb2pvaVVDMUxUUjkyRXplZW5DZDB4eGJ6NG1oMzEyWC14ZUpXOUc0TVhpbVpKV0N3bmxVbjdmUUIzV2hTcDBpV2pfSw?oc=5",
+    "date": "2026-12-25T04:58:09+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
+    "editeur": "Dellows News",
+    "titre": "セラミックフライパン「Jovie」、Makuakeで先行販売",
+    "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53YzVzT0ZiZ25pRjZDUXp3bi1keTE2M2p6Smk3YzZ0MkxKZnlwV0dBM0ppRGF2VUJGYl95bG9IQWpHaHRGUVR3?oc=5",
+    "date": "2026-12-25T03:00:02+00:00"
    }
   ],
   "cle": [
@@ -130,25 +146,25 @@
   "sortie_page": null,
   "historique": {
    "2026-12-25": {
-    "sources": 1,
+    "sources": 3,
     "collecte_eur": null,
     "contributeurs": null
    }
   },
   "tendance": "",
-  "potentiel": 52,
+  "potentiel": 56,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 20,
-   "interet": 4,
+   "interet": 8,
    "pret": 2
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 121 € : dans la cible 30 à 400 €",
-   "interet": "pas encore de signal mesuré",
+   "interet": "vu dans 3 sources",
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 121,
@@ -173,7 +189,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T04:30:00+00:00",
   "vu_le": "2026-12-25T05:11:30+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -378,7 +394,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T14:00:15+00:00",
   "vu_le": "2026-12-24T20:55:52+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Préparation"
   ],
@@ -474,7 +490,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T13:00:31+00:00",
   "vu_le": "2026-12-24T13:18:47+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1260,7 +1276,7 @@
   "editeur": "ニコニコニュース",
   "date_publication": "2026-12-22T07:30:22+00:00",
   "vu_le": "2026-12-23T05:06:27+00:00",
-  "vu_dernier": "2026-12-24T09:06:23+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1742,7 +1758,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T19:46:19+00:00",
   "vu_le": "2026-12-22T20:58:25+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -1958,7 +1974,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T11:08:54+00:00",
   "vu_le": "2026-12-22T17:04:15+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2283,7 +2299,8 @@
   "resume": "",
   "lien": "https://camp-fire.jp/projects/997865/view",
   "liens": [
-   "https://camp-fire.jp/projects/997865/view"
+   "https://camp-fire.jp/projects/997865/view",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMMUZ0YUUzbUx6WWRiZEZmNmhNdGhrd1J1TTR2b2xCNjRFTnZGV0xjMXBwSUpyUS05a2EtOUhld1JmM3I1eVNfcEVUVDk3Yk94cGU0UnBxNjNhN28zNFFNTzJXYTdNRzRXSFc0?oc=5"
   ],
   "image": "https://static.camp-fire.jp/uploads/project_version/image/1688656/a11c6c9e-bd4b-4edd-b3f4-98290e57473c.jpeg?auto=format&fit=max&ref=search_project_card&w=600",
   "source": "CAMPFIRE (Japon)",
@@ -2291,7 +2308,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-22T05:06:12+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Conservation"
   ],
@@ -2311,8 +2328,8 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 57,
-  "score": 57,
-  "nb_sources": 1,
+  "score": 63,
+  "nb_sources": 2,
   "mentions": [
    {
     "source": "CAMPFIRE (Japon)",
@@ -2320,6 +2337,13 @@
     "titre": "【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター",
     "lien": "https://camp-fire.jp/projects/997865/view",
     "date": null
+   },
+   {
+    "source": "Google Actualités (ja) « (CAMPFIRE OR \"GREEN FUNDING\" OR キャンプファイヤー) (キッチン OR コーヒー OR 調理) »",
+    "editeur": "CAMPFIRE (キャンプファイヤー)",
+    "titre": "PJ開始★【20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター【最大44%OFF】",
+    "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMMUZ0YUUzbUx6WWRiZEZmNmhNdGhrd1J1TTR2b2xCNjRFTnZGV0xjMXBwSUpyUS05a2EtOUhld1JmM3I1eVNfcEVUVDk3Yk94cGU0UnBxNjNhN28zNFFNTzJXYTdNRzRXSFc0?oc=5",
+    "date": "2026-12-21T10:00:00+00:00"
    }
   ],
   "cle": [
@@ -2392,25 +2416,25 @@
     "contributeurs": 6.0
    },
    "2026-12-25": {
-    "sources": 1,
+    "sources": 2,
     "collecte_eur": 323,
     "contributeurs": 6.0
    }
   },
-  "tendance": "",
-  "potentiel": 45,
+  "tendance": "hausse",
+  "potentiel": 52,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 6,
-   "interet": 6,
+   "interet": 13,
    "pret": 7
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 577 € : hors de la cible 30 à 400 €",
-   "interet": "323 € collectés",
+   "interet": "323 € collectés, vu dans 2 sources, en hausse cette semaine",
    "pret": "cherche des revendeurs"
   },
   "prix_eur": 577,
@@ -2712,7 +2736,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3452,7 +3476,7 @@
   "editeur": "CAMPFIRE (キャンプファイヤー)",
   "date_publication": "2026-12-18T08:00:00+00:00",
   "vu_le": "2026-12-21T05:16:10+00:00",
-  "vu_dernier": "2026-12-24T09:06:23+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -4597,7 +4621,7 @@
   "editeur": "",
   "date_publication": "2026-12-19T17:30:18+00:00",
   "vu_le": "2026-12-20T01:15:26+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -5245,7 +5269,7 @@
   "editeur": "ニコニコニュース",
   "date_publication": "2026-12-18T17:00:31+00:00",
   "vu_le": "2026-12-19T04:53:56+00:00",
-  "vu_dernier": "2026-12-24T09:06:23+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -5540,7 +5564,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5772,7 +5796,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Conservation"
   ],
@@ -6028,7 +6052,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T07:40:42+00:00",
   "vu_le": "2026-12-18T09:03:29+00:00",
-  "vu_dernier": "2026-12-24T09:06:23+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Conservation",
    "Café et thé"
@@ -6933,7 +6957,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -10348,7 +10372,7 @@
   "editeur": "The New Barcelona Post",
   "date_publication": "2026-12-15T04:30:00+00:00",
   "vu_le": "2026-12-16T04:58:00+00:00",
-  "vu_dernier": "2026-12-24T09:06:23+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -10479,7 +10503,7 @@
   "editeur": "ラブすぽ",
   "date_publication": "2026-12-16T03:06:24+00:00",
   "vu_le": "2026-12-16T04:58:00+00:00",
-  "vu_dernier": "2026-12-24T09:06:23+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -10943,7 +10967,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -11708,7 +11732,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T03:41:00+00:00",
   "vu_le": "2026-12-15T05:59:14+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Préparation"
   ],
@@ -12828,7 +12852,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Préparation"
   ],
@@ -15273,7 +15297,7 @@
   "editeur": "Food and Drink Technology",
   "date_publication": "2026-12-11T11:16:58+00:00",
   "vu_le": "2026-12-12T01:58:25+00:00",
-  "vu_dernier": "2026-12-24T09:06:23+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Préparation",
    "Conservation"
@@ -17208,7 +17232,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": null,
   "vu_le": "2026-12-11T02:00:34+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -17538,7 +17562,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Boissons"
   ],
@@ -17717,7 +17741,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -18668,7 +18692,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -20322,7 +20346,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -20502,7 +20526,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -23707,7 +23731,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Conservation"
   ],
@@ -29313,7 +29337,7 @@
   "editeur": "",
   "date_publication": "2026-12-04T19:56:25+00:00",
   "vu_le": "2026-12-04T21:08:12+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -38379,7 +38403,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-25T05:11:30+00:00",
+  "vu_dernier": "2026-12-25T09:01:39+00:00",
   "categories": [
    "Café et thé"
   ],

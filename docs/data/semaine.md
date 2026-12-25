@@ -20,114 +20,23 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : $ 59.99, $ 49.99 (environ 56 €)
    - Description (traduite automatiquement) : Le Mini Chien Robot Ruko R1 est un petit animal de compagnie robotisé programmable destiné aux enfants âgés de 3 ans et plus. Il effectue des tours et raconte des histoires sur commande.
    - Extrait d'origine : A 6-inch robot dog for kids 3+ that follows a remote, a gesture watch, or touch, and runs programmed tricks and stories for up to 50 minutes of play.
-3. **Togu Whetstone & Santoku Knife Sharpening Starter Set** [77b923a33f72] : potentiel 55/100 (taille 16, France 10, boutique 10, intérêt 13, prête 6)
-   - Lien : https://www.kickstarter.com/projects/10good/togu-starter-set-sharpen-your-santoku-with-confidence
-   - Produit / marque devinés : Togu Whetstone / 10Good 
-   - Campagne : 760855.0 JPY collectés sur 300000.0 (254 %), 36 contributeurs, fin 2027-02-05
-   - Financement participatif : https://kickstarter.com/projects/10good/togu-starter-set-sharpen-your-santoku-with-confidence
-   - Description (traduite automatiquement) : Tout ce dont vous avez besoin pour affûter chez vous : un santoku fabriqué à Seki, au Japon, trois pierres à aiguiser et des guides pour l’angle et le mouvement corrects.
-   - Extrait d'origine : Everything you need to sharpen at home: a santoku made in Seki, Japan, three whetstones, and guides for the right angle and stroke
-4. **【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。** [cb601f925ad9] : potentiel 52/100 (taille 16, France 10, boutique 20, intérêt 4, prête 2)
+3. **【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。** [cb601f925ad9] : potentiel 56/100 (taille 16, France 10, boutique 20, intérêt 8, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000002414.000032456.html
    - Produit / marque devinés : 【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。 /  
    - Financement participatif : https://makuake.com/project/joviepan
    - Prix repérés : 10,999円, 20,999円, 29,999円 (environ 121 €)
    - Description (traduite automatiquement) : Communiqué de presse de Gloture Co., Ltd. (25 décembre 2026, 12 h 00) Sans revêtement fluoré, sans plomb, sans cadmium. Faites cuire et servez directement à table.
    - Extrait d'origine : 株式会社Glotureのプレスリリース（2026年12月25日 12時00分）【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。
-5. **服はお直し、包丁は研ぎ直し。パリ発のデザインを受け継ぐ牛刀「Nu-E Signature」、刀身を一新し1月4日一般発売へ** [8767de8ee5b7] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
-   - Lien : https://prtimes.jp/main/html/rd/p/000000001.000197070.html
-   - Produit / marque devinés : 服はお直し、包丁は研ぎ直し。パリ発のデザインを受け継ぐ牛刀「Nu-E Signature」、刀身を一新し1月4日一般発売へ /  
-   - Prix repérés : 29,800円 (environ 172 €)
-   - Description (traduite automatiquement) : Communiqué de presse d'Uplift Administrator Co., Ltd. (22 décembre 2026, 10 h 20) Les vêtements se réparent, les couteaux s'affûtent.
-   - Extrait d'origine : 株式会社アップリフトアドミニスターのプレスリリース（2026年12月22日 10時20分）服はお直し、包丁は研ぎ直し。パリ発のデザインを受け継ぐ牛刀「Nu-E Signature」、刀身を一新し1月4日一般発売へ
-6. **After Reinventing the Kitchen Knife, Scott Heimendinger Wants to Help You Sharpen Yours** [eb004b4766d8] : potentiel 50/100 (taille 14, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/
-   - Produit / marque devinés : After Reinventing /  
-   - Prix repérés : $50 (environ 47 €)
-   - Description (traduite automatiquement) : Après avoir réinventé le couteau de cuisine, Scott Heimendinger veut vous aider à aiguiser le vôtre.
-   - Sortie : 1er décembre 2026 (source : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/ ; phrase : « December 1, 2026 AI Is The Technology Finally Ready to Deliver on the Promise of the Smart Kitchen? »)
-   - Extrait d'origine : Last year, longtime kitchen tech inventor Scott Heimendinger unveiled his attempt to reinvent one of the oldest kitchen tools by making it vibrate 40,000 times per second. Now, the founder […]
-7. **こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！** [0833cbe1d6b9] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
-   - Lien : https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0s3bUJMLXJOWFFyRlhsN2tsQ2ZMcGNUUDd6X3JhczVDRnNId3ctOUVhUWkxOUdsQV9ud3pjTktTNHZUN09DNkJGRlh6ckYtNktrQ1k3emJrNmRVY3NObThBM1Z3OC0tcDUzdjA1aEFCbHdobWFNLUhGWVBmcHNQdUN3NkFXd3M?oc=5
-   - Produit / marque devinés : こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！ /  
-   - Prix repérés : 167,000 円, 1,000,000円, 1,000,000 円, 228円 (environ 35 €)
-   - Extrait d'origine : こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！
-   - Aussi dans : CAMPFIRE (キャンプファイヤー) : https://news.google.com/rss/articles/CBMicEFVX3lxTE5KWTdtWHAyMmxSQ2VpY0ZXWjdGbkxYV2tQOWVleTZhRXY0R2dtMFMyVENKb1dPaDBOWHpJUG1JX2lNNjg1OEdDUHBWVnhoUHFKSENTeUJMakRaU0ktcDB0d2ppaFBIVFJRN3VxQ0lZelg?oc=5
-8. **バイタミックスがパーソナルブレンダーに。「ブレンディングカップ＆ボウル スターターキット」2027年2月発売、公式オンラインストアで予約受付開始** [3e968f2c1806] : potentiel 47/100 (taille 10, France 10, boutique 16, intérêt 4, prête 7)
-   - Lien : https://prtimes.jp/main/html/rd/p/000000082.000114861.html
-   - Produit / marque devinés : バイタミックスがパーソナルブレンダーに。「ブレンディングカップ＆ボウル スターターキット」2027年2月発売、公式オンラインストアで予約受付開始 /  
-   - Prix repérés : 38,000円 (environ 219 €)
-   - Description (traduite automatiquement) : Communiqué de presse d'EntreX Co., Ltd. (23 décembre 2026, 9 h 00) : Vitamix se lance dans les blenders personnels.
-   - Extrait d'origine : 株式会社アントレックスのプレスリリース（2026年12月23日 09時00分）バイタミックスがパーソナルブレンダーに。「ブレンディングカップ＆ボウル スターターキット」2027年2月発売、公式オンラインストアで予約受付開始
-9. **Zara Home vuelve a los orígenes con esta olla de acero, como la que usan las abuelas para los mejores guisos** [034c34095578] : potentiel 47/100 (taille 10, France 10, boutique 16, intérêt 4, prête 7)
-   - Lien : https://www.directoalpaladar.com/seleccion/zara-home-vuelve-a-origenes-esta-olla-acero-como-que-usan-abuelas-para-mejores-guisos
-   - Produit / marque devinés : Zara Home /  
-   - Site de la marque (deviné) : https://zarahome.com
-   - Prix repérés : 112,00 eur, 112,00 euros, 31,99 €, 30,33 € (environ 38 €)
-   - Description (traduite automatiquement) : Tout revient à la mode, même en cuisine, et Zara Home le prouve avec cette marmite en acier émaillé.
-   - Extrait d'origine : Todo vuelve, incluso en cocina, y Zara Home lo demuestra con esta olla de acero esmaltado. La típica que usaban las abuelas -especialmente en el pueblo- para...
-10. **TrekLite: Ultralight Alcohol Stove Cooking System** [ba3ff3192fb5] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
-   - Lien : https://www.kickstarter.com/projects/serotoninoutdoors/treklite-ultralight-alcohol-stove-cooking-system
-   - Produit / marque devinés : TrekLite / SerotoninOutdoors 
-   - Campagne : 0.0 HKD collectés sur 0.0 (None %), 0 contributeurs, fin ?
-   - Financement participatif : https://kickstarter.com/projects/serotoninoutdoors/treklite-ultralight-alcohol-stove-cooking-system
-   - Description (traduite automatiquement) : Un kit de cuisine et de café pratique et polyvalent pour la randonnée. Tout se range dans une seule casserole en titane.
-   - Extrait d'origine : A Practical, Versatile Cooking & Coffee Kit for the Trail. Everything Packs into One Titanium Pot.
-11. **88種のオートメニューを備えたシロカの大容量電気圧力鍋が15％オフ！** [48aad5f1e4bd] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://getnavi.jp/appliances/1126217/
-   - Produit / marque devinés : 88種のオートメニューを備えたシロカの大容量電気圧力鍋が15％オフ！ /  
-   - Prix repérés : 29,580円, ¥29,580 (environ 171 €)
-   - Description (traduite automatiquement) : est paru pour la première fois sur le site GetNavi web ゲットナビ.
-   - Extrait d'origine : Amazonでは毎日タイムセールを開催中。家電やガジェットだけでなく、日用品や食品など、あらゆるジャンルの製品がセール価格で販売されています。
-12. **コーヒーの味のブレ、腕のせいだけじゃない。抽出中の温度を守る真空二重ドリッパー** [b788aa7c7662] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.lifehacker.jp/article/machi-ya-dripperset-start-997866/
-   - Produit / marque devinés : コーヒーの味のブレ、腕のせいだけじゃない。抽出中の温度を守る真空二重ドリッパー /  
-   - Prix repérés : 13,800 円 (environ 80 €)
-   - Description (traduite automatiquement) : La variation du goût du café n'est pas seulement due à la compétence du barista.
-   - Extrait d'origine : 温度計や注ぎ方の練習より先に、器を見直すという手も。真空層がドリッパー内の熱を逃がさず、12本のリブがペーパーの素通りを防いで、抽出ムラも防げる仕組み。
-13. **Tialevin Titanium Kitchen Tools** [3a99f3478411] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://theawesomer.com/tialevin-titanium-cooking-utensils/824164/
-   - Produit / marque devinés : Tialevin Titanium Kitchen Tools /  
-   - Prix repérés : $59.00 (environ 55 €)
-   - Description (traduite automatiquement) : Arrêtez de cuisiner avec des ustensiles de cuisine bon marché.
-   - Extrait d'origine : Stop cooking with cheap kitchen tools. TiiRhino's cooking utensils have heads made from 99.9% titanium. That makes them lightweight, resistant to rust,
-14. **豆からタンブラー抽出まで全自動。サンコーのコーヒーメーカーが1万円切り** [1ac8009734e7] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.lifehacker.jp/article/2612-thanko-mybarista-coffeemaker-amazon/
-   - Produit / marque devinés : 豆からタンブラー抽出まで全自動。サンコーのコーヒーメーカーが1万円切り /  
-   - Prix repérés : 9,760 円 (environ 56 €)
-   - Description (traduite automatiquement) : Entièrement automatique, des grains à l'extraction dans le mug.
-   - Extrait d'origine : サンコー「マイバリスタ TKCM25SSL」がAmazonで34％オフの過去最安。細挽き・粗挽きを選べて、600mlの保温タンブラーは蓋を閉めてそのまま持ち出せます。
-15. **クリスマスから年末年始の団らんまで食卓を華やかに彩る“魅せるホットプレート”が37％オフ！** [3438f7d8ceb1] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://getnavi.jp/appliances/1126211/
-   - Produit / marque devinés : クリスマスから年末年始の団らんまで食卓を華やかに彩る“魅せるホットプレート”が37％オフ！ /  
-   - Prix repérés : 15,140円, ¥15,200 (environ 88 €)
-   - Description (traduite automatiquement) : est paru pour la première fois sur le site web GetNavi.
-   - Extrait d'origine : Amazonでは毎日タイムセールを開催中。家電やガジェットだけでなく、日用品や食品など、あらゆるジャンルの製品がセール価格で販売されています。
-16. **Circle Invests in Variational to Scale USDC Derivatives Trading on Arc Blockchain** [9a9fbdde587c] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.crowdfundinsider.com/2026/12/331954-circle-invests-in-variational-to-scale-usdc-derivatives-trading-on-arc-blockchain/
-   - Produit / marque devinés : Circle Invests /  
-   - Prix repérés : $100, $300, $200, $550 (environ 187 €)
-   - Description (traduite automatiquement) : Circle (NYSE : CRCL), l’émetteur du stablecoin USDC, a annoncé un engagement stratégique de 300 millions de dollars en faveur de Variational Research.
-   - Extrait d'origine : Stablecoin USDC issuer Circle (NYSE: CRCL) has unveiled a $300 million strategic commitment to Variational Research. Announced on December 22, 2026, the
-17. **朝から炊きたてごはんに蒸し料理まで。これ、レンチン1回でできました** [3acdaf532319] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.lifehacker.jp/article/machi-ya-katohan-review2-996804/
-   - Produit / marque devinés : 朝から炊きたてごはんに蒸し料理まで。これ、レンチン1回でできました /  
-   - Prix repérés : 18,260 円 (environ 105 €)
-   - Description (traduite automatiquement) : Du riz fraîchement cuit le matin aux plats cuits à la vapeur.
-   - Extrait d'origine : 朝から火を使わず、ほったらかしで炊き立て土鍋ごはんと蒸しおかずが同時に完成したら最高じゃないですか？ズボラ自炊の常識が変わった電子レンジ対応の1合土鍋、気になるお味はいかに。
-18. **ForgiveCo Powers $107 Million in Veteran Debt Relief with Born Primitive, Black Rifle Coffee Company and Tony Robbins** [9152618342bc] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.prnewswire.com/news-releases/forgiveco-powers-107-million-in-veteran-debt-relief-with-born-primitive-black-rifle-coffee-company-and-tony-robbins-302974112.html
-   - Produit / marque devinés : ForgiveCo Powers /  
-   - Prix repérés : $107, $153 (environ 143 €)
-   - Description (traduite automatiquement) : /PRNewswire/ -- ForgiveCo, une société d'utilité publique, a annoncé aujourd'hui que 107 millions de dollars de dettes médicales ont été effacées pour les anciens combattants américains.
-   - Extrait d'origine : /PRNewswire/ -- ForgiveCo, a public benefit corporation, today announced that $107 million in medical debt has been eliminated for American military veterans...
-19. **Adiós a hervir: la alternativa para hacer huevos cocidos sin agua** [2d76458904d8] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.directoalpaladar.com/curso-de-cocina/adios-a-hervir-alternativa-para-hacer-huevos-cocidos-agua
-   - Produit / marque devinés : Adiós a hervir /  
-   - Prix repérés : 70 euros, 28 euros (environ 70 €)
-   - Description (traduite automatiquement) : Adiós a hervir: la alternativa para hacer huevos cocidos sin agua.
-   - Extrait d'origine : Lo más habitual, y lógico, cuando queremos hacer huevos cocidos es poner agua a calentar en un cazo, introducir los huevos y dejarlos hervir durante unos...
-20. **【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター** [61d6c2b45fcd] : potentiel 45/100 (taille 16, France 10, boutique 6, intérêt 6, prête 7)
+   - Aussi dans : ASCII.jp : https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZeFNpNG1NLUVDb2pvaVVDMUxUUjkyRXplZW5DZDB4eGJ6NG1oMzEyWC14ZUpXOUc0TVhpbVpKV0N3bmxVbjdmUUIzV2hTcDBpV2pfSw?oc=5
+   - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE53YzVzT0ZiZ25pRjZDUXp3bi1keTE2M2p6Smk3YzZ0MkxKZnlwV0dBM0ppRGF2VUJGYl95bG9IQWpHaHRGUVR3?oc=5
+4. **Togu Whetstone & Santoku Knife Sharpening Starter Set** [77b923a33f72] : potentiel 55/100 (taille 16, France 10, boutique 10, intérêt 13, prête 6)
+   - Lien : https://www.kickstarter.com/projects/10good/togu-starter-set-sharpen-your-santoku-with-confidence
+   - Produit / marque devinés : Togu Whetstone / 10Good 
+   - Campagne : 760855.0 JPY collectés sur 300000.0 (254 %), 36 contributeurs, fin 2027-02-05
+   - Financement participatif : https://kickstarter.com/projects/10good/togu-starter-set-sharpen-your-santoku-with-confidence
+   - Description (traduite automatiquement) : Tout ce dont vous avez besoin pour affûter chez vous : un santoku fabriqué à Seki, au Japon, trois pierres à aiguiser et des guides pour l’angle et le mouvement corrects.
+   - Extrait d'origine : Everything you need to sharpen at home: a santoku made in Seki, Japan, three whetstones, and guides for the right angle and stroke
+5. **【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター** [61d6c2b45fcd] : potentiel 52/100 (taille 16, France 10, boutique 6, intérêt 13, prête 7)
    - Lien : https://camp-fire.jp/projects/997865/view
    - Produit / marque devinés : 【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター /  (JP)
    - Campagne : 55900.0 JPY collectés sur None (55.0 %), 6.0 contributeurs, fin ?
@@ -135,6 +44,100 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 41,540 円, 100,000円, 100,000 円, 250円 (environ 577 €)
    - Description (traduite automatiquement) : Il suffit d'appuyer sur le bouton pour obtenir un vide puissant allant jusqu'à -20 kPa en seulement 15 secondes. Régulation automatique de la pression pour préserver l'arôme et la fraîcheur des grains de café.
    - Extrait d'origine : ボタンを押すだけ15秒で最大-20kPaの強力真空を実現。自動で圧力を調整し、コーヒー豆の香りと鮮度をキープ。透明度・耐熱性に優れたホウケイ酸ガラス製キャニスターです。
+   - Aussi dans : CAMPFIRE (キャンプファイヤー) : https://news.google.com/rss/articles/CBMia0FVX3lxTFBMMUZ0YUUzbUx6WWRiZEZmNmhNdGhrd1J1TTR2b2xCNjRFTnZGV0xjMXBwSUpyUS05a2EtOUhld1JmM3I1eVNfcEVUVDk3Yk94cGU0UnBxNjNhN28zNFFNTzJXYTdNRzRXSFc0?oc=5
+6. **服はお直し、包丁は研ぎ直し。パリ発のデザインを受け継ぐ牛刀「Nu-E Signature」、刀身を一新し1月4日一般発売へ** [8767de8ee5b7] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
+   - Lien : https://prtimes.jp/main/html/rd/p/000000001.000197070.html
+   - Produit / marque devinés : 服はお直し、包丁は研ぎ直し。パリ発のデザインを受け継ぐ牛刀「Nu-E Signature」、刀身を一新し1月4日一般発売へ /  
+   - Prix repérés : 29,800円 (environ 172 €)
+   - Description (traduite automatiquement) : Communiqué de presse d'Uplift Administrator Co., Ltd. (22 décembre 2026, 10 h 20) Les vêtements se réparent, les couteaux s'affûtent.
+   - Extrait d'origine : 株式会社アップリフトアドミニスターのプレスリリース（2026年12月22日 10時20分）服はお直し、包丁は研ぎ直し。パリ発のデザインを受け継ぐ牛刀「Nu-E Signature」、刀身を一新し1月4日一般発売へ
+7. **After Reinventing the Kitchen Knife, Scott Heimendinger Wants to Help You Sharpen Yours** [eb004b4766d8] : potentiel 50/100 (taille 14, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/
+   - Produit / marque devinés : After Reinventing /  
+   - Prix repérés : $50 (environ 47 €)
+   - Description (traduite automatiquement) : Après avoir réinventé le couteau de cuisine, Scott Heimendinger veut vous aider à aiguiser le vôtre.
+   - Sortie : 1er décembre 2026 (source : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/ ; phrase : « December 1, 2026 AI Is The Technology Finally Ready to Deliver on the Promise of the Smart Kitchen? »)
+   - Extrait d'origine : Last year, longtime kitchen tech inventor Scott Heimendinger unveiled his attempt to reinvent one of the oldest kitchen tools by making it vibrate 40,000 times per second. Now, the founder […]
+8. **こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！** [0833cbe1d6b9] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
+   - Lien : https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0s3bUJMLXJOWFFyRlhsN2tsQ2ZMcGNUUDd6X3JhczVDRnNId3ctOUVhUWkxOUdsQV9ud3pjTktTNHZUN09DNkJGRlh6ckYtNktrQ1k3emJrNmRVY3NObThBM1Z3OC0tcDUzdjA1aEFCbHdobWFNLUhGWVBmcHNQdUN3NkFXd3M?oc=5
+   - Produit / marque devinés : こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！ /  
+   - Prix repérés : 167,000 円, 1,000,000円, 1,000,000 円, 228円 (environ 35 €)
+   - Extrait d'origine : こだわりの自作焙煎機で直火焼き！オリジナルコーヒーを全国の珈琲好きに届けたい！
+   - Aussi dans : CAMPFIRE (キャンプファイヤー) : https://news.google.com/rss/articles/CBMicEFVX3lxTE5KWTdtWHAyMmxSQ2VpY0ZXWjdGbkxYV2tQOWVleTZhRXY0R2dtMFMyVENKb1dPaDBOWHpJUG1JX2lNNjg1OEdDUHBWVnhoUHFKSENTeUJMakRaU0ktcDB0d2ppaFBIVFJRN3VxQ0lZelg?oc=5
+9. **バイタミックスがパーソナルブレンダーに。「ブレンディングカップ＆ボウル スターターキット」2027年2月発売、公式オンラインストアで予約受付開始** [3e968f2c1806] : potentiel 47/100 (taille 10, France 10, boutique 16, intérêt 4, prête 7)
+   - Lien : https://prtimes.jp/main/html/rd/p/000000082.000114861.html
+   - Produit / marque devinés : バイタミックスがパーソナルブレンダーに。「ブレンディングカップ＆ボウル スターターキット」2027年2月発売、公式オンラインストアで予約受付開始 /  
+   - Prix repérés : 38,000円 (environ 219 €)
+   - Description (traduite automatiquement) : Communiqué de presse d'EntreX Co., Ltd. (23 décembre 2026, 9 h 00) : Vitamix se lance dans les blenders personnels.
+   - Extrait d'origine : 株式会社アントレックスのプレスリリース（2026年12月23日 09時00分）バイタミックスがパーソナルブレンダーに。「ブレンディングカップ＆ボウル スターターキット」2027年2月発売、公式オンラインストアで予約受付開始
+10. **Zara Home vuelve a los orígenes con esta olla de acero, como la que usan las abuelas para los mejores guisos** [034c34095578] : potentiel 47/100 (taille 10, France 10, boutique 16, intérêt 4, prête 7)
+   - Lien : https://www.directoalpaladar.com/seleccion/zara-home-vuelve-a-origenes-esta-olla-acero-como-que-usan-abuelas-para-mejores-guisos
+   - Produit / marque devinés : Zara Home /  
+   - Site de la marque (deviné) : https://zarahome.com
+   - Prix repérés : 112,00 eur, 112,00 euros, 31,99 €, 30,33 € (environ 38 €)
+   - Description (traduite automatiquement) : Tout revient à la mode, même en cuisine, et Zara Home le prouve avec cette marmite en acier émaillé.
+   - Extrait d'origine : Todo vuelve, incluso en cocina, y Zara Home lo demuestra con esta olla de acero esmaltado. La típica que usaban las abuelas -especialmente en el pueblo- para...
+11. **TrekLite: Ultralight Alcohol Stove Cooking System** [ba3ff3192fb5] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
+   - Lien : https://www.kickstarter.com/projects/serotoninoutdoors/treklite-ultralight-alcohol-stove-cooking-system
+   - Produit / marque devinés : TrekLite / SerotoninOutdoors 
+   - Campagne : 0.0 HKD collectés sur 0.0 (None %), 0 contributeurs, fin ?
+   - Financement participatif : https://kickstarter.com/projects/serotoninoutdoors/treklite-ultralight-alcohol-stove-cooking-system
+   - Description (traduite automatiquement) : Un kit de cuisine et de café pratique et polyvalent pour la randonnée. Tout se range dans une seule casserole en titane.
+   - Extrait d'origine : A Practical, Versatile Cooking & Coffee Kit for the Trail. Everything Packs into One Titanium Pot.
+12. **88種のオートメニューを備えたシロカの大容量電気圧力鍋が15％オフ！** [48aad5f1e4bd] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://getnavi.jp/appliances/1126217/
+   - Produit / marque devinés : 88種のオートメニューを備えたシロカの大容量電気圧力鍋が15％オフ！ /  
+   - Prix repérés : 29,580円, ¥29,580 (environ 171 €)
+   - Description (traduite automatiquement) : est paru pour la première fois sur le site GetNavi web ゲットナビ.
+   - Extrait d'origine : Amazonでは毎日タイムセールを開催中。家電やガジェットだけでなく、日用品や食品など、あらゆるジャンルの製品がセール価格で販売されています。
+13. **コーヒーの味のブレ、腕のせいだけじゃない。抽出中の温度を守る真空二重ドリッパー** [b788aa7c7662] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://www.lifehacker.jp/article/machi-ya-dripperset-start-997866/
+   - Produit / marque devinés : コーヒーの味のブレ、腕のせいだけじゃない。抽出中の温度を守る真空二重ドリッパー /  
+   - Prix repérés : 13,800 円 (environ 80 €)
+   - Description (traduite automatiquement) : La variation du goût du café n'est pas seulement due à la compétence du barista.
+   - Extrait d'origine : 温度計や注ぎ方の練習より先に、器を見直すという手も。真空層がドリッパー内の熱を逃がさず、12本のリブがペーパーの素通りを防いで、抽出ムラも防げる仕組み。
+14. **Tialevin Titanium Kitchen Tools** [3a99f3478411] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://theawesomer.com/tialevin-titanium-cooking-utensils/824164/
+   - Produit / marque devinés : Tialevin Titanium Kitchen Tools /  
+   - Prix repérés : $59.00 (environ 55 €)
+   - Description (traduite automatiquement) : Arrêtez de cuisiner avec des ustensiles de cuisine bon marché.
+   - Extrait d'origine : Stop cooking with cheap kitchen tools. TiiRhino's cooking utensils have heads made from 99.9% titanium. That makes them lightweight, resistant to rust,
+15. **豆からタンブラー抽出まで全自動。サンコーのコーヒーメーカーが1万円切り** [1ac8009734e7] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://www.lifehacker.jp/article/2612-thanko-mybarista-coffeemaker-amazon/
+   - Produit / marque devinés : 豆からタンブラー抽出まで全自動。サンコーのコーヒーメーカーが1万円切り /  
+   - Prix repérés : 9,760 円 (environ 56 €)
+   - Description (traduite automatiquement) : Entièrement automatique, des grains à l'extraction dans le mug.
+   - Extrait d'origine : サンコー「マイバリスタ TKCM25SSL」がAmazonで34％オフの過去最安。細挽き・粗挽きを選べて、600mlの保温タンブラーは蓋を閉めてそのまま持ち出せます。
+16. **クリスマスから年末年始の団らんまで食卓を華やかに彩る“魅せるホットプレート”が37％オフ！** [3438f7d8ceb1] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://getnavi.jp/appliances/1126211/
+   - Produit / marque devinés : クリスマスから年末年始の団らんまで食卓を華やかに彩る“魅せるホットプレート”が37％オフ！ /  
+   - Prix repérés : 15,140円, ¥15,200 (environ 88 €)
+   - Description (traduite automatiquement) : est paru pour la première fois sur le site web GetNavi.
+   - Extrait d'origine : Amazonでは毎日タイムセールを開催中。家電やガジェットだけでなく、日用品や食品など、あらゆるジャンルの製品がセール価格で販売されています。
+17. **Circle Invests in Variational to Scale USDC Derivatives Trading on Arc Blockchain** [9a9fbdde587c] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://www.crowdfundinsider.com/2026/12/331954-circle-invests-in-variational-to-scale-usdc-derivatives-trading-on-arc-blockchain/
+   - Produit / marque devinés : Circle Invests /  
+   - Prix repérés : $100, $300, $200, $550 (environ 187 €)
+   - Description (traduite automatiquement) : Circle (NYSE : CRCL), l’émetteur du stablecoin USDC, a annoncé un engagement stratégique de 300 millions de dollars en faveur de Variational Research.
+   - Extrait d'origine : Stablecoin USDC issuer Circle (NYSE: CRCL) has unveiled a $300 million strategic commitment to Variational Research. Announced on December 22, 2026, the
+18. **朝から炊きたてごはんに蒸し料理まで。これ、レンチン1回でできました** [3acdaf532319] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://www.lifehacker.jp/article/machi-ya-katohan-review2-996804/
+   - Produit / marque devinés : 朝から炊きたてごはんに蒸し料理まで。これ、レンチン1回でできました /  
+   - Prix repérés : 18,260 円 (environ 105 €)
+   - Description (traduite automatiquement) : Du riz fraîchement cuit le matin aux plats cuits à la vapeur.
+   - Extrait d'origine : 朝から火を使わず、ほったらかしで炊き立て土鍋ごはんと蒸しおかずが同時に完成したら最高じゃないですか？ズボラ自炊の常識が変わった電子レンジ対応の1合土鍋、気になるお味はいかに。
+19. **ForgiveCo Powers $107 Million in Veteran Debt Relief with Born Primitive, Black Rifle Coffee Company and Tony Robbins** [9152618342bc] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://www.prnewswire.com/news-releases/forgiveco-powers-107-million-in-veteran-debt-relief-with-born-primitive-black-rifle-coffee-company-and-tony-robbins-302974112.html
+   - Produit / marque devinés : ForgiveCo Powers /  
+   - Prix repérés : $107, $153 (environ 143 €)
+   - Description (traduite automatiquement) : /PRNewswire/ -- ForgiveCo, une société d'utilité publique, a annoncé aujourd'hui que 107 millions de dollars de dettes médicales ont été effacées pour les anciens combattants américains.
+   - Extrait d'origine : /PRNewswire/ -- ForgiveCo, a public benefit corporation, today announced that $107 million in medical debt has been eliminated for American military veterans...
+20. **Adiós a hervir: la alternativa para hacer huevos cocidos sin agua** [2d76458904d8] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://www.directoalpaladar.com/curso-de-cocina/adios-a-hervir-alternativa-para-hacer-huevos-cocidos-agua
+   - Produit / marque devinés : Adiós a hervir /  
+   - Prix repérés : 70 euros, 28 euros (environ 70 €)
+   - Description (traduite automatiquement) : Adiós a hervir: la alternativa para hacer huevos cocidos sin agua.
+   - Extrait d'origine : Lo más habitual, y lógico, cuando queremos hacer huevos cocidos es poner agua a calentar en un cazo, introducir los huevos y dejarlos hervir durante unos...
 21. **Festive Christmas Mason Jar Decoration Ideas for a Picture-Perfect Layout** [f176f14e0a9c] : potentiel 44/100 (taille 10, France 10, boutique 10, intérêt 4, prête 10)
    - Lien : https://www.homecrux.com/best-christmas-mason-jar-decoration-ideas/188083/
    - Produit / marque devinés : Festive Christmas Mason /  
