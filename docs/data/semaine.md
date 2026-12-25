@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 25/12/2026)
 
-47 nouveautés repérées en 7 jours, dont 45 candidates (hors marques connues et produits déjà cités).
+46 nouveautés repérées en 7 jours, dont 44 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -39,7 +39,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 5. **【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター** [61d6c2b45fcd] : potentiel 52/100 (taille 16, France 10, boutique 6, intérêt 13, prête 7)
    - Lien : https://camp-fire.jp/projects/997865/view
    - Produit / marque devinés : 【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター /  (JP)
-   - Campagne : 55900.0 JPY collectés sur None (55.0 %), 6.0 contributeurs, fin ?
+   - Campagne : 63080.0 JPY collectés sur None (63.0 %), 7.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/997865/view
    - Prix repérés : 41,540 円, 100,000円, 100,000 円, 250円 (environ 577 €)
    - Description (traduite automatiquement) : Il suffit d'appuyer sur le bouton pour obtenir un vide puissant allant jusqu'à -20 kPa en seulement 15 secondes. Régulation automatique de la pression pour préserver l'arôme et la fraîcheur des grains de café.
@@ -280,15 +280,10 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 8 euros, 5 euros (environ 8 €)
    - Description (traduite automatiquement) : Cependant, il y a une pièce de la maison qui, dans les prochains jours, va fonctionner au-delà de ses capacités et qui, paradoxalement, n’est pas toujours…
    - Extrait d'origine : A dos días de Nochebuena, seguramente tengamos buena parte de la compra hecha, el menú decidido y la vajilla de las grandes ocasiones localizada. Sin embargo,...
-45. **Escudella i carn d’olla: cómo el plato estrella de la Navidad catalana se ha reinventado a través de los años** [a97ddbcadecb] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
-   - Lien : https://www.directoalpaladar.com/cultura-gastronomica/escudella-i-carn-d-olla-como-plato-estrella-navidad-catalana-se-ha-reinventado-a-traves-anos
-   - Produit / marque devinés : Escudella i carn d’olla /  
-   - Prix repérés : 13 euros, 9 euros, 10 euros, 5 euros (environ 10 €)
-   - Description (traduite automatiquement) : L’escudella i carn d’olla est, sans aucun doute, le plat vedette de Noël en Catalogne et le plat phare de la cuisine catalane, et c’est ce statut qui l’a propulsé au premier plan.
-   - Extrait d'origine : La escudella i carn d’olla es, sin lugar a dudas, el plato estrella de la Navidad catalana y plato magno de la cocina catalana, y ha sido este liderazgo el...
 
 ## Produits plus anciens en hausse cette semaine
 
+- 応援購入総額5,000万円突破、コーヒー保存容器プロジェクト史上No.1を獲得。「OoBLE coffee canister」がMakuakeでの先行販売を終了／真空保存専門ブランド「OoBLE」 [1ec6ec98f81c] : potentiel 96/100, https://prtimes.jp/main/html/rd/p/000000022.000082268.html
 - テクニック不要で抽出ブレを防ぐ！自分好みの1杯を再現する真空二重ドリッパーセット [487d99fc00c0] : potentiel 89/100, https://camp-fire.jp/projects/997866/view
 - AMESUJI Knife: Japanese-Style Chef Knife Trio, Ebony Handles [f93edb039ecb] : potentiel 70/100, https://www.kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
 - COCOMO: A Home Robot That Grows With Your Family [40eddbb5aaf7] : potentiel 62/100, https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you
@@ -300,5 +295,5 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 
 ## Écartées automatiquement (marque connue ou déjà cité)
 
+- 湯沸かしも一人鍋も低温調理もこれ1台でこなすアイリスオーヤマ「クッキングケトル」が34％オフ！ (marque connue : アイリスオーヤマ) : https://getnavi.jp/appliances/1127171/
 - Titaner MEG: 67-Layer VG10 Damascus Kitchen Knives (marque connue : Titaner) : https://www.kickstarter.com/projects/titanermeg/titaner-meg-67-layer-vg10-damascus-kitchen-knives
-- 応援購入総額5,000万円突破、コーヒー保存容器プロジェクト史上No.1を獲得。「OoBLE coffee canister」がMakuakeでの先行販売を終了／真空保存専門ブランド「OoBLE」 (déjà cité) : https://prtimes.jp/main/html/rd/p/000000022.000082268.html
