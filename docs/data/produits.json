@@ -1,5 +1,229 @@
 [
  {
+  "id": "da3fee926fcb",
+  "titre": "コーヒーだけじゃない。料理やお酒のお湯割、白湯など適温にしてくれる電気ケトル",
+  "resume": "EPEIOSの電気ケトル「ドリップケトル｜FLOW M900」のレビュー。価格は14,960円からで、0.5℃刻みの温度調整や点滴ドリップができる。機能だけでなく、キッチンに出しっぱなしにできるマットなデザイン性も魅力。",
+  "lien": "https://www.gizmodo.jp/article/epeios_flow-m900_electric-kettle_review/",
+  "liens": [
+   "https://gizmodo.jp/article/epeios_flow-m900_electric-kettle_review"
+  ],
+  "image": "https://media.loom-app.com/loom/2026/12/19/507b8f05-3180-4384-9fd6-e93e43914d04/original.jpg?w=1200",
+  "source": "Gizmodo Japan",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-26T09:00:00+00:00",
+  "vu_le": "2026-12-26T13:05:13+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [
+   "14,960円",
+   "2,200円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 44,
+  "score": 44,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Gizmodo Japan",
+    "editeur": "",
+    "titre": "コーヒーだけじゃない。料理やお酒のお湯割、白湯など適温にしてくれる電気ケトル",
+    "lien": "https://www.gizmodo.jp/article/epeios_flow-m900_electric-kettle_review/",
+    "date": "2026-12-26T09:00:00+00:00"
+   }
+  ],
+  "cle": [
+   "、白",
+   "。料",
+   "い。",
+   "お湯",
+   "お酒",
+   "くれ",
+   "けじ",
+   "して",
+   "じゃ",
+   "だけ",
+   "てく",
+   "ど適",
+   "ない",
+   "など",
+   "にし",
+   "のお",
+   "ゃな",
+   "やお",
+   "る電",
+   "れる",
+   "ケト",
+   "コー",
+   "トル",
+   "ヒー",
+   "ーだ",
+   "ーヒ",
+   "割、",
+   "料理",
+   "気ケ",
+   "温に",
+   "湯な",
+   "湯割",
+   "理や",
+   "白湯",
+   "適温",
+   "酒の",
+   "電気"
+  ],
+  "nom_produit": "コーヒーだけじゃない。料理やお酒のお湯割、白湯など適温にしてくれる電気ケトル",
+  "enrichi": "2026-12-26",
+  "lecture_v": 4,
+  "description": "EPEIOSの電気ケトル「ドリップケトル｜FLOW M900」のレビュー。価格は14,960円からで、0.5℃刻みの温度調整や点滴ドリップができる。機能だけでなく、キッチンに出しっぱなしにできるマットなデザイン性も魅力。",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 46,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 20,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 86 € : dans la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 86,
+  "description_fr": {
+   "texte": "Avis sur la bouilloire électrique « Bouilloire à bec verseur | FLOW M900 » d'EPEIOS. Son prix commence à 14 960 yens et il permet de régler la température par incréments de 0,5 °C ainsi que d'effectuer une infusion goutte à goutte.",
+   "empreinte": "8ae2021d44",
+   "traduit": true,
+   "langue": "ja"
+  }
+ },
+ {
+  "id": "f8a8eb12c12b",
+  "titre": "煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。",
+  "resume": "",
+  "lien": "https://camp-fire.jp/projects/999610/view",
+  "liens": [
+   "https://camp-fire.jp/projects/999610/view"
+  ],
+  "image": "https://static.camp-fire.jp/uploads/project_version/image/1696727/4bdef030-d8e5-456f-877a-97bf83b793e1.jpeg?auto=format&fit=max&ref=search_project_card&w=600",
+  "source": "CAMPFIRE (Japon)",
+  "type_source": "financement participatif",
+  "editeur": "CAMPFIRE",
+  "date_publication": null,
+  "vu_le": "2026-12-26T13:05:13+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [
+   "https://camp-fire.jp/projects/999610/view"
+  ],
+  "prix": [
+   "0 円",
+   "100,000円",
+   "100,000 円",
+   "18,480円",
+   "22,858円",
+   "228円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 45,
+  "score": 45,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "CAMPFIRE (Japon)",
+    "editeur": "CAMPFIRE",
+    "titre": "煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。",
+    "lien": "https://camp-fire.jp/projects/999610/view",
+    "date": null
+   }
+  ],
+  "cle": [
+   "いを",
+   "うち",
+   "おう",
+   "お手",
+   "ず本",
+   "せず",
+   "ち焼",
+   "にせ",
+   "のお",
+   "や匂",
+   "を気",
+   "価格",
+   "匂い",
+   "命。",
+   "手頃",
+   "本格",
+   "格の",
+   "格焼",
+   "気に",
+   "焼肉",
+   "煙や",
+   "肉革",
+   "肉！",
+   "革命",
+   "頃価",
+   "！お"
+  ],
+  "nom_produit": "煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。",
+  "pays": "JP",
+  "enrichi": "2026-12-26",
+  "lecture_v": 4,
+  "description": "本格焼肉を煙や匂いを気にせず自宅で楽しみたい一人暮らしの方やカップルにおすすめ！ガラス容器越しに焼き具合を確認しながら調理できるので、初めての食材でも安心。時間や予算を気にせず、特別な食卓をお手頃価格で実現するネップウ調理器です。",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 38,
+  "sous_notes": {
+   "taille": 16,
+   "france": 10,
+   "boutique": 6,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "campagne de financement participatif : marque jeune",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 577 € : hors de la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 577,
+  "description_fr": {
+   "texte": "Vous pouvez cuisiner tout en vérifiant la cuisson à travers le récipient en verre, ce qui vous permet d'être tranquille même avec des ingrédients que vous utilisez pour la première fois.",
+   "empreinte": "17a6037ab3",
+   "traduit": true,
+   "langue": "ja"
+  }
+ },
+ {
   "id": "c01950dba632",
   "titre": "ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。",
   "resume": "ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。 CAMPFIRE (キャンプファイヤー)",
@@ -104,7 +328,13 @@
    "interet": "pas encore de signal mesuré",
    "pret": "aucune information pour l'instant"
   },
-  "prix_eur": 1732
+  "prix_eur": 1732,
+  "description_fr": {
+   "texte": "Avec le café et les mugs des petits hermines, apportez un peu de bonheur à chaque journée.",
+   "empreinte": "d98b3a9701",
+   "traduit": true,
+   "langue": "ja"
+  }
  },
  {
   "id": "2f9c6f9f7895",
@@ -302,7 +532,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T14:00:00+00:00",
   "vu_le": "2026-12-25T16:56:09+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -425,7 +655,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T10:45:00+00:00",
   "vu_le": "2026-12-25T13:10:23+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Café et thé",
    "Cuisson"
@@ -946,7 +1176,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T14:00:15+00:00",
   "vu_le": "2026-12-24T20:55:52+00:00",
-  "vu_dernier": "2026-12-26T04:59:15+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1047,7 +1277,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T13:00:31+00:00",
   "vu_le": "2026-12-24T13:18:47+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2370,7 +2600,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T19:46:19+00:00",
   "vu_le": "2026-12-22T20:58:25+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2596,7 +2826,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T11:08:54+00:00",
   "vu_le": "2026-12-22T17:04:15+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3388,7 +3618,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6334,7 +6564,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6576,7 +6806,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Conservation"
   ],
@@ -7777,7 +8007,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -11927,7 +12157,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -12717,7 +12947,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T03:41:00+00:00",
   "vu_le": "2026-12-15T05:59:14+00:00",
-  "vu_dernier": "2026-12-26T04:59:15+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -13872,7 +14102,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -18722,7 +18952,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Boissons"
   ],
@@ -18906,7 +19136,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -19882,7 +20112,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -21581,7 +21811,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -21766,7 +21996,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -25056,7 +25286,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Conservation"
   ],
@@ -40083,7 +40313,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-26T13:05:13+00:00",
   "categories": [
    "Café et thé"
   ],
