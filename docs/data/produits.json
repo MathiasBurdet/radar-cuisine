@@ -1,5 +1,187 @@
 [
  {
+  "id": "2f9c6f9f7895",
+  "titre": "TiltPeel — The Kitchen Peeler That Skips the Blade Swap",
+  "resume": "Adjust the angle, not the blade. One peeler, every thickness — no 30-second interruption.",
+  "lien": "https://www.kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap",
+  "liens": [
+   "https://kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap"
+  ],
+  "image": "https://i.kickstarter.com/assets/056/267/818/a70feddaa6ab9a9f439af11c2fd8c734_original.jpg?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797907906&width=560&sig=fQfzi%2BmelZAGLRycwjw26JZG9GKQ5Io6NiNmcTtet1E%3D",
+  "source": "PledgeBox (Kickstarter)",
+  "type_source": "financement participatif",
+  "editeur": "Kickstarter (via PledgeBox)",
+  "date_publication": "2026-12-24 23:44:33",
+  "vu_le": "2026-12-26T01:21:05+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
+  "categories": [
+   "Ustensiles"
+  ],
+  "financement": [
+   "https://kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap"
+  ],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 57,
+  "score": 57,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "PledgeBox (Kickstarter)",
+    "editeur": "Kickstarter (via PledgeBox)",
+    "titre": "TiltPeel — The Kitchen Peeler That Skips the Blade Swap",
+    "lien": "https://www.kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap",
+    "date": "2026-12-24 23:44:33"
+   }
+  ],
+  "cle": [
+   "blade",
+   "kitchen",
+   "peeler",
+   "skips",
+   "swap",
+   "tiltpeel"
+  ],
+  "nom_produit": "TiltPeel",
+  "marque": "Great Peak Industries Ltd.",
+  "fonds": {
+   "devise": "HKD",
+   "collecte": 715.0,
+   "objectif": 32500.0,
+   "contributeurs": 3,
+   "pourcentage": 2,
+   "etat": "live",
+   "debut": "2026-12-24 23:44:33",
+   "fin": "2027-02-12 23:44:33",
+   "collecte_usd": 91.25,
+   "maj": "2026-12-26"
+  },
+  "pledgebox": "tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap",
+  "historique": {
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 85,
+    "contributeurs": 3
+   }
+  },
+  "tendance": "",
+  "potentiel": 44,
+  "sous_notes": {
+   "taille": 16,
+   "france": 10,
+   "boutique": 10,
+   "interet": 6,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "campagne de financement participatif : marque jeune",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "85 € collectés",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Ajustez l’angle, pas la lame. Un seul éplucheur, toutes les épaisseurs : pas d’interruption de 30 secondes.",
+   "empreinte": "a6fba5f2df",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
+  "id": "545542425e88",
+  "titre": "Qooly°: The Smart Matcha Maker",
+  "resume": "Make café quality matcha at home with customizable foam, preset whisking modes, and one base designed for sipping or pouring.",
+  "lien": "https://www.kickstarter.com/projects/qooly/qooly-the-smart-matcha-maker",
+  "liens": [
+   "https://kickstarter.com/projects/qooly/qooly-the-smart-matcha-maker"
+  ],
+  "image": "https://i.kickstarter.com/assets/056/277/026/302ff8a804223dc700c07352b0b05c2f_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1797968747&width=560&sig=gxer8a9jC5waUUiNKxTyy4RQI6gynVPsq%2B%2FpBqwJB%2FA%3D",
+  "source": "PledgeBox (Kickstarter)",
+  "type_source": "financement participatif",
+  "editeur": "Kickstarter (via PledgeBox)",
+  "date_publication": null,
+  "vu_le": "2026-12-26T01:21:05+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [
+   "https://kickstarter.com/projects/qooly/qooly-the-smart-matcha-maker"
+  ],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 45,
+  "score": 45,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "PledgeBox (Kickstarter)",
+    "editeur": "Kickstarter (via PledgeBox)",
+    "titre": "Qooly°: The Smart Matcha Maker",
+    "lien": "https://www.kickstarter.com/projects/qooly/qooly-the-smart-matcha-maker",
+    "date": null
+   }
+  ],
+  "cle": [
+   "maker",
+   "matcha",
+   "qooly",
+   "smart"
+  ],
+  "nom_produit": "Qooly°",
+  "marque": "Qooly°",
+  "fonds": {
+   "devise": "USD",
+   "collecte": 0.0,
+   "objectif": 0.0,
+   "contributeurs": 0,
+   "pourcentage": null,
+   "etat": "submitted",
+   "debut": null,
+   "fin": null,
+   "collecte_usd": 0.0,
+   "maj": "2026-12-26"
+  },
+  "pledgebox": "qooly-the-smart-matcha-maker",
+  "historique": {
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   }
+  },
+  "tendance": "",
+  "potentiel": 46,
+  "sous_notes": {
+   "taille": 16,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 6
+  },
+  "raisons": {
+   "taille": "campagne de financement participatif : marque jeune",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "campagne pas encore lancée : intérêt à mesurer au lancement",
+   "pret": "lancement prochain : bon moment pour contacter la marque"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Préparez un matcha de qualité café à la maison avec une mousse personnalisable, des modes de fouettage prédéfinis et une base conçue pour siroter ou verser.",
+   "empreinte": "1c13bba8d7",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "0127de17eb53",
   "titre": "お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい",
   "resume": "厚さ約0.6mm、重さ約146gの純チタン製まな板「NOMA Ti」を使ってみました。気になる包丁の刃当たりから、お手入れのしやすさ、食器としての使い勝手までご紹介します。",
@@ -13,7 +195,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T14:00:00+00:00",
   "vu_le": "2026-12-25T16:56:09+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -91,6 +273,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -131,7 +318,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T10:45:00+00:00",
   "vu_le": "2026-12-25T13:10:23+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Café et thé",
    "Cuisson"
@@ -205,6 +392,11 @@
   "nom_produit": "湯沸かしも一人鍋も低温調理もこれ1台でこなすアイリスオーヤマ「クッキングケトル」が34％オフ！",
   "historique": {
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -378,6 +570,11 @@
     "sources": 3,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 3,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -418,7 +615,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T04:30:00+00:00",
   "vu_le": "2026-12-25T05:11:30+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -488,6 +685,11 @@
   "sortie_page": null,
   "historique": {
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -575,11 +777,16 @@
    "debut": null,
    "fin": null,
    "collecte_usd": 0.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "treklite-ultralight-alcohol-stove-cooking-system",
   "historique": {
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -623,7 +830,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T14:00:15+00:00",
   "vu_le": "2026-12-24T20:55:52+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Préparation"
   ],
@@ -679,6 +886,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -719,7 +931,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T13:00:31+00:00",
   "vu_le": "2026-12-24T13:18:47+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -781,6 +993,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -868,7 +1085,7 @@
    "debut": "2026-12-22 21:38:00",
    "fin": "2027-01-21 21:38:00",
    "collecte_usd": 0.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "the-forgewheel-hand-forged-damascus-pizza-cutter",
   "historique": {
@@ -878,6 +1095,11 @@
     "contributeurs": 0
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -958,15 +1180,15 @@
   "marque": "Titaner-YH",
   "fonds": {
    "devise": "HKD",
-   "collecte": 167840.0,
+   "collecte": 191505.0,
    "objectif": 23488.0,
-   "contributeurs": 104,
-   "pourcentage": 715,
+   "contributeurs": 122,
+   "pourcentage": 815,
    "etat": "live",
    "debut": "2026-12-22 06:00:29",
    "fin": "2027-01-16 06:00:29",
-   "collecte_usd": 21424.58,
-   "maj": "2026-12-25"
+   "collecte_usd": 24445.39,
+   "maj": "2026-12-26"
   },
   "pledgebox": "titaner-meg-67-layer-vg10-damascus-kitchen-knives",
   "historique": {
@@ -979,6 +1201,11 @@
     "sources": 1,
     "collecte_eur": 20023,
     "contributeurs": 104
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 22846,
+    "contributeurs": 122
    }
   },
   "tendance": "hausse",
@@ -994,7 +1221,7 @@
    "taille": "marque connue ou grand groupe (Titaner)",
    "france": "marque probablement déjà distribuée en France",
    "boutique": "prix inconnu",
-   "interet": "20 023 € collectés, objectif atteint à 715 %, en hausse cette semaine",
+   "interet": "22 846 € collectés, objectif atteint à 815 %, en hausse cette semaine",
    "pret": "campagne réussie : production probable"
   },
   "prix_eur": null
@@ -1070,6 +1297,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -1172,6 +1404,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -1305,6 +1542,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -1464,6 +1706,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1604,6 +1851,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 2,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
@@ -1748,6 +2000,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1833,7 +2090,7 @@
    "debut": "2026-12-22 02:52:28",
    "fin": "2027-02-05 06:59:00",
    "collecte_usd": 4701.51,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "togu-starter-set-sharpen-your-santoku-with-confidence",
   "historique": {
@@ -1848,6 +2105,11 @@
     "contributeurs": 31
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 4393,
+    "contributeurs": 36
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 4393,
     "contributeurs": 36
@@ -1947,6 +2209,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -1987,7 +2254,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T19:46:19+00:00",
   "vu_le": "2026-12-22T20:58:25+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -2050,6 +2317,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -2163,6 +2435,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -2203,7 +2480,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T11:08:54+00:00",
   "vu_le": "2026-12-22T17:04:15+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2266,6 +2543,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -2370,6 +2652,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -2496,6 +2783,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -2537,7 +2829,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-22T05:06:12+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Conservation"
   ],
@@ -2645,6 +2937,11 @@
     "contributeurs": 6.0
    },
    "2026-12-25": {
+    "sources": 2,
+    "collecte_eur": 364,
+    "contributeurs": 7.0
+   },
+   "2026-12-26": {
     "sources": 2,
     "collecte_eur": 364,
     "contributeurs": 7.0
@@ -2802,6 +3099,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -2925,6 +3227,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -2965,7 +3272,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -3024,6 +3331,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -3157,6 +3469,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -3301,6 +3618,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -3428,6 +3750,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -3560,6 +3887,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -3663,6 +3995,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -3808,6 +4145,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -3940,6 +4282,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4017,15 +4364,15 @@
   "marque": "MornBrew",
   "fonds": {
    "devise": "USD",
-   "collecte": 2895.0,
+   "collecte": 2929.0,
    "objectif": 1000.0,
-   "contributeurs": 35,
-   "pourcentage": 290,
+   "contributeurs": 37,
+   "pourcentage": 293,
    "etat": "live",
    "debut": "2026-12-20 03:26:55",
    "fin": "2027-01-04 03:26:55",
-   "collecte_usd": 2895.0,
-   "maj": "2026-12-25"
+   "collecte_usd": 2929.0,
+   "maj": "2026-12-26"
   },
   "pledgebox": "mornbrew-brew-hot-espresso-anywhere-instantly",
   "historique": {
@@ -4053,6 +4400,11 @@
     "sources": 1,
     "collecte_eur": 2707,
     "contributeurs": 35
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 2739,
+    "contributeurs": 37
    }
   },
   "tendance": "",
@@ -4068,7 +4420,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "2 707 € collectés, objectif atteint à 290 %",
+   "interet": "2 739 € collectés, objectif atteint à 293 %",
    "pret": "site de la marque trouvé, campagne réussie : production probable"
   },
   "prix_eur": null,
@@ -4177,6 +4529,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -4312,6 +4669,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4423,6 +4785,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -4566,6 +4933,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4674,6 +5046,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -4810,6 +5187,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -4913,6 +5295,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -5037,6 +5424,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -5175,6 +5567,11 @@
     "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 2,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "hausse",
@@ -5301,6 +5698,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -5459,6 +5861,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -5628,6 +6035,11 @@
     "sources": 3,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 3,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "hausse",
@@ -5715,7 +6127,7 @@
    "debut": "2026-12-17 12:03:20",
    "fin": "2027-01-16 12:03:20",
    "collecte_usd": 25.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder",
   "historique": {
@@ -5750,6 +6162,11 @@
     "contributeurs": 1
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 23,
+    "contributeurs": 1
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 23,
     "contributeurs": 1
@@ -5793,7 +6210,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5866,6 +6283,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -5985,6 +6407,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -6025,7 +6452,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Conservation"
   ],
@@ -6102,6 +6529,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -6232,6 +6664,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -6487,6 +6924,11 @@
     "sources": 6,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 6,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "hausse",
@@ -6625,6 +7067,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -6791,6 +7238,11 @@
     "sources": 1,
     "collecte_eur": 247,
     "contributeurs": 1.0
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 247,
+    "contributeurs": 1.0
    }
   },
   "tendance": "",
@@ -6908,6 +7360,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -7021,6 +7478,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -7103,7 +7565,7 @@
    "debut": "2026-12-16 07:01:11",
    "fin": "2027-01-15 07:01:11",
    "collecte_usd": 12685.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "ohla-the-mixer-that-talks-back",
   "historique": {
@@ -7143,6 +7605,11 @@
     "contributeurs": 7
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 11861,
+    "contributeurs": 8
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 11861,
     "contributeurs": 8
@@ -7186,7 +7653,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -7269,6 +7736,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -7394,6 +7866,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -7532,6 +8009,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -7656,6 +8138,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -7839,6 +8326,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -7967,6 +8459,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -8149,6 +8646,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -8296,6 +8798,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -8421,6 +8928,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -8574,6 +9086,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -8758,6 +9275,11 @@
     "sources": 2,
     "collecte_eur": 614,
     "contributeurs": 7.0
+   },
+   "2026-12-26": {
+    "sources": 2,
+    "collecte_eur": 614,
+    "contributeurs": 7.0
    }
   },
   "tendance": "hausse",
@@ -8902,6 +9424,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -8984,7 +9511,7 @@
    "debut": null,
    "fin": null,
    "collecte_usd": 0.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "deep-cuts-coffee-the-sequel",
   "historique": {
@@ -9029,6 +9556,11 @@
     "contributeurs": 0
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -9171,6 +9703,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -9319,6 +9856,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -9460,6 +10002,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -9598,6 +10145,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -9727,6 +10279,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -9866,6 +10423,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -9996,6 +10558,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -10150,6 +10717,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -10274,6 +10846,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -10426,6 +11003,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -10561,6 +11143,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -10686,6 +11273,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -10890,6 +11482,11 @@
     "sources": 4,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 4,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "hausse",
@@ -11025,6 +11622,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -11156,6 +11758,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -11196,7 +11803,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -11294,6 +11901,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -11436,6 +12048,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -11597,6 +12214,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -11736,6 +12358,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -11909,6 +12536,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -11961,7 +12593,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T03:41:00+00:00",
   "vu_le": "2026-12-15T05:59:14+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Préparation"
   ],
@@ -12068,6 +12700,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 2,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
@@ -12264,6 +12901,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -12398,6 +13040,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -12591,6 +13238,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -12758,6 +13410,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -12895,6 +13552,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -13041,6 +13703,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -13081,7 +13748,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Préparation"
   ],
@@ -13182,6 +13849,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -13329,6 +14001,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -13511,6 +14188,11 @@
     "contributeurs": 35.0
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 2130,
+    "contributeurs": 35.0
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 2130,
     "contributeurs": 35.0
@@ -13730,6 +14412,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -13906,6 +14593,11 @@
     "sources": 1,
     "collecte_eur": 56,
     "contributeurs": 1.0
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 56,
+    "contributeurs": 1.0
    }
   },
   "tendance": "",
@@ -14058,6 +14750,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -14226,6 +14923,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -14372,6 +15074,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -14537,6 +15244,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -14559,7 +15271,7 @@
   "sortie": {
    "texte": "Déjà disponible",
    "precision": "disponible",
-   "tri": "2026-12-25",
+   "tri": "2026-12-26",
    "source": "https://www.geeky-gadgets.com/blender-for-ipados-beta-release/",
    "extrait": "Blender 5.3 is now available on compatible iPads through -=S=-, a free, unofficial and open source port of the desktop 3D creation suite."
   },
@@ -14697,6 +15409,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -14838,6 +15555,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -14983,6 +15705,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -15068,7 +15795,7 @@
    "debut": null,
    "fin": null,
    "collecte_usd": 0.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "neo-eco-aigrill-the-wireless-meat-thermometer-rethought",
   "historique": {
@@ -15133,6 +15860,11 @@
     "contributeurs": 0
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -15291,6 +16023,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -15483,6 +16220,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -15665,6 +16407,11 @@
     "sources": 4,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 4,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -15837,6 +16584,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -16002,6 +16754,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -16164,6 +16921,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -16338,6 +17100,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -16507,6 +17274,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -16665,6 +17437,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -16850,6 +17627,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -17043,6 +17825,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 3,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 3,
     "collecte_eur": null,
     "contributeurs": null
@@ -17244,6 +18031,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -17321,15 +18113,15 @@
   "marque": "morningart",
   "fonds": {
    "devise": "JPY",
-   "collecte": 9611980.0,
+   "collecte": 9914930.0,
    "objectif": 800000.0,
-   "contributeurs": 150,
-   "pourcentage": 1201,
+   "contributeurs": 155,
+   "pourcentage": 1239,
    "etat": "live",
    "debut": "2026-11-23 06:01:40",
    "fin": "2026-12-28 06:01:40",
-   "collecte_usd": 60624.3,
-   "maj": "2026-12-25"
+   "collecte_usd": 62535.05,
+   "maj": "2026-12-26"
   },
   "pledgebox": "low-smoke-yakiniku-grill-for-your-table",
   "historique": {
@@ -17407,6 +18199,11 @@
     "sources": 1,
     "collecte_eur": 55493,
     "contributeurs": 150
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 57242,
+    "contributeurs": 155
    }
   },
   "tendance": "",
@@ -17422,7 +18219,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "absente de France (vérifié lundi)",
    "boutique": "produit alimentaire, livre ou lieu : pas un objet à distribuer",
-   "interet": "55 493 € collectés, objectif atteint à 1201 %",
+   "interet": "57 242 € collectés, objectif atteint à 1239 %",
    "pret": "site de la marque trouvé, campagne réussie : production probable"
   },
   "prix_eur": 352,
@@ -17514,7 +18311,7 @@
    "debut": null,
    "fin": null,
    "collecte_usd": 0.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "asmoke-elite-ai-powered-pellet-grill-with-unlimited-flavor-0",
   "historique": {
@@ -17589,6 +18386,11 @@
     "contributeurs": 0
    },
    "2026-12-25": {
+    "sources": 2,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-26": {
     "sources": 2,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -17751,6 +18553,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -17791,7 +18598,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Boissons"
   ],
@@ -17923,6 +18730,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -17970,7 +18782,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -18100,6 +18912,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -18266,6 +19083,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -18453,6 +19275,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -18654,6 +19481,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -18863,6 +19695,11 @@
     "sources": 1,
     "collecte_eur": 6368,
     "contributeurs": 60.0
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 6368,
+    "contributeurs": 60.0
    }
   },
   "tendance": "",
@@ -18921,7 +19758,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -19084,6 +19921,11 @@
     "sources": 1,
     "collecte_eur": 62,
     "contributeurs": 1.0
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 62,
+    "contributeurs": 1.0
    }
   },
   "tendance": "",
@@ -19243,6 +20085,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -19477,6 +20324,11 @@
     "sources": 3,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 3,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -19672,6 +20524,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -19862,6 +20719,11 @@
     "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 2,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -20019,6 +20881,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -20193,6 +21060,11 @@
     "sources": 1,
     "collecte_eur": 935,
     "contributeurs": 1
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 935,
+    "contributeurs": 1
    }
   },
   "tendance": "",
@@ -20265,15 +21137,15 @@
   "marque": "AMESUJI",
   "fonds": {
    "devise": "JPY",
-   "collecte": 910000.0,
+   "collecte": 1035000.0,
    "objectif": 100000.0,
-   "contributeurs": 20,
-   "pourcentage": 910,
+   "contributeurs": 22,
+   "pourcentage": 1035,
    "etat": "live",
    "debut": "2026-12-08 06:00:05",
    "fin": "2027-01-22 06:00:05",
-   "collecte_usd": 5654.89,
-   "maj": "2026-12-25"
+   "collecte_usd": 6431.66,
+   "maj": "2026-12-26"
   },
   "pledgebox": "amesuji-3-piece-gyuto-slicer-and-petty-knife-set",
   "historique": {
@@ -20356,6 +21228,11 @@
     "sources": 1,
     "collecte_eur": 5254,
     "contributeurs": 20
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 5975,
+    "contributeurs": 22
    }
   },
   "tendance": "hausse",
@@ -20371,7 +21248,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "absente de France (vérifié lundi)",
    "boutique": "prix inconnu",
-   "interet": "5 254 € collectés, objectif atteint à 910 %, en hausse cette semaine",
+   "interet": "5 975 € collectés, objectif atteint à 1035 %, en hausse cette semaine",
    "pret": "site de la marque trouvé, campagne réussie : production probable"
   },
   "prix_eur": null,
@@ -20443,15 +21320,15 @@
   "marque": "LUDENS AI",
   "fonds": {
    "devise": "USD",
-   "collecte": 129086.0,
+   "collecte": 148761.0,
    "objectif": 20000.0,
-   "contributeurs": 189,
-   "pourcentage": 645,
+   "contributeurs": 214,
+   "pourcentage": 744,
    "etat": "live",
    "debut": "2026-12-08 06:00:14",
    "fin": "2027-01-17 06:00:14",
-   "collecte_usd": 129086.0,
-   "maj": "2026-12-25"
+   "collecte_usd": 148761.0,
+   "maj": "2026-12-26"
   },
   "pledgebox": "cocomo-a-home-robot-that-responds-to-you",
   "historique": {
@@ -20534,6 +21411,11 @@
     "sources": 1,
     "collecte_eur": 120697,
     "contributeurs": 189
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 139094,
+    "contributeurs": 214
    }
   },
   "tendance": "hausse",
@@ -20549,7 +21431,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "120 697 € collectés, objectif atteint à 645 %, en hausse cette semaine",
+   "interet": "139 094 € collectés, objectif atteint à 744 %, en hausse cette semaine",
    "pret": "campagne réussie : production probable"
   },
   "prix_eur": null,
@@ -20575,7 +21457,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -20708,6 +21590,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -20755,7 +21642,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -20890,6 +21777,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -21058,6 +21950,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -21235,6 +22132,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -21393,6 +22295,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -21563,6 +22470,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -21809,6 +22721,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -22051,6 +22968,11 @@
     "sources": 4,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 4,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "hausse",
@@ -22225,6 +23147,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -22425,6 +23352,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -22509,7 +23441,7 @@
    "debut": "2026-12-07 06:00:08",
    "fin": "2027-01-06 06:00:08",
    "collecte_usd": 13541.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "relehano-s1-the-smart-lunch-box-that-heats-on-your-schedule",
   "historique": {
@@ -22594,6 +23526,11 @@
     "contributeurs": 110
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 12661,
+    "contributeurs": 110
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 12661,
     "contributeurs": 110
@@ -22686,15 +23623,15 @@
   "marque": "Serev3D",
   "fonds": {
    "devise": "CAD",
-   "collecte": 68237.0,
+   "collecte": 73767.0,
    "objectif": 7500.0,
-   "contributeurs": 94,
-   "pourcentage": 910,
+   "contributeurs": 100,
+   "pourcentage": 984,
    "etat": "live",
    "debut": null,
    "fin": "2027-01-15 06:01:00",
-   "collecte_usd": 47444.46,
-   "maj": "2026-12-25"
+   "collecte_usd": 51289.41,
+   "maj": "2026-12-26"
   },
   "pledgebox": "serev3d-slicer-sculpt-pose-and-split-models-for-printing",
   "historique": {
@@ -22782,22 +23719,27 @@
     "sources": 1,
     "collecte_eur": 44419,
     "contributeurs": 94
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 48019,
+    "contributeurs": 100
    }
   },
-  "tendance": "",
-  "potentiel": 57,
+  "tendance": "hausse",
+  "potentiel": 60,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
-   "interet": 15,
+   "interet": 18,
    "pret": 6
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "44 419 € collectés, objectif atteint à 910 %",
+   "interet": "48 019 € collectés, objectif atteint à 984 %, en hausse cette semaine",
    "pret": "campagne réussie : production probable"
   },
   "prix_eur": null,
@@ -23016,6 +23958,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -23188,6 +24135,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -23370,6 +24322,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -23535,6 +24492,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -23744,6 +24706,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -23920,6 +24887,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -23960,7 +24932,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Conservation"
   ],
@@ -24115,6 +25087,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -24280,6 +25257,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -24455,6 +25437,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -24618,6 +25605,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -24797,6 +25789,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -24968,6 +25965,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -25152,6 +26154,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -25318,6 +26325,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -25525,6 +26537,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -25692,6 +26709,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -25877,6 +26899,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -26054,6 +27081,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -26284,6 +27316,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -26478,6 +27515,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -26679,6 +27721,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -26859,6 +27906,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -27035,6 +28087,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -27230,6 +28287,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -27417,6 +28479,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -27611,6 +28678,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -27633,7 +28705,7 @@
   "sortie": {
    "texte": "Déjà disponible",
    "precision": "disponible",
-   "tri": "2026-12-25",
+   "tri": "2026-12-26",
    "source": "https://www.baristamagazine.com/out-now-the-december-2026-january-2027-issue-of-barista-magazine/?utm_source=rss&utm_medium=rss&utm_campaign=out-now-the-december-2026-january-2027-issue-of-barista-magazine",
    "extrait": "Out Now: The December 2026 + January 2027 Issue of Barista Magazine!"
   },
@@ -27825,6 +28897,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -28046,6 +29123,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -28231,6 +29313,11 @@
     "contributeurs": 346
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 48874,
+    "contributeurs": 346
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 48874,
     "contributeurs": 346
@@ -28463,6 +29550,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -28682,6 +29774,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -28946,6 +30043,11 @@
     "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 2,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -29138,6 +30240,11 @@
     "sources": 1,
     "collecte_eur": 548,
     "contributeurs": 2
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 548,
+    "contributeurs": 2
    }
   },
   "tendance": "",
@@ -29223,7 +30330,7 @@
    "debut": null,
    "fin": null,
    "collecte_usd": 0.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "four-cookware-tools-more-ways-to-make-a-meal",
   "historique": {
@@ -29328,6 +30435,11 @@
     "contributeurs": 0
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -29522,6 +30634,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -29735,6 +30852,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -29954,6 +31076,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -30035,15 +31162,15 @@
   "marque": "Chris Finnigan",
   "fonds": {
    "devise": "GBP",
-   "collecte": 25046.0,
+   "collecte": 25776.0,
    "objectif": 25000.0,
-   "contributeurs": 193,
-   "pourcentage": 100,
+   "contributeurs": 198,
+   "pourcentage": 103,
    "etat": "live",
    "debut": "2026-12-02 07:51:08",
    "fin": "2027-01-04 11:00:00",
-   "collecte_usd": 32688.34,
-   "maj": "2026-12-25"
+   "collecte_usd": 33641.08,
+   "maj": "2026-12-26"
   },
   "pledgebox": "cazuela-by-chris-finnigan",
   "historique": {
@@ -30156,6 +31283,11 @@
     "sources": 1,
     "collecte_eur": 29917,
     "contributeurs": 193
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 30789,
+    "contributeurs": 198
    }
   },
   "tendance": "",
@@ -30171,7 +31303,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "29 917 € collectés, objectif atteint à 100 %",
+   "interet": "30 789 € collectés, objectif atteint à 103 %",
    "pret": "campagne réussie : production probable"
   },
   "prix_eur": null,
@@ -30242,7 +31374,7 @@
    "debut": "2026-12-02 23:05:34",
    "fin": "2026-12-27 23:05:34",
    "collecte_usd": 1877.9,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "edgeform-damascus-knife-set-where-steel-meets-starlight",
   "historique": {
@@ -30355,6 +31487,11 @@
     "sources": 1,
     "collecte_eur": 1756,
     "contributeurs": 9
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 1756,
+    "contributeurs": 9
    }
   },
   "tendance": "",
@@ -30444,7 +31581,7 @@
    "debut": "2026-12-02 19:09:50",
    "fin": "2027-01-31 19:09:50",
    "collecte_usd": 3.57,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "what-does-the-coffee-taste-like-poster",
   "nom_produit": "",
@@ -30558,6 +31695,11 @@
     "sources": 1,
     "collecte_eur": 3,
     "contributeurs": 1
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 3,
+    "contributeurs": 1
    }
   },
   "tendance": "",
@@ -30643,7 +31785,7 @@
    "debut": "2026-12-02 17:42:50",
    "fin": "2027-01-06 17:42:50",
    "collecte_usd": 1534.22,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "bincoo-po01-automatic-pourover-coffee-machine",
   "historique": {
@@ -30753,6 +31895,11 @@
     "contributeurs": 9
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 1434,
+    "contributeurs": 8
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 1434,
     "contributeurs": 8
@@ -30954,6 +32101,11 @@
     "sources": 1,
     "collecte_eur": 3862,
     "contributeurs": 6
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 3862,
+    "contributeurs": 6
    }
   },
   "tendance": "",
@@ -31039,7 +32191,7 @@
    "debut": null,
    "fin": null,
    "collecte_usd": 0.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "hiarm",
   "historique": {
@@ -31149,6 +32301,11 @@
     "contributeurs": 0
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -31362,6 +32519,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -31584,6 +32746,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -31784,6 +32951,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -32008,6 +33180,11 @@
     "sources": 3,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 3,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -32209,6 +33386,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -32448,6 +33630,11 @@
     "sources": 1,
     "collecte_eur": 8103,
     "contributeurs": 44.0
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 8103,
+    "contributeurs": 44.0
    }
   },
   "tendance": "",
@@ -32633,6 +33820,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -32864,6 +34056,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -33064,6 +34261,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -33269,6 +34471,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -33489,6 +34696,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -33693,6 +34905,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -33909,6 +35126,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -34107,6 +35329,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -34322,6 +35549,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 2,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
@@ -34561,6 +35793,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -34750,6 +35987,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -34985,6 +36227,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -35189,6 +36436,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -35425,6 +36677,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -35620,6 +36877,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -35828,6 +37090,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -36019,6 +37286,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -36229,6 +37501,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -36431,6 +37708,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -36692,6 +37974,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -36943,6 +38230,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -37206,6 +38498,11 @@
     "sources": 2,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 2,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -37419,6 +38716,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -37663,6 +38965,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -37882,6 +39189,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -38083,6 +39395,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -38354,6 +39671,11 @@
     "sources": 1,
     "collecte_eur": 541,
     "contributeurs": 3.0
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 541,
+    "contributeurs": 3.0
    }
   },
   "tendance": "",
@@ -38592,6 +39914,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -38632,7 +39959,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-25T20:53:06+00:00",
+  "vu_dernier": "2026-12-26T01:21:05+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -38813,6 +40140,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -39055,6 +40387,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -39249,6 +40586,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -39473,6 +40815,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -39683,6 +41030,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -39882,6 +41234,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -40093,6 +41450,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -40359,6 +41721,11 @@
     "sources": 3,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 3,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -40585,6 +41952,11 @@
     "sources": 1,
     "collecte_eur": 828,
     "contributeurs": 11
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 828,
+    "contributeurs": 11
    }
   },
   "tendance": "",
@@ -40798,6 +42170,11 @@
     "contributeurs": 0
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -41016,6 +42393,11 @@
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
    }
   },
   "tendance": "",
@@ -41110,7 +42492,7 @@
    "debut": "2026-11-27 04:14:19",
    "fin": "2027-01-01 04:14:19",
    "collecte_usd": 1612.39,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "flipper-grill-grill-smarter-every-time-anywhere",
   "historique": {
@@ -41235,6 +42617,11 @@
     "contributeurs": 9
    },
    "2026-12-25": {
+    "sources": 2,
+    "collecte_eur": 1493,
+    "contributeurs": 9
+   },
+   "2026-12-26": {
     "sources": 2,
     "collecte_eur": 1493,
     "contributeurs": 9
@@ -41456,6 +42843,11 @@
     "sources": 1,
     "collecte_eur": 183876,
     "contributeurs": 1199
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 183876,
+    "contributeurs": 1199
    }
   },
   "tendance": "",
@@ -41668,6 +43060,11 @@
     "sources": 1,
     "collecte_eur": 62094,
     "contributeurs": 216
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 62094,
+    "contributeurs": 216
    }
   },
   "tendance": "",
@@ -41768,7 +43165,7 @@
    "debut": null,
    "fin": null,
    "collecte_usd": 0.0,
-   "maj": "2026-12-25"
+   "maj": "2026-12-26"
   },
   "pledgebox": "lifecode-the-2-in-1-wet-dry-vacuum-and-heat-sealer-in-8-secs",
   "historique": {
@@ -41893,6 +43290,11 @@
     "contributeurs": 0
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
@@ -42104,6 +43506,11 @@
     "contributeurs": 1107
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 57749,
+    "contributeurs": 1107
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 57749,
     "contributeurs": 1107
@@ -42322,6 +43729,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -42533,6 +43945,11 @@
     "sources": 1,
     "collecte_eur": 0,
     "contributeurs": 0
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 0,
+    "contributeurs": 0
    }
   },
   "tendance": "",
@@ -42738,6 +44155,11 @@
     "contributeurs": 10
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 892,
+    "contributeurs": 10
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 892,
     "contributeurs": 10
@@ -42952,6 +44374,11 @@
     "sources": 1,
     "collecte_eur": 30,
     "contributeurs": 1
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 30,
+    "contributeurs": 1
    }
   },
   "tendance": "",
@@ -43158,6 +44585,11 @@
     "contributeurs": 2
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": 655,
+    "contributeurs": 2
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": 655,
     "contributeurs": 2
@@ -43369,6 +44801,11 @@
     "sources": 1,
     "collecte_eur": 280,
     "contributeurs": 1
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": 280,
+    "contributeurs": 1
    }
   },
   "tendance": "",
@@ -43571,6 +45008,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -43780,6 +45222,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -43976,6 +45423,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -44163,6 +45615,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -44364,6 +45821,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -44559,6 +46021,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -44747,6 +46214,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -44950,6 +46422,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -44980,7 +46457,7 @@
   "sortie": {
    "texte": "Déjà disponible",
    "precision": "disponible",
-   "tri": "2026-12-25",
+   "tri": "2026-12-26",
    "source": "https://sprudge.com/lefty-a-left-hand-spiral-of-stainless-steel-that-reimagines-pour-over-brewing-makes-its-debut-1674126.html",
    "extrait": "The Lefty brewer is out now."
   },
@@ -45184,6 +46661,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -45394,6 +46876,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -45585,6 +47072,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -45780,6 +47272,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -45972,6 +47469,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -46173,6 +47675,11 @@
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -46371,6 +47878,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -46624,6 +48136,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
@@ -46935,6 +48452,11 @@
     "sources": 5,
     "collecte_eur": null,
     "contributeurs": null
+   },
+   "2026-12-26": {
+    "sources": 5,
+    "collecte_eur": null,
+    "contributeurs": null
    }
   },
   "tendance": "",
@@ -47172,6 +48694,11 @@
     "contributeurs": null
    },
    "2026-12-25": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   },
+   "2026-12-26": {
     "sources": 1,
     "collecte_eur": null,
     "contributeurs": null
