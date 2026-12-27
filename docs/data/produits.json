@@ -1,5 +1,121 @@
 [
  {
+  "id": "85caf3220b49",
+  "titre": "かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア",
+  "resume": "重量わずか6gのMOFMA製ポリプロピレン製ドリッパーは、税込1,100円という価格でアウトドアでのコーヒー抽出を快適にする。",
+  "lien": "https://www.gizmodo.jp/article/mofma_morks-dripper_review/",
+  "liens": [
+   "https://gizmodo.jp/article/mofma_morks-dripper_review"
+  ],
+  "image": "https://media.loom-app.com/loom/2026/12/22/b8ac0662-9ce0-4817-b9f7-698b442fdb27/original.jpg?w=1200",
+  "source": "Gizmodo Japan",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-27T08:00:00+00:00",
+  "vu_le": "2026-12-27T08:57:25+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
+  "categories": [
+   "Café et thé"
+  ],
+  "financement": [],
+  "prix": [
+   "1,100円",
+   "500円",
+   "900円",
+   "2,200円"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 28,
+  "score": 28,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Gizmodo Japan",
+    "editeur": "",
+    "titre": "かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア",
+    "lien": "https://www.gizmodo.jp/article/mofma_morks-dripper_review/",
+    "date": "2026-12-27T08:00:00+00:00"
+   }
+  ],
+  "cle": [
+   "。ア",
+   "いい",
+   "いた",
+   "いコ",
+   "い見",
+   "かわ",
+   "しい",
+   "ため",
+   "た目",
+   "で実",
+   "で美",
+   "ない",
+   "のギ",
+   "は本",
+   "めな",
+   "めの",
+   "わい",
+   "を諦",
+   "アで",
+   "アウ",
+   "ウト",
+   "ギア",
+   "コー",
+   "トド",
+   "ドア",
+   "ヒー",
+   "ーを",
+   "ーヒ",
+   "力は",
+   "味し",
+   "実力",
+   "本物",
+   "物。",
+   "目で",
+   "美味",
+   "見た",
+   "諦め"
+  ],
+  "nom_produit": "かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア",
+  "enrichi": "2026-12-27",
+  "lecture_v": 4,
+  "description": "重量わずか6gのMOFMA製ポリプロピレン製ドリッパーは、税込1,100円という価格でアウトドアでのコーヒー抽出を快適にする。",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-27": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 32,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 6,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 6 € : hors de la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 6,
+  "description_fr": {
+   "texte": "Un look mignon et des performances réelles.",
+   "empreinte": "423730b53c",
+   "traduit": true,
+   "langue": "ja"
+  }
+ },
+ {
   "id": "a12d56cef85c",
   "titre": "ecozy 2-in-1 Espresso Machine and Drip Coffee Maker",
   "resume": "The ecozy 2-in-1 Espresso Machine makes espresso and real drip coffee in one slim unit. So, you can enjoy both at home without buying two machines. Two brewing methods: Hot water showers over the grounds and through a filter, so.. The post ecozy 2-in-1 Espresso Machine and Drip Coffee Maker appeared first on Gadget Flow .",
@@ -13,7 +129,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T21:00:02+00:00",
   "vu_le": "2026-12-27T01:21:14+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -97,7 +213,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T18:04:00+00:00",
   "vu_le": "2026-12-27T01:21:14+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -275,7 +391,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T17:30:54+00:00",
   "vu_le": "2026-12-26T20:50:39+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Préparation"
   ],
@@ -453,7 +569,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T14:00:00+00:00",
   "vu_le": "2026-12-26T16:51:36+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -563,7 +679,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T09:00:00+00:00",
   "vu_le": "2026-12-26T13:05:13+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -682,7 +798,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-26T13:05:13+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -797,7 +913,7 @@
   "editeur": "CAMPFIRE (キャンプファイヤー)",
   "date_publication": "2026-12-20T08:00:00+00:00",
   "vu_le": "2026-12-26T08:56:39+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -1235,7 +1351,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T10:45:00+00:00",
   "vu_le": "2026-12-25T13:10:23+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé",
    "Cuisson"
@@ -1351,7 +1467,8 @@
    "https://prtimes.jp/main/html/rd/p/000002414.000032456.html",
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZeFNpNG1NLUVDb2pvaVVDMUxUUjkyRXplZW5DZDB4eGJ6NG1oMzEyWC14ZUpXOUc0TVhpbVpKV0N3bmxVbjdmUUIzV2hTcDBpV2pfSw?oc=5",
    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53YzVzT0ZiZ25pRjZDUXp3bi1keTE2M2p6Smk3YzZ0MkxKZnlwV0dBM0ppRGF2VUJGYl95bG9IQWpHaHRGUVR3?oc=5",
-   "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGVi1Cc1M2WnVYQWdzdkF0RFRORnMwdjd4bUk1TlpnMDdJUG94N01YVS01MDdQRS1kUE50ZmFGaVVJc2VRWGg0NnJPTFRmUUdtR0s3cTUwMGRoUnY5R1g0OW9ydGtTd9IBa0FVX3lxTE5ETEd0MWJYU0VmTzh6MlAtUm1qR3JhNV9vZEVrSnBqN2pCdmtRNTBLdnYtSEpMRmZaWUVub1gwUTVmWjFBRm56d25ObDhtLWFVbC1qSzRtMUhaTms5ajhTenFPVFZjbFhXZWlz?oc=5"
+   "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGVi1Cc1M2WnVYQWdzdkF0RFRORnMwdjd4bUk1TlpnMDdJUG94N01YVS01MDdQRS1kUE50ZmFGaVVJc2VRWGg0NnJPTFRmUUdtR0s3cTUwMGRoUnY5R1g0OW9ydGtTd9IBa0FVX3lxTE5ETEd0MWJYU0VmTzh6MlAtUm1qR3JhNV9vZEVrSnBqN2pCdmtRNTBLdnYtSEpMRmZaWUVub1gwUTVmWjFBRm56d25ObDhtLWFVbC1qSzRtMUhaTms5ajhTenFPVFZjbFhXZWlz?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wa0pUMGcybV9mei11NDB4RGhFZkdycUU0eEJucF9iSVJ0Z2VhaVB0Q1FfWEVwNnNFZThZOG9rcERtYzRSV2lLZlF4TXJhUkZoOEhkMnc0Wk5ua3E0N0RrdkJWTnpCOFhJWEpj?oc=5"
   ],
   "image": "https://prcdn.freetls.fastly.net/release_image/32456/2414/32456-2414-abe7e75362e8d30f499bfeb32c071f65-1380x775.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "source": "PR TIMES (Japon, communiqués)",
@@ -1359,7 +1476,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T04:40:36+00:00",
   "vu_le": "2026-12-25T05:11:30+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1376,8 +1493,8 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 48,
-  "score": 66,
-  "nb_sources": 4,
+  "score": 72,
+  "nb_sources": 5,
   "mentions": [
    {
     "source": "PR TIMES (Japon, communiqués)",
@@ -1406,6 +1523,13 @@
     "titre": "セラミックフライパン「Jovie」が日本初上陸、焼いてそのまま食卓へ出せてMakuakeでは1個10,999円",
     "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGVi1Cc1M2WnVYQWdzdkF0RFRORnMwdjd4bUk1TlpnMDdJUG94N01YVS01MDdQRS1kUE50ZmFGaVVJc2VRWGg0NnJPTFRmUUdtR0s3cTUwMGRoUnY5R1g0OW9ydGtTd9IBa0FVX3lxTE5ETEd0MWJYU0VmTzh6MlAtUm1qR3JhNV9vZEVrSnBqN2pCdmtRNTBLdnYtSEpMRmZaWUVub1gwUTVmWjFBRm56d25ObDhtLWFVbC1qSzRtMUhaTms5ajhTenFPVFZjbFhXZWlz?oc=5",
     "date": "2026-12-25T09:00:00+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
+    "editeur": "PR TIMES",
+    "titre": "【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。",
+    "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wa0pUMGcybV9mei11NDB4RGhFZkdycUU0eEJucF9iSVJ0Z2VhaVB0Q1FfWEVwNnNFZThZOG9rcERtYzRSV2lLZlF4TXJhUkZoOEhkMnc0Wk5ua3E0N0RrdkJWTnpCOFhJWEpj?oc=5",
+    "date": "2026-12-25T03:00:02+00:00"
    }
   ],
   "cle": [
@@ -1507,25 +1631,25 @@
     "contributeurs": null
    },
    "2026-12-27": {
-    "sources": 4,
+    "sources": 5,
     "collecte_eur": null,
     "contributeurs": null
    }
   },
   "tendance": "hausse",
-  "potentiel": 63,
+  "potentiel": 67,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 20,
-   "interet": 15,
+   "interet": 19,
    "pret": 2
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 121 € : dans la cible 30 à 400 €",
-   "interet": "vu dans 4 sources, en hausse cette semaine",
+   "interet": "vu dans 5 sources, en hausse cette semaine",
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 121,
@@ -1776,7 +1900,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T14:00:15+00:00",
   "vu_le": "2026-12-24T20:55:52+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Préparation"
   ],
@@ -3260,7 +3384,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T19:46:19+00:00",
   "vu_le": "2026-12-22T20:58:25+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -3496,7 +3620,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T11:08:54+00:00",
   "vu_le": "2026-12-22T17:04:15+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -3860,7 +3984,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-22T05:06:12+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Conservation"
   ],
@@ -4318,7 +4442,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -5118,7 +5242,7 @@
   "editeur": "CAMPFIRE (キャンプファイヤー)",
   "date_publication": "2026-12-18T08:00:00+00:00",
   "vu_le": "2026-12-21T05:16:10+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -7052,7 +7176,7 @@
   "editeur": "ニコニコニュース",
   "date_publication": "2026-12-18T17:00:31+00:00",
   "vu_le": "2026-12-19T04:53:56+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -7374,7 +7498,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -7626,7 +7750,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Conservation"
   ],
@@ -7902,7 +8026,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T07:40:42+00:00",
   "vu_le": "2026-12-18T09:03:29+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Conservation",
    "Café et thé"
@@ -8867,7 +8991,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -12522,7 +12646,7 @@
   "editeur": "The New Barcelona Post",
   "date_publication": "2026-12-15T04:30:00+00:00",
   "vu_le": "2026-12-16T04:58:00+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -12655,7 +12779,8 @@
    "https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5",
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14WGtrekt3SG5tR29vVWdpQWhreDBrWTlyc1hpWnczNmptUXNnN0s1Y1ZHRkd3WFd6X25YREl0aE5KTDRpZEMyUFRWTnhrWVQxXzFlU2Q5N0syQkp6bzJGbEtMVlBrRGtD?oc=5",
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HMm16MFJZeHRGeVRjbVNuSndyUzg5Y3pTNEpVWTRHdkw2WmFvQWFUaTlSTVQ1UzBLTEg3VmhCT1prNm42d05UT2J6bEVadTlaaU84dw?oc=5",
-   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xeWlQVVVBYzkzWEhSd2FCcWpUZ3hOa3FlNDNydkwtRzZmUEdEOHFmTUNFeGdzYUowdTdoTVB1cXlGWDZSeUE4SVA4NG5uY2pVbklOZUI4UjQtSUszaktEUGlnbVE5TDRVQVhN?oc=5"
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xeWlQVVVBYzkzWEhSd2FCcWpUZ3hOa3FlNDNydkwtRzZmUEdEOHFmTUNFeGdzYUowdTdoTVB1cXlGWDZSeUE4SVA4NG5uY2pVbklOZUI4UjQtSUszaktEUGlnbVE5TDRVQVhN?oc=5",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNXZNOVBoNnhGMWVFbmxrV0llYVlockZBTUV5eUU0ZzdGU2NaWkNQNE9EdGtzSGhTRDdPUDN4NWhRano3SVdBYlhnVGszRlZRX2NHbWg5SUVxajQ?oc=5"
   ],
   "image": "https://love-spo.com/wp-content/uploads/2026/12/73913-1833-3e67d9f9778bd9d0d7d3e198aa65429d-3900x2262-2-scaled.jpg",
   "source": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
@@ -12663,7 +12788,7 @@
   "editeur": "ラブすぽ",
   "date_publication": "2026-12-16T03:06:24+00:00",
   "vu_le": "2026-12-16T04:58:00+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -12681,8 +12806,8 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 44,
-  "score": 62,
-  "nb_sources": 4,
+  "score": 68,
+  "nb_sources": 5,
   "mentions": [
    {
     "source": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
@@ -12711,6 +12836,13 @@
     "titre": "本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売",
     "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xeWlQVVVBYzkzWEhSd2FCcWpUZ3hOa3FlNDNydkwtRzZmUEdEOHFmTUNFeGdzYUowdTdoTVB1cXlGWDZSeUE4SVA4NG5uY2pVbklOZUI4UjQtSUszaktEUGlnbVE5TDRVQVhN?oc=5",
     "date": "2026-12-15T04:00:02+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
+    "editeur": "朝日新聞",
+    "titre": "本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売",
+    "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNXZNOVBoNnhGMWVFbmxrV0llYVlockZBTUV5eUU0ZzdGU2NaWkNQNE9EdGtzSGhTRDdPUDN4NWhRano3SVdBYlhnVGszRlZRX2NHbWg5SUVxajQ?oc=5",
+    "date": "2026-12-15T08:00:00+00:00"
    }
   ],
   "cle": [
@@ -12828,25 +12960,25 @@
     "contributeurs": null
    },
    "2026-12-27": {
-    "sources": 4,
+    "sources": 5,
     "collecte_eur": null,
     "contributeurs": null
    }
   },
   "tendance": "hausse",
-  "potentiel": 43,
+  "potentiel": 47,
   "sous_notes": {
    "taille": 10,
    "france": 10,
    "boutique": 6,
-   "interet": 15,
+   "interet": 19,
    "pret": 2
   },
   "raisons": {
    "taille": "taille inconnue",
    "france": "non vérifié",
    "boutique": "prix d'environ 17 € : hors de la cible 30 à 400 €",
-   "interet": "vu dans 4 sources, en hausse cette semaine",
+   "interet": "vu dans 5 sources, en hausse cette semaine",
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 17,
@@ -13157,7 +13289,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -13972,7 +14104,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T03:41:00+00:00",
   "vu_le": "2026-12-15T05:59:14+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Préparation"
   ],
@@ -14474,7 +14606,8 @@
   "resume": "いつものパンをもっとおいしく。スチームの力で外はサクッと中はふんわり、simplusから「2枚焼きスチームトースター」を新発売 PR TIMES",
   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vdEExclpWeXhQbHVYUWtEZ0xwQXJjSGo4S256dTV2WWtxRko2SFBoTXZZd2xaZmxaQTMzY2V6OFFDTkI2U1dfazZFWVpoS2NJTXJFR0o1d1RkaldWZW4tV0FtUllYeldqNnc?oc=5",
   "liens": [
-   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vdEExclpWeXhQbHVYUWtEZ0xwQXJjSGo4S256dTV2WWtxRko2SFBoTXZZd2xaZmxaQTMzY2V6OFFDTkI2U1dfazZFWVpoS2NJTXJFR0o1d1RkaldWZW4tV0FtUllYeldqNnc?oc=5"
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vdEExclpWeXhQbHVYUWtEZ0xwQXJjSGo4S256dTV2WWtxRko2SFBoTXZZd2xaZmxaQTMzY2V6OFFDTkI2U1dfazZFWVpoS2NJTXJFR0o1d1RkaldWZW4tV0FtUllYeldqNnc?oc=5",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyVGlmR0N5WDhYY0Y2dG5fRFhNSUZPNndickFUSG5zdjFTRzZLcnlqVEtod1R0RTVsU05lOGJNUnA1TnFjR2hXNUxlcWF6TXpNUndIVDhsUGdvTW94UjhMWlB6Mmwyd2FCTHJB?oc=5"
   ],
   "image": "https://prcdn.freetls.fastly.net/release_image/138784/137/138784-137-fc49fe86a8bd9c331231a857a11ecbfa-2048x1536.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
@@ -14482,7 +14615,7 @@
   "editeur": "PR TIMES",
   "date_publication": "2026-12-14T01:00:02+00:00",
   "vu_le": "2026-12-15T01:59:31+00:00",
-  "vu_dernier": "2026-12-24T09:06:23+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -14504,6 +14637,13 @@
     "titre": "いつものパンをもっとおいしく。スチームの力で外はサクッと中はふんわり、simplusから「2枚焼きスチームトースター」を新発売",
     "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vdEExclpWeXhQbHVYUWtEZ0xwQXJjSGo4S256dTV2WWtxRko2SFBoTXZZd2xaZmxaQTMzY2V6OFFDTkI2U1dfazZFWVpoS2NJTXJFR0o1d1RkaldWZW4tV0FtUllYeldqNnc?oc=5",
     "date": "2026-12-14T01:00:02+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (キッチン家電 OR キッチン用品) 新発売 »",
+    "editeur": "PR TIMES",
+    "titre": "いつものパンをもっとおいしく。スチームの力で外はサクッと中はふんわり、simplusから「2枚焼きスチームトースター」を新発売",
+    "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyVGlmR0N5WDhYY0Y2dG5fRFhNSUZPNndickFUSG5zdjFTRzZLcnlqVEtod1R0RTVsU05lOGJNUnA1TnFjR2hXNUxlcWF6TXpNUndIVDhsUGdvTW94UjhMWlB6Mmwyd2FCTHJB?oc=5",
+    "date": "2026-12-14T08:00:00+00:00"
    }
   ],
   "cle": [
@@ -15162,7 +15302,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Préparation"
   ],
@@ -17757,7 +17897,7 @@
   "editeur": "Food and Drink Technology",
   "date_publication": "2026-12-11T11:16:58+00:00",
   "vu_le": "2026-12-12T01:58:25+00:00",
-  "vu_dernier": "2026-12-26T08:56:39+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Préparation",
    "Conservation"
@@ -20152,7 +20292,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Boissons"
   ],
@@ -20341,7 +20481,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -21342,7 +21482,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -23086,7 +23226,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -23276,7 +23416,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -26651,7 +26791,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Conservation"
   ],
@@ -42033,7 +42173,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-27T05:03:14+00:00",
+  "vu_dernier": "2026-12-27T08:57:25+00:00",
   "categories": [
    "Café et thé"
   ],
