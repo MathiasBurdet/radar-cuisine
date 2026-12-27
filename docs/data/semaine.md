@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 27/12/2026)
 
-46 nouveautés repérées en 7 jours, dont 44 candidates (hors marques connues et produits déjà cités).
+47 nouveautés repérées en 7 jours, dont 45 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -274,7 +274,12 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 980円, 1,078円, 1,080円, 1,188円 (environ 6 €)
    - Description (traduite automatiquement) : La société Fujitatsu Co., Ltd. (siège social : Yokohama, préfecture de Kanagawa ; président-directeur général : Tomimichi Kawakami), qui développe la chaîne de restaurants « Shichirin Yakiniku An-An » dans tout le pays, lance une nouvelle activité de restauration...
    - Extrait d'origine : 株式会社富士達のプレスリリース（2026年12月23日 17時14分）新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！
-44. **Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios** [4ed99949cf4c] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+44. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.thekitchn.com/cozy-french-cottage-kitchen-before-after-23861686?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
+   - Prix repérés : $6,000, $11,000, $5,000 (environ 4675 €)
+   - Description (traduite automatiquement) : Lorsque la créatrice de contenu Adrienne et son mari ont acheté leur maison au Texas en 2019, la cuisine n'était pas exactement ce qu'ils recherchaient.
+   - Extrait d'origine : With DIY stone walls!
+45. **Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios** [4ed99949cf4c] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/limpieza-y-orden/antes-nochebuena-prepara-tu-cocina-estos-pequenos-cambios-que-te-ahorraran-tiempo-agobios
    - Produit / marque devinés : Antes de Nochebuena /  
    - Prix repérés : 8 euros, 5 euros (environ 8 €)
