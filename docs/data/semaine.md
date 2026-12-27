@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 27/12/2026)
 
-48 nouveautés repérées en 7 jours, dont 46 candidates (hors marques connues et produits déjà cités).
+46 nouveautés repérées en 7 jours, dont 44 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -262,31 +262,19 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 3,500円, 3,800円 (environ 22 €)
    - Description (traduite automatiquement) : Hotel Kanazawa Co., Ltd. (siège social : 1-1 Horikawashinmachi, Kanazawa, préfecture d'Ishikawa ; directeur général : Kazuo Kojima ; ci-après…), qui propose une cuisine mettant l'accent sur les ingrédients de chaque saison,
    - Extrait d'origine : 株式会社ホテル金沢のプレスリリース（2026年12月22日 08時49分）夏だけじゃない！実は“冬”こそ鰻が最も脂ののる本来の旬！秘伝ダレ×土鍋ご飯の限定「鰻ひつまぶし」＆特製「鰻たま重」が期間限定で登場
-42. **El secreto para lograr un arroz blanco suelto y esponjoso no está en la cantidad de agua, sino en la forma de tu olla** [a4115ff1aed6] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
-   - Lien : https://www.directoalpaladar.com/ingredientes-y-alimentos/secreto-para-lograr-arroz-blanco-suelto-esponjoso-no-esta-cantidad-agua-sino-forma-tu-olla
-   - Produit / marque devinés : El /  
-   - Prix repérés : 28 euros (environ 28 €)
-   - Description (traduite automatiquement) : Bien que le riz blanc soit un aliment de base, il est fascinant de constater la variété des façons de le cuisiner, selon les habitudes de chaque foyer.
-   - Extrait d'origine : Con lo básico que es el arroz blanco, es fascinante la variedad de formas que tenemos para cocerlo, según la costumbre de cada casa. También hay muchas...
-43. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+42. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/
    - Produit / marque devinés : コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット /  
    - Prix repérés : 1,575 円, 2,200円 (environ 13 €)
    - Description (traduite automatiquement) : Un pot écologique qui transforme le marc de café en désodorisant sans le faire sécher.
    - Extrait d'origine : マーナのコーヒーかす消臭ポットは、乾燥させずに湿ったままの豆かすをそのままセットできる陶磁器製の消臭アイテム。フィルターごと装填する手軽さで、玄関や冷蔵庫など場所を選ばず活用できます。
-44. **新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！** [86003cbabdae] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+43. **新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！** [86003cbabdae] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000000032.000178899.html
    - Produit / marque devinés : 新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！ /  
    - Prix repérés : 980円, 1,078円, 1,080円, 1,188円 (environ 6 €)
    - Description (traduite automatiquement) : La société Fujitatsu Co., Ltd. (siège social : Yokohama, préfecture de Kanagawa ; président-directeur général : Tomimichi Kawakami), qui développe la chaîne de restaurants « Shichirin Yakiniku An-An » dans tout le pays, lance une nouvelle activité de restauration...
    - Extrait d'origine : 株式会社富士達のプレスリリース（2026年12月23日 17時14分）新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！
-45. **「出しっぱなし」がむしろカッコいい。山崎実業のシリコン鍋つかみ** [f0b6ea15ac7e] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
-   - Lien : https://www.lifehacker.jp/article/2612-yamajitsu-silicone-pot-holder/
-   - Produit / marque devinés : 「出しっぱなし」がむしろカッコいい。山崎実業のシリコン鍋つかみ /  
-   - Prix repérés : 2,530 円, 2,530円 (environ 15 €)
-   - Description (traduite automatiquement) : Le fait de « laisser traîner » est plutôt cool.
-   - Extrait d'origine : マグネットでペタッと収納できる、山崎実業のシリコーン製鍋つかみ。熱した鍋も持ちやすく、食卓まわりをすっきり保てます。
-46. **Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios** [4ed99949cf4c] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+44. **Antes de Nochebuena, prepara tu cocina con estos pequeños cambios que te ahorrarán tiempo y agobios** [4ed99949cf4c] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/limpieza-y-orden/antes-nochebuena-prepara-tu-cocina-estos-pequenos-cambios-que-te-ahorraran-tiempo-agobios
    - Produit / marque devinés : Antes de Nochebuena /  
    - Prix repérés : 8 euros, 5 euros (environ 8 €)
