@@ -1,5 +1,81 @@
 [
  {
+  "id": "aadc862f003c",
+  "titre": "All-Black Cookware Capsules - Caraway Unveils the Caviar Collection for Elevated Cooking (TrendHunter.com)",
+  "resume": "( TrendHunter.com ) Caraway will launch its limited-edition Caviar Collection on December 26, introducing a refined matte black finish to three of its most popular cookware sets. Positioned as a statement piece for...",
+  "lien": "https://www.trendhunter.com/trends/caviar-collection",
+  "liens": [
+   "https://trendhunter.com/trends/caviar-collection"
+  ],
+  "image": "https://cdn.trendhunterstatic.com/phpthumbnails/662/662233/662233_1_468.jpeg",
+  "source": "Trend Hunter",
+  "type_source": "media tendances",
+  "editeur": "",
+  "date_publication": "2026-12-28T14:00:00+00:00",
+  "vu_le": "2026-12-28T20:56:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "Caraway",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 23,
+  "score": 23,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Trend Hunter",
+    "editeur": "",
+    "titre": "All-Black Cookware Capsules - Caraway Unveils the Caviar Collection for Elevated Cooking (TrendHunter.com)",
+    "lien": "https://www.trendhunter.com/trends/caviar-collection",
+    "date": "2026-12-28T14:00:00+00:00"
+   }
+  ],
+  "cle": [
+   "all",
+   "black",
+   "capsules",
+   "caraway",
+   "caviar",
+   "collection",
+   "com",
+   "cooking",
+   "cookware",
+   "elevated",
+   "trendhunter",
+   "unveils"
+  ],
+  "nom_produit": "All-Black Cookware Capsules",
+  "historique": {
+   "2026-12-28": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 18,
+  "sous_notes": {
+   "taille": 0,
+   "france": 2,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "marque connue ou grand groupe (Caraway)",
+   "france": "marque probablement déjà distribuée en France",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null
+ },
+ {
   "id": "023c3f927496",
   "titre": "Wyze Launches Muscle Scale to Protect Against Muscle Loss and Monitor Fat Loss at Home",
   "resume": "SEATTLE--(BUSINESS WIRE)--Wyze, a company dedicated to making smart home technology accessible and safe, today announced the Wyze Muscle Scale. Designed for anyone focused on retaining or building muscle during a weight-loss or fitness journey, especially those navigating rapid weight loss on GLP-1 medications, the $119.98 smart scale pairs a pull-out handle and eight electrodes with a new Muscle Protection Score that shows whether weight loss is coming from fat or muscle.When the number on the",
@@ -13,7 +89,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T14:00:00+00:00",
   "vu_le": "2026-12-28T17:06:18+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Préparation"
   ],
@@ -97,7 +173,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T12:00:52+00:00",
   "vu_le": "2026-12-28T13:25:37+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -186,7 +262,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T11:00:49+00:00",
   "vu_le": "2026-12-28T13:25:37+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -274,7 +350,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T06:00:00+00:00",
   "vu_le": "2026-12-28T09:20:47+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Préparation"
   ],
@@ -777,7 +853,7 @@
   "editeur": "",
   "date_publication": "2026-12-27T14:15:00+00:00",
   "vu_le": "2026-12-27T16:51:48+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -992,7 +1068,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T21:00:02+00:00",
   "vu_le": "2026-12-27T01:21:14+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -1276,7 +1352,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T17:30:54+00:00",
   "vu_le": "2026-12-26T20:50:39+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1705,7 +1781,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-26T13:05:13+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2283,7 +2359,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T10:45:00+00:00",
   "vu_le": "2026-12-25T13:10:23+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Café et thé",
    "Cuisson"
@@ -2869,7 +2945,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T14:00:15+00:00",
   "vu_le": "2026-12-24T20:55:52+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Préparation"
   ],
@@ -4457,7 +4533,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T19:46:19+00:00",
   "vu_le": "2026-12-22T20:58:25+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -5586,7 +5662,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -8752,7 +8828,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -9014,7 +9090,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Conservation"
   ],
@@ -10303,7 +10379,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -14741,7 +14817,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -15581,7 +15657,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T03:41:00+00:00",
   "vu_le": "2026-12-15T05:59:14+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Préparation"
   ],
@@ -16814,7 +16890,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Préparation"
   ],
@@ -21585,7 +21661,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": null,
   "vu_le": "2026-12-11T02:00:34+00:00",
-  "vu_dernier": "2026-12-25T09:01:39+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -21600,7 +21676,7 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 45,
-  "score": 51,
+  "score": 57,
   "nb_sources": 3,
   "mentions": [
    {
@@ -21958,7 +22034,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Boissons"
   ],
@@ -22152,7 +22228,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -23178,7 +23254,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -24967,7 +25043,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -25162,7 +25238,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -28622,7 +28698,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Conservation"
   ],
@@ -44366,7 +44442,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -44605,7 +44681,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-28T17:06:18+00:00",
+  "vu_dernier": "2026-12-28T20:56:18+00:00",
   "categories": [
    "Cuisson"
   ],

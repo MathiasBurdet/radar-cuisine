@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 28/12/2026)
 
-43 nouveautés repérées en 7 jours, dont 38 candidates (hors marques connues et produits déjà cités).
+44 nouveautés repérées en 7 jours, dont 38 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -260,6 +260,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 
 ## Écartées automatiquement (marque connue ou déjà cité)
 
+- All-Black Cookware Capsules - Caraway Unveils the Caviar Collection for Elevated Cooking (TrendHunter.com) (marque connue : Caraway) : https://www.trendhunter.com/trends/caviar-collection
 - 湯沸かしも一人鍋も低温調理もこれ1台でこなすアイリスオーヤマ「クッキングケトル」が34％オフ！ (marque connue : アイリスオーヤマ) : https://getnavi.jp/appliances/1127171/
 - 烤箱能辨識食材、洗衣機能偵測衣物材質！三星 CES 2027 預告新一代 AI 家電 (marque connue : 三星) : https://www.techbang.com/posts/135997-samsung-ces-2027-ai-home-appliances
 - Titaner MEG: 67-Layer VG10 Damascus Kitchen Knives (marque connue : Titaner) : https://www.kickstarter.com/projects/titanermeg/titaner-meg-67-layer-vg10-damascus-kitchen-knives
