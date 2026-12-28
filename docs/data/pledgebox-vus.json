@@ -3461,9 +3461,7 @@
  },
  "masf": {
   "vu": "2026-12-28",
-  "pertinent": null,
-  "a_lire": true,
-  "essais": 1
+  "pertinent": false
  },
  "_derniere_liste": "2026-12-28"
 }
