@@ -1007,7 +1007,11 @@
     "mediamarkt",
     "coffee mate",
     "ttk prestige",
-    "nidec"
+    "nidec",
+    "バイタミックス",
+    "三星",
+    "zara home",
+    "chobani"
   ],
   "objets": [
     "machine",
@@ -1246,7 +1250,8 @@
     "착즙기",
     "오븐",
     "도시락",
-    "シェイカー"
+    "シェイカー",
+    "製氷器"
   ],
   "_aide_objets": "'objets' : noms d'objets. Un article qui n'en cite aucun (ni lien de financement participatif) est fortement pénalisé : il parle sans doute d'actualité, pas d'un produit.",
   "couteaux_contexte": [

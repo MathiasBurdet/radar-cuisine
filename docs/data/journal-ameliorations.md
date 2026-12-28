@@ -18,3 +18,8 @@ Il ne supprime jamais rien. Chaque ajout est noté ici avec sa raison. Pour annu
 - 2026-12-21 : config/mots-cles.json : grands_groupes « coffee mate » : marque Nestlé, l'article TrendHunter sur ses crèmes caramel était noté 41/100.
 - 2026-12-21 : config/mots-cles.json : grands_groupes « ttk prestige » : grand groupe indien, sa friteuse Crysta Chef était notée 39/100.
 - 2026-12-21 : config/mots-cles.json : grands_groupes « nidec » : grand groupe japonais, un avis de non-conformité sur des pompes de machines à glaçons était noté 36/100.
+- 2026-12-28 : config/mots-cles.json : grands_groupes « バイタミックス » : graphie japonaise de Vitamix (déjà dans la liste) ; son kit de blender était noté 47/100.
+- 2026-12-28 : config/mots-cles.json : grands_groupes « 三星 » : graphie chinoise de Samsung (déjà dans la liste) ; l'article sur ses appareils du CES 2027 était noté 41/100.
+- 2026-12-28 : config/mots-cles.json : grands_groupes « zara home » : grande enseigne ; sa marmite en acier émaillé était notée 47/100.
+- 2026-12-28 : config/mots-cles.json : grands_groupes « chobani » : grand groupe alimentaire ; l'article sur ses crèmes à café était noté 41/100.
+- 2026-12-28 : config/mots-cles.json : objets « 製氷器 » : moule ou machine à glaçons en japonais ; MALT ICE (plus de 100 M¥ sur GREEN FUNDING) n'a jamais eu de fiche dans le radar.
