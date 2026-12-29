@@ -6,16 +6,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 
 ## Candidates
 
-1. **【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター** [61d6c2b45fcd] : potentiel 77/100 (taille 16, France 10, boutique 20, intérêt 13, prête 18)
-   - Lien : https://camp-fire.jp/projects/997865/view
-   - Produit / marque devinés : 【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター /  (JP)
-   - Campagne : 63080.0 JPY collectés sur None (63.0 %), 7.0 contributeurs, fin ?
-   - Financement participatif : https://camp-fire.jp/projects/997865/view
-   - Prix repérés : 41,540 円, 100,000円, 100,000 円, 250円 (environ 69 €)
-   - Description (traduite automatiquement) : Il suffit d'appuyer sur le bouton pour obtenir un vide puissant allant jusqu'à -20 kPa en seulement 15 secondes. Régulation automatique de la pression pour préserver l'arôme et la fraîcheur des grains de café.
-   - Extrait d'origine : ボタンを押すだけ15秒で最大-20kPaの強力真空を実現。自動で圧力を調整し、コーヒー豆の香りと鮮度をキープ。透明度・耐熱性に優れたホウケイ酸ガラス製キャニスターです。
-   - Aussi dans : CAMPFIRE (キャンプファイヤー) : https://news.google.com/rss/articles/CBMia0FVX3lxTFBMMUZ0YUUzbUx6WWRiZEZmNmhNdGhrd1J1TTR2b2xCNjRFTnZGV0xjMXBwSUpyUS05a2EtOUhld1JmM3I1eVNfcEVUVDk3Yk94cGU0UnBxNjNhN28zNFFNTzJXYTdNRzRXSFc0?oc=5
-2. **【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。** [cb601f925ad9] : potentiel 72/100 (taille 16, France 10, boutique 20, intérêt 19, prête 7)
+1. **【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。** [cb601f925ad9] : potentiel 72/100 (taille 16, France 10, boutique 20, intérêt 19, prête 7)
    - Lien : https://prtimes.jp/main/html/rd/p/000002414.000032456.html
    - Produit / marque devinés : 【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。 /  
    - Financement participatif : https://makuake.com/project/joviepan
@@ -25,97 +16,103 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Aussi dans : ASCII.jp : https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZeFNpNG1NLUVDb2pvaVVDMUxUUjkyRXplZW5DZDB4eGJ6NG1oMzEyWC14ZUpXOUc0TVhpbVpKV0N3bmxVbjdmUUIzV2hTcDBpV2pfSw?oc=5
    - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE53YzVzT0ZiZ25pRjZDUXp3bi1keTE2M2p6Smk3YzZ0MkxKZnlwV0dBM0ppRGF2VUJGYl95bG9IQWpHaHRGUVR3?oc=5
    - Aussi dans : えんウチ : https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGVi1Cc1M2WnVYQWdzdkF0RFRORnMwdjd4bUk1TlpnMDdJUG94N01YVS01MDdQRS1kUE50ZmFGaVVJc2VRWGg0NnJPTFRmUUdtR0s3cTUwMGRoUnY5R1g0OW9ydGtTd9IBa0FVX3lxTE5ETEd0MWJYU0VmTzh6MlAtUm1qR3JhNV9vZEVrSnBqN2pCdmtRNTBLdnYtSEpMRmZaWUVub1gwUTVmWjFBRm56d25ObDhtLWFVbC1qSzRtMUhaTms5ajhTenFPVFZjbFhXZWlz?oc=5
-3. **After Reinventing the Kitchen Knife, Scott Heimendinger Wants to Help You Sharpen Yours** [eb004b4766d8] : potentiel 71/100 (taille 14, France 20, boutique 20, intérêt 4, prête 13)
+2. **After Reinventing the Kitchen Knife, Scott Heimendinger Wants to Help You Sharpen Yours** [eb004b4766d8] : potentiel 71/100 (taille 14, France 20, boutique 20, intérêt 4, prête 13)
    - Lien : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/
    - Produit / marque devinés : After Reinventing /  
    - Prix repérés : $50 (environ 47 €)
    - Description (traduite automatiquement) : Après avoir réinventé le couteau de cuisine, Scott Heimendinger veut vous aider à aiguiser le vôtre.
    - Sortie : 1er décembre 2026 (source : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/ ; phrase : « December 1, 2026 AI Is The Technology Finally Ready to Deliver on the Promise of the Smart Kitchen? »)
    - Extrait d'origine : Last year, longtime kitchen tech inventor Scott Heimendinger unveiled his attempt to reinvent one of the oldest kitchen tools by making it vibrate 40,000 times per second. Now, the founder […]
-4. **Zevac: 80kPa Cordless Vacuum Sealer for Everyday Freshness** [6679e0f08c4d] : potentiel 60/100 (taille 16, France 10, boutique 10, intérêt 13, prête 11)
+3. **Zevac: 80kPa Cordless Vacuum Sealer for Everyday Freshness** [6679e0f08c4d] : potentiel 60/100 (taille 16, France 10, boutique 10, intérêt 13, prête 11)
    - Lien : https://www.kickstarter.com/projects/1518124506/zevac-80kpa-cordless-vacuum-sealer-for-everyday-freshness
    - Produit / marque devinés : Zevac / Zevac 
    - Campagne : 6697.0 USD collectés sur 1500.0 (446 %), 81 contributeurs, fin 2027-01-09
    - Financement participatif : https://kickstarter.com/projects/1518124506/zevac-80kpa-cordless-vacuum-sealer-for-everyday-freshness
    - Description (traduite automatiquement) : Aspiration puissante de 80 kPa | Modes sec et humide | Batterie rechargeable de 3 000 mAh | Système d’aspiration externe | Corps compact en alliage d’aluminium.
    - Extrait d'origine : 80kPa Powerful Suction | Dry & Moist Modes | 3000mAh Rechargeable Battery | External Vacuum System | Compact Aluminum Alloy Body
-5. **応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場** [3f806d321c4d] : potentiel 58/100 (taille 16, France 10, boutique 6, intérêt 20, prête 6)
+4. **応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場** [3f806d321c4d] : potentiel 58/100 (taille 16, France 10, boutique 6, intérêt 20, prête 6)
    - Lien : https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcWRjQlF1VGpnQXY3UFc0TzFJbE9ZM1R3MUdlR0NRTlRReHExSXJJdTNncGZyRWVESXhUNTdHZ0tUNW5acUdjb0RVcFRxZThOSU9nV1ZJeHNESy1TdTVyN2JaR1cwdnl0RDlnNkl2UHdKQms5dWZ2UFVkbw?oc=5
    - Produit / marque devinés : 応援購入総額1億2 /  
    - Financement participatif : https://makuake.com/project/titan-fryingpan_en
    - Prix repérés : 121,758,100円, 500円, 5,000円, 1,400円 (environ 10 €)
    - Description (traduite automatiquement) : Ceci est la page de l'article « La poêle en titane "Titapan", soutenue par 8 858 personnes, fait son retour sur Makuake ».
    - Extrait d'origine : 『応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場』の記事ページです。
-6. **塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売** [f45ec4d6feb7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
+5. **塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売** [f45ec4d6feb7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
    - Lien : https://news.google.com/rss/articles/CBMie0FVX3lxTFBjcEM2S2tSNm1KLUdtb0JqbnMzTnptRHZJcENCbTZ6b2stV29zNjhCcURpUzZjZXlNREM1ekF6dmhXRTItQllTOHFJcThtQWlqRGFLVFlnTE8tOUxCWTY3Z2ZMTzk0Mzh1SGZ5ajlzNGREY3FxZ0tSTzlEYw?oc=5
    - Produit / marque devinés : 塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売 /  
    - Prix repérés :  (environ 51 €)
    - Extrait d'origine : 塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売 ニコニコニュース
    - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fTllMVzBZdkEzZ1hMNW0zM2U5LUpGdlRnbUktb1czOUI5UDBES0ZwVndBcTlzM3UyZzhqTWVRM0RNdDdnVmt3?oc=5
-7. **Ruko R1 Mini Robot Dog** [6183a888fca7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
+6. **Ruko R1 Mini Robot Dog** [6183a888fca7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
    - Lien : https://thegadgetflow.com/product/ruko-r1-mini-robot-dog/
    - Produit / marque devinés : Ruko R1 Mini /  
    - Site de la marque (deviné) : https://ruko.net
    - Prix repérés : $ 59.99, $ 49.99 (environ 56 €)
    - Description (traduite automatiquement) : Le Mini Chien Robot Ruko R1 est un petit animal de compagnie robotisé programmable destiné aux enfants âgés de 3 ans et plus. Il effectue des tours et raconte des histoires sur commande.
    - Extrait d'origine : A 6-inch robot dog for kids 3+ that follows a remote, a gesture watch, or touch, and runs programmed tricks and stories for up to 50 minutes of play.
-8. **Scarab: 3D Printable Arduino SCARA Robot Arm DIY** [6d18c9f4c0ba] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
+7. **Scarab: 3D Printable Arduino SCARA Robot Arm DIY** [6d18c9f4c0ba] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
    - Lien : https://www.kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy
    - Produit / marque devinés : Scarab / Simone 
    - Campagne : 1659.0 EUR collectés sur 500.0 (332 %), 33 contributeurs, fin 2027-01-26
    - Financement participatif : https://kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy
    - Description (traduite automatiquement) : Un bras robotique de bureau que vous imprimez vous-même. Il trie les pièces à l'aide de l'appareil photo de votre téléphone, joue au morpion et fonctionne dans votre navigateur.
    - Extrait d'origine : A desk robot arm you print yourself. It sorts parts with your phone camera, plays tic-tac-toe and runs in your browser.
-9. **お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい** [0127de17eb53] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
+8. **お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい** [0127de17eb53] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://www.lifehacker.jp/article/machi-ya-nomati-review-974971/
    - Produit / marque devinés : お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい /  
    - Prix repérés : 12,000円, 9,660円, 9,660 円 (environ 56 €)
    - Description (traduite automatiquement) : J'ai essayé la planche à découper en titane pur « NOMA Ti », d'une épaisseur d'environ 0,6 mm et d'un poids d'environ 146 g.
    - Extrait d'origine : 厚さ約0.6mm、重さ約146gの純チタン製まな板「NOMA Ti」を使ってみました。気になる包丁の刃当たりから、お手入れのしやすさ、食器としての使い勝手までご紹介します。
-10. **Handcrafted Rain Drop Damascus Kitchen Knife Set – 360 L** [49a8bfd09a0f] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
+9. **Handcrafted Rain Drop Damascus Kitchen Knife Set – 360 L** [49a8bfd09a0f] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
    - Lien : https://www.kickstarter.com/projects/422683623/handcrafted-rain-drop-damascus-kitchen-knife-set-360-l
    - Produit / marque devinés : Handcrafted Rain Drop / Prima Victory 
    - Campagne : 0.0 USD collectés sur 0.0 (None %), 0 contributeurs, fin ?
    - Financement participatif : https://kickstarter.com/projects/422683623/handcrafted-rain-drop-damascus-kitchen-knife-set-360-l
    - Description (traduite automatiquement) : Dotés de lames en acier de Damas superposées magnifiquement travaillées, arborant un superbe motif Rain Drop, associées à des manches en Micarta pCanvas.
    - Extrait d'origine : Featuring beautifully crafted layered Damascus steel blades with a stunning Rain Drop pattern, paired with pCanvas Micarta handles.
-11. **ecozy 2-in-1 Espresso Machine and Drip Coffee Maker** [a12d56cef85c] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+10. **ecozy 2-in-1 Espresso Machine and Drip Coffee Maker** [a12d56cef85c] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/ecozy-2-in-1-espresso-machine-drip-coffee-maker/
    - Prix repérés : $ 129.99, $ 116.99 (environ 122 €)
    - Description (traduite automatiquement) : La machine à expresso 2-en-1 ecozy extrait des cafés de 20 bars et prépare un véritable café filtre dans un seul appareil compact, avec un écran tactile qui vous guide étape par étape.
    - Extrait d'origine : The ecozy 2-in-1 Espresso Machine pulls 20-bar shots and brews real drip coffee in one slim body, with a touchscreen that guides you step by step.
-12. **TrekLite: Ultralight Alcohol Stove Cooking System** [ba3ff3192fb5] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
+11. **TrekLite: Ultralight Alcohol Stove Cooking System** [ba3ff3192fb5] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
    - Lien : https://www.kickstarter.com/projects/serotoninoutdoors/treklite-ultralight-alcohol-stove-cooking-system
    - Produit / marque devinés : TrekLite / SerotoninOutdoors 
    - Campagne : 0.0 HKD collectés sur 0.0 (None %), 0 contributeurs, fin ?
    - Financement participatif : https://kickstarter.com/projects/serotoninoutdoors/treklite-ultralight-alcohol-stove-cooking-system
    - Description (traduite automatiquement) : Un kit de cuisine et de café pratique et polyvalent pour la randonnée. Tout se range dans une seule casserole en titane.
    - Extrait d'origine : A Practical, Versatile Cooking & Coffee Kit for the Trail. Everything Packs into One Titanium Pot.
-13. **Qooly°: The Smart Matcha Maker** [545542425e88] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
+12. **Qooly°: The Smart Matcha Maker** [545542425e88] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
    - Lien : https://www.kickstarter.com/projects/qooly/qooly-the-smart-matcha-maker
    - Produit / marque devinés : Qooly° / Qooly° 
    - Campagne : 0.0 USD collectés sur 0.0 (None %), 0 contributeurs, fin ?
    - Financement participatif : https://kickstarter.com/projects/qooly/qooly-the-smart-matcha-maker
    - Description (traduite automatiquement) : Préparez un matcha de qualité café à la maison avec une mousse personnalisable, des modes de fouettage prédéfinis et une base conçue pour siroter ou verser.
    - Extrait d'origine : Make café quality matcha at home with customizable foam, preset whisking modes, and one base designed for sipping or pouring.
-14. **コーヒーだけじゃない。料理やお酒のお湯割、白湯など適温にしてくれる電気ケトル** [da3fee926fcb] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+13. **コーヒーだけじゃない。料理やお酒のお湯割、白湯など適温にしてくれる電気ケトル** [da3fee926fcb] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/epeios_flow-m900_electric-kettle_review/
    - Produit / marque devinés : コーヒーだけじゃない。料理やお酒のお湯割、白湯など適温にしてくれる電気ケトル /  
    - Prix repérés : 14,960円, 2,200円 (environ 86 €)
    - Description (traduite automatiquement) : Avis sur la bouilloire électrique « Bouilloire à bec verseur | FLOW M900 » d'EPEIOS. Son prix commence à 14 960 yens et il permet de régler la température par incréments de 0,5 °C ainsi que d'effectuer une infusion goutte à goutte.
    - Extrait d'origine : EPEIOSの電気ケトル「ドリップケトル｜FLOW M900」のレビュー。価格は14,960円からで、0.5℃刻みの温度調整や点滴ドリップができる。機能だけでなく、キッチンに出しっぱなしにできるマットなデザイン性も魅力。
-15. **x1 NEO Home Robot** [ca20546d3c46] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+14. **x1 NEO Home Robot** [ca20546d3c46] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/x1-neo-home-robot-assistant/
    - Produit / marque devinés : x1 NEO Home Robot /  
    - Prix repérés : $ 200.00 (environ 187 €)
    - Description (traduite automatiquement) : L’article « x1 NEO Home Robot » est apparu en premier sur Gadget Flow.
    - Extrait d'origine : NEO Home Robot handles chores, offers conversational assistance, and learns new skills over time. Soft, safe design with self-charging, app control.
-16. **Circle Invests in Variational to Scale USDC Derivatives Trading on Arc Blockchain** [9a9fbdde587c] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+15. **Circle Invests in Variational to Scale USDC Derivatives Trading on Arc Blockchain** [9a9fbdde587c] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.crowdfundinsider.com/2026/12/331954-circle-invests-in-variational-to-scale-usdc-derivatives-trading-on-arc-blockchain/
    - Produit / marque devinés : Circle Invests /  
    - Prix repérés : $100, $300, $200, $550 (environ 187 €)
    - Description (traduite automatiquement) : Circle (NYSE : CRCL), l’émetteur du stablecoin USDC, a annoncé un engagement stratégique de 300 millions de dollars en faveur de Variational Research.
    - Extrait d'origine : Stablecoin USDC issuer Circle (NYSE: CRCL) has unveiled a $300 million strategic commitment to Variational Research. Announced on December 22, 2026, the
+16. **平日は全自動、休日はハンドドリップ。この1台のおかげで「朝のコーヒー生活」が広がった** [0987e953df07] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+   - Lien : https://www.lifehacker.jp/article/2612-panasonic-automatic-coffee-maker-review/
+   - Produit / marque devinés : 平日は全自動、休日はハンドドリップ。この1台のおかげで「朝のコーヒー生活」が広がった /  
+   - Prix repérés : 22,000 円, 3,980 円 (environ 127 €)
+   - Description (traduite automatiquement) : En semaine, c'est entièrement automatique, et le week-end, c'est à la main.
+   - Extrait d'origine : パナソニックの全自動コーヒーメーカーを導入した執筆者が、平日はマシンで効率化し休日はハンドドリップで楽しむ二刀流になった話です。
 17. **No metas los paños de cocina en la lavadora: el truco de 20 minutos para dejarlos como nuevos sin frotar** [51836514e5bf] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/limpieza-y-orden/no-metas-panos-cocina-lavadora-truco-20-minutos-para-dejarlos-como-nuevos-frotar
    - Produit / marque devinés : No /  
@@ -231,6 +228,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 
 ## Produits plus anciens en hausse cette semaine
 
+- 【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター [61d6c2b45fcd] : potentiel 77/100, https://camp-fire.jp/projects/997865/view
 - [MorningArt] MAT-1100: 28-Year Yakiniku Expertise at Home [e49f2f632558] : potentiel 71/100, https://www.kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table
 - AMESUJI Knife: Japanese-Style Chef Knife Trio, Ebony Handles [f93edb039ecb] : potentiel 70/100, https://www.kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
 - ASMOKE Elite: AI-Powered Pellet Grill with Unlimited Flavor [8ed0b3d9b8d2] : potentiel 63/100, https://www.kickstarter.com/projects/asmoke/asmoke-elite-ai-powered-pellet-grill-with-unlimited-flavor-0
