@@ -37,6 +37,8 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 121,758,100円, 500円, 5,000円, 1,400円 (environ 10 €)
    - Description (traduite automatiquement) : Ceci est la page de l'article « La poêle en titane "Titapan", soutenue par 8 858 personnes, fait son retour sur Makuake ».
    - Extrait d'origine : 『応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場』の記事ページです。
+   - Aussi dans : イザ！ : https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZR3MzX2Y2RkFhQ1BQc0JIdlRiZU9lZ3l0WjlYNmNTX2dXRFY5T2drM1lIRENfeWlwOWFZWVVMa3BhZTBYX1hrTFZSVTVmU09fclYtT0ZyY3IyZkl1TnN3NmtJX2FEWFNTd0V6a1dHZE9mbGo2cGtrQnRn?oc=5
+   - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaDQ1S09PVC1ZaWwxQXFVd1pfQmRQRTJLX0ZxbE12ZlVkR3I2OHZrWkpzN0tqa1hFT2xzeGdBbEJrdURoclY4?oc=5
 5. **塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売** [f45ec4d6feb7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
    - Lien : https://news.google.com/rss/articles/CBMie0FVX3lxTFBjcEM2S2tSNm1KLUdtb0JqbnMzTnptRHZJcENCbTZ6b2stV29zNjhCcURpUzZjZXlNREM1ekF6dmhXRTItQllTOHFJcThtQWlqRGFLVFlnTE8tOUxCWTY3Z2ZMTzk0Mzh1SGZ5ajlzNGREY3FxZ0tSTzlEYw?oc=5
    - Produit / marque devinés : 塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売 /  
@@ -185,17 +187,16 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Financement participatif : https://kickstarter.com/projects/nexbuy1/the-forgewheel-hand-forged-damascus-pizza-cutter
    - Description (traduite automatiquement) : Lame rotative en acier de Damas avec manche en bois dur exotique et étui en cuir cousu à la main.
    - Extrait d'origine : Damascus steel rotary blade with an exotic hardwood handle and hand-stitched leather sheath
-29. **InventHelp Inventor Develops Modified Food & Beverage Container (OCM-1777)** [094d9d3680bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+29. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+   - Lien : https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSmlWazF1YnVBb3NxWEpmZmhld3hFby1jRHdBa3BrOTNnbV9adEVmck9TR1BUWmRWQXNNOGRzVElVLWFuNUxRSEJtMXIzVktPZlZvbXhR?oc=5
+   - Produit / marque devinés : 테팔 /  
+   - Description (traduite automatiquement) : Tefal lance sa « poêle de 7e génération » dotée de technologies innovantes.
+   - Extrait d'origine : 기업 이모저모
+30. **InventHelp Inventor Develops Modified Food & Beverage Container (OCM-1777)** [094d9d3680bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-modified-food--beverage-container-ocm-1777-302972459.html
    - Produit / marque devinés : InventHelp Inventor Develops /  
    - Description (traduite automatiquement) : Un inventeur d'InventHelp met au point un récipient modifié pour aliments et boissons (OCM-1777).
    - Extrait d'origine : PITTSBURGH, Dec. 22, 2026 /PRNewswire/ -- "I wanted to create an all-in-one food and beverage container that enables you to enjoy a drink and food item with one hand," said an inventor from Laguna Hills, California. As a result, they develo
-30. **パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る** [bfdf5b9d9aca] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.gizmodo.jp/article/2612-12000w-toaster-mod/
-   - Produit / marque devinés : パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る /  
-   - Prix repérés : 110円 (environ None €)
-   - Description (traduite automatiquement) : Un créateur YouTube a fabriqué un grille-pain de 12 000 W équipé de 4 résistances de chauffe-eau et a réussi à griller du pain en seulement 20 secondes.
-   - Extrait d'origine : とあるYouTubeクリエイターが給湯器用のヒーター4本を搭載した消費電力1万2000Wのトースターを自作、わずか20秒でパン焼きに成功しました。
 31. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/mofma_morks-dripper_review/
    - Produit / marque devinés : かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア /  
@@ -231,12 +232,12 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 - 【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター [61d6c2b45fcd] : potentiel 77/100, https://camp-fire.jp/projects/997865/view
 - [MorningArt] MAT-1100: 28-Year Yakiniku Expertise at Home [e49f2f632558] : potentiel 71/100, https://www.kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table
 - AMESUJI Knife: Japanese-Style Chef Knife Trio, Ebony Handles [f93edb039ecb] : potentiel 70/100, https://www.kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
-- ASMOKE Elite: AI-Powered Pellet Grill with Unlimited Flavor [8ed0b3d9b8d2] : potentiel 63/100, https://www.kickstarter.com/projects/asmoke/asmoke-elite-ai-powered-pellet-grill-with-unlimited-flavor-0
+- ASMOKE Elite: AI-Powered Pellet Grill with Unlimited Flavor [8ed0b3d9b8d2] : potentiel 67/100, https://www.kickstarter.com/projects/asmoke/asmoke-elite-ai-powered-pellet-grill-with-unlimited-flavor-0
 - COCOMO: A Home Robot That Grows With Your Family [40eddbb5aaf7] : potentiel 62/100, https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you
 - MornBrew: Brew Hot Espresso Anywhere, Instantly [877b54d6659d] : potentiel 60/100, https://www.kickstarter.com/projects/727747423/mornbrew-brew-hot-espresso-anywhere-instantly
 - Transtek Launches TeleRPM Scale Gen 3 to Support Patient Engagement in Remote Weight Monitoring [bb0d2279b24a] : potentiel 50/100, https://www.prnewswire.com/news-releases/transtek-launches-telerpm-scale-gen-3-to-support-patient-engagement-in-remote-weight-monitoring-302967241.html
+- 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 [79b0e068ccce] : potentiel 48/100, https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
 - プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。 [b7f54668b692] : potentiel 47/100, https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISzdaemIxS0F4TGtpR3gya3hURXVBV2Q4RUxyRlJ1RkxDM0ZIN0VjVVl5alQ0SWE1djNkMkNpeGpNenVqZmFBUTFjWkZLWGZ4M1pCNw?oc=5
-- 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 [79b0e068ccce] : potentiel 47/100, https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
 
 ## Écartées automatiquement (marque connue ou déjà cité)
 

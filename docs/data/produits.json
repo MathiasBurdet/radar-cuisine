@@ -1,5 +1,100 @@
 [
  {
+  "id": "f4ccae970a97",
+  "titre": "테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시",
+  "resume": "테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시 매일경제",
+  "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSmlWazF1YnVBb3NxWEpmZmhld3hFby1jRHdBa3BrOTNnbV9adEVmck9TR1BUWmRWQXNNOGRzVElVLWFuNUxRSEJtMXIzVktPZlZvbXhR?oc=5",
+  "liens": [
+   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSmlWazF1YnVBb3NxWEpmZmhld3hFby1jRHdBa3BrOTNnbV9adEVmck9TR1BUWmRWQXNNOGRzVElVLWFuNUxRSEJtMXIzVktPZlZvbXhR?oc=5"
+  ],
+  "image": "https://static.mk.co.kr/2025/economy/images/economy600600.png",
+  "source": "Google Actualités (ko) « (주방가전 OR 주방용품) 신제품 출시 »",
+  "type_source": "recherche locale",
+  "editeur": "매일경제",
+  "date_publication": "2026-12-18T08:00:00+00:00",
+  "vu_le": "2026-12-29T09:11:55+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 26,
+  "score": 26,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Google Actualités (ko) « (주방가전 OR 주방용품) 신제품 출시 »",
+    "editeur": "매일경제",
+    "titre": "테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시",
+    "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSmlWazF1YnVBb3NxWEpmZmhld3hFby1jRHdBa3BrOTNnbV9adEVmck9TR1BUWmRWQXNNOGRzVElVLWFuNUxRSEJtMXIzVktPZlZvbXhR?oc=5",
+    "date": "2026-12-18T08:00:00+00:00"
+   }
+  ],
+  "cle": [
+   ",혁",
+   "7세",
+   "‘7",
+   "’출",
+   "기술",
+   "대프",
+   "라이",
+   "세대",
+   "술적",
+   "신기",
+   "용한",
+   "이팬",
+   "적용",
+   "출시",
+   "테팔",
+   "팔,",
+   "팬’",
+   "프라",
+   "한‘",
+   "혁신"
+  ],
+  "nom_produit": "테팔",
+  "enrichi": "2026-12-29",
+  "lecture_v": 4,
+  "description": "기업 이모저모",
+  "lien_reel": "https://www.mk.co.kr/news/business/12237929",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-29": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 36,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Tefal lance sa « poêle de 7e génération » dotée de technologies innovantes.",
+   "empreinte": "080f258675",
+   "traduit": true,
+   "langue": "ko"
+  }
+ },
+ {
   "id": "0987e953df07",
   "titre": "平日は全自動、休日はハンドドリップ。この1台のおかげで「朝のコーヒー生活」が広がった",
   "resume": "パナソニックの全自動コーヒーメーカーを導入した執筆者が、平日はマシンで効率化し休日はハンドドリップで楽しむ二刀流になった話です。",
@@ -13,7 +108,7 @@
   "editeur": "",
   "date_publication": "2026-12-29T03:00:00+00:00",
   "vu_le": "2026-12-29T06:00:11+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -211,7 +306,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T14:00:00+00:00",
   "vu_le": "2026-12-28T17:06:18+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Préparation"
   ],
@@ -300,7 +395,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T12:00:52+00:00",
   "vu_le": "2026-12-28T13:25:37+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -394,7 +489,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T11:00:49+00:00",
   "vu_le": "2026-12-28T13:25:37+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -487,7 +582,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T06:00:00+00:00",
   "vu_le": "2026-12-28T09:20:47+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Préparation"
   ],
@@ -563,7 +658,9 @@
   "resume": "応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場 産経ニュース",
   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcWRjQlF1VGpnQXY3UFc0TzFJbE9ZM1R3MUdlR0NRTlRReHExSXJJdTNncGZyRWVESXhUNTdHZ0tUNW5acUdjb0RVcFRxZThOSU9nV1ZJeHNESy1TdTVyN2JaR1cwdnl0RDlnNkl2UHdKQms5dWZ2UFVkbw?oc=5",
   "liens": [
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcWRjQlF1VGpnQXY3UFc0TzFJbE9ZM1R3MUdlR0NRTlRReHExSXJJdTNncGZyRWVESXhUNTdHZ0tUNW5acUdjb0RVcFRxZThOSU9nV1ZJeHNESy1TdTVyN2JaR1cwdnl0RDlnNkl2UHdKQms5dWZ2UFVkbw?oc=5"
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcWRjQlF1VGpnQXY3UFc0TzFJbE9ZM1R3MUdlR0NRTlRReHExSXJJdTNncGZyRWVESXhUNTdHZ0tUNW5acUdjb0RVcFRxZThOSU9nV1ZJeHNESy1TdTVyN2JaR1cwdnl0RDlnNkl2UHdKQms5dWZ2UFVkbw?oc=5",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZR3MzX2Y2RkFhQ1BQc0JIdlRiZU9lZ3l0WjlYNmNTX2dXRFY5T2drM1lIRENfeWlwOWFZWVVMa3BhZTBYX1hrTFZSVTVmU09fclYtT0ZyY3IyZkl1TnN3NmtJX2FEWFNTd0V6a1dHZE9mbGo2cGtrQnRn?oc=5",
+   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaDQ1S09PVC1ZaWwxQXFVd1pfQmRQRTJLX0ZxbE12ZlVkR3I2OHZrWkpzN0tqa1hFT2xzeGdBbEJrdURoclY4?oc=5"
   ],
   "image": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2FQWQX5RTKTJJPBHYT54ABBOGE4Q?auth=fb8e6a90613f14bf8382db3820bbedefd66124adc286de278a1bbbcb4763cb24&quality=50&smart=true&width=1200&height=675",
   "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
@@ -571,7 +668,7 @@
   "editeur": "産経ニュース",
   "date_publication": "2026-12-28T08:00:00+00:00",
   "vu_le": "2026-12-28T09:20:47+00:00",
-  "vu_dernier": "2026-12-28T09:20:47+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -591,8 +688,8 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 50,
-  "score": 50,
-  "nb_sources": 1,
+  "score": 62,
+  "nb_sources": 3,
   "mentions": [
    {
     "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
@@ -600,6 +697,20 @@
     "titre": "応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場",
     "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcWRjQlF1VGpnQXY3UFc0TzFJbE9ZM1R3MUdlR0NRTlRReHExSXJJdTNncGZyRWVESXhUNTdHZ0tUNW5acUdjb0RVcFRxZThOSU9nV1ZJeHNESy1TdTVyN2JaR1cwdnl0RDlnNkl2UHdKQms5dWZ2UFVkbw?oc=5",
     "date": "2026-12-28T08:00:00+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
+    "editeur": "イザ！",
+    "titre": "応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場",
+    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZR3MzX2Y2RkFhQ1BQc0JIdlRiZU9lZ3l0WjlYNmNTX2dXRFY5T2drM1lIRENfeWlwOWFZWVVMa3BhZTBYX1hrTFZSVTVmU09fclYtT0ZyY3IyZkl1TnN3NmtJX2FEWFNTd0V6a1dHZE9mbGo2cGtrQnRn?oc=5",
+    "date": "2026-12-28T08:00:00+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
+    "editeur": "Dellows News",
+    "titre": "純チタン採用のフライパン「チタパン」、Makuakeでアンコール販売",
+    "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaDQ1S09PVC1ZaWwxQXFVd1pfQmRQRTJLX0ZxbE12ZlVkR3I2OHZrWkpzN0tqa1hFT2xzeGdBbEJrdURoclY4?oc=5",
+    "date": "2026-12-26T08:00:00+00:00"
    }
   ],
   "cle": [
@@ -668,12 +779,12 @@
     "contributeurs": null
    },
    "2026-12-29": {
-    "sources": 1,
+    "sources": 3,
     "collecte_eur": null,
     "contributeurs": null
    }
   },
-  "tendance": "",
+  "tendance": "hausse",
   "potentiel": 58,
   "sous_notes": {
    "taille": 16,
@@ -686,7 +797,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 10 € : hors de la cible 30 à 400 €",
-   "interet": "701 405 € collectés",
+   "interet": "701 405 € collectés, vu dans 3 sources, en hausse cette semaine",
    "pret": "financement participatif réussi au Japon ou en Corée"
   },
   "prix_eur": 10,
@@ -1015,7 +1126,7 @@
   "editeur": "",
   "date_publication": "2026-12-27T14:15:00+00:00",
   "vu_le": "2026-12-27T16:51:48+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1240,7 +1351,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T21:00:02+00:00",
   "vu_le": "2026-12-27T01:21:14+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -1540,7 +1651,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T17:30:54+00:00",
   "vu_le": "2026-12-26T20:50:39+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1989,7 +2100,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-26T13:05:13+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2114,7 +2225,7 @@
   "editeur": "CAMPFIRE (キャンプファイヤー)",
   "date_publication": "2026-12-20T08:00:00+00:00",
   "vu_le": "2026-12-26T08:56:39+00:00",
-  "vu_dernier": "2026-12-28T09:20:47+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -2592,7 +2703,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T10:45:00+00:00",
   "vu_le": "2026-12-25T13:10:23+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé",
    "Cuisson"
@@ -2720,7 +2831,8 @@
    "https://news.google.com/rss/articles/CBMiR0FVX3lxTE53YzVzT0ZiZ25pRjZDUXp3bi1keTE2M2p6Smk3YzZ0MkxKZnlwV0dBM0ppRGF2VUJGYl95bG9IQWpHaHRGUVR3?oc=5",
    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGVi1Cc1M2WnVYQWdzdkF0RFRORnMwdjd4bUk1TlpnMDdJUG94N01YVS01MDdQRS1kUE50ZmFGaVVJc2VRWGg0NnJPTFRmUUdtR0s3cTUwMGRoUnY5R1g0OW9ydGtTd9IBa0FVX3lxTE5ETEd0MWJYU0VmTzh6MlAtUm1qR3JhNV9vZEVrSnBqN2pCdmtRNTBLdnYtSEpMRmZaWUVub1gwUTVmWjFBRm56d25ObDhtLWFVbC1qSzRtMUhaTms5ajhTenFPVFZjbFhXZWlz?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wa0pUMGcybV9mei11NDB4RGhFZkdycUU0eEJucF9iSVJ0Z2VhaVB0Q1FfWEVwNnNFZThZOG9rcERtYzRSV2lLZlF4TXJhUkZoOEhkMnc0Wk5ua3E0N0RrdkJWTnpCOFhJWEpj?oc=5",
-   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaDQ1S09PVC1ZaWwxQXFVd1pfQmRQRTJLX0ZxbE12ZlVkR3I2OHZrWkpzN0tqa1hFT2xzeGdBbEJrdURoclY4?oc=5"
+   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaDQ1S09PVC1ZaWwxQXFVd1pfQmRQRTJLX0ZxbE12ZlVkR3I2OHZrWkpzN0tqa1hFT2xzeGdBbEJrdURoclY4?oc=5",
+   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qdHU1bm9XT2R2enFmeXNqM3hvWnFEWXBCMzZwNGlZOERzVGJpQWhwaFBUTlVJZ0xTY0xKeHJGMkpwYm1iR0M4?oc=5"
   ],
   "image": "https://prcdn.freetls.fastly.net/release_image/32456/2414/32456-2414-abe7e75362e8d30f499bfeb32c071f65-1380x775.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
   "source": "PR TIMES (Japon, communiqués)",
@@ -2728,7 +2840,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T04:40:36+00:00",
   "vu_le": "2026-12-25T05:11:30+00:00",
-  "vu_dernier": "2026-12-28T09:20:47+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -2789,6 +2901,13 @@
     "titre": "純チタン採用のフライパン「チタパン」、Makuakeでアンコール販売",
     "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaDQ1S09PVC1ZaWwxQXFVd1pfQmRQRTJLX0ZxbE12ZlVkR3I2OHZrWkpzN0tqa1hFT2xzeGdBbEJrdURoclY4?oc=5",
     "date": "2026-12-26T08:00:00+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (マクアケ OR Makuake OR クラウドファンディング) (キッチン OR コーヒー OR 調理) »",
+    "editeur": "Dellows News",
+    "titre": "チェンマイ発コーヒー、Makuake先行販売は12月30日まで",
+    "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qdHU1bm9XT2R2enFmeXNqM3hvWnFEWXBCMzZwNGlZOERzVGJpQWhwaFBUTlVJZ0xTY0xKeHJGMkpwYm1iR0M4?oc=5",
+    "date": "2026-12-29T01:10:02+00:00"
    }
   ],
   "cle": [
@@ -3198,7 +3317,7 @@
   "editeur": "",
   "date_publication": "2026-12-24T14:00:15+00:00",
   "vu_le": "2026-12-24T20:55:52+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Préparation"
   ],
@@ -4846,7 +4965,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T19:46:19+00:00",
   "vu_le": "2026-12-22T20:58:25+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -5514,7 +5633,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-22T05:06:12+00:00",
-  "vu_dernier": "2026-12-28T09:20:47+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Conservation"
   ],
@@ -6015,7 +6134,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -6875,7 +6994,7 @@
   "editeur": "CAMPFIRE (キャンプファイヤー)",
   "date_publication": "2026-12-18T08:00:00+00:00",
   "vu_le": "2026-12-21T05:16:10+00:00",
-  "vu_dernier": "2026-12-28T09:20:47+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -8950,7 +9069,7 @@
   "editeur": "ニコニコニュース",
   "date_publication": "2026-12-18T17:00:31+00:00",
   "vu_le": "2026-12-19T04:53:56+00:00",
-  "vu_dernier": "2026-12-28T09:20:47+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -9292,7 +9411,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -9564,7 +9683,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Conservation"
   ],
@@ -9861,7 +9980,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T07:40:42+00:00",
   "vu_le": "2026-12-18T09:03:29+00:00",
-  "vu_dernier": "2026-12-28T09:20:47+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Conservation",
    "Café et thé"
@@ -10893,7 +11012,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -14932,7 +15051,8 @@
    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14WGtrekt3SG5tR29vVWdpQWhreDBrWTlyc1hpWnczNmptUXNnN0s1Y1ZHRkd3WFd6X25YREl0aE5KTDRpZEMyUFRWTnhrWVQxXzFlU2Q5N0syQkp6bzJGbEtMVlBrRGtD?oc=5",
    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HMm16MFJZeHRGeVRjbVNuSndyUzg5Y3pTNEpVWTRHdkw2WmFvQWFUaTlSTVQ1UzBLTEg3VmhCT1prNm42d05UT2J6bEVadTlaaU84dw?oc=5",
    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xeWlQVVVBYzkzWEhSd2FCcWpUZ3hOa3FlNDNydkwtRzZmUEdEOHFmTUNFeGdzYUowdTdoTVB1cXlGWDZSeUE4SVA4NG5uY2pVbklOZUI4UjQtSUszaktEUGlnbVE5TDRVQVhN?oc=5",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNXZNOVBoNnhGMWVFbmxrV0llYVlockZBTUV5eUU0ZzdGU2NaWkNQNE9EdGtzSGhTRDdPUDN4NWhRano3SVdBYlhnVGszRlZRX2NHbWg5SUVxajQ?oc=5"
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNXZNOVBoNnhGMWVFbmxrV0llYVlockZBTUV5eUU0ZzdGU2NaWkNQNE9EdGtzSGhTRDdPUDN4NWhRano3SVdBYlhnVGszRlZRX2NHbWg5SUVxajQ?oc=5",
+   "https://news.google.com/rss/articles/CBMibkFVX3lxTE05czFPblpLMUNBM0ZLdlUtLUdKQ0JOendqclJhR09nTkJ6dGlzckdXa3dVSjJ5UzBncndrMXdTcEE0dXZ2QlJBT09Rc3RSeDB0bnVEd0N2MFRRbGdoMExpMGdUZGx6SFUzZzVxdm1B?oc=5"
   ],
   "image": "https://love-spo.com/wp-content/uploads/2026/12/73913-1833-3e67d9f9778bd9d0d7d3e198aa65429d-3900x2262-2-scaled.jpg",
   "source": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
@@ -14940,7 +15060,7 @@
   "editeur": "ラブすぽ",
   "date_publication": "2026-12-16T03:06:24+00:00",
   "vu_le": "2026-12-16T04:58:00+00:00",
-  "vu_dernier": "2026-12-28T09:20:47+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -14958,8 +15078,8 @@
   "raisons_exclusion": [],
   "deja_cite": false,
   "score_base": 44,
-  "score": 68,
-  "nb_sources": 5,
+  "score": 74,
+  "nb_sources": 6,
   "mentions": [
    {
     "source": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
@@ -14995,6 +15115,13 @@
     "titre": "本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売",
     "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNXZNOVBoNnhGMWVFbmxrV0llYVlockZBTUV5eUU0ZzdGU2NaWkNQNE9EdGtzSGhTRDdPUDN4NWhRano3SVdBYlhnVGszRlZRX2NHbWg5SUVxajQ?oc=5",
     "date": "2026-12-15T08:00:00+00:00"
+   },
+   {
+    "source": "Google Actualités (ja) « (コーヒーメーカー OR コーヒーミル) 新製品 »",
+    "editeur": "au Webポータル",
+    "titre": "本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売",
+    "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05czFPblpLMUNBM0ZLdlUtLUdKQ0JOendqclJhR09nTkJ6dGlzckdXa3dVSjJ5UzBncndrMXdTcEE0dXZ2QlJBT09Rc3RSeDB0bnVEd0N2MFRRbGdoMExpMGdUZGx6SFUzZzVxdm1B?oc=5",
+    "date": "2026-12-16T08:00:00+00:00"
    }
   ],
   "cle": [
@@ -15122,25 +15249,25 @@
     "contributeurs": null
    },
    "2026-12-29": {
-    "sources": 5,
+    "sources": 6,
     "collecte_eur": null,
     "contributeurs": null
    }
   },
   "tendance": "hausse",
-  "potentiel": 47,
+  "potentiel": 48,
   "sous_notes": {
    "taille": 10,
    "france": 10,
    "boutique": 6,
-   "interet": 19,
+   "interet": 20,
    "pret": 2
   },
   "raisons": {
    "taille": "taille inconnue",
    "france": "non vérifié",
    "boutique": "prix d'environ 17 € : hors de la cible 30 à 400 €",
-   "interet": "vu dans 5 sources, en hausse cette semaine",
+   "interet": "vu dans 6 sources, en hausse cette semaine",
    "pret": "aucune information pour l'instant"
   },
   "prix_eur": 17,
@@ -15471,7 +15598,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -16336,7 +16463,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T03:41:00+00:00",
   "vu_le": "2026-12-15T05:59:14+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Préparation"
   ],
@@ -17604,7 +17731,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Préparation"
   ],
@@ -20349,7 +20476,7 @@
   "editeur": "Food and Drink Technology",
   "date_publication": "2026-12-11T11:16:58+00:00",
   "vu_le": "2026-12-12T01:58:25+00:00",
-  "vu_dernier": "2026-12-28T09:20:47+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Préparation",
    "Conservation"
@@ -22497,7 +22624,8 @@
   "liens": [
    "https://kickstarter.com/projects/asmoke/asmoke-elite-ai-powered-pellet-grill-with-unlimited-flavor-0",
    "https://homecrux.com/asmoke-elite-smart-grill/445603",
-   "https://digitaltrends.com/brc/how-this-ai-pellet-grill-plans-your-bbq-menu-and-tracks-every-bite-on-the-grates"
+   "https://digitaltrends.com/brc/how-this-ai-pellet-grill-plans-your-bbq-menu-and-tracks-every-bite-on-the-grates",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UbUF5SWRheG9keEtVZ2huODQwa2JVZURsUzRKZzM4UmhDb3VNeExId0NZZ3c2WEVfOWMtR1g2Q2JNa0lySXNwdkE0QzM2UXI0b1VnbDh0VVRFanByNFN4OWk5dGItRWw2QWw1TQ?oc=5"
   ],
   "image": "https://i.kickstarter.com/assets/056/142/100/c3013553f1e8898477c82067b2cb8e75_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1796798397&width=560&sig=hB90awCyXM%2FS3FFGtpjW1dEc6VXPjUlksGo3%2FrkvLO0%3D",
   "source": "PledgeBox (Kickstarter)",
@@ -22505,7 +22633,7 @@
   "editeur": "Kickstarter (via PledgeBox)",
   "date_publication": null,
   "vu_le": "2026-12-11T02:00:34+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -22521,7 +22649,7 @@
   "deja_cite": false,
   "score_base": 45,
   "score": 57,
-  "nb_sources": 3,
+  "nb_sources": 4,
   "mentions": [
    {
     "source": "PledgeBox (Kickstarter)",
@@ -22543,6 +22671,13 @@
     "titre": "How This AI Pellet Grill Plans Your BBQ Menu and Tracks Every Bite on the Grates",
     "lien": "https://www.digitaltrends.com/brc/how-this-ai-pellet-grill-plans-your-bbq-menu-and-tracks-every-bite-on-the-grates/",
     "date": "2026-12-28T17:00:00+00:00"
+   },
+   {
+    "source": "Google Actualités (en) « kickstarter (kitchen OR cookware OR knife OR pizza) »",
+    "editeur": "Gadget Flow",
+    "titre": "ASMOKE Elite on Kickstarter: The AI pellet grill built for backyard BBQ",
+    "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UbUF5SWRheG9keEtVZ2huODQwa2JVZURsUzRKZzM4UmhDb3VNeExId0NZZ3c2WEVfOWMtR1g2Q2JNa0lySXNwdkE0QzM2UXI0b1VnbDh0VVRFanByNFN4OWk5dGItRWw2QWw1TQ?oc=5",
+    "date": "2026-12-29T08:37:21+00:00"
    }
   ],
   "cle": [
@@ -22661,25 +22796,25 @@
     "contributeurs": 0
    },
    "2026-12-29": {
-    "sources": 3,
+    "sources": 4,
     "collecte_eur": 0,
     "contributeurs": 0
    }
   },
   "tendance": "hausse",
-  "potentiel": 63,
+  "potentiel": 67,
   "sous_notes": {
    "taille": 16,
    "france": 10,
    "boutique": 10,
-   "interet": 11,
+   "interet": 15,
    "pret": 16
   },
   "raisons": {
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix inconnu",
-   "interet": "vu dans 3 sources, en hausse cette semaine ; campagne pas encore lancée : intérêt à mesurer au lancement",
+   "interet": "vu dans 4 sources, en hausse cette semaine ; campagne pas encore lancée : intérêt à mesurer au lancement",
    "pret": "site de la marque trouvé, cherche des revendeurs, lancement prochain : bon moment pour contacter la marque"
   },
   "prix_eur": null,
@@ -22695,7 +22830,8 @@
   "signaux_prets": [
    "revendeurs"
   ],
-  "alerte": "2026-12-28T17:06:18+00:00"
+  "alerte": "2026-12-28T17:06:18+00:00",
+  "lien_reel": "https://thegadgetflow.com/blog/asmoke-elite-ai-pellet-grill/"
  },
  {
   "id": "40834bfed3ea",
@@ -22888,7 +23024,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Boissons"
   ],
@@ -23087,7 +23223,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -24138,7 +24274,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -25972,7 +26108,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T18:43:02+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -26172,7 +26308,7 @@
   "editeur": "",
   "date_publication": "2026-12-09T19:12:14+00:00",
   "vu_le": "2026-12-09T21:26:21+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -29717,7 +29853,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Conservation"
   ],
@@ -45816,7 +45952,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -46060,7 +46196,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-29T06:00:11+00:00",
+  "vu_dernier": "2026-12-29T09:11:55+00:00",
   "categories": [
    "Cuisson"
   ],
