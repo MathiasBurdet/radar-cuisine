@@ -139,78 +139,78 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : $119.98 (environ 113 €)
    - Description (traduite automatiquement) : Wyze, une entreprise qui s'emploie à rendre la technologie de la maison connectée accessible et sûre, a annoncé aujourd'hui le lancement de la balance Wyze Muscle Scale.
    - Extrait d'origine : SEATTLE--(BUSINESS WIRE)--Wyze, a company dedicated to making smart home technology accessible and safe, today announced the Wyze Muscle Scale. Designed for anyone focused on retaining or building muscle during a weight-loss or fitness jour
-21. **ForgiveCo Powers $107 Million in Veteran Debt Relief with Born Primitive, Black Rifle Coffee Company and Tony Robbins** [9152618342bc] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
-   - Lien : https://www.prnewswire.com/news-releases/forgiveco-powers-107-million-in-veteran-debt-relief-with-born-primitive-black-rifle-coffee-company-and-tony-robbins-302974112.html
-   - Produit / marque devinés : ForgiveCo Powers /  
-   - Prix repérés : $107, $153 (environ 144 €)
-   - Description (traduite automatiquement) : /PRNewswire/ -- ForgiveCo, une société d'utilité publique, a annoncé aujourd'hui que 107 millions de dollars de dettes médicales ont été effacées pour les anciens combattants américains.
-   - Extrait d'origine : /PRNewswire/ -- ForgiveCo, a public benefit corporation, today announced that $107 million in medical debt has been eliminated for American military veterans...
-22. **Pechugas de pollo a la plancha (con los trucos para que queden súper jugosas)** [62534fa6acbe] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+21. **Pechugas de pollo a la plancha (con los trucos para que queden súper jugosas)** [62534fa6acbe] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/recetas-de-carnes-y-aves/pechugas-pollo-a-plancha-trucos-queden-super-jugosas
    - Produit / marque devinés : Pechugas /  
    - Prix repérés : 20 euros, 200 euros (environ 200 €)
    - Description (traduite automatiquement) : Les blancs de poulet sont l’une des viandes les plus polyvalentes et les plus faciles à intégrer à notre menu quotidien.
    - Extrait d'origine : Las pechugas de pollo son una de las carnes más versátiles y fáciles de incorporar a nuestro menú diario. Sin embargo, al tratarse de una pieza magra, pueden...
-23. **BrewBird Office Coffee Brewer** [ea49c39ba5ae] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
+22. **BrewBird Office Coffee Brewer** [ea49c39ba5ae] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
    - Lien : https://thegadgetflow.com/product/brewbird-office-coffee-brewer/
    - Produit / marque devinés : BrewBird Office Coffee Brewer /  
    - Site de la marque (deviné) : https://brewbird.com
    - Description (traduite automatiquement) : La machine à café de bureau BrewBird prépare du café filtre à partir de dosettes de grains entiers en 60 secondes. Découvrez comment cet abonnement mensuel fonctionne pour les bureaux.
    - Extrait d'origine : BrewBird office coffee brewer brews pour-over coffee from whole-bean pods in 60 seconds. See how this monthly plan works for offices.
-24. **Heirloom designs Ardan as a workplace robot "you’ll want to hug"** [45e05cd92f6d] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
+23. **Heirloom designs Ardan as a workplace robot "you’ll want to hug"** [45e05cd92f6d] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/
    - Produit / marque devinés : Heirloom /  
    - Description (traduite automatiquement) : Le studio de design londonien Heirloom et la start-up de la Silicon Valley Verne Robotics ont mis au point un robot ludique alimenté par l'IA, qui vise à offrir une alternative moins inquiétante aux machines humanoïdes.
    - Extrait d'origine : London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines. The post Heirloom designs Ardan as a workplace robot "you’
-25. **煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。** [f8a8eb12c12b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+24. **煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。** [f8a8eb12c12b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://camp-fire.jp/projects/999610/view
    - Produit / marque devinés : 煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。 /  (JP)
    - Financement participatif : https://camp-fire.jp/projects/999610/view
    - Prix repérés : 0 円, 100,000円, 100,000 円, 18,480円 (environ 576 €)
    - Description (traduite automatiquement) : Vous pouvez cuisiner tout en vérifiant la cuisson à travers le récipient en verre, ce qui vous permet d'être tranquille même avec des ingrédients que vous utilisez pour la première fois.
    - Extrait d'origine : 本格焼肉を煙や匂いを気にせず自宅で楽しみたい一人暮らしの方やカップルにおすすめ！ガラス容器越しに焼き具合を確認しながら調理できるので、初めての食材でも安心。時間や予算を気にせず、特別な食卓をお手頃価格で実現するネップウ調理器です。
-26. **ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。** [c01950dba632] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+25. **ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。** [c01950dba632] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTE91ak5pV3g1LWZjRTVjejEyNXdpelJzbjA2bGVaZkIxaU83SzlGUFRWRElFZ1pBVUlYOU5HSWh3QW1mTnFmUG5sOGp1Z1EwVmNrb3lB?oc=5
    - Produit / marque devinés : ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。 /  
    - Prix repérés : 631,600 円, 300,000円, 300,000 円, 600,000円 (environ 1728 €)
    - Description (traduite automatiquement) : Avec le café et les mugs des petits hermines, apportez un peu de bonheur à chaque journée.
    - Extrait d'origine : かなンボさんの愛らしいオコジョの世界観を、毎日使えるコーヒー＆マグで届けたい。オコジョをモチーフとするオンラインショップ「okojoya（おこじょ屋）」の最初のクラウドファンディングです。ドリップバッグやマグカップのほか、かなンボさんのイラストのさまざまなリターンを、2027年3月にお届けします。
-27. **TiltPeel — The Kitchen Peeler That Skips the Blade Swap** [2f9c6f9f7895] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+26. **TiltPeel — The Kitchen Peeler That Skips the Blade Swap** [2f9c6f9f7895] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
    - Produit / marque devinés : TiltPeel / Great Peak Industries Ltd. 
    - Campagne : 3715.0 HKD collectés sur 32500.0 (11 %), 14 contributeurs, fin 2027-02-12
    - Financement participatif : https://kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
    - Description (traduite automatiquement) : Ajustez l’angle, pas la lame. Un seul éplucheur, toutes les épaisseurs : pas d’interruption de 30 secondes.
    - Extrait d'origine : Adjust the angle, not the blade. One peeler, every thickness — no 30-second interruption.
-28. **Integrated Kitchen Ventilation - Ciarra Introduces Its ONE Downdraft Induction Cooktop (TrendHunter.com)** [9a682c5cc42e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+27. **Integrated Kitchen Ventilation - Ciarra Introduces Its ONE Downdraft Induction Cooktop (TrendHunter.com)** [9a682c5cc42e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/integrated-kitchen-ventilation
    - Produit / marque devinés : Integrated Kitchen Ventilation /  
    - Description (traduite automatiquement) : Ventilation de cuisine intégrée : Ciarra présente sa table de cuisson à induction ONE avec aspiration descendante (TrendHunter.com).
    - Extrait d'origine : Ciarra’s ONE downdraft cooktop combines induction cooking with built-in ventilation, replacing the traditional overhead hood with a Plasma+ System that draws…
-29. **The ForgeWheel: Hand-Forged Damascus Pizza Cutter** [edf79e616689] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+28. **The ForgeWheel: Hand-Forged Damascus Pizza Cutter** [edf79e616689] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/nexbuy1/the-forgewheel-hand-forged-damascus-pizza-cutter
    - Produit / marque devinés : The ForgeWheel / Javed 
    - Campagne : 351.0 USD collectés sur 1800.0 (20 %), 3 contributeurs, fin 2027-01-21
    - Financement participatif : https://kickstarter.com/projects/nexbuy1/the-forgewheel-hand-forged-damascus-pizza-cutter
    - Description (traduite automatiquement) : Lame rotative en acier de Damas avec manche en bois dur exotique et étui en cuir cousu à la main.
    - Extrait d'origine : Damascus steel rotary blade with an exotic hardwood handle and hand-stitched leather sheath
-30. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+29. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSmlWazF1YnVBb3NxWEpmZmhld3hFby1jRHdBa3BrOTNnbV9adEVmck9TR1BUWmRWQXNNOGRzVElVLWFuNUxRSEJtMXIzVktPZlZvbXhR?oc=5
    - Produit / marque devinés : 테팔 /  
    - Description (traduite automatiquement) : Tefal lance sa « poêle de 7e génération » dotée de technologies innovantes.
    - Extrait d'origine : 기업 이모저모
-31. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+30. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/orblue-camping-utensil-set/745377/
    - Produit / marque devinés : Orblue Camping Utensil Set /  
    - Prix repérés : $9.99 (environ 9 €)
    - Description (traduite automatiquement) : Cet ensemble d’ustensiles pliants d’Orblue comprend quatre ustensiles pour les repas en plein air.
    - Extrait d'origine : This folding tool set from Orblue packs in four utensils for outdoor meals. It includes a stainless steel fork, spoon, and a knife that doubles as a
-32. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+31. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/mofma_morks-dripper_review/
    - Produit / marque devinés : かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア /  
    - Prix repérés : 1,100円, 500円, 900円, 2,200円 (environ 6 €)
    - Description (traduite automatiquement) : Un look mignon et des performances réelles.
    - Extrait d'origine : 重量わずか6gのMOFMA製ポリプロピレン製ドリッパーは、税込1,100円という価格でアウトドアでのコーヒー抽出を快適にする。
+32. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.thekitchn.com/clean-baking-sheet-hydrogen-peroxide-baking-soda-trick-23862350?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
+   - Produit / marque devinés : This Ingenious /  
+   - Prix repérés : $2, $5 (environ 5 €)
+   - Description (traduite automatiquement) : Cette astuce ingénieuse à 2 $ a rendu mes plaques de cuisson comme neuves.
+   - Extrait d'origine : It was unrecognizable afterwards.
 33. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/
    - Produit / marque devinés : コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット /  
