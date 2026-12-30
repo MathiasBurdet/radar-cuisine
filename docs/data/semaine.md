@@ -1,6 +1,6 @@
-# Radar cuisine : base de la semaine (au 29/12/2026)
+# Radar cuisine : base de la semaine (au 30/12/2026)
 
-41 nouveautés repérées en 7 jours, dont 34 candidates (hors marques connues et produits déjà cités).
+40 nouveautés repérées en 7 jours, dont 33 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -16,21 +16,14 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Aussi dans : ASCII.jp : https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZeFNpNG1NLUVDb2pvaVVDMUxUUjkyRXplZW5DZDB4eGJ6NG1oMzEyWC14ZUpXOUc0TVhpbVpKV0N3bmxVbjdmUUIzV2hTcDBpV2pfSw?oc=5
    - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE53YzVzT0ZiZ25pRjZDUXp3bi1keTE2M2p6Smk3YzZ0MkxKZnlwV0dBM0ppRGF2VUJGYl95bG9IQWpHaHRGUVR3?oc=5
    - Aussi dans : えんウチ : https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGVi1Cc1M2WnVYQWdzdkF0RFRORnMwdjd4bUk1TlpnMDdJUG94N01YVS01MDdQRS1kUE50ZmFGaVVJc2VRWGg0NnJPTFRmUUdtR0s3cTUwMGRoUnY5R1g0OW9ydGtTd9IBa0FVX3lxTE5ETEd0MWJYU0VmTzh6MlAtUm1qR3JhNV9vZEVrSnBqN2pCdmtRNTBLdnYtSEpMRmZaWUVub1gwUTVmWjFBRm56d25ObDhtLWFVbC1qSzRtMUhaTms5ajhTenFPVFZjbFhXZWlz?oc=5
-2. **After Reinventing the Kitchen Knife, Scott Heimendinger Wants to Help You Sharpen Yours** [eb004b4766d8] : potentiel 71/100 (taille 14, France 20, boutique 20, intérêt 4, prête 13)
-   - Lien : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/
-   - Produit / marque devinés : After Reinventing /  
-   - Prix repérés : $50 (environ 47 €)
-   - Description (traduite automatiquement) : Après avoir réinventé le couteau de cuisine, Scott Heimendinger veut vous aider à aiguiser le vôtre.
-   - Sortie : 1er décembre 2026 (source : https://thespoon.tech/after-reinventing-the-kitchen-knife-scott-heimendinger-wants-to-help-you-sharpen-yours/ ; phrase : « December 1, 2026 AI Is The Technology Finally Ready to Deliver on the Promise of the Smart Kitchen? »)
-   - Extrait d'origine : Last year, longtime kitchen tech inventor Scott Heimendinger unveiled his attempt to reinvent one of the oldest kitchen tools by making it vibrate 40,000 times per second. Now, the founder […]
-3. **Zevac: 80kPa Cordless Vacuum Sealer for Everyday Freshness** [6679e0f08c4d] : potentiel 60/100 (taille 16, France 10, boutique 10, intérêt 13, prête 11)
+2. **Zevac: 80kPa Cordless Vacuum Sealer for Everyday Freshness** [6679e0f08c4d] : potentiel 60/100 (taille 16, France 10, boutique 10, intérêt 13, prête 11)
    - Lien : https://www.kickstarter.com/projects/1518124506/zevac-80kpa-cordless-vacuum-sealer-for-everyday-freshness
    - Produit / marque devinés : Zevac / Zevac 
-   - Campagne : 6697.0 USD collectés sur 1500.0 (446 %), 81 contributeurs, fin 2027-01-09
+   - Campagne : 9514.0 USD collectés sur 1500.0 (634 %), 117 contributeurs, fin 2027-01-09
    - Financement participatif : https://kickstarter.com/projects/1518124506/zevac-80kpa-cordless-vacuum-sealer-for-everyday-freshness
    - Description (traduite automatiquement) : Aspiration puissante de 80 kPa | Modes sec et humide | Batterie rechargeable de 3 000 mAh | Système d’aspiration externe | Corps compact en alliage d’aluminium.
    - Extrait d'origine : 80kPa Powerful Suction | Dry & Moist Modes | 3000mAh Rechargeable Battery | External Vacuum System | Compact Aluminum Alloy Body
-4. **応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場** [3f806d321c4d] : potentiel 58/100 (taille 16, France 10, boutique 6, intérêt 20, prête 6)
+3. **応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場** [3f806d321c4d] : potentiel 58/100 (taille 16, France 10, boutique 6, intérêt 20, prête 6)
    - Lien : https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZcWRjQlF1VGpnQXY3UFc0TzFJbE9ZM1R3MUdlR0NRTlRReHExSXJJdTNncGZyRWVESXhUNTdHZ0tUNW5acUdjb0RVcFRxZThOSU9nV1ZJeHNESy1TdTVyN2JaR1cwdnl0RDlnNkl2UHdKQms5dWZ2UFVkbw?oc=5
    - Produit / marque devinés : 応援購入総額1億2 /  
    - Financement participatif : https://makuake.com/project/titan-fryingpan_en
@@ -39,32 +32,38 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Extrait d'origine : 『応援購入総額1億2,175万円突破！8,858人が支持したチタンフライパン「チタパン」がMakuakeに再登場』の記事ページです。
    - Aussi dans : イザ！ : https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZR3MzX2Y2RkFhQ1BQc0JIdlRiZU9lZ3l0WjlYNmNTX2dXRFY5T2drM1lIRENfeWlwOWFZWVVMa3BhZTBYX1hrTFZSVTVmU09fclYtT0ZyY3IyZkl1TnN3NmtJX2FEWFNTd0V6a1dHZE9mbGo2cGtrQnRn?oc=5
    - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaDQ1S09PVC1ZaWwxQXFVd1pfQmRQRTJLX0ZxbE12ZlVkR3I2OHZrWkpzN0tqa1hFT2xzeGdBbEJrdURoclY4?oc=5
-5. **塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売** [f45ec4d6feb7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
+4. **塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売** [f45ec4d6feb7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
    - Lien : https://news.google.com/rss/articles/CBMie0FVX3lxTFBjcEM2S2tSNm1KLUdtb0JqbnMzTnptRHZJcENCbTZ6b2stV29zNjhCcURpUzZjZXlNREM1ekF6dmhXRTItQllTOHFJcThtQWlqRGFLVFlnTE8tOUxCWTY3Z2ZMTzk0Mzh1SGZ5ajlzNGREY3FxZ0tSTzlEYw?oc=5
    - Produit / marque devinés : 塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売 /  
    - Prix repérés :  (environ 51 €)
    - Extrait d'origine : 塗らないから、剥がれない。祖父母世代の給食の「金色」を孫世代の食卓へ｜雪平鍋「KOGANE」1月11日まで先行販売 ニコニコニュース
    - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE5fTllMVzBZdkEzZ1hMNW0zM2U5LUpGdlRnbUktb1czOUI5UDBES0ZwVndBcTlzM3UyZzhqTWVRM0RNdDdnVmt3?oc=5
-6. **Ruko R1 Mini Robot Dog** [6183a888fca7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
+5. **Ruko R1 Mini Robot Dog** [6183a888fca7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
    - Lien : https://thegadgetflow.com/product/ruko-r1-mini-robot-dog/
    - Produit / marque devinés : Ruko R1 Mini /  
    - Site de la marque (deviné) : https://ruko.net
    - Prix repérés : $ 59.99, $ 49.99 (environ 56 €)
    - Description (traduite automatiquement) : Le Mini Chien Robot Ruko R1 est un petit animal de compagnie robotisé programmable destiné aux enfants âgés de 3 ans et plus. Il effectue des tours et raconte des histoires sur commande.
    - Extrait d'origine : A 6-inch robot dog for kids 3+ that follows a remote, a gesture watch, or touch, and runs programmed tricks and stories for up to 50 minutes of play.
-7. **Scarab: 3D Printable Arduino SCARA Robot Arm DIY** [6d18c9f4c0ba] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
+6. **Scarab: 3D Printable Arduino SCARA Robot Arm DIY** [6d18c9f4c0ba] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
    - Lien : https://www.kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy
    - Produit / marque devinés : Scarab / Simone 
-   - Campagne : 1659.0 EUR collectés sur 500.0 (332 %), 33 contributeurs, fin 2027-01-26
+   - Campagne : 1883.0 EUR collectés sur 500.0 (377 %), 39 contributeurs, fin 2027-01-26
    - Financement participatif : https://kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy
    - Description (traduite automatiquement) : Un bras robotique de bureau que vous imprimez vous-même. Il trie les pièces à l'aide de l'appareil photo de votre téléphone, joue au morpion et fonctionne dans votre navigateur.
    - Extrait d'origine : A desk robot arm you print yourself. It sorts parts with your phone camera, plays tic-tac-toe and runs in your browser.
-8. **お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい** [0127de17eb53] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
+7. **お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい** [0127de17eb53] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://www.lifehacker.jp/article/machi-ya-nomati-review-974971/
    - Produit / marque devinés : お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい /  
    - Prix repérés : 12,000円, 9,660円, 9,660 円 (environ 56 €)
    - Description (traduite automatiquement) : J'ai essayé la planche à découper en titane pur « NOMA Ti », d'une épaisseur d'environ 0,6 mm et d'un poids d'environ 146 g.
    - Extrait d'origine : 厚さ約0.6mm、重さ約146gの純チタン製まな板「NOMA Ti」を使ってみました。気になる包丁の刃当たりから、お手入れのしやすさ、食器としての使い勝手までご紹介します。
+8. **Booster K1 Humanoid Robot** [b411f81348d5] : potentiel 47/100 (taille 10, France 10, boutique 10, intérêt 4, prête 13)
+   - Lien : https://thegadgetflow.com/product/booster-k1-humanoid-robot/
+   - Produit / marque devinés : Booster K1 Humanoid Robot /  
+   - Site de la marque (deviné) : https://booster.tech
+   - Description (traduite automatiquement) : Découvrez le Booster K1, un robot humanoïde de 94 cm qui marche, parle, danse et joue au football. Il exécute également les projets Python et C++.
+   - Extrait d'origine : Meet the Booster K1, a 37-inch humanoid robot that walks, talks, dances, and plays soccer. It also runs the Python and C++ projects.
 9. **Handcrafted Rain Drop Damascus Kitchen Knife Set – 360 L** [49a8bfd09a0f] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
    - Lien : https://www.kickstarter.com/projects/422683623/handcrafted-rain-drop-damascus-kitchen-knife-set-360-l
    - Produit / marque devinés : Handcrafted Rain Drop / Prima Victory 
@@ -106,13 +105,13 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 15. **x1 NEO Home Robot** [ca20546d3c46] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/x1-neo-home-robot-assistant/
    - Produit / marque devinés : x1 NEO Home Robot /  
-   - Prix repérés : $ 200.00 (environ 187 €)
+   - Prix repérés : $ 200.00 (environ 188 €)
    - Description (traduite automatiquement) : L’article « x1 NEO Home Robot » est apparu en premier sur Gadget Flow.
    - Extrait d'origine : NEO Home Robot handles chores, offers conversational assistance, and learns new skills over time. Soft, safe design with self-charging, app control.
 16. **Circle Invests in Variational to Scale USDC Derivatives Trading on Arc Blockchain** [9a9fbdde587c] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.crowdfundinsider.com/2026/12/331954-circle-invests-in-variational-to-scale-usdc-derivatives-trading-on-arc-blockchain/
    - Produit / marque devinés : Circle Invests /  
-   - Prix repérés : $100, $300, $200, $550 (environ 187 €)
+   - Prix repérés : $100, $300, $200, $550 (environ 188 €)
    - Description (traduite automatiquement) : Circle (NYSE : CRCL), l’émetteur du stablecoin USDC, a annoncé un engagement stratégique de 300 millions de dollars en faveur de Variational Research.
    - Extrait d'origine : Stablecoin USDC issuer Circle (NYSE: CRCL) has unveiled a $300 million strategic commitment to Variational Research. Announced on December 22, 2026, the
 17. **平日は全自動、休日はハンドドリップ。この1台のおかげで「朝のコーヒー生活」が広がった** [0987e953df07] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
@@ -130,13 +129,13 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 19. **Wyze Launches Muscle Scale to Protect Against Muscle Loss and Monitor Fat Loss at Home** [023c3f927496] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261228371023/en/Wyze-Launches-Muscle-Scale-to-Protect-Against-Muscle-Loss-and-Monitor-Fat-Loss-at-Home/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : Wyze Launches Muscle /  
-   - Prix repérés : $119.98 (environ 112 €)
+   - Prix repérés : $119.98 (environ 113 €)
    - Description (traduite automatiquement) : Wyze, une entreprise qui s'emploie à rendre la technologie de la maison connectée accessible et sûre, a annoncé aujourd'hui le lancement de la balance Wyze Muscle Scale.
    - Extrait d'origine : SEATTLE--(BUSINESS WIRE)--Wyze, a company dedicated to making smart home technology accessible and safe, today announced the Wyze Muscle Scale. Designed for anyone focused on retaining or building muscle during a weight-loss or fitness jour
 20. **ForgiveCo Powers $107 Million in Veteran Debt Relief with Born Primitive, Black Rifle Coffee Company and Tony Robbins** [9152618342bc] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/forgiveco-powers-107-million-in-veteran-debt-relief-with-born-primitive-black-rifle-coffee-company-and-tony-robbins-302974112.html
    - Produit / marque devinés : ForgiveCo Powers /  
-   - Prix repérés : $107, $153 (environ 143 €)
+   - Prix repérés : $107, $153 (environ 144 €)
    - Description (traduite automatiquement) : /PRNewswire/ -- ForgiveCo, une société d'utilité publique, a annoncé aujourd'hui que 107 millions de dollars de dettes médicales ont été effacées pour les anciens combattants américains.
    - Extrait d'origine : /PRNewswire/ -- ForgiveCo, a public benefit corporation, today announced that $107 million in medical debt has been eliminated for American military veterans...
 21. **Pechugas de pollo a la plancha (con los trucos para que queden súper jugosas)** [62534fa6acbe] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
@@ -145,12 +144,12 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 20 euros, 200 euros (environ 200 €)
    - Description (traduite automatiquement) : Les blancs de poulet sont l’une des viandes les plus polyvalentes et les plus faciles à intégrer à notre menu quotidien.
    - Extrait d'origine : Las pechugas de pollo son una de las carnes más versátiles y fáciles de incorporar a nuestro menú diario. Sin embargo, al tratarse de una pieza magra, pueden...
-22. **Festive Christmas Mason Jar Decoration Ideas for a Picture-Perfect Layout** [f176f14e0a9c] : potentiel 44/100 (taille 10, France 10, boutique 10, intérêt 4, prête 10)
-   - Lien : https://www.homecrux.com/best-christmas-mason-jar-decoration-ideas/188083/
-   - Produit / marque devinés : Festive Christmas Mason /  
-   - Site de la marque (deviné) : https://masonjarcraftslove.com
-   - Description (traduite automatiquement) : Les bocaux en verre sont des éléments de décoration polyvalents et amusants à utiliser. Cet article, « Idées de décoration de Noël avec des bocaux en verre pour une mise en scène parfaite », est initialement paru sur Homecrux et…
-   - Extrait d'origine : You can consider creating a few Christmas mason jar decoration ideas to give a holiday boost to your decorations this season.
+22. **BrewBird Office Coffee Brewer** [ea49c39ba5ae] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
+   - Lien : https://thegadgetflow.com/product/brewbird-office-coffee-brewer/
+   - Produit / marque devinés : BrewBird Office Coffee Brewer /  
+   - Site de la marque (deviné) : https://brewbird.com
+   - Description (traduite automatiquement) : La machine à café de bureau BrewBird prépare du café filtre à partir de dosettes de grains entiers en 60 secondes. Découvrez comment cet abonnement mensuel fonctionne pour les bureaux.
+   - Extrait d'origine : BrewBird office coffee brewer brews pour-over coffee from whole-bean pods in 60 seconds. See how this monthly plan works for offices.
 23. **Heirloom designs Ardan as a workplace robot "you’ll want to hug"** [45e05cd92f6d] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/
    - Produit / marque devinés : Heirloom /  
@@ -172,7 +171,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 26. **TiltPeel — The Kitchen Peeler That Skips the Blade Swap** [2f9c6f9f7895] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
    - Produit / marque devinés : TiltPeel / Great Peak Industries Ltd. 
-   - Campagne : 2860.0 HKD collectés sur 32500.0 (9 %), 13 contributeurs, fin 2027-02-12
+   - Campagne : 3715.0 HKD collectés sur 32500.0 (11 %), 14 contributeurs, fin 2027-02-12
    - Financement participatif : https://kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
    - Description (traduite automatiquement) : Ajustez l’angle, pas la lame. Un seul éplucheur, toutes les épaisseurs : pas d’interruption de 30 secondes.
    - Extrait d'origine : Adjust the angle, not the blade. One peeler, every thickness — no 30-second interruption.
@@ -193,43 +192,36 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Produit / marque devinés : 테팔 /  
    - Description (traduite automatiquement) : Tefal lance sa « poêle de 7e génération » dotée de technologies innovantes.
    - Extrait d'origine : 기업 이모저모
-30. **InventHelp Inventor Develops Modified Food & Beverage Container (OCM-1777)** [094d9d3680bf] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
-   - Lien : https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-modified-food--beverage-container-ocm-1777-302972459.html
-   - Produit / marque devinés : InventHelp Inventor Develops /  
-   - Description (traduite automatiquement) : Un inventeur d'InventHelp met au point un récipient modifié pour aliments et boissons (OCM-1777).
-   - Extrait d'origine : PITTSBURGH, Dec. 22, 2026 /PRNewswire/ -- "I wanted to create an all-in-one food and beverage container that enables you to enjoy a drink and food item with one hand," said an inventor from Laguna Hills, California. As a result, they develo
-31. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+30. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/mofma_morks-dripper_review/
    - Produit / marque devinés : かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア /  
    - Prix repérés : 1,100円, 500円, 900円, 2,200円 (environ 6 €)
    - Description (traduite automatiquement) : Un look mignon et des performances réelles.
    - Extrait d'origine : 重量わずか6gのMOFMA製ポリプロピレン製ドリッパーは、税込1,100円という価格でアウトドアでのコーヒー抽出を快適にする。
-32. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+31. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/
    - Produit / marque devinés : コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット /  
    - Prix repérés : 1,575 円, 2,200円 (environ 13 €)
    - Description (traduite automatiquement) : Un pot écologique qui transforme le marc de café en désodorisant sans le faire sécher.
    - Extrait d'origine : マーナのコーヒーかす消臭ポットは、乾燥させずに湿ったままの豆かすをそのままセットできる陶磁器製の消臭アイテム。フィルターごと装填する手軽さで、玄関や冷蔵庫など場所を選ばず活用できます。
-33. **新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！** [86003cbabdae] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+32. **新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！** [86003cbabdae] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://prtimes.jp/main/html/rd/p/000000032.000178899.html
    - Produit / marque devinés : 新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！ /  
    - Prix repérés : 980円, 1,078円, 1,080円, 1,188円 (environ 6 €)
    - Description (traduite automatiquement) : La société Fujitatsu Co., Ltd. (siège social : Yokohama, préfecture de Kanagawa ; président-directeur général : Tomimichi Kawakami), qui développe la chaîne de restaurants « Shichirin Yakiniku An-An » dans tout le pays, lance une nouvelle activité de restauration...
    - Extrait d'origine : 株式会社富士達のプレスリリース（2026年12月23日 17時14分）新業態『もつ鍋・鉄板焼肉 もつ八』を「七輪焼肉 安安」の富士達が12月28日（月）にオープン！
-34. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+33. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/cozy-french-cottage-kitchen-before-after-23861686?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
-   - Prix repérés : $6,000, $11,000, $5,000 (environ 4683 €)
+   - Prix repérés : $6,000, $11,000, $5,000 (environ 4690 €)
    - Description (traduite automatiquement) : Lorsque la créatrice de contenu Adrienne et son mari ont acheté leur maison au Texas en 2019, la cuisine n'était pas exactement ce qu'ils recherchaient.
    - Extrait d'origine : With DIY stone walls!
 
 ## Produits plus anciens en hausse cette semaine
 
 - 【-20kPa強力真空×自動調整】ボタンひとつで鮮度を守る、真空キャニスター [61d6c2b45fcd] : potentiel 77/100, https://camp-fire.jp/projects/997865/view
-- [MorningArt] MAT-1100: 28-Year Yakiniku Expertise at Home [e49f2f632558] : potentiel 71/100, https://www.kickstarter.com/projects/moningart/low-smoke-yakiniku-grill-for-your-table
 - AMESUJI Knife: Japanese-Style Chef Knife Trio, Ebony Handles [f93edb039ecb] : potentiel 70/100, https://www.kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
 - ASMOKE Elite: AI-Powered Pellet Grill with Unlimited Flavor [8ed0b3d9b8d2] : potentiel 67/100, https://www.kickstarter.com/projects/asmoke/asmoke-elite-ai-powered-pellet-grill-with-unlimited-flavor-0
 - COCOMO: A Home Robot That Grows With Your Family [40eddbb5aaf7] : potentiel 62/100, https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you
-- MornBrew: Brew Hot Espresso Anywhere, Instantly [877b54d6659d] : potentiel 60/100, https://www.kickstarter.com/projects/727747423/mornbrew-brew-hot-espresso-anywhere-instantly
 - Transtek Launches TeleRPM Scale Gen 3 to Support Patient Engagement in Remote Weight Monitoring [bb0d2279b24a] : potentiel 50/100, https://www.prnewswire.com/news-releases/transtek-launches-telerpm-scale-gen-3-to-support-patient-engagement-in-remote-weight-monitoring-302967241.html
 - 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 [79b0e068ccce] : potentiel 48/100, https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
 - プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。 [b7f54668b692] : potentiel 47/100, https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISzdaemIxS0F4TGtpR3gya3hURXVBV2Q4RUxyRlJ1RkxDM0ZIN0VjVVl5alQ0SWE1djNkMkNpeGpNenVqZmFBUTFjWkZLWGZ4M1pCNw?oc=5
