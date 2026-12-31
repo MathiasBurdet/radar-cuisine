@@ -1,5 +1,92 @@
 [
  {
+  "id": "a396f84ae1e7",
+  "titre": "BoltzLog Flyer Oren Home Robot",
+  "resume": "Flyer Oren is a flying home robot from BoltzLog. The goal is a calm helper that moves through your rooms by air. Self-guided flight: BoltzLog is working on navigation through furnished rooms, so you wouldn’t need to pilot it by.. The post BoltzLog Flyer Oren Home Robot appeared first on Gadget Flow .",
+  "lien": "https://thegadgetflow.com/product/flyer-oren-home-robot/",
+  "liens": [
+   "https://thegadgetflow.com/product/flyer-oren-home-robot"
+  ],
+  "image": "https://thegadgetflow.com/wp-content/uploads/2026/12/flyer-oren-home-robot-01.jpg",
+  "source": "Gadget Flow",
+  "type_source": "media gadgets",
+  "editeur": "",
+  "date_publication": "2026-12-31T21:00:13+00:00",
+  "vu_le": "2026-12-31T21:54:04+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
+  "categories": [
+   "Préparation"
+  ],
+  "financement": [],
+  "prix": [],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 30,
+  "score": 30,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Gadget Flow",
+    "editeur": "",
+    "titre": "BoltzLog Flyer Oren Home Robot",
+    "lien": "https://thegadgetflow.com/product/flyer-oren-home-robot/",
+    "date": "2026-12-31T21:00:13+00:00"
+   }
+  ],
+  "cle": [
+   "boltzlog",
+   "flyer",
+   "home",
+   "oren",
+   "robot"
+  ],
+  "nom_produit": "BoltzLog Flyer Oren",
+  "enrichi": "2026-12-31",
+  "lecture_v": 4,
+  "description": "Meet Flyer Oren, a flying home robot BoltzLog is developing for indoor life, with a fabric shell, four ducted fans, and self-guided flight.",
+  "site_marque": "https://boltzlog.com",
+  "contacts": {
+   "email": [
+    "market@boltzlog.com"
+   ],
+   "instagram": "https://www.instagram.com/boltzlog_official/",
+   "page_contact": "https://boltzlog.com/policies/contact-information"
+  },
+  "sortie_page": null,
+  "historique": {
+   "2026-12-31": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 47,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 10,
+   "interet": 4,
+   "pret": 13
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix inconnu",
+   "interet": "pas encore de signal mesuré",
+   "pret": "site de la marque trouvé, e-mail de la marque trouvé automatiquement"
+  },
+  "prix_eur": null,
+  "description_fr": {
+   "texte": "Découvrez Flyer Oren, un robot volant domestique que BoltzLog développe pour la vie en intérieur, doté d’une coque en tissu, de quatre ventilateurs canalisés et d’un système de vol autonome.",
+   "empreinte": "90934deb40",
+   "traduit": true,
+   "langue": "en"
+  }
+ },
+ {
   "id": "4e5f5317cd2f",
   "titre": "Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas",
   "resume": "Aunque muchos ya tendrán en menú pensado, a las puertas de las grandes comidas navideñas, cualquier receta que nos permita ahorrar tiempo en la cocina sin renunciar a un buen resultado merece nuestra atención , o como mínimo reconsiderarla. Más si cabe cuando se trata de un clásico del aperitivo español como la ensaladilla rusa, un plato que funciona igual de bien en una comida informal que entre los entrantes de una mesa de fiesta deluxe. Siempre se queda bien con una ensaladilla. Solo se usa el microondas El chef Jordi Cruz ha compartido en redes una manera de preparar este clásico en apenas",
@@ -13,7 +100,7 @@
   "editeur": "",
   "date_publication": "2026-12-31T10:00:52+00:00",
   "vu_le": "2026-12-31T13:14:13+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -199,7 +286,7 @@
   "editeur": "",
   "date_publication": "2026-12-31T02:50:00+00:00",
   "vu_le": "2026-12-31T09:04:06+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Préparation"
   ],
@@ -378,7 +465,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-31T01:18:48+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -451,9 +538,9 @@
   "pays": "JP",
   "fonds": {
    "devise": "JPY",
-   "collecte": 34880.0,
-   "contributeurs": 6.0,
-   "pourcentage": 348.0
+   "collecte": 40560.0,
+   "contributeurs": 7.0,
+   "pourcentage": 405.0
   },
   "enrichi": "2026-12-31",
   "lecture_v": 4,
@@ -465,8 +552,8 @@
   "historique": {
    "2026-12-31": {
     "sources": 1,
-    "collecte_eur": 203,
-    "contributeurs": 6.0
+    "collecte_eur": 235,
+    "contributeurs": 7.0
    }
   },
   "tendance": "",
@@ -482,7 +569,7 @@
    "taille": "campagne de financement participatif : marque jeune",
    "france": "non vérifié",
    "boutique": "prix d'environ 58 € : dans la cible 30 à 400 €",
-   "interet": "203 € collectés, objectif atteint à 348.0 %",
+   "interet": "235 € collectés, objectif atteint à 405.0 %",
    "pret": "cherche des revendeurs, campagne réussie : production probable"
   },
   "prix_eur": 58,
@@ -508,7 +595,7 @@
   "editeur": "",
   "date_publication": "2026-12-30T14:15:00+00:00",
   "vu_le": "2026-12-30T17:00:05+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -597,7 +684,7 @@
   "editeur": "",
   "date_publication": "2026-12-30T12:00:23+00:00",
   "vu_le": "2026-12-30T13:15:54+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -682,7 +769,7 @@
   "editeur": "",
   "date_publication": "2026-12-30T07:43:00+00:00",
   "vu_le": "2026-12-30T09:04:52+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Préparation"
   ],
@@ -900,7 +987,7 @@
   "editeur": "",
   "date_publication": "2026-12-30T01:00:41+00:00",
   "vu_le": "2026-12-30T01:21:54+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -991,7 +1078,7 @@
   "editeur": "",
   "date_publication": "2026-12-29T21:00:35+00:00",
   "vu_le": "2026-12-30T01:21:54+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Préparation"
   ],
@@ -1891,7 +1978,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T06:00:00+00:00",
   "vu_le": "2026-12-28T09:20:47+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Préparation"
   ],
@@ -2738,7 +2825,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T21:00:02+00:00",
   "vu_le": "2026-12-27T01:21:14+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -3068,7 +3155,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T17:30:54+00:00",
   "vu_le": "2026-12-26T20:50:39+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Préparation"
   ],
@@ -3557,7 +3644,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-26T13:05:13+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -4210,7 +4297,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T10:45:00+00:00",
   "vu_le": "2026-12-25T13:10:23+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Café et thé",
    "Cuisson"
@@ -6632,7 +6719,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T19:46:19+00:00",
   "vu_le": "2026-12-22T20:58:25+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -7881,7 +7968,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -11378,7 +11465,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -11670,7 +11757,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Conservation"
   ],
@@ -13079,7 +13166,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -17953,7 +18040,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -20206,7 +20293,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Préparation"
   ],
@@ -27089,7 +27176,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -32938,7 +33025,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Conservation"
   ],
@@ -49747,7 +49834,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -50001,7 +50088,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T21:54:04+00:00",
   "categories": [
    "Cuisson"
   ],

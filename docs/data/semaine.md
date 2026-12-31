@@ -19,7 +19,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 2. **正確な計量と美しいデザインをひとつに。毎日のコーヒーを特別にする計量スプーン** [5642261d563a] : potentiel 67/100 (taille 16, France 10, boutique 20, intérêt 10, prête 11)
    - Lien : https://camp-fire.jp/projects/1001711/view
    - Produit / marque devinés : 正確な計量と美しいデザインをひとつに。毎日のコーヒーを特別にする計量スプーン /  (JP)
-   - Campagne : 34880.0 JPY collectés sur None (348.0 %), 6.0 contributeurs, fin ?
+   - Campagne : 40560.0 JPY collectés sur None (405.0 %), 7.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/1001711/view
    - Prix repérés : 23,020 円, 10,000円, 10,000 円, 228円 (environ 58 €)
    - Description (traduite automatiquement) : Voici une cuillère-mesure conçue pour rechercher la précision et l'esthétique de l'extraction du café.
@@ -41,39 +41,38 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Aussi dans : イザ！ : https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZR3MzX2Y2RkFhQ1BQc0JIdlRiZU9lZ3l0WjlYNmNTX2dXRFY5T2drM1lIRENfeWlwOWFZWVVMa3BhZTBYX1hrTFZSVTVmU09fclYtT0ZyY3IyZkl1TnN3NmtJX2FEWFNTd0V6a1dHZE9mbGo2cGtrQnRn?oc=5
    - Aussi dans : Dellows News : https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaDQ1S09PVC1ZaWwxQXFVd1pfQmRQRTJLX0ZxbE12ZlVkR3I2OHZrWkpzN0tqa1hFT2xzeGdBbEJrdURoclY4?oc=5
    - Aussi dans : ニコニコニュース : https://news.google.com/rss/articles/CBMidkFVX3lxTE1LNmhsdE9MYkJwZGRJY3hXZUNHSkg1UHhDaEp2Y2MxcHByTnJnT2U4Qzk4dTlRRmp6dU5vckRhQzdhNU5na3Z3N21JSEpqM08yQy12dXdZVmJ2UmNfUXVneDgtTGV6cHF4LWxtdldDNi0ta3FLa0E?oc=5
-5. **Ruko R1 Mini Robot Dog** [6183a888fca7] : potentiel 57/100 (taille 10, France 10, boutique 20, intérêt 4, prête 13)
-   - Lien : https://thegadgetflow.com/product/ruko-r1-mini-robot-dog/
-   - Produit / marque devinés : Ruko R1 Mini /  
-   - Site de la marque (deviné) : https://ruko.net
-   - Prix repérés : $ 59.99, $ 49.99 (environ 57 €)
-   - Description (traduite automatiquement) : Le Mini Chien Robot Ruko R1 est un petit animal de compagnie robotisé programmable destiné aux enfants âgés de 3 ans et plus. Il effectue des tours et raconte des histoires sur commande.
-   - Extrait d'origine : A 6-inch robot dog for kids 3+ that follows a remote, a gesture watch, or touch, and runs programmed tricks and stories for up to 50 minutes of play.
-6. **【日本の伝統技術】フィルター不要、注ぐだけで雑味を抑え甘みの際立つコーヒーに。** [1fee07391d9c] : potentiel 57/100 (taille 16, France 10, boutique 20, intérêt 4, prête 7)
+5. **【日本の伝統技術】フィルター不要、注ぐだけで雑味を抑え甘みの際立つコーヒーに。** [1fee07391d9c] : potentiel 57/100 (taille 16, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XR3NYUjVyT25BRFI5Sm5MWVcwbXRfN3l3SEtWX0RqSV9vclZ5MFRzcTJpYnIwVkRvNy0wZFpLOUtia1I5dVdTcVo4UERkUDdOaVgweA?oc=5
    - Produit / marque devinés : 【日本の伝統技術】フィルター不要、注ぐだけで雑味を抑え甘みの際立つコーヒーに。 /  
    - Prix repérés : 0 円, 10,000円, 10,000 円, 228円 (environ 90 €)
    - Description (traduite automatiquement) : Pas besoin de filtre : il suffit de verser l'eau pour obtenir un café sans arrière-goût et à la douceur prononcée.
    - Extrait d'origine : 紙フィルター不要で、準備から後片付けまで手軽に楽しめる新しいコーヒーアイテム。セラミックフィルターが雑味を抑え、コーヒー本来の甘みを引き立て、クリアでバランスの良い一杯を実現します。フィルター・カップ・ポットが一体となったオールインワン設計で、毎日のコーヒータイムはもちろん、持ち運びにも便利です。
-7. **Sea at Sunset — Flame & Wave Damascus Chef’s Knives** [756ed69bcd47] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
+6. **Sea at Sunset — Flame & Wave Damascus Chef’s Knives** [756ed69bcd47] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
    - Lien : https://www.kickstarter.com/projects/1662040240/impressionist-sunset-over-the-sea
    - Produit / marque devinés : Sea at Sunset / Tiger Kitchenware 
    - Campagne : 13599.0 HKD collectés sur 3000.0 (453 %), 12 contributeurs, fin 2027-01-13
    - Financement participatif : https://kickstarter.com/projects/1662040240/impressionist-sunset-over-the-sea
    - Description (traduite automatiquement) : Trois aciers, 80 couches pliées et forgées, un brunissage thermique : tout cela évoque un ciel embrasé au coucher du soleil et une mer rouge orangée.
    - Extrait d'origine : Three steels, 80 folded and forged layers, heat bluing—evoking a fiery sunset sky and an orange-red sea.
-8. **Scarab: 3D Printable Arduino SCARA Robot Arm DIY** [6d18c9f4c0ba] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
+7. **Scarab: 3D Printable Arduino SCARA Robot Arm DIY** [6d18c9f4c0ba] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
    - Lien : https://www.kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy
    - Produit / marque devinés : Scarab / Simone 
    - Campagne : 1962.0 EUR collectés sur 500.0 (392 %), 42 contributeurs, fin 2027-01-26
    - Financement participatif : https://kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy
    - Description (traduite automatiquement) : Un bras robotique de bureau que vous imprimez vous-même. Il trie les pièces à l'aide de l'appareil photo de votre téléphone, joue au morpion et fonctionne dans votre navigateur.
    - Extrait d'origine : A desk robot arm you print yourself. It sorts parts with your phone camera, plays tic-tac-toe and runs in your browser.
-9. **お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい** [0127de17eb53] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
+8. **お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい** [0127de17eb53] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
    - Lien : https://www.lifehacker.jp/article/machi-ya-nomati-review-974971/
    - Produit / marque devinés : お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい /  
    - Prix repérés : 12,000円, 9,660円, 9,660 円 (environ 56 €)
    - Description (traduite automatiquement) : J'ai essayé la planche à découper en titane pur « NOMA Ti », d'une épaisseur d'environ 0,6 mm et d'un poids d'environ 146 g.
    - Extrait d'origine : 厚さ約0.6mm、重さ約146gの純チタン製まな板「NOMA Ti」を使ってみました。気になる包丁の刃当たりから、お手入れのしやすさ、食器としての使い勝手までご紹介します。
+9. **BoltzLog Flyer Oren Home Robot** [a396f84ae1e7] : potentiel 47/100 (taille 10, France 10, boutique 10, intérêt 4, prête 13)
+   - Lien : https://thegadgetflow.com/product/flyer-oren-home-robot/
+   - Produit / marque devinés : BoltzLog Flyer Oren /  
+   - Site de la marque (deviné) : https://boltzlog.com
+   - Description (traduite automatiquement) : Découvrez Flyer Oren, un robot volant domestique que BoltzLog développe pour la vie en intérieur, doté d’une coque en tissu, de quatre ventilateurs canalisés et d’un système de vol autonome.
+   - Extrait d'origine : Meet Flyer Oren, a flying home robot BoltzLog is developing for indoor life, with a fabric shell, four ducted fans, and self-guided flight.
 10. **Booster K1 Humanoid Robot** [b411f81348d5] : potentiel 47/100 (taille 10, France 10, boutique 10, intérêt 4, prête 13)
    - Lien : https://thegadgetflow.com/product/booster-k1-humanoid-robot/
    - Produit / marque devinés : Booster K1 Humanoid Robot /  
