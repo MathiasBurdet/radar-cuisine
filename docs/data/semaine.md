@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 31/12/2026)
 
-40 nouveautés repérées en 7 jours, dont 36 candidates (hors marques connues et produits déjà cités).
+41 nouveautés repérées en 7 jours, dont 37 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -218,19 +218,25 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : 1,100円, 500円, 900円, 2,200円 (environ 6 €)
    - Description (traduite automatiquement) : Un look mignon et des performances réelles.
    - Extrait d'origine : 重量わずか6gのMOFMA製ポリプロピレン製ドリッパーは、税込1,100円という価格でアウトドアでのコーヒー抽出を快適にする。
-34. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+34. **Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas** [4e5f5317cd2f] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+   - Lien : https://www.directoalpaladar.com/consumidores/jordi-cruz-tiene-truco-perfecto-para-preparar-ensaladilla-rusa-bar-15-minutos-solo-micro-ollas
+   - Produit / marque devinés : Jordi Cruz /  
+   - Prix repérés : 3 euros (environ 3 €)
+   - Description (traduite automatiquement) : Bien que beaucoup aient déjà leur menu en tête, à l'approche des grands repas de Noël, toute recette qui nous permet de gagner du temps en cuisine sans renoncer à…
+   - Extrait d'origine : Aunque muchos ya tendrán en menú pensado, a las puertas de las grandes comidas navideñas, cualquier receta que nos permita ahorrar tiempo en la cocina sin...
+35. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/clean-baking-sheet-hydrogen-peroxide-baking-soda-trick-23862350?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : This Ingenious /  
    - Prix repérés : $2, $5 (environ 5 €)
    - Description (traduite automatiquement) : Cette astuce ingénieuse à 2 $ a rendu mes plaques de cuisson comme neuves.
    - Extrait d'origine : It was unrecognizable afterwards.
-35. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+36. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/
    - Produit / marque devinés : コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット /  
    - Prix repérés : 1,575 円, 2,200円 (environ 13 €)
    - Description (traduite automatiquement) : Un pot écologique qui transforme le marc de café en désodorisant sans le faire sécher.
    - Extrait d'origine : マーナのコーヒーかす消臭ポットは、乾燥させずに湿ったままの豆かすをそのままセットできる陶磁器製の消臭アイテム。フィルターごと装填する手軽さで、玄関や冷蔵庫など場所を選ばず活用できます。
-36. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+37. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/cozy-french-cottage-kitchen-before-after-23861686?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Prix repérés : $6,000, $11,000, $5,000 (environ 4718 €)
    - Description (traduite automatiquement) : Lorsque la créatrice de contenu Adrienne et son mari ont acheté leur maison au Texas en 2019, la cuisine n'était pas exactement ce qu'ils recherchaient.

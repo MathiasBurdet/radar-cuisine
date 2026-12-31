@@ -1,5 +1,98 @@
 [
  {
+  "id": "4e5f5317cd2f",
+  "titre": "Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas",
+  "resume": "Aunque muchos ya tendrán en menú pensado, a las puertas de las grandes comidas navideñas, cualquier receta que nos permita ahorrar tiempo en la cocina sin renunciar a un buen resultado merece nuestra atención , o como mínimo reconsiderarla. Más si cabe cuando se trata de un clásico del aperitivo español como la ensaladilla rusa, un plato que funciona igual de bien en una comida informal que entre los entrantes de una mesa de fiesta deluxe. Siempre se queda bien con una ensaladilla. Solo se usa el microondas El chef Jordi Cruz ha compartido en redes una manera de preparar este clásico en apenas",
+  "lien": "https://www.directoalpaladar.com/consumidores/jordi-cruz-tiene-truco-perfecto-para-preparar-ensaladilla-rusa-bar-15-minutos-solo-micro-ollas",
+  "liens": [
+   "https://directoalpaladar.com/consumidores/jordi-cruz-tiene-truco-perfecto-para-preparar-ensaladilla-rusa-bar-15-minutos-solo-micro-ollas"
+  ],
+  "image": "https://i.blogs.es/643c5e/fotojet-67-/1024_2000.jpeg",
+  "source": "Directo al Paladar (Espagne)",
+  "type_source": "media cuisine",
+  "editeur": "",
+  "date_publication": "2026-12-31T10:00:52+00:00",
+  "vu_le": "2026-12-31T13:14:13+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
+  "categories": [
+   "Cuisson"
+  ],
+  "financement": [],
+  "prix": [
+   "3 euros"
+  ],
+  "grand_groupe": "",
+  "exclu": false,
+  "raisons_exclusion": [],
+  "deja_cite": false,
+  "score_base": 26,
+  "score": 26,
+  "nb_sources": 1,
+  "mentions": [
+   {
+    "source": "Directo al Paladar (Espagne)",
+    "editeur": "",
+    "titre": "Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas",
+    "lien": "https://www.directoalpaladar.com/consumidores/jordi-cruz-tiene-truco-perfecto-para-preparar-ensaladilla-rusa-bar-15-minutos-solo-micro-ollas",
+    "date": "2026-12-31T10:00:52+00:00"
+   }
+  ],
+  "cle": [
+   "bar",
+   "con",
+   "cruz",
+   "ensaladilla",
+   "jordi",
+   "micro",
+   "minutos",
+   "ollas",
+   "para",
+   "perfecto",
+   "preparar",
+   "rusa",
+   "sin",
+   "solo",
+   "tiene",
+   "truco",
+   "una"
+  ],
+  "nom_produit": "Jordi Cruz",
+  "enrichi": "2026-12-31",
+  "lecture_v": 4,
+  "description": "Aunque muchos ya tendrán en menú pensado, a las puertas de las grandes comidas navideñas, cualquier receta que nos permita ahorrar tiempo en la cocina sin...",
+  "sortie_page": null,
+  "historique": {
+   "2026-12-31": {
+    "sources": 1,
+    "collecte_eur": null,
+    "contributeurs": null
+   }
+  },
+  "tendance": "",
+  "potentiel": 32,
+  "sous_notes": {
+   "taille": 10,
+   "france": 10,
+   "boutique": 6,
+   "interet": 4,
+   "pret": 2
+  },
+  "raisons": {
+   "taille": "taille inconnue",
+   "france": "non vérifié",
+   "boutique": "prix d'environ 3 € : hors de la cible 30 à 400 €",
+   "interet": "pas encore de signal mesuré",
+   "pret": "aucune information pour l'instant"
+  },
+  "prix_eur": 3,
+  "description_fr": {
+   "texte": "Bien que beaucoup aient déjà leur menu en tête, à l'approche des grands repas de Noël, toute recette qui nous permet de gagner du temps en cuisine sans renoncer à…",
+   "empreinte": "9881c711b2",
+   "traduit": true,
+   "langue": "es"
+  }
+ },
+ {
   "id": "dd53584f69ec",
   "titre": "Building on OlloNi SS1 Pre-Orders, OlloBot to Debut Two New Robots to CES 2027",
   "resume": "SHENZHEN, China and LAS VEGAS, Dec. 31, 2026 /PRNewswire/ -- AI companion robot brand OlloBot will unveil two new additions to its home robots lineup at CES 2027 in Las Vegas: OlloTi, a concept for its second-generation home companion robot, and OlloNeon, a functional desktop companion...",
@@ -14,7 +107,7 @@
   "editeur": "",
   "date_publication": "2026-12-31T08:05:00+00:00",
   "vu_le": "2026-12-31T09:04:06+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -106,7 +199,7 @@
   "editeur": "",
   "date_publication": "2026-12-31T02:50:00+00:00",
   "vu_le": "2026-12-31T09:04:06+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -285,7 +378,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-31T01:18:48+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -415,7 +508,7 @@
   "editeur": "",
   "date_publication": "2026-12-30T14:15:00+00:00",
   "vu_le": "2026-12-30T17:00:05+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -504,7 +597,7 @@
   "editeur": "",
   "date_publication": "2026-12-30T12:00:23+00:00",
   "vu_le": "2026-12-30T13:15:54+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -589,7 +682,7 @@
   "editeur": "",
   "date_publication": "2026-12-30T07:43:00+00:00",
   "vu_le": "2026-12-30T09:04:52+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -807,7 +900,7 @@
   "editeur": "",
   "date_publication": "2026-12-30T01:00:41+00:00",
   "vu_le": "2026-12-30T01:21:54+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -898,7 +991,7 @@
   "editeur": "",
   "date_publication": "2026-12-29T21:00:35+00:00",
   "vu_le": "2026-12-30T01:21:54+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -987,7 +1080,7 @@
   "editeur": "",
   "date_publication": "2026-12-29T18:30:00+00:00",
   "vu_le": "2026-12-29T20:57:59+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -1798,7 +1891,7 @@
   "editeur": "",
   "date_publication": "2026-12-28T06:00:00+00:00",
   "vu_le": "2026-12-28T09:20:47+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -2645,7 +2738,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T21:00:02+00:00",
   "vu_le": "2026-12-27T01:21:14+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Café et thé",
    "Boissons"
@@ -2975,7 +3068,7 @@
   "editeur": "",
   "date_publication": "2026-12-26T17:30:54+00:00",
   "vu_le": "2026-12-26T20:50:39+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -3464,7 +3557,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-26T13:05:13+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -4117,7 +4210,7 @@
   "editeur": "",
   "date_publication": "2026-12-25T10:45:00+00:00",
   "vu_le": "2026-12-25T13:10:23+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Café et thé",
    "Cuisson"
@@ -6539,7 +6632,7 @@
   "editeur": "",
   "date_publication": "2026-12-22T19:46:19+00:00",
   "vu_le": "2026-12-22T20:58:25+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -7788,7 +7881,7 @@
   "editeur": "",
   "date_publication": "2026-12-21T19:00:00+00:00",
   "vu_le": "2026-12-21T20:56:58+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -11285,7 +11378,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T14:00:00+00:00",
   "vu_le": "2026-12-18T16:52:38+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -11577,7 +11670,7 @@
   "editeur": "",
   "date_publication": "2026-12-18T11:30:00+00:00",
   "vu_le": "2026-12-18T13:12:42+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Conservation"
   ],
@@ -12986,7 +13079,7 @@
   "editeur": "",
   "date_publication": "2026-12-17T18:45:09+00:00",
   "vu_le": "2026-12-17T20:54:59+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Ustensiles"
   ],
@@ -17860,7 +17953,7 @@
   "editeur": "",
   "date_publication": "2026-12-15T18:56:08+00:00",
   "vu_le": "2026-12-15T21:29:11+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -20113,7 +20206,7 @@
   "editeur": "",
   "date_publication": "2026-12-14T09:00:00+00:00",
   "vu_le": "2026-12-14T14:12:59+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Préparation"
   ],
@@ -25686,7 +25779,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T18:37:15+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Boissons"
   ],
@@ -25895,7 +25988,7 @@
   "editeur": "",
   "date_publication": "2026-12-10T20:24:23+00:00",
   "vu_le": "2026-12-10T21:37:39+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Café et thé",
    "Préparation",
@@ -26996,7 +27089,7 @@
   "editeur": "CAMPFIRE",
   "date_publication": null,
   "vu_le": "2026-12-10T06:00:29+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Cuisson"
   ],
@@ -32845,7 +32938,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-08T05:23:07+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Conservation"
   ],
@@ -49654,7 +49747,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Café et thé"
   ],
@@ -49908,7 +50001,7 @@
   "editeur": "flyingV",
   "date_publication": null,
   "vu_le": "2026-12-01T22:07:18+00:00",
-  "vu_dernier": "2026-12-31T09:04:06+00:00",
+  "vu_dernier": "2026-12-31T13:14:13+00:00",
   "categories": [
    "Cuisson"
   ],
