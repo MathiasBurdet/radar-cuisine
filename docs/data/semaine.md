@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 31/12/2026)
 
-40 nouveautés repérées en 7 jours, dont 35 candidates (hors marques connues et produits déjà cités).
+38 nouveautés repérées en 7 jours, dont 34 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -19,7 +19,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 2. **正確な計量と美しいデザインをひとつに。毎日のコーヒーを特別にする計量スプーン** [5642261d563a] : potentiel 67/100 (taille 16, France 10, boutique 20, intérêt 10, prête 11)
    - Lien : https://camp-fire.jp/projects/1001711/view
    - Produit / marque devinés : 正確な計量と美しいデザインをひとつに。毎日のコーヒーを特別にする計量スプーン /  (JP)
-   - Campagne : 23020.0 JPY collectés sur None (230.0 %), 4.0 contributeurs, fin ?
+   - Campagne : 28700.0 JPY collectés sur None (287.0 %), 5.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/1001711/view
    - Prix repérés : 23,020 円, 10,000円, 10,000 円, 228円 (environ 58 €)
    - Description (traduite automatiquement) : Voici une cuillère-mesure conçue pour rechercher la précision et l'esthétique de l'extraction du café.
@@ -190,43 +190,36 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Produit / marque devinés : Integrated Kitchen Ventilation /  
    - Description (traduite automatiquement) : Ventilation de cuisine intégrée : Ciarra présente sa table de cuisson à induction ONE avec aspiration descendante (TrendHunter.com).
    - Extrait d'origine : Ciarra’s ONE downdraft cooktop combines induction cooking with built-in ventilation, replacing the traditional overhead hood with a Plasma+ System that draws…
-29. **The ForgeWheel: Hand-Forged Damascus Pizza Cutter** [edf79e616689] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
-   - Lien : https://www.kickstarter.com/projects/nexbuy1/the-forgewheel-hand-forged-damascus-pizza-cutter
-   - Produit / marque devinés : The ForgeWheel / Javed 
-   - Campagne : 351.0 USD collectés sur 1800.0 (20 %), 3 contributeurs, fin 2027-01-21
-   - Financement participatif : https://kickstarter.com/projects/nexbuy1/the-forgewheel-hand-forged-damascus-pizza-cutter
-   - Description (traduite automatiquement) : Lame rotative en acier de Damas avec manche en bois dur exotique et étui en cuir cousu à la main.
-   - Extrait d'origine : Damascus steel rotary blade with an exotic hardwood handle and hand-stitched leather sheath
-30. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+29. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSmlWazF1YnVBb3NxWEpmZmhld3hFby1jRHdBa3BrOTNnbV9adEVmck9TR1BUWmRWQXNNOGRzVElVLWFuNUxRSEJtMXIzVktPZlZvbXhR?oc=5
    - Produit / marque devinés : 테팔 /  
    - Description (traduite automatiquement) : Tefal lance sa « poêle de 7e génération » dotée de technologies innovantes.
    - Extrait d'origine : 기업 이모저모
-31. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+30. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/orblue-camping-utensil-set/745377/
    - Produit / marque devinés : Orblue Camping Utensil Set /  
    - Prix repérés : $9.99 (environ 9 €)
    - Description (traduite automatiquement) : Cet ensemble d’ustensiles pliants d’Orblue comprend quatre ustensiles pour les repas en plein air.
    - Extrait d'origine : This folding tool set from Orblue packs in four utensils for outdoor meals. It includes a stainless steel fork, spoon, and a knife that doubles as a
-32. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+31. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/mofma_morks-dripper_review/
    - Produit / marque devinés : かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア /  
    - Prix repérés : 1,100円, 500円, 900円, 2,200円 (environ 6 €)
    - Description (traduite automatiquement) : Un look mignon et des performances réelles.
    - Extrait d'origine : 重量わずか6gのMOFMA製ポリプロピレン製ドリッパーは、税込1,100円という価格でアウトドアでのコーヒー抽出を快適にする。
-33. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+32. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/clean-baking-sheet-hydrogen-peroxide-baking-soda-trick-23862350?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : This Ingenious /  
    - Prix repérés : $2, $5 (environ 5 €)
    - Description (traduite automatiquement) : Cette astuce ingénieuse à 2 $ a rendu mes plaques de cuisson comme neuves.
    - Extrait d'origine : It was unrecognizable afterwards.
-34. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+33. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/
    - Produit / marque devinés : コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット /  
    - Prix repérés : 1,575 円, 2,200円 (environ 13 €)
    - Description (traduite automatiquement) : Un pot écologique qui transforme le marc de café en désodorisant sans le faire sécher.
    - Extrait d'origine : マーナのコーヒーかす消臭ポットは、乾燥させずに湿ったままの豆かすをそのままセットできる陶磁器製の消臭アイテム。フィルターごと装填する手軽さで、玄関や冷蔵庫など場所を選ばず活用できます。
-35. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+34. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/cozy-french-cottage-kitchen-before-after-23861686?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Prix repérés : $6,000, $11,000, $5,000 (environ 4718 €)
    - Description (traduite automatiquement) : Lorsque la créatrice de contenu Adrienne et son mari ont acheté leur maison au Texas en 2019, la cuisine n'était pas exactement ce qu'ils recherchaient.
@@ -242,6 +235,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 - OHLA: The Mixer That Talks Back [585bb40bc7f8] : potentiel 52/100, https://www.kickstarter.com/projects/ohla/ohla-the-mixer-that-talks-back
 - 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 [79b0e068ccce] : potentiel 48/100, https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
 - プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。 [b7f54668b692] : potentiel 47/100, https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISzdaemIxS0F4TGtpR3gya3hURXVBV2Q4RUxyRlJ1RkxDM0ZIN0VjVVl5alQ0SWE1djNkMkNpeGpNenVqZmFBUTFjWkZLWGZ4M1pCNw?oc=5
+- Titaner MEG: 67-Layer VG10 Damascus Kitchen Knives [7a8ab40c6110] : potentiel 36/100, https://www.kickstarter.com/projects/titanermeg/titaner-meg-67-layer-vg10-damascus-kitchen-knives
 - Healthy vegan plant based nut spreads made by stone grinder [79a384941ac6] : potentiel 36/100, https://www.kickstarter.com/projects/vegannutspread/healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder
 
 ## Écartées automatiquement (marque connue ou déjà cité)
@@ -250,4 +244,3 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 - All-Black Cookware Capsules - Caraway Unveils the Caviar Collection for Elevated Cooking (TrendHunter.com) (marque connue : Caraway) : https://www.trendhunter.com/trends/caviar-collection
 - 湯沸かしも一人鍋も低温調理もこれ1台でこなすアイリスオーヤマ「クッキングケトル」が34％オフ！ (marque connue : アイリスオーヤマ) : https://getnavi.jp/appliances/1127171/
 - 烤箱能辨識食材、洗衣機能偵測衣物材質！三星 CES 2027 預告新一代 AI 家電 (marque connue : 三星) : https://www.techbang.com/posts/135997-samsung-ces-2027-ai-home-appliances
-- Titaner MEG: 67-Layer VG10 Damascus Kitchen Knives (marque connue : Titaner) : https://www.kickstarter.com/projects/titanermeg/titaner-meg-67-layer-vg10-damascus-kitchen-knives
