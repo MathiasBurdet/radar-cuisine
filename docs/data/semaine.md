@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 31/12/2026)
 
-38 nouveautés repérées en 7 jours, dont 34 candidates (hors marques connues et produits déjà cités).
+40 nouveautés repérées en 7 jours, dont 36 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -19,7 +19,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 2. **正確な計量と美しいデザインをひとつに。毎日のコーヒーを特別にする計量スプーン** [5642261d563a] : potentiel 67/100 (taille 16, France 10, boutique 20, intérêt 10, prête 11)
    - Lien : https://camp-fire.jp/projects/1001711/view
    - Produit / marque devinés : 正確な計量と美しいデザインをひとつに。毎日のコーヒーを特別にする計量スプーン /  (JP)
-   - Campagne : 28700.0 JPY collectés sur None (287.0 %), 5.0 contributeurs, fin ?
+   - Campagne : 34880.0 JPY collectés sur None (348.0 %), 6.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/1001711/view
    - Prix repérés : 23,020 円, 10,000円, 10,000 円, 228円 (environ 58 €)
    - Description (traduite automatiquement) : Voici une cuillère-mesure conçue pour rechercher la précision et l'esthétique de l'extraction du café.
@@ -165,61 +165,72 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Produit / marque devinés : Heirloom /  
    - Description (traduite automatiquement) : Le studio de design londonien Heirloom et la start-up de la Silicon Valley Verne Robotics ont mis au point un robot ludique alimenté par l'IA, qui vise à offrir une alternative moins inquiétante aux machines humanoïdes.
    - Extrait d'origine : London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines. The post Heirloom designs Ardan as a workplace robot "you’
-25. **煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。** [f8a8eb12c12b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+25. **Building on OlloNi SS1 Pre-Orders, OlloBot to Debut Two New Robots to CES 2027** [dd53584f69ec] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
+   - Lien : https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976906.html
+   - Produit / marque devinés : Building /  
+   - Description (traduite automatiquement) : S’appuyant sur les précommandes de l’OlloNi SS1, OlloBot lancera deux nouveaux robots au CES 2027.
+   - Extrait d'origine : /PRNewswire/ -- AI companion robot brand OlloBot will unveil two new additions to its home robots lineup at CES 2027 in Las Vegas: OlloTi, a concept for its...
+   - Aussi dans : PR Newswire - Consommation : https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976903.html
+26. **煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。** [f8a8eb12c12b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://camp-fire.jp/projects/999610/view
    - Produit / marque devinés : 煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。 /  (JP)
    - Financement participatif : https://camp-fire.jp/projects/999610/view
    - Prix repérés : 0 円, 100,000円, 100,000 円, 18,480円 (environ 581 €)
    - Description (traduite automatiquement) : Vous pouvez cuisiner tout en vérifiant la cuisson à travers le récipient en verre, ce qui vous permet d'être tranquille même avec des ingrédients que vous utilisez pour la première fois.
    - Extrait d'origine : 本格焼肉を煙や匂いを気にせず自宅で楽しみたい一人暮らしの方やカップルにおすすめ！ガラス容器越しに焼き具合を確認しながら調理できるので、初めての食材でも安心。時間や予算を気にせず、特別な食卓をお手頃価格で実現するネップウ調理器です。
-26. **ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。** [c01950dba632] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+27. **ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。** [c01950dba632] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTE91ak5pV3g1LWZjRTVjejEyNXdpelJzbjA2bGVaZkIxaU83SzlGUFRWRElFZ1pBVUlYOU5HSWh3QW1mTnFmUG5sOGp1Z1EwVmNrb3lB?oc=5
    - Produit / marque devinés : ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。 /  
    - Prix repérés : 631,600 円, 300,000円, 300,000 円, 600,000円 (environ 1742 €)
    - Description (traduite automatiquement) : Avec le café et les mugs des petits hermines, apportez un peu de bonheur à chaque journée.
    - Extrait d'origine : かなンボさんの愛らしいオコジョの世界観を、毎日使えるコーヒー＆マグで届けたい。オコジョをモチーフとするオンラインショップ「okojoya（おこじょ屋）」の最初のクラウドファンディングです。ドリップバッグやマグカップのほか、かなンボさんのイラストのさまざまなリターンを、2027年3月にお届けします。
-27. **TiltPeel — The Kitchen Peeler That Skips the Blade Swap** [2f9c6f9f7895] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+28. **TiltPeel — The Kitchen Peeler That Skips the Blade Swap** [2f9c6f9f7895] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
    - Produit / marque devinés : TiltPeel / Great Peak Industries Ltd. 
    - Campagne : 3715.0 HKD collectés sur 32500.0 (11 %), 14 contributeurs, fin 2027-02-12
    - Financement participatif : https://kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
    - Description (traduite automatiquement) : Ajustez l’angle, pas la lame. Un seul éplucheur, toutes les épaisseurs : pas d’interruption de 30 secondes.
    - Extrait d'origine : Adjust the angle, not the blade. One peeler, every thickness — no 30-second interruption.
-28. **Integrated Kitchen Ventilation - Ciarra Introduces Its ONE Downdraft Induction Cooktop (TrendHunter.com)** [9a682c5cc42e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+29. **Integrated Kitchen Ventilation - Ciarra Introduces Its ONE Downdraft Induction Cooktop (TrendHunter.com)** [9a682c5cc42e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/integrated-kitchen-ventilation
    - Produit / marque devinés : Integrated Kitchen Ventilation /  
    - Description (traduite automatiquement) : Ventilation de cuisine intégrée : Ciarra présente sa table de cuisson à induction ONE avec aspiration descendante (TrendHunter.com).
    - Extrait d'origine : Ciarra’s ONE downdraft cooktop combines induction cooking with built-in ventilation, replacing the traditional overhead hood with a Plasma+ System that draws…
-29. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+30. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSmlWazF1YnVBb3NxWEpmZmhld3hFby1jRHdBa3BrOTNnbV9adEVmck9TR1BUWmRWQXNNOGRzVElVLWFuNUxRSEJtMXIzVktPZlZvbXhR?oc=5
    - Produit / marque devinés : 테팔 /  
    - Description (traduite automatiquement) : Tefal lance sa « poêle de 7e génération » dotée de technologies innovantes.
    - Extrait d'origine : 기업 이모저모
-30. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+31. **Stage Humanoid Robots - AGIBOT Develops NORA For Live Shows And Audience Interaction (TrendHunter.com)** [6c1d06204307] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+   - Lien : https://www.trendhunter.com/trends/stage-humanoid-robots
+   - Produit / marque devinés : Stage Humanoid Robots /  
+   - Description (traduite automatiquement) : Robots humanoïdes de scène - AGIBOT développe NORA pour les spectacles en direct et l'interaction avec le public (TrendHunter.com).
+   - Extrait d'origine : AGIBOT has built NORA as a humanoid robot designed for live performances, using its WITA-Omni AI system to coordinate speech, gestures and facial expressions…
+32. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/orblue-camping-utensil-set/745377/
    - Produit / marque devinés : Orblue Camping Utensil Set /  
    - Prix repérés : $9.99 (environ 9 €)
    - Description (traduite automatiquement) : Cet ensemble d’ustensiles pliants d’Orblue comprend quatre ustensiles pour les repas en plein air.
    - Extrait d'origine : This folding tool set from Orblue packs in four utensils for outdoor meals. It includes a stainless steel fork, spoon, and a knife that doubles as a
-31. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+33. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/mofma_morks-dripper_review/
    - Produit / marque devinés : かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア /  
    - Prix repérés : 1,100円, 500円, 900円, 2,200円 (environ 6 €)
    - Description (traduite automatiquement) : Un look mignon et des performances réelles.
    - Extrait d'origine : 重量わずか6gのMOFMA製ポリプロピレン製ドリッパーは、税込1,100円という価格でアウトドアでのコーヒー抽出を快適にする。
-32. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+34. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/clean-baking-sheet-hydrogen-peroxide-baking-soda-trick-23862350?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : This Ingenious /  
    - Prix repérés : $2, $5 (environ 5 €)
    - Description (traduite automatiquement) : Cette astuce ingénieuse à 2 $ a rendu mes plaques de cuisson comme neuves.
    - Extrait d'origine : It was unrecognizable afterwards.
-33. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+35. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/
    - Produit / marque devinés : コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット /  
    - Prix repérés : 1,575 円, 2,200円 (environ 13 €)
    - Description (traduite automatiquement) : Un pot écologique qui transforme le marc de café en désodorisant sans le faire sécher.
    - Extrait d'origine : マーナのコーヒーかす消臭ポットは、乾燥させずに湿ったままの豆かすをそのままセットできる陶磁器製の消臭アイテム。フィルターごと装填する手軽さで、玄関や冷蔵庫など場所を選ばず活用できます。
-34. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+36. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/cozy-french-cottage-kitchen-before-after-23861686?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Prix repérés : $6,000, $11,000, $5,000 (environ 4718 €)
    - Description (traduite automatiquement) : Lorsque la créatrice de contenu Adrienne et son mari ont acheté leur maison au Texas en 2019, la cuisine n'était pas exactement ce qu'ils recherchaient.
