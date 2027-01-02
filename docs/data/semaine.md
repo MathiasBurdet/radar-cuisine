@@ -1,6 +1,6 @@
-# Radar cuisine : base de la semaine (au 01/01/2027)
+# Radar cuisine : base de la semaine (au 02/01/2027)
 
-42 nouveautés repérées en 7 jours, dont 40 candidates (hors marques connues et produits déjà cités).
+43 nouveautés repérées en 7 jours, dont 41 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -52,19 +52,20 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Financement participatif : https://kickstarter.com/projects/1662040240/impressionist-sunset-over-the-sea
    - Description (traduite automatiquement) : Trois aciers, 80 couches pliées et forgées, un brunissage thermique : tout cela évoque un ciel embrasé au coucher du soleil et une mer rouge orangée.
    - Extrait d'origine : Three steels, 80 folded and forged layers, heat bluing—evoking a fiery sunset sky and an orange-red sea.
-7. **Scarab: 3D Printable Arduino SCARA Robot Arm DIY** [6d18c9f4c0ba] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
+7. **Handcrafted Rain Drop Damascus Kitchen Knife Set – 360 L** [49a8bfd09a0f] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
+   - Lien : https://www.kickstarter.com/projects/422683623/handcrafted-rain-drop-damascus-kitchen-knife-set-360-l
+   - Produit / marque devinés : Handcrafted Rain Drop / Prima Victory 
+   - Campagne : 2360.0 USD collectés sur 999.0 (236 %), 11 contributeurs, fin 2027-01-29
+   - Financement participatif : https://kickstarter.com/projects/422683623/handcrafted-rain-drop-damascus-kitchen-knife-set-360-l
+   - Description (traduite automatiquement) : Dotés de lames en acier de Damas superposées magnifiquement travaillées, arborant un superbe motif Rain Drop, associées à des manches en Micarta pCanvas.
+   - Extrait d'origine : Featuring beautifully crafted layered Damascus steel blades with a stunning Rain Drop pattern, paired with pCanvas Micarta handles.
+8. **Scarab: 3D Printable Arduino SCARA Robot Arm DIY** [6d18c9f4c0ba] : potentiel 52/100 (taille 16, France 10, boutique 10, intérêt 10, prête 6)
    - Lien : https://www.kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy
    - Produit / marque devinés : Scarab / Simone 
    - Campagne : 1962.0 EUR collectés sur 500.0 (392 %), 42 contributeurs, fin 2027-01-26
    - Financement participatif : https://kickstarter.com/projects/sc96/scarab-3d-printable-arduino-scara-robot-arm-diy
    - Description (traduite automatiquement) : Un bras robotique de bureau que vous imprimez vous-même. Il trie les pièces à l'aide de l'appareil photo de votre téléphone, joue au morpion et fonctionne dans votre navigateur.
    - Extrait d'origine : A desk robot arm you print yourself. It sorts parts with your phone camera, plays tic-tac-toe and runs in your browser.
-8. **お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい** [0127de17eb53] : potentiel 51/100 (taille 10, France 10, boutique 20, intérêt 4, prête 7)
-   - Lien : https://www.lifehacker.jp/article/machi-ya-nomati-review-974971/
-   - Produit / marque devinés : お皿感覚で洗える。燕生まれの極薄チタンまな板が、毎日のちょい切りにちょうどいい /  
-   - Prix repérés : 12,000円, 9,660円, 9,660 円 (environ 56 €)
-   - Description (traduite automatiquement) : J'ai essayé la planche à découper en titane pur « NOMA Ti », d'une épaisseur d'environ 0,6 mm et d'un poids d'environ 146 g.
-   - Extrait d'origine : 厚さ約0.6mm、重さ約146gの純チタン製まな板「NOMA Ti」を使ってみました。気になる包丁の刃当たりから、お手入れのしやすさ、食器としての使い勝手までご紹介します。
 9. **高知珈琲フェスティバルで高知をコーヒーで盛り上げる２日間にします！** [9a5f82c2e129] : potentiel 48/100 (taille 16, France 10, boutique 16, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RaG9udHhCbXlTcGpRdXl5a3U4X25qb2U1MWdhRjM5dllTdFQ3ZUp6QmprOTZRVEdraVJrbHIyUmMzNkR1dTM4TUoyVnlpZWFmQXBaMg?oc=5
    - Produit / marque devinés : 高知珈琲フェスティバルで高知をコーヒーで盛り上げる２日間にします！ /  
@@ -158,100 +159,106 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Financement participatif : https://kickstarter.com/projects/498751871/previx-safer-easier-food-prep-with-less-knife-work
    - Description (traduite automatiquement) : Laissez PREVIX faire le plus dur du travail. Tranchez et râpez avec moins d'effort, réduisez la manipulation directe du couteau, gagnez du temps et gardez votre cuisine bien rangée.
    - Extrait d'origine : Let PREVIX do the hard work. Slice and shred with less effort, reduce direct knife handling, save time and keep your kitchen organized.
-24. **Handcrafted Rain Drop Damascus Kitchen Knife Set – 360 L** [49a8bfd09a0f] : potentiel 44/100 (taille 16, France 10, boutique 10, intérêt 6, prête 2)
-   - Lien : https://www.kickstarter.com/projects/422683623/handcrafted-rain-drop-damascus-kitchen-knife-set-360-l
-   - Produit / marque devinés : Handcrafted Rain Drop / Prima Victory 
-   - Campagne : 850.0 USD collectés sur 999.0 (85 %), 4 contributeurs, fin 2027-01-29
-   - Financement participatif : https://kickstarter.com/projects/422683623/handcrafted-rain-drop-damascus-kitchen-knife-set-360-l
-   - Description (traduite automatiquement) : Dotés de lames en acier de Damas superposées magnifiquement travaillées, arborant un superbe motif Rain Drop, associées à des manches en Micarta pCanvas.
-   - Extrait d'origine : Featuring beautifully crafted layered Damascus steel blades with a stunning Rain Drop pattern, paired with pCanvas Micarta handles.
-25. **BrewBird Office Coffee Brewer** [ea49c39ba5ae] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
+24. **Graphene Induction Hybrid Cooker** [43d61483b7c5] : potentiel 44/100 (taille 10, France 10, boutique 10, intérêt 4, prête 10)
+   - Lien : https://thegadgetflow.com/product/graphene-induction-hybrid-cooker-dual-heat-cooktop/
+   - Produit / marque devinés : Graphene Induction Hybrid Cooker /  
+   - Site de la marque (deviné) : https://graphenesq.co.kr
+   - Description (traduite automatiquement) : Découvrez comment la cuisinière hybride à induction et au graphène associe l’induction à la chaleur du graphène, de sorte que les casseroles magnétiques, en verre et en céramique peuvent partager une même zone de cuisson.
+   - Extrait d'origine : See how the Graphene Induction Hybrid Cooker pairs induction with graphene heat, so magnetic pans, glass, and ceramic can share one cooking zone.
+25. **The Detangling Lab | Can a robot learn to pull less?** [ccab3d93d9fa] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
+   - Lien : https://www.kickstarter.com/projects/alessandro-and-nuria/the-detangling-lab-can-a-robot-learn-to-pull-less
+   - Produit / marque devinés : The Detangling Lab / Alessandro & Nuria 
+   - Campagne : 0.0 USD collectés sur 15000.0 (0 %), 0 contributeurs, fin 2027-01-30
+   - Financement participatif : https://kickstarter.com/projects/alessandro-and-nuria/the-detangling-lab-can-a-robot-learn-to-pull-less
+   - Description (traduite automatiquement) : Contribuez à la création d’un laboratoire où l’IA teste les peignes et les mouvements sur des perruques synthétiques, en mesurant à la fois les nœuds restants et la force de traction.
+   - Extrait d'origine : Help build a lab where AI tests combs and motions on synthetic wigs, measuring both remaining tangles and pulling force.
+26. **BrewBird Office Coffee Brewer** [ea49c39ba5ae] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
    - Lien : https://thegadgetflow.com/product/brewbird-office-coffee-brewer/
    - Produit / marque devinés : BrewBird Office Coffee Brewer /  
    - Site de la marque (deviné) : https://brewbird.com
    - Description (traduite automatiquement) : La machine à café de bureau BrewBird prépare du café filtre à partir de dosettes de grains entiers en 60 secondes. Découvrez comment cet abonnement mensuel fonctionne pour les bureaux.
    - Extrait d'origine : BrewBird office coffee brewer brews pour-over coffee from whole-bean pods in 60 seconds. See how this monthly plan works for offices.
-26. **Heirloom designs Ardan as a workplace robot "you’ll want to hug"** [45e05cd92f6d] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
+27. **Heirloom designs Ardan as a workplace robot "you’ll want to hug"** [45e05cd92f6d] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/
    - Produit / marque devinés : Heirloom /  
    - Description (traduite automatiquement) : Le studio de design londonien Heirloom et la start-up de la Silicon Valley Verne Robotics ont mis au point un robot ludique alimenté par l'IA, qui vise à offrir une alternative moins inquiétante aux machines humanoïdes.
    - Extrait d'origine : London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines. The post Heirloom designs Ardan as a workplace robot "you’
-27. **Building on OlloNi SS1 Pre-Orders, OlloBot to Debut Two New Robots to CES 2027** [dd53584f69ec] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
+28. **Building on OlloNi SS1 Pre-Orders, OlloBot to Debut Two New Robots to CES 2027** [dd53584f69ec] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976906.html
    - Produit / marque devinés : Building /  
    - Description (traduite automatiquement) : S’appuyant sur les précommandes de l’OlloNi SS1, OlloBot lancera deux nouveaux robots au CES 2027.
    - Extrait d'origine : /PRNewswire/ -- AI companion robot brand OlloBot will unveil two new additions to its home robots lineup at CES 2027 in Las Vegas: OlloTi, a concept for its...
    - Aussi dans : PR Newswire - Consommation : https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976903.html
-28. **煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。** [f8a8eb12c12b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+29. **煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。** [f8a8eb12c12b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://camp-fire.jp/projects/999610/view
    - Produit / marque devinés : 煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。 /  (JP)
    - Financement participatif : https://camp-fire.jp/projects/999610/view
    - Prix repérés : 0 円, 100,000円, 100,000 円, 18,480円 (environ 581 €)
    - Description (traduite automatiquement) : Vous pouvez cuisiner tout en vérifiant la cuisson à travers le récipient en verre, ce qui vous permet d'être tranquille même avec des ingrédients que vous utilisez pour la première fois.
    - Extrait d'origine : 本格焼肉を煙や匂いを気にせず自宅で楽しみたい一人暮らしの方やカップルにおすすめ！ガラス容器越しに焼き具合を確認しながら調理できるので、初めての食材でも安心。時間や予算を気にせず、特別な食卓をお手頃価格で実現するネップウ調理器です。
-29. **ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。** [c01950dba632] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+30. **ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。** [c01950dba632] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTE91ak5pV3g1LWZjRTVjejEyNXdpelJzbjA2bGVaZkIxaU83SzlGUFRWRElFZ1pBVUlYOU5HSWh3QW1mTnFmUG5sOGp1Z1EwVmNrb3lB?oc=5
    - Produit / marque devinés : ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。 /  
    - Prix repérés : 631,600 円, 300,000円, 300,000 円, 600,000円 (environ 1743 €)
    - Description (traduite automatiquement) : Avec le café et les mugs des petits hermines, apportez un peu de bonheur à chaque journée.
    - Extrait d'origine : かなンボさんの愛らしいオコジョの世界観を、毎日使えるコーヒー＆マグで届けたい。オコジョをモチーフとするオンラインショップ「okojoya（おこじょ屋）」の最初のクラウドファンディングです。ドリップバッグやマグカップのほか、かなンボさんのイラストのさまざまなリターンを、2027年3月にお届けします。
-30. **TiltPeel — The Kitchen Peeler That Skips the Blade Swap** [2f9c6f9f7895] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
+31. **TiltPeel — The Kitchen Peeler That Skips the Blade Swap** [2f9c6f9f7895] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
    - Lien : https://www.kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
    - Produit / marque devinés : TiltPeel / Great Peak Industries Ltd. 
    - Campagne : 3985.0 HKD collectés sur 32500.0 (12 %), 16 contributeurs, fin 2027-02-12
    - Financement participatif : https://kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
    - Description (traduite automatiquement) : Ajustez l’angle, pas la lame. Un seul éplucheur, toutes les épaisseurs : pas d’interruption de 30 secondes.
    - Extrait d'origine : Adjust the angle, not the blade. One peeler, every thickness — no 30-second interruption.
-31. **Integrated Kitchen Ventilation - Ciarra Introduces Its ONE Downdraft Induction Cooktop (TrendHunter.com)** [9a682c5cc42e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+32. **Integrated Kitchen Ventilation - Ciarra Introduces Its ONE Downdraft Induction Cooktop (TrendHunter.com)** [9a682c5cc42e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/integrated-kitchen-ventilation
    - Produit / marque devinés : Integrated Kitchen Ventilation /  
    - Description (traduite automatiquement) : Ventilation de cuisine intégrée : Ciarra présente sa table de cuisson à induction ONE avec aspiration descendante (TrendHunter.com).
    - Extrait d'origine : Ciarra’s ONE downdraft cooktop combines induction cooking with built-in ventilation, replacing the traditional overhead hood with a Plasma+ System that draws…
-32. **最高提速 58 倍：Blender 新开源引擎 Tambora 登场，33 秒出 624 帧高清动画** [8bfd06b426a9] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+33. **最高提速 58 倍：Blender 新开源引擎 Tambora 登场，33 秒出 624 帧高清动画** [8bfd06b426a9] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.ithome.com/1/050/706.htm
    - Description (traduite automatiquement) : Le média spécialisé dans les technologies Wccftech a publié hier (le 31 décembre 2023) un article annonçant que le développeur indépendant ZDisket a lancé Tambora, un moteur de rendu gratuit et open source pour Blender, capable de réduire considérablement le temps de rendu des animations et de prendre en charge l’aperçu du ray tracing en temps réel.
    - Extrait d'origine : 科技媒体 Wccftech 昨日（2026 年 12 月 31 日）发布博文，报道称独立开发者 ZDisket 发布面向 Blender 的免费开源渲染引擎 Tambora，可以大幅缩短动画渲染时间，并支持实时光线追踪预览。
-33. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+34. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSmlWazF1YnVBb3NxWEpmZmhld3hFby1jRHdBa3BrOTNnbV9adEVmck9TR1BUWmRWQXNNOGRzVElVLWFuNUxRSEJtMXIzVktPZlZvbXhR?oc=5
    - Produit / marque devinés : 테팔 /  
    - Description (traduite automatiquement) : Tefal lance sa « poêle de 7e génération » dotée de technologies innovantes.
    - Extrait d'origine : 기업 이모저모
-34. **Stage Humanoid Robots - AGIBOT Develops NORA For Live Shows And Audience Interaction (TrendHunter.com)** [6c1d06204307] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+35. **Stage Humanoid Robots - AGIBOT Develops NORA For Live Shows And Audience Interaction (TrendHunter.com)** [6c1d06204307] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/stage-humanoid-robots
    - Produit / marque devinés : Stage Humanoid Robots /  
    - Description (traduite automatiquement) : Robots humanoïdes de scène - AGIBOT développe NORA pour les spectacles en direct et l'interaction avec le public (TrendHunter.com).
    - Extrait d'origine : AGIBOT has built NORA as a humanoid robot designed for live performances, using its WITA-Omni AI system to coordinate speech, gestures and facial expressions…
-35. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+36. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/orblue-camping-utensil-set/745377/
    - Produit / marque devinés : Orblue Camping Utensil Set /  
    - Prix repérés : $9.99 (environ 9 €)
    - Description (traduite automatiquement) : Cet ensemble d’ustensiles pliants d’Orblue comprend quatre ustensiles pour les repas en plein air.
    - Extrait d'origine : This folding tool set from Orblue packs in four utensils for outdoor meals. It includes a stainless steel fork, spoon, and a knife that doubles as a
-36. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+37. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/mofma_morks-dripper_review/
    - Produit / marque devinés : かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア /  
    - Prix repérés : 1,100円, 500円, 900円, 2,200円 (environ 6 €)
    - Description (traduite automatiquement) : Un look mignon et des performances réelles.
    - Extrait d'origine : 重量わずか6gのMOFMA製ポリプロピレン製ドリッパーは、税込1,100円という価格でアウトドアでのコーヒー抽出を快適にする。
-37. **Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas** [4e5f5317cd2f] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+38. **Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas** [4e5f5317cd2f] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/consumidores/jordi-cruz-tiene-truco-perfecto-para-preparar-ensaladilla-rusa-bar-15-minutos-solo-micro-ollas
    - Produit / marque devinés : Jordi Cruz /  
    - Prix repérés : 3 euros (environ 3 €)
    - Description (traduite automatiquement) : Bien que beaucoup aient déjà leur menu en tête, à l'approche des grands repas de Noël, toute recette qui nous permet de gagner du temps en cuisine sans renoncer à…
    - Extrait d'origine : Aunque muchos ya tendrán en menú pensado, a las puertas de las grandes comidas navideñas, cualquier receta que nos permita ahorrar tiempo en la cocina sin...
-38. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+39. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/clean-baking-sheet-hydrogen-peroxide-baking-soda-trick-23862350?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : This Ingenious /  
    - Prix repérés : $2, $5 (environ 5 €)
    - Description (traduite automatiquement) : Cette astuce ingénieuse à 2 $ a rendu mes plaques de cuisson comme neuves.
    - Extrait d'origine : It was unrecognizable afterwards.
-39. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+40. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/
    - Produit / marque devinés : コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット /  
    - Prix repérés : 1,575 円, 2,200円 (environ 13 €)
    - Description (traduite automatiquement) : Un pot écologique qui transforme le marc de café en désodorisant sans le faire sécher.
    - Extrait d'origine : マーナのコーヒーかす消臭ポットは、乾燥させずに湿ったままの豆かすをそのままセットできる陶磁器製の消臭アイテム。フィルターごと装填する手軽さで、玄関や冷蔵庫など場所を選ばず活用できます。
-40. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+41. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/cozy-french-cottage-kitchen-before-after-23861686?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Prix repérés : $6,000, $11,000, $5,000 (environ 4724 €)
    - Description (traduite automatiquement) : Lorsque la créatrice de contenu Adrienne et son mari ont acheté leur maison au Texas en 2019, la cuisine n'était pas exactement ce qu'ils recherchaient.
@@ -260,14 +267,11 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 ## Produits plus anciens en hausse cette semaine
 
 - 【日本初上陸】フッ素コーティング・鉛・カドミウム不使用。焼いて、そのまま食卓へ。セラミックフライパン「Jovie」が12月25日よりMakuakeにて先行販売開始。 [cb601f925ad9] : potentiel 72/100, https://prtimes.jp/main/html/rd/p/000002414.000032456.html
-- AMESUJI Knife: Japanese-Style Chef Knife Trio, Ebony Handles [f93edb039ecb] : potentiel 70/100, https://www.kickstarter.com/projects/siena0524/amesuji-3-piece-gyuto-slicer-and-petty-knife-set
 - ASMOKE Elite: AI-Powered Pellet Grill with Unlimited Flavor [8ed0b3d9b8d2] : potentiel 67/100, https://www.kickstarter.com/projects/asmoke/asmoke-elite-ai-powered-pellet-grill-with-unlimited-flavor-0
 - COCOMO: A Home Robot That Grows With Your Family [40eddbb5aaf7] : potentiel 62/100, https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you
 - Togu Whetstone & Santoku Knife Sharpening Starter Set [77b923a33f72] : potentiel 60/100, https://www.kickstarter.com/projects/10good/togu-starter-set-sharpen-your-santoku-with-confidence
 - OHLA: The Mixer That Talks Back [585bb40bc7f8] : potentiel 52/100, https://www.kickstarter.com/projects/ohla/ohla-the-mixer-that-talks-back
 - 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 [79b0e068ccce] : potentiel 48/100, https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
-- プロも愛する本格コーヒーミル富士珈機の「みるっこ」大阪府泉大津市のふるさと納税返礼品に再登場、イベントも開催。 [b7f54668b692] : potentiel 47/100, https://news.google.com/rss/articles/CBMiVEFVX3lxTFBISzdaemIxS0F4TGtpR3gya3hURXVBV2Q4RUxyRlJ1RkxDM0ZIN0VjVVl5alQ0SWE1djNkMkNpeGpNenVqZmFBUTFjWkZLWGZ4M1pCNw?oc=5
-- Titaner MEG: 67-Layer VG10 Damascus Kitchen Knives [7a8ab40c6110] : potentiel 36/100, https://www.kickstarter.com/projects/titanermeg/titaner-meg-67-layer-vg10-damascus-kitchen-knives
 - Healthy vegan plant based nut spreads made by stone grinder [79a384941ac6] : potentiel 36/100, https://www.kickstarter.com/projects/vegannutspread/healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder
 
 ## Écartées automatiquement (marque connue ou déjà cité)
