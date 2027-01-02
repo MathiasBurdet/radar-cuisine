@@ -1,6 +1,6 @@
 # Radar cuisine : base de la semaine (au 02/01/2027)
 
-43 nouveautés repérées en 7 jours, dont 41 candidates (hors marques connues et produits déjà cités).
+40 nouveautés repérées en 7 jours, dont 38 candidates (hors marques connues et produits déjà cités).
 Classement par note « potentiel agent » sur 100 : taille de la marque, absence en France, potentiel en boutique, intérêt du public, prête à démarcher (5 × 20).
 L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/verifications.json.
 
@@ -9,7 +9,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 1. **正確な計量と美しいデザインをひとつに。毎日のコーヒーを特別にする計量スプーン** [5642261d563a] : potentiel 74/100 (taille 16, France 10, boutique 20, intérêt 17, prête 11)
    - Lien : https://camp-fire.jp/projects/1001711/view
    - Produit / marque devinés : 正確な計量と美しいデザインをひとつに。毎日のコーヒーを特別にする計量スプーン /  (JP)
-   - Campagne : 58200.0 JPY collectés sur None (582.0 %), 10.0 contributeurs, fin ?
+   - Campagne : 64180.0 JPY collectés sur None (641.0 %), 11.0 contributeurs, fin ?
    - Financement participatif : https://camp-fire.jp/projects/1001711/view
    - Prix repérés : 23,020 円, 10,000円, 10,000 円, 228円 (environ 58 €)
    - Description (traduite automatiquement) : Voici une cuillère-mesure conçue pour rechercher la précision et l'esthétique de l'extraction du café.
@@ -97,168 +97,148 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
    - Prix repérés : $98 (environ 93 €)
    - Description (traduite automatiquement) : Récipients alimentaires peu encombrants - Cliik présente un ensemble de 14 pièces en verre qui s’empilent et s’emboîtent (TrendHunter.com).
    - Extrait d'origine : Cliik built its Stack 14-Piece Set for home cooks who want leftovers and meal prep to take up less room, using glass containers that stack neatly in the fridge…
-14. **Qooly°: The Smart Matcha Maker** [545542425e88] : potentiel 46/100 (taille 16, France 10, boutique 10, intérêt 4, prête 6)
-   - Lien : https://www.kickstarter.com/projects/qooly/qooly-the-smart-matcha-maker
-   - Produit / marque devinés : Qooly° / Qooly° 
-   - Campagne : 0.0 USD collectés sur 0.0 (None %), 0 contributeurs, fin ?
-   - Financement participatif : https://kickstarter.com/projects/qooly/qooly-the-smart-matcha-maker
-   - Description (traduite automatiquement) : Préparez un matcha de qualité café à la maison avec une mousse personnalisable, des modes de fouettage prédéfinis et une base conçue pour siroter ou verser.
-   - Extrait d'origine : Make café quality matcha at home with customizable foam, preset whisking modes, and one base designed for sipping or pouring.
-15. **コーヒーだけじゃない。料理やお酒のお湯割、白湯など適温にしてくれる電気ケトル** [da3fee926fcb] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+14. **コーヒーだけじゃない。料理やお酒のお湯割、白湯など適温にしてくれる電気ケトル** [da3fee926fcb] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/epeios_flow-m900_electric-kettle_review/
    - Produit / marque devinés : コーヒーだけじゃない。料理やお酒のお湯割、白湯など適温にしてくれる電気ケトル /  
    - Prix repérés : 14,960円, 2,200円 (environ 87 €)
    - Description (traduite automatiquement) : Avis sur la bouilloire électrique « Bouilloire à bec verseur | FLOW M900 » d'EPEIOS. Son prix commence à 14 960 yens et il permet de régler la température par incréments de 0,5 °C ainsi que d'effectuer une infusion goutte à goutte.
    - Extrait d'origine : EPEIOSの電気ケトル「ドリップケトル｜FLOW M900」のレビュー。価格は14,960円からで、0.5℃刻みの温度調整や点滴ドリップができる。機能だけでなく、キッチンに出しっぱなしにできるマットなデザイン性も魅力。
-16. **New TideSense Nano Module Gives Your Robot Live Position Maps** [d9123fc5b299] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+15. **New TideSense Nano Module Gives Your Robot Live Position Maps** [d9123fc5b299] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.geeky-gadgets.com/tidesense-nano-robotics-camera/
    - Produit / marque devinés : New TideSense Nano /  
    - Prix repérés : $69, $49.99 (environ 65 €)
    - Description (traduite automatiquement) : L’étalonnage doit correspondre à la configuration de la caméra, comme le conseille HumpbackLab, y compris après des modifications de la mise au point ou L’article Le nouveau module TideSense Nano fournit à votre robot des cartes de position en temps réel…
    - Extrait d'origine : HumpbackLab introduces TideSense Nano, an open-source hardware project that pairs an OV9281 camera with an IMU to estimate robotic orientation.
-17. **x1 NEO Home Robot** [ca20546d3c46] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+16. **x1 NEO Home Robot** [ca20546d3c46] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://thegadgetflow.com/product/x1-neo-home-robot-assistant/
    - Produit / marque devinés : x1 NEO Home Robot /  
    - Prix repérés : $ 200.00 (environ 189 €)
    - Description (traduite automatiquement) : L’article « x1 NEO Home Robot » est apparu en premier sur Gadget Flow.
    - Extrait d'origine : NEO Home Robot handles chores, offers conversational assistance, and learns new skills over time. Soft, safe design with self-charging, app control.
-18. **平日は全自動、休日はハンドドリップ。この1台のおかげで「朝のコーヒー生活」が広がった** [0987e953df07] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+17. **平日は全自動、休日はハンドドリップ。この1台のおかげで「朝のコーヒー生活」が広がった** [0987e953df07] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.lifehacker.jp/article/2612-panasonic-automatic-coffee-maker-review/
    - Produit / marque devinés : 平日は全自動、休日はハンドドリップ。この1台のおかげで「朝のコーヒー生活」が広がった /  
    - Prix repérés : 22,000 円, 3,980 円 (environ 128 €)
    - Description (traduite automatiquement) : En semaine, c'est entièrement automatique, et le week-end, c'est à la main.
    - Extrait d'origine : パナソニックの全自動コーヒーメーカーを導入した執筆者が、平日はマシンで効率化し休日はハンドドリップで楽しむ二刀流になった話です。
-19. **No metas los paños de cocina en la lavadora: el truco de 20 minutos para dejarlos como nuevos sin frotar** [51836514e5bf] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+18. **No metas los paños de cocina en la lavadora: el truco de 20 minutos para dejarlos como nuevos sin frotar** [51836514e5bf] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/limpieza-y-orden/no-metas-panos-cocina-lavadora-truco-20-minutos-para-dejarlos-como-nuevos-frotar
    - Produit / marque devinés : No /  
    - Prix repérés : 20 euros, 200 euros (environ 200 €)
    - Description (traduite automatiquement) : En effet, elles servent parfois à ne pas se brûler en sortant les pizzas du four et d’autres fois, elles servent aussi de chiffons d’essuyage après avoir passé l’éponge…
    - Extrait d'origine : Los paños de cocina se ensucian a una impresionante velocidad de crucero con la que es bastante difícil competir. Sus usos acaban siendo múltiples en la...
-20. **Wyze Launches Muscle Scale to Protect Against Muscle Loss and Monitor Fat Loss at Home** [023c3f927496] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+19. **Wyze Launches Muscle Scale to Protect Against Muscle Loss and Monitor Fat Loss at Home** [023c3f927496] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : http://www.businesswire.com/news/home/20261228371023/en/Wyze-Launches-Muscle-Scale-to-Protect-Against-Muscle-Loss-and-Monitor-Fat-Loss-at-Home/?feedref=JjAwJuNHiystnCoBq_hl-YorNIXXeJUidDamMzBr2lVrRA1xRkqfEfrAVCWz-Z_wrCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3ne1zTTrM-woVxs6_pUhglHIbE9ZC1pD3bt6lQgRU5j6g==
    - Produit / marque devinés : Wyze Launches Muscle /  
    - Prix repérés : $119.98 (environ 113 €)
    - Description (traduite automatiquement) : Wyze, une entreprise qui s'emploie à rendre la technologie de la maison connectée accessible et sûre, a annoncé aujourd'hui le lancement de la balance Wyze Muscle Scale.
    - Extrait d'origine : SEATTLE--(BUSINESS WIRE)--Wyze, a company dedicated to making smart home technology accessible and safe, today announced the Wyze Muscle Scale. Designed for anyone focused on retaining or building muscle during a weight-loss or fitness jour
-21. **Pechugas de pollo a la plancha (con los trucos para que queden súper jugosas)** [62534fa6acbe] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+20. **Pechugas de pollo a la plancha (con los trucos para que queden súper jugosas)** [62534fa6acbe] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/recetas-de-carnes-y-aves/pechugas-pollo-a-plancha-trucos-queden-super-jugosas
    - Produit / marque devinés : Pechugas /  
    - Prix repérés : 20 euros, 200 euros (environ 200 €)
    - Description (traduite automatiquement) : Les blancs de poulet sont l’une des viandes les plus polyvalentes et les plus faciles à intégrer à notre menu quotidien.
    - Extrait d'origine : Las pechugas de pollo son una de las carnes más versátiles y fáciles de incorporar a nuestro menú diario. Sin embargo, al tratarse de una pieza magra, pueden...
-22. **El pack retro de Create perfecto para el rincón del desayuno en la cocina** [6e2b85ec880d] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
+21. **El pack retro de Create perfecto para el rincón del desayuno en la cocina** [6e2b85ec880d] : potentiel 46/100 (taille 10, France 10, boutique 20, intérêt 4, prête 2)
    - Lien : https://www.xatakahome.com/seleccion/pack-retro-create-perfecto-para-rincon-desayuno-cocina
    - Produit / marque devinés : El /  
    - Prix repérés : 89,90 €, 99,90 €, 59,90 €, 87,99 € (environ 88 €)
    - Description (traduite automatiquement) : Aménager un coin petit-déjeuner cohérent se heurte généralement au problème habituel : le grille-pain d’un côté, la bouilloire de l’autre et, lorsque vous essayez de les faire fonctionner tous les deux...
    - Extrait d'origine : Montar un rincón de desayuno coherente suele chocar con lo de siempre: la tostadora va por un lado, el hervidor por otro y, cuando intentas que ambos...
-23. **PREVIX: Safer, Easier Food Prep with Less Knife Work** [7541918c4a36] : potentiel 44/100 (taille 16, France 10, boutique 10, intérêt 6, prête 2)
+22. **PREVIX: Safer, Easier Food Prep with Less Knife Work** [7541918c4a36] : potentiel 44/100 (taille 16, France 10, boutique 10, intérêt 6, prête 2)
    - Lien : https://www.kickstarter.com/projects/498751871/previx-safer-easier-food-prep-with-less-knife-work
    - Produit / marque devinés : PREVIX / PREVIX 
    - Campagne : 923.0 USD collectés sur 1000.0 (92 %), 14 contributeurs, fin 2027-01-13
    - Financement participatif : https://kickstarter.com/projects/498751871/previx-safer-easier-food-prep-with-less-knife-work
    - Description (traduite automatiquement) : Laissez PREVIX faire le plus dur du travail. Tranchez et râpez avec moins d'effort, réduisez la manipulation directe du couteau, gagnez du temps et gardez votre cuisine bien rangée.
    - Extrait d'origine : Let PREVIX do the hard work. Slice and shred with less effort, reduce direct knife handling, save time and keep your kitchen organized.
-24. **Graphene Induction Hybrid Cooker** [43d61483b7c5] : potentiel 44/100 (taille 10, France 10, boutique 10, intérêt 4, prête 10)
+23. **Graphene Induction Hybrid Cooker** [43d61483b7c5] : potentiel 44/100 (taille 10, France 10, boutique 10, intérêt 4, prête 10)
    - Lien : https://thegadgetflow.com/product/graphene-induction-hybrid-cooker-dual-heat-cooktop/
    - Produit / marque devinés : Graphene Induction Hybrid Cooker /  
    - Site de la marque (deviné) : https://graphenesq.co.kr
    - Description (traduite automatiquement) : Découvrez comment la cuisinière hybride à induction et au graphène associe l’induction à la chaleur du graphène, de sorte que les casseroles magnétiques, en verre et en céramique peuvent partager une même zone de cuisson.
    - Extrait d'origine : See how the Graphene Induction Hybrid Cooker pairs induction with graphene heat, so magnetic pans, glass, and ceramic can share one cooking zone.
-25. **The Detangling Lab | Can a robot learn to pull less?** [ccab3d93d9fa] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
+24. **The Detangling Lab | Can a robot learn to pull less?** [ccab3d93d9fa] : potentiel 42/100 (taille 16, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.kickstarter.com/projects/alessandro-and-nuria/the-detangling-lab-can-a-robot-learn-to-pull-less
    - Produit / marque devinés : The Detangling Lab / Alessandro & Nuria 
    - Campagne : 0.0 USD collectés sur 15000.0 (0 %), 0 contributeurs, fin 2027-01-30
    - Financement participatif : https://kickstarter.com/projects/alessandro-and-nuria/the-detangling-lab-can-a-robot-learn-to-pull-less
    - Description (traduite automatiquement) : Contribuez à la création d’un laboratoire où l’IA teste les peignes et les mouvements sur des perruques synthétiques, en mesurant à la fois les nœuds restants et la force de traction.
    - Extrait d'origine : Help build a lab where AI tests combs and motions on synthetic wigs, measuring both remaining tangles and pulling force.
-26. **BrewBird Office Coffee Brewer** [ea49c39ba5ae] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
+25. **BrewBird Office Coffee Brewer** [ea49c39ba5ae] : potentiel 41/100 (taille 10, France 10, boutique 4, intérêt 4, prête 13)
    - Lien : https://thegadgetflow.com/product/brewbird-office-coffee-brewer/
    - Produit / marque devinés : BrewBird Office Coffee Brewer /  
    - Site de la marque (deviné) : https://brewbird.com
    - Description (traduite automatiquement) : La machine à café de bureau BrewBird prépare du café filtre à partir de dosettes de grains entiers en 60 secondes. Découvrez comment cet abonnement mensuel fonctionne pour les bureaux.
    - Extrait d'origine : BrewBird office coffee brewer brews pour-over coffee from whole-bean pods in 60 seconds. See how this monthly plan works for offices.
-27. **Heirloom designs Ardan as a workplace robot "you’ll want to hug"** [45e05cd92f6d] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
+26. **Heirloom designs Ardan as a workplace robot "you’ll want to hug"** [45e05cd92f6d] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/
    - Produit / marque devinés : Heirloom /  
    - Description (traduite automatiquement) : Le studio de design londonien Heirloom et la start-up de la Silicon Valley Verne Robotics ont mis au point un robot ludique alimenté par l'IA, qui vise à offrir une alternative moins inquiétante aux machines humanoïdes.
    - Extrait d'origine : London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines. The post Heirloom designs Ardan as a workplace robot "you’
-28. **Building on OlloNi SS1 Pre-Orders, OlloBot to Debut Two New Robots to CES 2027** [dd53584f69ec] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
+27. **Building on OlloNi SS1 Pre-Orders, OlloBot to Debut Two New Robots to CES 2027** [dd53584f69ec] : potentiel 40/100 (taille 14, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976906.html
    - Produit / marque devinés : Building /  
    - Description (traduite automatiquement) : S’appuyant sur les précommandes de l’OlloNi SS1, OlloBot lancera deux nouveaux robots au CES 2027.
    - Extrait d'origine : /PRNewswire/ -- AI companion robot brand OlloBot will unveil two new additions to its home robots lineup at CES 2027 in Las Vegas: OlloTi, a concept for its...
    - Aussi dans : PR Newswire - Consommation : https://www.prnewswire.com/news-releases/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027-302976903.html
-29. **煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。** [f8a8eb12c12b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
+28. **煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。** [f8a8eb12c12b] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://camp-fire.jp/projects/999610/view
    - Produit / marque devinés : 煙や匂いを気にせず本格焼肉！お手頃価格のおうち焼肉革命。 /  (JP)
    - Financement participatif : https://camp-fire.jp/projects/999610/view
    - Prix repérés : 0 円, 100,000円, 100,000 円, 18,480円 (environ 581 €)
    - Description (traduite automatiquement) : Vous pouvez cuisiner tout en vérifiant la cuisson à travers le récipient en verre, ce qui vous permet d'être tranquille même avec des ingrédients que vous utilisez pour la première fois.
    - Extrait d'origine : 本格焼肉を煙や匂いを気にせず自宅で楽しみたい一人暮らしの方やカップルにおすすめ！ガラス容器越しに焼き具合を確認しながら調理できるので、初めての食材でも安心。時間や予算を気にせず、特別な食卓をお手頃価格で実現するネップウ調理器です。
-30. **ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。** [c01950dba632] : potentiel 38/100 (taille 16, France 10, boutique 6, intérêt 4, prête 2)
-   - Lien : https://news.google.com/rss/articles/CBMiU0FVX3lxTE91ak5pV3g1LWZjRTVjejEyNXdpelJzbjA2bGVaZkIxaU83SzlGUFRWRElFZ1pBVUlYOU5HSWh3QW1mTnFmUG5sOGp1Z1EwVmNrb3lB?oc=5
-   - Produit / marque devinés : ひょっこりオコジョさんズのコーヒー＆マグで、毎日に小さな幸せを。 /  
-   - Prix repérés : 631,600 円, 300,000円, 300,000 円, 600,000円 (environ 1743 €)
-   - Description (traduite automatiquement) : Avec le café et les mugs des petits hermines, apportez un peu de bonheur à chaque journée.
-   - Extrait d'origine : かなンボさんの愛らしいオコジョの世界観を、毎日使えるコーヒー＆マグで届けたい。オコジョをモチーフとするオンラインショップ「okojoya（おこじょ屋）」の最初のクラウドファンディングです。ドリップバッグやマグカップのほか、かなンボさんのイラストのさまざまなリターンを、2027年3月にお届けします。
-31. **TiltPeel — The Kitchen Peeler That Skips the Blade Swap** [2f9c6f9f7895] : potentiel 36/100 (taille 16, France 10, boutique 10, intérêt 0, prête 0)
-   - Lien : https://www.kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
-   - Produit / marque devinés : TiltPeel / Great Peak Industries Ltd. 
-   - Campagne : 3985.0 HKD collectés sur 32500.0 (12 %), 16 contributeurs, fin 2027-02-12
-   - Financement participatif : https://kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
-   - Description (traduite automatiquement) : Ajustez l’angle, pas la lame. Un seul éplucheur, toutes les épaisseurs : pas d’interruption de 30 secondes.
-   - Extrait d'origine : Adjust the angle, not the blade. One peeler, every thickness — no 30-second interruption.
-32. **Integrated Kitchen Ventilation - Ciarra Introduces Its ONE Downdraft Induction Cooktop (TrendHunter.com)** [9a682c5cc42e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+29. **Integrated Kitchen Ventilation - Ciarra Introduces Its ONE Downdraft Induction Cooktop (TrendHunter.com)** [9a682c5cc42e] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/integrated-kitchen-ventilation
    - Produit / marque devinés : Integrated Kitchen Ventilation /  
    - Description (traduite automatiquement) : Ventilation de cuisine intégrée : Ciarra présente sa table de cuisson à induction ONE avec aspiration descendante (TrendHunter.com).
    - Extrait d'origine : Ciarra’s ONE downdraft cooktop combines induction cooking with built-in ventilation, replacing the traditional overhead hood with a Plasma+ System that draws…
-33. **最高提速 58 倍：Blender 新开源引擎 Tambora 登场，33 秒出 624 帧高清动画** [8bfd06b426a9] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+30. **最高提速 58 倍：Blender 新开源引擎 Tambora 登场，33 秒出 624 帧高清动画** [8bfd06b426a9] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.ithome.com/1/050/706.htm
    - Description (traduite automatiquement) : Le média spécialisé dans les technologies Wccftech a publié hier (le 31 décembre 2023) un article annonçant que le développeur indépendant ZDisket a lancé Tambora, un moteur de rendu gratuit et open source pour Blender, capable de réduire considérablement le temps de rendu des animations et de prendre en charge l’aperçu du ray tracing en temps réel.
    - Extrait d'origine : 科技媒体 Wccftech 昨日（2026 年 12 月 31 日）发布博文，报道称独立开发者 ZDisket 发布面向 Blender 的免费开源渲染引擎 Tambora，可以大幅缩短动画渲染时间，并支持实时光线追踪预览。
-34. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+31. **테팔, 혁신 기술 적용한 ‘7세대 프라이팬’ 출시** [f4ccae970a97] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tSmlWazF1YnVBb3NxWEpmZmhld3hFby1jRHdBa3BrOTNnbV9adEVmck9TR1BUWmRWQXNNOGRzVElVLWFuNUxRSEJtMXIzVktPZlZvbXhR?oc=5
    - Produit / marque devinés : 테팔 /  
    - Description (traduite automatiquement) : Tefal lance sa « poêle de 7e génération » dotée de technologies innovantes.
    - Extrait d'origine : 기업 이모저모
-35. **Stage Humanoid Robots - AGIBOT Develops NORA For Live Shows And Audience Interaction (TrendHunter.com)** [6c1d06204307] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
+32. **Stage Humanoid Robots - AGIBOT Develops NORA For Live Shows And Audience Interaction (TrendHunter.com)** [6c1d06204307] : potentiel 36/100 (taille 10, France 10, boutique 10, intérêt 4, prête 2)
    - Lien : https://www.trendhunter.com/trends/stage-humanoid-robots
    - Produit / marque devinés : Stage Humanoid Robots /  
    - Description (traduite automatiquement) : Robots humanoïdes de scène - AGIBOT développe NORA pour les spectacles en direct et l'interaction avec le public (TrendHunter.com).
    - Extrait d'origine : AGIBOT has built NORA as a humanoid robot designed for live performances, using its WITA-Omni AI system to coordinate speech, gestures and facial expressions…
-36. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+33. **Orblue Camping Utensil Set** [0aba084e981a] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://theawesomer.com/orblue-camping-utensil-set/745377/
    - Produit / marque devinés : Orblue Camping Utensil Set /  
    - Prix repérés : $9.99 (environ 9 €)
    - Description (traduite automatiquement) : Cet ensemble d’ustensiles pliants d’Orblue comprend quatre ustensiles pour les repas en plein air.
    - Extrait d'origine : This folding tool set from Orblue packs in four utensils for outdoor meals. It includes a stainless steel fork, spoon, and a knife that doubles as a
-37. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+34. **かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア** [85caf3220b49] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/mofma_morks-dripper_review/
    - Produit / marque devinés : かわいい見た目で実力は本物。アウトドアで美味しいコーヒーを諦めないためのギア /  
    - Prix repérés : 1,100円, 500円, 900円, 2,200円 (environ 6 €)
    - Description (traduite automatiquement) : Un look mignon et des performances réelles.
    - Extrait d'origine : 重量わずか6gのMOFMA製ポリプロピレン製ドリッパーは、税込1,100円という価格でアウトドアでのコーヒー抽出を快適にする。
-38. **Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas** [4e5f5317cd2f] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+35. **Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas** [4e5f5317cd2f] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.directoalpaladar.com/consumidores/jordi-cruz-tiene-truco-perfecto-para-preparar-ensaladilla-rusa-bar-15-minutos-solo-micro-ollas
    - Produit / marque devinés : Jordi Cruz /  
    - Prix repérés : 3 euros (environ 3 €)
    - Description (traduite automatiquement) : Bien que beaucoup aient déjà leur menu en tête, à l'approche des grands repas de Noël, toute recette qui nous permet de gagner du temps en cuisine sans renoncer à…
    - Extrait d'origine : Aunque muchos ya tendrán en menú pensado, a las puertas de las grandes comidas navideñas, cualquier receta que nos permita ahorrar tiempo en la cocina sin...
-39. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+36. **This Ingenious $2 Trick Made My Baking Sheets Look Brand New** [9c8ce508f755] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/clean-baking-sheet-hydrogen-peroxide-baking-soda-trick-23862350?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Produit / marque devinés : This Ingenious /  
    - Prix repérés : $2, $5 (environ 5 €)
    - Description (traduite automatiquement) : Cette astuce ingénieuse à 2 $ a rendu mes plaques de cuisson comme neuves.
    - Extrait d'origine : It was unrecognizable afterwards.
-40. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+37. **コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット** [c172dd272dcd] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.gizmodo.jp/article/2612-marna-coffee-deodorizer-pot/
    - Produit / marque devinés : コーヒーかすを乾燥させず、そのまま消臭剤にするエコなポット /  
    - Prix repérés : 1,575 円, 2,200円 (environ 13 €)
    - Description (traduite automatiquement) : Un pot écologique qui transforme le marc de café en désodorisant sans le faire sécher.
    - Extrait d'origine : マーナのコーヒーかす消臭ポットは、乾燥させずに湿ったままの豆かすをそのままセットできる陶磁器製の消臭アイテム。フィルターごと装填する手軽さで、玄関や冷蔵庫など場所を選ばず活用できます。
-41. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
+38. **“Like a French Country Cottage”: How a Couple Transformed Their Brown Kitchen Into a European Escape** [c4ca554d7e65] : potentiel 32/100 (taille 10, France 10, boutique 6, intérêt 4, prête 2)
    - Lien : https://www.thekitchn.com/cozy-french-cottage-kitchen-before-after-23861686?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+main
    - Prix repérés : $6,000, $11,000, $5,000 (environ 4724 €)
    - Description (traduite automatiquement) : Lorsque la créatrice de contenu Adrienne et son mari ont acheté leur maison au Texas en 2019, la cuisine n'était pas exactement ce qu'ils recherchaient.
@@ -272,6 +252,7 @@ L'identifiant entre crochets sert à renvoyer les vérifications dans docs/data/
 - Togu Whetstone & Santoku Knife Sharpening Starter Set [77b923a33f72] : potentiel 60/100, https://www.kickstarter.com/projects/10good/togu-starter-set-sharpen-your-santoku-with-confidence
 - OHLA: The Mixer That Talks Back [585bb40bc7f8] : potentiel 52/100, https://www.kickstarter.com/projects/ohla/ohla-the-mixer-that-talks-back
 - 本格「臼式」で豆の旨みを引き出す！マグカップに直接1杯から注げるスリムな全自動コーヒーメーカーを新発売 [79b0e068ccce] : potentiel 48/100, https://news.google.com/rss/articles/CBMizAJBVV95cUxPN3ZRU0t0ejJ1RW5CblF2RUVhaHVQaW9QeF9aWWFDLXZnWlkxVi1QTGtHZk1Xc01IdkdhOTRXbjd5MnRuNi02cTZ1SnhQbXpadUUyaHg0S0JtODl0S3g4NzBoUEF3c0hIYWZhallrcEZFaW5LSjZKODJwR0tucmJFRnRvek40dktISEQtWkdYYl9aSGVoQVVoMWttYTZkeFFWSnJ4U3UzVXFjUHZPckwzRy10dGRJUGpYcWp3TG1RanA5MjB5Uk96VTAxRXNvaFFYZXA0VjlRTEdldWdOT0hiRUdxTGppNU5QYXlVZi1sTVoxMmdOT2dfY0lkcXhIMmJydW9YZ3lRd05BVU1nTmgyU2lqcmw3X3FWQW5xOUZnTlh6YllHbmR5ZFJTWkFFMThuUGlhV1dtb2hMMFdWNUdzZzdZTDQxY2dWZ0xIaQ?oc=5
+- TiltPeel — The Kitchen Peeler That Skips the Blade Swap [2f9c6f9f7895] : potentiel 36/100, https://www.kickstarter.com/projects/967602157/tiltpeel-the-kitchen-peeler-that-skips-the-blade-swap
 - Healthy vegan plant based nut spreads made by stone grinder [79a384941ac6] : potentiel 36/100, https://www.kickstarter.com/projects/vegannutspread/healthy-vegan-plant-based-nut-spreads-made-by-stone-grinder
 
 ## Écartées automatiquement (marque connue ou déjà cité)
